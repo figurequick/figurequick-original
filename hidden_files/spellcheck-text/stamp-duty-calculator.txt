@@ -1,0 +1,65 @@
+Stamp Duty Calculator (SDLT) (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Stamp Duty Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/stamp-duty-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Real Estate & Mortgages Calculators
+Stamp Duty Calculator
+Use this free stamp duty calculator (SDLT) to work out the Stamp Duty Land Tax on a home in England or Northern Ireland, with first-time buyer relief and the additional property surcharge. Enter the property price and buyer type to see the SDLT total, the effective rate, and the breakdown by band. Enter your numbers below and the calculator shows your stamp duty (SDLT) instantly.
+Property Price (£) Buyer Type Standard purchase (moving home) First-time buyer Additional property / buy-to-let
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/stamp-duty-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Rental Property ROI Calculator Mortgage Refinance Calculator House Flipping Calculator Down Payment Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Real Estate & Mortgages Calculators The Complete Guide to Mortgage Costs and Home Buying Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Mortgage Payoff Calculator Find out how much faster your mortgage disappears with extra monthly payments. Open Related Calculator → Down Payment Calculator See what your down payment buys you: loan size, LTV, and PMI, at any percentage. Open Related Calculator → FHA Loan Calculator Work out your FHA loan payment, including the upfront MIP and monthly MIP. Open Related Calculator → HELOC Calculator See how much you can borrow with a HELOC and what each phase of the loan costs. Open Related Calculator → Home Equity Loan Calculator Work out your home equity loan payment, total interest, and combined loan-to-value. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Stamp Duty Land Tax (SDLT) is the tax paid when buying land or a home in England or Northern Ireland. It is charged in bands, like income tax: each rate applies only to the part of the price inside that band, not to the whole price. The standard residential rates in force from 1 April 2025 are 0% up to £125,000, 2% from £125,001 to £250,000, 5% to £925,000, 10% to £1.5 million, and 12% above that.
+First-time buyers pay no SDLT on the first £300,000 and 5% on the part from £300,001 to £500,000, but only if the whole price is £500,000 or less — above that, the relief disappears entirely and the standard rates apply to the whole price. Buying an additional residential property, such as a second home or a buy-to-let, adds 5 percentage points to every standard band. SDLT does not apply in Scotland or Wales, which have their own land transaction taxes.
+The effective rate — the tax as a share of the whole price — is always lower than the top band rate, because the lower bands are taxed at lower rates. That is why a £300,000 standard purchase costs £5,000 in SDLT, an effective rate of only 1.67%. Worked example: a £300,000 standard purchase falls in three bands — £125,000 at 0% (£0), £125,000 at 2% (£2,500), and £50,000 at 5% (£2,500) — for a total SDLT bill of £5,000.00 , an effective rate of 1.67% .
+Frequently asked questions
+What is stamp duty (SDLT)? Stamp Duty Land Tax is the tax paid when buying land or a home in England or Northern Ireland. It is charged in bands, like income tax: each rate applies only to the part of the price inside that band. The standard rates from 1 April 2025 are 0% to £125,000, 2% to £250,000, 5% to £925,000, 10% to £1.5 million, and 12% above that.
+How does the stamp duty calculator work? Enter the property price and your buyer type, and the SDLT calculator applies the current band rates to each slice of the price, with first-time buyer relief or the additional property surcharge where they apply. It shows the total SDLT, the effective rate, and the band-by-band breakdown.
+Do first-time buyers pay stamp duty? First-time buyers pay no SDLT on the first £300,000 and 5% on the part from £300,001 to £500,000, but only if the whole price is £500,000 or less. Above that the relief disappears entirely and the standard rates apply to the whole price.
+What is the additional property surcharge? Buying an additional residential property, such as a second home or a buy-to-let, adds 5 percentage points to every standard SDLT band. On a £300,000 additional property that means £20,000 of SDLT instead of £5,000.
+How do I calculate my stamp duty land tax rates? Enter the property price and buyer type, then click Calculate. The calculator shows your stamp duty (SDLT), and effective rate. It is charged in bands, like income tax: each rate applies only to the part of the price inside that band, not to the whole price.
+How do I calculate my second home stamp duty? Enter the property price and buyer type, then click Calculate. The calculator shows your stamp duty (SDLT), and effective rate. Free stamp duty calculator (SDLT): work out the Stamp Duty Land Tax on a home in England or Northern Ireland, with first-time buyer relief and the additional property surcharge.
+Methodology: uses the Stamp Duty Land Tax (SDLT) bands in force from 1 April 2025 for England and Northern Ireland ( HMRC / GOV.UK ).
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Real Estate & Mortgages Calculators Rental Property ROI Calculator Mortgage Refinance Calculator House Flipping Calculator Down Payment Calculator FHA Loan Calculator HELOC Calculator Home Equity Loan Calculator House Affordability Calculator Mortgage Payoff Calculator Rent Calculator Rent vs Buy Calculator VA Mortgage Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

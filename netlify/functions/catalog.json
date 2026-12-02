@@ -1,0 +1,165 @@
+{
+ "categories": [
+  {
+   "name": "Financial Calculators",
+   "page": "financial-calculators",
+   "count": 3
+  },
+  {
+   "name": "Fitness & Health Calculators",
+   "page": "fitness-health-calculators",
+   "count": 2
+  },
+  {
+   "name": "Math Calculators",
+   "page": "math-calculators",
+   "count": 1
+  },
+  {
+   "name": "Other Calculators",
+   "page": "other-calculators",
+   "count": 1
+  },
+  {
+   "name": "Small Business Finance",
+   "page": "small-business-calculators",
+   "count": 1
+  },
+  {
+   "name": "Real Estate & Mortgages",
+   "page": "real-estate-calculators",
+   "count": 6
+  },
+  {
+   "name": "Personal Finance & Retirement",
+   "page": "retirement-calculators",
+   "count": 2
+  },
+  {
+   "name": "Investing & Wealth",
+   "page": "investing-calculators",
+   "count": 2
+  },
+  {
+   "name": "E-Commerce & Seller Tools",
+   "page": "ecommerce-calculators",
+   "count": 1
+  }
+ ],
+ "calculators": [
+  {
+   "slug": "retirement-calculator",
+   "title": "Retirement Calculator",
+   "category": "Financial Calculators",
+   "categoryPage": "financial-calculators"
+  },
+  {
+   "slug": "compound-interest-calculator",
+   "title": "Compound Interest Calculator",
+   "category": "Financial Calculators",
+   "categoryPage": "financial-calculators"
+  },
+  {
+   "slug": "bmi-calculator",
+   "title": "BMI Calculator",
+   "category": "Fitness & Health Calculators",
+   "categoryPage": "fitness-health-calculators"
+  },
+  {
+   "slug": "mortgage-payoff-calculator",
+   "title": "Mortgage Payoff Calculator",
+   "category": "Real Estate & Mortgages",
+   "categoryPage": "real-estate-calculators"
+  },
+  {
+   "slug": "401k-calculator",
+   "title": "401(k) Retirement Growth & Employer Match Calculator",
+   "category": "Personal Finance & Retirement",
+   "categoryPage": "retirement-calculators"
+  },
+  {
+   "slug": "sip-calculator",
+   "title": "SIP Calculator",
+   "category": "Investing & Wealth",
+   "categoryPage": "investing-calculators"
+  },
+  {
+   "slug": "dscr-calculator",
+   "title": "DSCR Calculator",
+   "category": "Real Estate & Mortgages",
+   "categoryPage": "real-estate-calculators"
+  },
+  {
+   "slug": "brrrr-calculator",
+   "title": "BRRRR Method Calculator",
+   "category": "Real Estate & Mortgages",
+   "categoryPage": "real-estate-calculators"
+  },
+  {
+   "slug": "rental-cash-flow-calculator",
+   "title": "Rental Property Cash Flow & Cap Rate Calculator",
+   "category": "Real Estate & Mortgages",
+   "categoryPage": "real-estate-calculators"
+  },
+  {
+   "slug": "sba-loan-calculator",
+   "title": "SBA 7(a) Business Loan Calculator",
+   "category": "Small Business Finance",
+   "categoryPage": "small-business-calculators"
+  },
+  {
+   "slug": "coast-fire-calculator",
+   "title": "Coast FIRE Calculator",
+   "category": "Personal Finance & Retirement",
+   "categoryPage": "retirement-calculators"
+  },
+  {
+   "slug": "swp-calculator",
+   "title": "SWP (Systematic Withdrawal Plan) Calculator",
+   "category": "Investing & Wealth",
+   "categoryPage": "investing-calculators"
+  },
+  {
+   "slug": "profit-margin-calculator",
+   "title": "Profit Margin & Break-Even Calculator",
+   "category": "E-Commerce & Seller Tools",
+   "categoryPage": "ecommerce-calculators"
+  },
+  {
+   "slug": "tdee-macro-calculator",
+   "title": "TDEE & Macro Split Calculator",
+   "category": "Fitness & Health Calculators",
+   "categoryPage": "fitness-health-calculators"
+  },
+  {
+   "slug": "mortgage-calculator",
+   "title": "Mortgage Calculator",
+   "category": "Real Estate & Mortgages",
+   "categoryPage": "real-estate-calculators"
+  },
+  {
+   "slug": "personal-loan-calculator",
+   "title": "Personal Loan Calculator",
+   "category": "Financial Calculators",
+   "categoryPage": "financial-calculators"
+  },
+  {
+   "slug": "lcm-calculator",
+   "title": "LCM Calculator",
+   "category": "Math Calculators",
+   "categoryPage": "math-calculators"
+  },
+  {
+   "slug": "height-calculator",
+   "title": "Height Calculator",
+   "category": "Other Calculators",
+   "categoryPage": "other-calculators"
+  },
+  {
+   "slug": "heloc-calculator",
+   "title": "HELOC Calculator",
+   "category": "Real Estate & Mortgages",
+   "categoryPage": "real-estate-calculators"
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+RMD Calculator — Required Minimum Distribution (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Required Minimum Distribution (RMD) Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/rmd-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Personal Finance & Retirement Calculators
+Required Minimum Distribution (RMD) Calculator
+Use this free RMD calculator to work out your required minimum distribution for the year. Enter your prior year-end account balance and your life expectancy factor to see your yearly and monthly RMD and the balance left after. Enter your numbers below and the calculator shows your required minimum distribution instantly.
+Account Balance on Dec 31 Last Year ($) Your Age This Year (yrs) Life Expectancy Factor (divisor)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/rmd-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. FIRE Retirement Calculator 401(k) Calculator Debt Payoff Calculator IRA Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Personal Finance & Retirement Calculators The Complete Guide to Retirement Savings: 401(k)s, IRAs, and Social Security Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → 401(k) Calculator Project your 401(k) nest egg at retirement and see how much free wealth your employer match compounds into. Open Related Calculator → IRA Calculator Project your IRA balance at retirement and see what it is worth after tax. Open Related Calculator → Social Security Calculator Estimate your monthly Social Security benefit at any claiming age, from your full retirement age benefit. Open Related Calculator → Roth IRA Calculator Project your Roth IRA balance at retirement — contributions and growth come out tax-free. Open Related Calculator → Pension Calculator Work out your yearly and monthly pension from your years of service and final salary. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+A required minimum distribution is the smallest amount you must withdraw from a retirement account each year once distributions begin. The calculator divides your account balance at the end of the previous year by your life expectancy factor: RMD = Prior Year-End Balance ÷ Life Expectancy Factor. With a $500,000 balance and a 27.4 factor, the distribution is $18,248.18 for the year.
+The life expectancy factor comes from the IRS Uniform Lifetime Table, which pairs each age with a divisor — the factor gets smaller as you get older, so the required withdrawal grows as a share of the balance each year. Enter the factor that matches your age this year; if your spouse is your sole beneficiary and is more than ten years younger, a different table applies, so check which table fits your situation.
+Because the distribution is based on last year's balance, a strong market year raises next year's withdrawal even if the account has since fallen. The monthly figure is simply the yearly distribution divided by twelve, which helps if you prefer to take it in monthly installments instead of one lump sum.
+Example: With a $500,000 balance and a 27.4 life expectancy factor, the required minimum distribution is $18,248.18 for the year ($1,520.68 a month, 3.65% of the balance), leaving $481,751.82 in the account.
+Worked example: With the account balance on dec 31 last year of $500,000, the age this year (yrs) of 73 and the life expectancy factor (divisor) of 27.4, the required minimum distribution is $18,248.18.
+Frequently asked questions
+How does the RMD calculator work? Divide your account balance at the end of the previous year by your life expectancy factor. Enter those two numbers and the calculator shows your RMD for the year, the monthly amount, and the balance left after.
+What is the life expectancy factor? The life expectancy factor is the divisor paired with your age in the IRS Uniform Lifetime Table. The factor gets smaller as you get older, so the required withdrawal grows as a share of the balance each year.
+Can I take my RMD monthly instead of all at once? Yes. The calculator shows the monthly RMD, which is simply the yearly distribution divided by twelve, so you can see what the same withdrawal looks like as a monthly amount.
+How do I calculate my beneficiary RMD? Enter the account balance on dec 31 last year, age this year, and life expectancy factor, then click Calculate. The calculator shows your required minimum distribution, monthly RMD, and balance after RMD. Enter the factor that matches your age this year; if your spouse is your sole beneficiary and is more than ten years younger, a different table applies, so check which table fits your situation.
+How do I calculate my RMD IRS? Enter the account balance on dec 31 last year, age this year, and life expectancy factor, then click Calculate. The calculator shows your required minimum distribution, monthly RMD, and balance after RMD. The life expectancy factor comes from the IRS Uniform Lifetime Table, which pairs each age with a divisor — the factor gets smaller as you get older, so the required withdrawal grows as a share of the balance each year.
+How do I calculate my RMD by age? Enter the account balance on dec 31 last year, age this year, and life expectancy factor, then click Calculate. The calculator shows your required minimum distribution, monthly RMD, and balance after RMD. The life expectancy factor comes from the IRS Uniform Lifetime Table, which pairs each age with a divisor — the factor gets smaller as you get older, so the required withdrawal grows as a share of the balance each year.
+How do I calculate my RMD amount? Enter the account balance on dec 31 last year, age this year, and life expectancy factor, then click Calculate. The calculator shows your required minimum distribution, monthly RMD, and balance after RMD. A required minimum distribution is the smallest amount you must withdraw from a retirement account each year once distributions begin.
+How do I calculate my required minimum distribution IRS? Enter the account balance on dec 31 last year, age this year, and life expectancy factor, then click Calculate. The calculator shows your required minimum distribution, monthly RMD, and balance after RMD. The life expectancy factor comes from the IRS Uniform Lifetime Table, which pairs each age with a divisor — the factor gets smaller as you get older, so the required withdrawal grows as a share of the balance each year.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Personal Finance & Retirement Calculators FIRE Retirement Calculator 401(k) Calculator Debt Payoff Calculator IRA Calculator Pension Calculator Roth IRA Calculator Social Security Calculator Gratuity Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

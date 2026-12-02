@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Date Calculator — FigureQuick</title>
+<meta name="description" content="Add or subtract days from a date, or find the number of days between two dates." />
+<link rel="canonical" href="https://figurequick.com/date-calculator.html" />
+<link rel="stylesheet" href="./home.css" />
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<script type="text/javascript">(function(i,m,p,a,c,t){c.ire_o=p;c[p]=c[p]||function(){(c[p].a=c[p].a||[]).push(arguments)};t=a.createElement(m);var z=a.getElementsByTagName(m)[0];t.async=1;t.src=i;z.parentNode.insertBefore(t,z)})('https://utt.impactcdn.com/P-A8221146-2dc5-46b4-b42e-a333a88e89c01.js','script','impactStat',document,window);impactStat('transformLinks');impactStat('trackImpression');</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a href="./index.html"><img src="./figurequick-header-light.png" alt="FigureQuick.com - Solving all Your Problems"></a>
+<nav><a href="./index.html">Home</a><a href="./all-calculators.html">All Calculators</a><a href="./about.html">About</a><a href="./affiliate-disclosure.html">Disclosure</a></nav>
+</div></header>
+<div class="wrap">
+<a class="back-link" href="./other-calculators.html">&larr; Other Calculators</a>
+<h1>Date Calculator</h1>
+<p class="calc-intro">Add days to a date or find the days between two dates.</p>
+<form id="calcForm" onsubmit="return false;">
+<table class="calc-form">
+<tr><td><label for="mode">What to calculate</label></td><td><select id="mode" data-f="str"><option value="add" selected>Add days to a date</option><option value="diff">Days between two dates</option></select></td></tr><tr><td><label for="date1">Date</label></td><td><input type="date" id="date1" data-f="str" value="2026-01-01" step="any"></td></tr><tr><td><label for="days">Days to add</label></td><td><input type="number" id="days" data-f="num" value="100" step="any"></td></tr><tr><td><label for="date2">Second date (for days between)</label></td><td><input type="date" id="date2" data-f="str" value="2026-04-11" step="any"></td></tr></table>
+<button type="button" class="calc-btn" id="calcBtn">Calculate</button>
+<button type="button" class="calc-btn secondary" id="clearBtn">Clear</button>
+</form>
+<div class="calc-results" id="results"></div>
+<div class="aff-slot" data-aff-card="ecommerce"></div>
+<div class="aff-slot" data-aff-zip="ecommerce"></div>
+<div class="explainer"><h2>How it works</h2>
+<p>Adding days to a date means counting forward on the calendar, skipping across month and year boundaries as needed. January 1 plus 100 days is April 11, because January has 31 days, February has 28 in a non-leap year, and March has 31.</p>
+<p>The days-between calculation counts the days from the first date up to, but not including, the second date. Leap years matter: a date range that includes February 29 has one extra day. Use this to count down to a deadline, measure a project length, or check how long it has been since an event.</p>
+</div>
+<div class="aff-slot" data-aff-top3="ecommerce"></div>
+<div class="explainer"><h2>More Other Calculators</h2><ul class="niche-list"><li><a href="./age-calculator.html">Age Calculator</a></li><li><a href="./time-calculator.html">Time Calculator</a></li><li><a href="./hours-calculator.html">Hours Calculator</a></li><li><a href="./gpa-calculator.html">GPA Calculator</a></li><li><a href="./grade-calculator.html">Grade Calculator</a></li><li><a href="./height-calculator.html">Height Calculator</a></li><li><a href="./concrete-calculator.html">Concrete Calculator</a></li><li><a href="./subnet-calculator.html">IP Subnet Calculator</a></li><li><a href="./password-generator.html">Password Generator</a></li><li><a href="./conversion-calculator.html">Conversion Calculator</a></li></ul></div>
+<a class="back-link" href="./index.html">&larr; Back to all calculators</a>
+</div>
+<footer class="site-footer"><div class="wrap">
+<a href="./index.html">Home</a><a href="./about.html">About</a><a href="./affiliate-disclosure.html">FTC Affiliate Disclosure</a><a href="./privacy-policy.html">Privacy Policy</a><a href="./terms-of-service.html">Terms</a>
+<p class="cat-links"><a href="./financial-calculators.html">Financial Calculators</a><a href="./fitness-health-calculators.html">Fitness &amp; Health Calculators</a><a href="./math-calculators.html">Math Calculators</a><a href="./other-calculators.html">Other Calculators</a></p>
+<p>FigureQuick is an independent financial education publisher, not a bank, lender, adviser, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.</p>
+<p>&copy; 2026 FigureQuick. Free to use. No account needed. Just answers.</p>
+</div></footer>
+<script>
+
+function calc(inp){
+  var d1 = parseDate(inp.date1);
+  if (inp.mode === 'add') {
+    return [['Resulting date', fmtDate(addDays(d1, inp.days))]];
+  }
+  var d2 = parseDate(inp.date2);
+  var diff = daysBetween(d1, d2);
+  return [['Days between', num0(Math.abs(diff)) + ' days (' + num(Math.abs(diff) / 7, 1) + ' weeks)']];
+}
+
+
+function money(v){ return '$' + Number(v).toLocaleString('en-US',{minimumFractionDigits:2, maximumFractionDigits:2}); }
+function num(v, d){ if(d===undefined) d=2; return Number(v).toLocaleString('en-US',{minimumFractionDigits:d, maximumFractionDigits:d}); }
+function num0(v){ return Number(v).toLocaleString('en-US',{maximumFractionDigits:0}); }
+function pct(v, d){ if(d===undefined) d=2; return num(v, d) + '%'; }
+function parseDate(s){ var p = String(s).split('-'); return new Date(+p[0], +p[1]-1, +p[2]); }
+function fmtDate(d){ return d.toLocaleDateString('en-US',{year:'numeric', month:'long', day:'numeric'}); }
+function addDays(d, n){ var r = new Date(d); r.setDate(r.getDate()+n); return r; }
+function daysBetween(a, b){ return Math.round((b - a) / 86400000); }
+function renderOut(out){
+  var html = '';
+  out.forEach(function(pair){
+    var label = pair[0], v = pair[1];
+    if (v && typeof v === 'object' && v.table){
+      html += '<div class="res-line"><b>' + label + '</b></div><table><tr>' +
+        v.table.headers.map(function(h){ return '<th>'+h+'</th>'; }).join('') + '</tr>' +
+        v.table.rows.map(function(r){ return '<tr>' + r.map(function(c){ return '<td>'+c+'</td>'; }).join('') + '</tr>'; }).join('') + '</table>';
+    } else {
+      html += '<div class="res-line">' + label + ': <b>' + v + '</b></div>';
+    }
+  });
+  return html;
+}
+if (typeof document !== 'undefined') {
+  document.addEventListener('DOMContentLoaded', function(){
+    var btn = document.getElementById('calcBtn');
+    function run(){
+      var inp = {};
+      document.querySelectorAll('#calcForm [data-f]').forEach(function(el){
+        var t = el.getAttribute('data-f');
+        if (t === 'str') inp[el.id] = el.value;
+        else inp[el.id] = parseFloat(el.value);
+      });
+      try {
+        var out = calc(inp);
+        document.getElementById('results').innerHTML = renderOut(out);
+      } catch(e){
+        document.getElementById('results').innerHTML = '<div class="res-line">Please check your inputs.</div>';
+      }
+    }
+    var unitSel = document.getElementById('unitSel');
+    function applyUnits(){
+      if(!unitSel) return;
+      var u = unitSel.value;
+      document.querySelectorAll('#calcForm tr[data-grp]').forEach(function(tr){
+        tr.style.display = (tr.getAttribute('data-grp') === u) ? '' : 'none';
+      });
+    }
+    if (unitSel) { unitSel.addEventListener('change', function(){ applyUnits(); run(); }); applyUnits(); }
+    if (btn) btn.addEventListener('click', run);
+    var clr = document.getElementById('clearBtn');
+    if (clr) clr.addEventListener('click', function(){ document.getElementById('results').innerHTML = ''; });
+    run();
+  });
+}
+if (typeof module !== 'undefined' && typeof calc !== 'undefined') { module.exports = { calc: calc }; }
+
+</script>
+<script src="./config.js" defer></script>
+<script src="./affiliate-cards.js" defer></script>
+</body>
+</html>

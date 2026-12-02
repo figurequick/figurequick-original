@@ -1,0 +1,430 @@
+{
+  "business-loan-calculator": {
+    "faq": [
+      {
+        "a": "Enter the loan amount, the annual interest rate, and the term in years, then click Calculate. The business loan calculator shows your monthly payment, total paid, and total interest.",
+        "q": "How do I calculate my monthly business loan payment?"
+      },
+      {
+        "a": "Total interest is the total paid minus the original loan amount. The calculator shows it alongside the monthly payment, so you can see the true cost of borrowing beyond the money itself.",
+        "q": "What is the total interest on a business loan?"
+      },
+      {
+        "a": "Stretching a loan over more years lowers the monthly payment, but the interest is charged for longer, so the total interest paid goes up even though each payment is smaller.",
+        "q": "Why does a longer loan term cost more overall?"
+      },
+      {
+        "q": "How do I calculate my business borrowing?",
+        "a": "Enter the loan amount, annual interest rate, and loan term, then click Calculate. The calculator shows your monthly payment, total paid, and total interest. That interest figure is the true cost of borrowing beyond the money itself, and it grows quickly with a higher rate or a longer term: stretching a loan over more years lowers the monthly payment but raises the total interest paid."
+      }
+    ],
+    "intro": "Use this free business loan calculator to work out your monthly payment, total interest, and total paid on a loan. Enter the amount, rate, and term to find your small business loan payment in seconds.",
+    "meta": "Free business loan: Find the monthly payment and total cost of a business loan. Try the business loan estimator — no sign-up.",
+    "primary": "business loan calculator",
+    "variants": [
+      "business loan estimator",
+      "commercial loan estimator",
+      "loan business property",
+      "commercial property loan"
+    ]
+  },
+  "commission-calculator": {
+    "faq": [
+      {
+        "a": "Multiply total sales by the commission rate. A 10 percent rate on 25,000 dollars of sales earns 2,500 dollars in commission.",
+        "q": "How do I calculate commission on sales?"
+      },
+      {
+        "a": "Total pay is the base salary plus the commission earned. With no base salary, total pay is simply the commission itself.",
+        "q": "What is total pay on a commission calculator?"
+      },
+      {
+        "a": "One extra percentage point on 120,000 dollars of sales is 1,200 dollars more commission, so a small change in the rate moves earnings a lot on large sales.",
+        "q": "How much does one extra percentage point of commission pay?"
+      },
+      {
+        "q": "How do I calculate my commission rate?",
+        "a": "Enter the total sales, commission rate, and base salary, then click Calculate. The calculator shows your commission earned, and total pay. Work out commission earned from total sales and a commission rate, plus total pay when a base salary is included."
+      },
+      {
+        "q": "How do I calculate my commission and salary?",
+        "a": "Enter the total sales, commission rate, and base salary, then click Calculate. The calculator shows your commission earned, and total pay. Work out commission earned from total sales and a commission rate, plus total pay when a base salary is included."
+      }
+    ],
+    "intro": "Use this free commission calculator to work out commission earned from total sales and a commission rate. Enter your total sales, rate, and base salary to find your commission pay and total pay in seconds.",
+    "meta": "Free commission calculator: work out commission earned on sales plus total pay with a base salary. Try the sales commission calculator — no sign-up.",
+    "primary": "commission calculator",
+    "variants": [
+      "commission estimator",
+      "real estate agents commission",
+      "real estate commission",
+      "commission pay"
+    ]
+  },
+  "depreciation-calculator": {
+    "faq": [
+      {
+        "a": "The depreciation calculator divides the cost minus the salvage value by the useful life in years. An asset bought for 10,000 dollars with a 1,000 dollar salvage value and a 5-year life depreciates by 1,800 dollars every year.",
+        "q": "How do I calculate straight-line depreciation?"
+      },
+      {
+        "a": "It takes twice the straight-line rate, 2 divided by the useful life, and applies it to the asset's remaining book value each year, so the first year is the largest and later years are smaller.",
+        "q": "What is double-declining-balance depreciation?"
+      },
+      {
+        "a": "Yes, the total depreciated over the asset's life is the same under both methods. Only the timing differs: straight-line spreads it evenly, while double-declining front-loads it.",
+        "q": "Is the total depreciation the same under both methods?"
+      },
+      {
+        "q": "How do I calculate the rates of depreciation?",
+        "a": "Enter the asset cost, salvage value, and useful life, then click Calculate. The calculator shows your straight-line annual depreciation, double-declining year 1 depreciation, and total depreciable amount. Each year it takes twice the straight-line rate — 2 / Useful Life — and applies it to the asset's remaining book value, so the first year is the largest."
+      },
+      {
+        "q": "How do I calculate the depreciation of value?",
+        "a": "Enter the asset cost, salvage value, and useful life, then click Calculate. The calculator shows your straight-line annual depreciation, double-declining year 1 depreciation, and total depreciable amount. Work out straight-line and double-declining-balance depreciation for an asset from its cost, salvage value, and useful life."
+      }
+    ],
+    "intro": "Use this free depreciation calculator to compare straight-line and double-declining-balance depreciation. Enter the cost, salvage value, and useful life to find the annual depreciation for your asset.",
+    "meta": "Free depreciation calculator: compare straight-line and double-declining depreciation. Try the straight line depreciation calculator — no sign-up.",
+    "primary": "depreciation calculator",
+    "variants": [
+      "depreciation on rental property",
+      "out depreciation",
+      "equipment depreciation",
+      "rates of depreciation"
+    ]
+  },
+  "estate-tax-calculator": {
+    "faq": [
+      {
+        "a": "Subtract the exemption you enter from the total estate value to get the taxable estate, then multiply the taxable estate by the tax rate you enter. Enter the estate value, exemption, and rate and the estate tax calculator shows both the taxable estate and the estimated estate tax.",
+        "q": "How do I calculate estate tax?"
+      },
+      {
+        "a": "The taxable estate is zero, and so is the estimated estate tax. The calculator never shows a negative taxable estate.",
+        "q": "What happens if the exemption is larger than the estate value?"
+      },
+      {
+        "a": "No, it is a simple estimate. Both the exemption and the tax rate are values you enter, and the calculator does not value assets or work out deductions, so take the numbers to a professional for anything that matters.",
+        "q": "Is the estate tax result exact?"
+      }
+    ],
+    "intro": "Use this free estate tax calculator to estimate the tax on an estate from its total value, the exemption you enter, and the tax rate you enter. Enter the estate value, exemption, and rate to see the taxable estate and the estimated estate tax.",
+    "meta": "Free estate tax calculator: estimate the tax on an estate from its value, exemption, and rate. Try the taxable estate calculator — no sign-up.",
+    "primary": "estate tax calculator",
+    "variants": [
+      "federal estate tax",
+      "real estate gains tax",
+      "deceased estate tax",
+      "estate tax liability"
+    ]
+  },
+  "vat-calculator": {
+    "faq": [
+      {
+        "a": "Multiply the net price by the VAT rate you enter and divide by 100. Enter the price and the rate and the calculator shows the VAT amount and the gross price.",
+        "q": "How do I calculate VAT on a price?"
+      },
+      {
+        "a": "Set the price to include VAT. The calculator divides the gross price by one plus the rate to get the net price, then subtracts the net price from the gross price to get the VAT inside it.",
+        "q": "How do I find the VAT inside a price that already includes it?"
+      },
+      {
+        "a": "Enter the rate that applies to your sale, since rates differ by place and by what is being sold. The default of 20% is only a starting point, and the result is an estimate for planning and quoting.",
+        "q": "What VAT rate should I enter?"
+      },
+      {
+        "q": "Can I use this VAT calculator in the UK?",
+        "a": "Yes — this VAT calculator UK users can use with the UK standard rate of 20%, which has applied since 4 January 2011. Enter 20 as the rate, or use the reduced rate of 5% or the zero rate of 0% where they apply."
+      },
+      {
+        "q": "How do I calculate my VAT in reverse?",
+        "a": "Enter the price, VAT rate, and price includes VAT?, then click Calculate. The calculator shows your VAT amount, and gross price. When the price already includes VAT, the calculation runs in reverse: divide the gross price by one plus the rate as a decimal to get the net price, then subtract the net price from the gross price to get the VAT inside it."
+      },
+      {
+        "q": "How do I calculate my amount before VAT?",
+        "a": "Enter the price, VAT rate, and price includes VAT?, then click Calculate. The calculator shows your VAT amount, and gross price. When the price does not include VAT, the VAT amount is the net price multiplied by the VAT rate, divided by 100, and the gross price is the net price plus that VAT."
+      }
+    ],
+    "intro": "Use this free VAT calculator to work out the VAT on a price at the rate you enter. Enter the price and VAT rate to find the VAT amount and gross price, or set the price to include VAT to pull the VAT out and see the net price.",
+    "meta": "Free VAT calculator: work out the VAT amount and gross price, or pull VAT out of a VAT-inclusive price. Try the VAT inclusive calculator — no sign-up.",
+    "primary": "vat calculator",
+    "variants": [
+      "excluding vat",
+      "calculation to take vat off",
+      "before vat",
+      "back vat"
+    ]
+  },
+  "auto-lease-payment-calculator": {
+    "faq": [
+      {
+        "a": "Enter the capitalized cost, residual value, money factor, and lease term in months, then click Calculate. The auto lease payment calculator shows your monthly lease payment split into a depreciation fee and a finance fee.",
+        "q": "How do I calculate my monthly lease payment?"
+      },
+      {
+        "a": "The money factor is the lease version of an interest rate, and you enter it yourself in this calculator. The finance fee is (capitalized cost + residual value) multiplied by the money factor.",
+        "q": "What is the money factor in a lease?"
+      },
+      {
+        "a": "The depreciation fee is the value the car loses during the lease, spread over the term: (capitalized cost minus residual value) divided by the number of months.",
+        "q": "What is the depreciation fee in a lease payment?"
+      },
+      {
+        "q": "How do I calculate my car lease estimator?",
+        "a": "Enter the capitalized cost, residual value, money factor, and lease term, then click Calculate. The calculator shows your monthly lease payment, depreciation fee, and finance fee. The depreciation fee covers the value the car loses while you drive it: (capitalized cost − residual value) / term in months."
+      },
+      {
+        "q": "How do I calculate my auto lease finance?",
+        "a": "Enter the capitalized cost, residual value, money factor, and lease term, then click Calculate. The calculator shows your monthly lease payment, depreciation fee, and finance fee. Work out your monthly auto lease payment from the capitalized cost, residual value, money factor, and term — split into depreciation and finance fees."
+      },
+      {
+        "q": "How do I calculate my auto lease rate?",
+        "a": "Enter the capitalized cost, residual value, money factor, and lease term, then click Calculate. The calculator shows your monthly lease payment, depreciation fee, and finance fee. The money factor is the lease version of an interest rate, and you enter it yourself — the default of 0.0025 is only a starting point, so replace it with the figure on your lease quote."
+      }
+    ],
+    "intro": "Use this free auto lease payment calculator to work out your monthly lease payment from the capitalized cost, residual value, money factor, and term. The car lease payment calculator splits the result into depreciation and finance fees.",
+    "meta": "Free auto lease payment: Work out your monthly lease payment and see the depreciation and finance fees behind it. Try the car lease estimator — no sign-up.",
+    "primary": "auto lease payment calculator",
+    "variants": [
+      "car lease estimator",
+      "auto lease estimator",
+      "automobile lease",
+      "lease vehicle"
+    ]
+  },
+  "boat-loan-calculator": {
+    "faq": [
+      {
+        "a": "Enter the loan amount, the annual interest rate, and the term in years, then click Calculate. The boat loan calculator shows your monthly payment, total paid, and total interest.",
+        "q": "How do I calculate my monthly boat loan payment?"
+      },
+      {
+        "a": "The total cost is your monthly payment times the number of months. The calculator shows it as Total Paid, alongside Total Interest, so you can see what the loan costs beyond the amount borrowed.",
+        "q": "What is the total cost of a boat loan?"
+      },
+      {
+        "a": "Yes. A longer term lowers the monthly payment but raises the total interest, because the balance stays higher for longer. Compare the same loan at a shorter term to see the difference.",
+        "q": "Does a longer boat loan term cost more overall?"
+      },
+      {
+        "q": "How do I calculate my boat loan rates?",
+        "a": "Enter the loan amount, annual interest rate, and loan term, then click Calculate. The calculator shows your monthly payment, total paid, and total interest. Work out the monthly payment, total paid, and total interest on a boat loan from the loan amount, annual rate, and term in years."
+      }
+    ],
+    "intro": "Use this free boat loan calculator to work out your monthly boat loan payment, total paid, and total interest before you buy. Enter the loan amount, annual rate, and term to see your monthly payment in seconds.",
+    "meta": "Free boat loan calculator: boat payments — Work out the monthly payment and total cost of a boat loan. No sign-up.",
+    "primary": "boat loan calculator",
+    "variants": [
+      "boat payments",
+      "boat loan estimator",
+      "boat finance",
+      "boat loan rates"
+    ]
+  },
+  "cash-back-or-low-interest-calculator": {
+    "faq": [
+      {
+        "a": "Enter the vehicle price, the cash-back rebate, the higher rate, the low rate, and the loan term, then click Calculate. The cash back or low interest calculator shows the monthly payment and total paid for each offer and names the better deal.",
+        "q": "How do I compare a cash-back rebate with a low interest rate?"
+      },
+      {
+        "a": "A bigger rebate, a smaller gap between the two rates, or a shorter loan term all favour the cash-back offer, because there is less time for the higher rate to eat away the rebate.",
+        "q": "When is the cash-back rebate the better deal?"
+      },
+      {
+        "a": "The offer with the lower monthly payment is not always the cheaper one overall. Total paid adds up every payment, so it shows the true cost of each deal side by side.",
+        "q": "Why compare total paid instead of monthly payments?"
+      }
+    ],
+    "intro": "Use this free cash back or low interest calculator to compare a cash-back rebate at a higher rate against a low-interest offer on the same car before you sign. See which deal costs less in total and by how much.",
+    "meta": "Free cash back or low interest calculator: compare a rebate at a higher rate with a low-interest offer and see which car deal costs less overall.",
+    "primary": "cash back or low interest calculator",
+    "variants": [
+      "cash back vs low interest calculator",
+      "rebate vs low apr calculator",
+      "car rebate or low interest rate calculator"
+    ]
+  },
+  "fuel-cost-calculator": {
+    "faq": [
+      {
+        "a": "Enter the trip distance in miles, your fuel economy in mpg, and the price per gallon, then click Calculate. The calculator shows the gallons needed and the total fuel cost.",
+        "q": "How do I calculate the fuel cost of a trip?"
+      },
+      {
+        "a": "Gallons needed is the trip distance divided by your fuel economy in mpg. A 300-mile trip at 25 mpg needs 12 gallons.",
+        "q": "How many gallons will my trip use?"
+      },
+      {
+        "a": "Use your real average from a few fill-ups, miles driven divided by gallons used, rather than the window-sticker number. City driving, speed, and a loaded car all pull mpg down.",
+        "q": "What mpg should I enter for the fuel cost calculator?"
+      },
+      {
+        "q": "How do I calculate my fuel price for trip?",
+        "a": "Enter the trip distance, fuel economy, and fuel price, then click Calculate. The calculator shows your gallons needed, and total fuel cost. Work out how many gallons a trip needs and what the fuel will cost from the distance, your fuel economy in mpg, and the price per gallon."
+      }
+    ],
+    "intro": "Use this free fuel cost calculator to work out how many gallons a trip needs and what the fuel will cost before you set off. Enter the trip distance, your fuel economy in mpg, and the price per gallon.",
+    "meta": "Free fuel cost calculator: gas cost — Work out how much fuel a trip needs and what it will cost. No sign-up.",
+    "primary": "fuel cost calculator",
+    "variants": [
+      "gas cost",
+      "fuel cost estimator",
+      "fuel consumption",
+      "gas price"
+    ]
+  },
+  "gas-mileage-calculator": {
+    "faq": [
+      {
+        "a": "Enter the miles driven and the gallons used, then click Calculate. Gas mileage is miles driven divided by gallons used, shown as miles per gallon.",
+        "q": "How do I calculate my gas mileage?"
+      },
+      {
+        "a": "Fill the tank, reset the trip meter, drive as usual, then fill up again. Divide the miles on the trip meter by the gallons on the second fill-up. Averaging over three or four fill-ups gives a more reliable figure.",
+        "q": "How do I measure mpg accurately?"
+      },
+      {
+        "a": "It multiplies the gallons used by the price per gallon you enter, so you can see what that fuel cost alongside your miles per gallon.",
+        "q": "What does the gas mileage calculator show for fuel cost?"
+      },
+      {
+        "q": "How do I calculate my gas for trip?",
+        "a": "Enter the miles driven, gallons used, and fuel price, then click Calculate. The calculator shows your miles per gallon, and total fuel cost. Fill the tank, reset the trip meter, drive as usual, then fill up again — the miles on the trip meter divided by the gallons on the second fill-up is your real mpg."
+      },
+      {
+        "q": "How do I calculate my fuel estimate for trip?",
+        "a": "Enter the miles driven, gallons used, and fuel price, then click Calculate. The calculator shows your miles per gallon, and total fuel cost. Work out your miles per gallon from the miles driven and gallons used, plus the total fuel cost at your price per gallon."
+      },
+      {
+        "q": "How do I calculate my gas per mile?",
+        "a": "Enter the miles driven, gallons used, and fuel price, then click Calculate. The calculator shows your miles per gallon, and total fuel cost. Work out your miles per gallon from the miles driven and gallons used, plus the total fuel cost at your price per gallon."
+      },
+      {
+        "q": "How do I calculate my gas MPG?",
+        "a": "Enter the miles driven, gallons used, and fuel price, then click Calculate. The calculator shows your miles per gallon, and total fuel cost. Gas mileage is miles per gallon: mpg = miles driven / gallons used."
+      }
+    ],
+    "intro": "Use this free gas mileage calculator to work out your miles per gallon from the miles driven and gallons used, measured over a real tank of fuel. It also shows the total fuel cost at your price per gallon.",
+    "meta": "Free gas mileage calculator: gas for trip — Work out your miles per gallon and what that fuel cost. No sign-up.",
+    "primary": "gas mileage calculator",
+    "variants": [
+      "gas for trip",
+      "fuel economy",
+      "gas travel",
+      "gas estimator"
+    ]
+  },
+  "horsepower-calculator": {
+    "faq": [
+      {
+        "a": "Enter the torque in pound-feet and the engine speed in RPM, then click Calculate. The horsepower calculator works out horsepower as torque times RPM divided by 5252.",
+        "q": "How do I calculate horsepower from torque and RPM?"
+      },
+      {
+        "a": "5252 is the constant that converts pound-feet per minute into horsepower. It comes from the definition of one horsepower as 33,000 foot-pounds per minute divided by 2 pi.",
+        "q": "What is the 5252 in the horsepower formula?"
+      },
+      {
+        "a": "Torque is the twisting force the engine produces, while horsepower is how fast it can keep producing that force. Horsepower grows with RPM even when torque stays flat, so two engines with the same peak torque can have different peak horsepower.",
+        "q": "Why do torque and RPM both matter for horsepower?"
+      },
+      {
+        "q": "How do I calculate my engine horsepower estimator?",
+        "a": "Enter the torque and engine speed, then click Calculate. The calculator shows your horsepower. Work out engine horsepower from torque in pound-feet and engine speed in RPM using the standard torque-to-horsepower formula."
+      }
+    ],
+    "intro": "Use this free horsepower calculator to work out engine horsepower from torque in pound-feet and engine speed in RPM. Enter both figures from the same point on the engine's curve to see the horsepower produced there.",
+    "meta": "Free horsepower calculator: work out engine horsepower from torque and RPM with the standard formula. Try the torque to horsepower calculator.",
+    "primary": "horsepower calculator",
+    "variants": [
+      "horsepower estimator",
+      "motor horsepower",
+      "horse power estimator",
+      "motor hp"
+    ]
+  },
+  "mileage-calculator": {
+    "faq": [
+      {
+        "a": "Enter the miles driven and the reimbursement rate per mile, then click Calculate. The reimbursement amount is miles times the rate.",
+        "q": "How do I calculate a mileage reimbursement?"
+      },
+      {
+        "a": "Enter the rate that applies to your trip, such as the rate your employer or client uses. The calculator's default of $0.70 per mile is only a starting point, so replace it with your own rate.",
+        "q": "What per-mile rate should I enter?"
+      },
+      {
+        "a": "Yes. Count the full distance the trip covers, using the odometer readings at the start and end of the trip. A round trip is the one-way distance doubled.",
+        "q": "Should I count round-trip miles in the mileage calculator?"
+      },
+      {
+        "q": "How do I calculate my mileage distances?",
+        "a": "Enter the miles driven and reimbursement rate, then click Calculate. The calculator shows your miles driven, and reimbursement amount. Round-trip mileage is the one-way distance doubled, not two separate entries."
+      },
+      {
+        "q": "How do I calculate my driving mileage?",
+        "a": "Enter the miles driven and reimbursement rate, then click Calculate. The calculator shows your miles driven, and reimbursement amount. Example: Driving 100 miles at a reimbursement rate of $0.70 per mile gives a reimbursement of $70.00."
+      },
+      {
+        "q": "How do I calculate my mileage and time?",
+        "a": "Enter the miles driven and reimbursement rate, then click Calculate. The calculator shows your miles driven, and reimbursement amount. A mileage reimbursement is miles times the per-mile rate: amount = miles × rate."
+      },
+      {
+        "q": "How do I calculate my mileage rate?",
+        "a": "Enter the miles driven and reimbursement rate, then click Calculate. The calculator shows your miles driven, and reimbursement amount. Work out a trip mileage reimbursement from the miles driven and your per-mile rate — enter the rate that applies to your trip."
+      }
+    ],
+    "intro": "Use this free mileage calculator to work out a trip mileage reimbursement from the miles driven and your per-mile rate. Enter the rate that applies to your trip and the calculator shows the reimbursement amount.",
+    "meta": "Free mileage: Work out a mileage reimbursement from miles driven and a per-mile rate. Try the mileage estimator — no sign-up.",
+    "primary": "mileage calculator",
+    "variants": [
+      "mileage estimator",
+      "fuel mileage",
+      "mileage between two cities",
+      "mile estimator"
+    ]
+  },
+  "tire-size-calculator": {
+    "faq": [
+      {
+        "a": "Enter the width, aspect ratio, and rim diameter of your current tire and the new tire, then click Calculate. The calculator shows both diameters, the difference, and your actual speed when the speedometer reads 60 mph.",
+        "q": "How do I compare two tire sizes?"
+      },
+      {
+        "a": "Overall diameter in inches is the rim diameter plus 2 times the width times the aspect ratio divided by 2540, where 2540 converts millimetres to inches through the sidewall height on both sides of the rim.",
+        "q": "How does the tire size calculator work out tire diameter?"
+      },
+      {
+        "a": "Keep the diameter difference small, within about 3% of the original, so the speedometer, odometer, traction control, and gearing all stay close to how the car was designed.",
+        "q": "How much can tire size change before the speedometer is off?"
+      },
+      {
+        "q": "How do I calculate my tire width?",
+        "a": "Enter the current tire width, current aspect ratio, current rim diameter, new tire width, new aspect ratio, and new rim diameter, then click Calculate. The calculator shows your current tire diameter, new tire diameter, and diameter difference. A tire size like 225/60R16 reads as three numbers: the width in millimetres (225), the aspect ratio as a percentage of the width (60), and the rim diameter in inches (16)."
+      },
+      {
+        "q": "How do I calculate my wheel tire size?",
+        "a": "Enter the current tire width, current aspect ratio, current rim diameter, new tire width, new aspect ratio, and new rim diameter, then click Calculate. The calculator shows your current tire diameter, new tire diameter, and diameter difference. Changing size changes the diameter, and the diameter drives everything else: the circumference (π × diameter), how far the car travels per wheel turn, and what the speedometer reads."
+      },
+      {
+        "q": "How do I calculate my tire and rim?",
+        "a": "Enter the current tire width, current aspect ratio, current rim diameter, new tire width, new aspect ratio, and new rim diameter, then click Calculate. The calculator shows your current tire diameter, new tire diameter, and diameter difference. A tire size like 225/60R16 reads as three numbers: the width in millimetres (225), the aspect ratio as a percentage of the width (60), and the rim diameter in inches (16)."
+      },
+      {
+        "q": "How do I calculate my tire height?",
+        "a": "Enter the current tire width, current aspect ratio, current rim diameter, new tire width, new aspect ratio, and new rim diameter, then click Calculate. The calculator shows your current tire diameter, new tire diameter, and diameter difference. The overall diameter in inches is rim + 2 × width × aspect / 2540, where 2540 converts millimetres to inches through the sidewall height on both sides of the rim."
+      }
+    ],
+    "intro": "Use this free tire size calculator to compare two tire sizes side by side before you buy new tires. Enter the width, aspect ratio, and rim diameter of each tire to see the diameter change and your actual speed at 60 mph.",
+    "meta": "Free tire size calculator: tire dimension — Compare two tire sizes and see how the change affects your speedometer. No sign-up.",
+    "primary": "tire size calculator",
+    "variants": [
+      "tire dimension",
+      "tire measurement",
+      "tire profile",
+      "tire size dimension"
+    ]
+  }
+}

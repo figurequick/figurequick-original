@@ -1,0 +1,66 @@
+Sleep Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Sleep Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/sleep-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Fitness & Health Calculators
+Sleep Calculator
+Use this free sleep calculator to find the best bedtime for your wake-up time. Enter your wake-up time and the number of 90-minute sleep cycles in this best bedtime calculator to see your bedtime and total sleep hours. Enter your numbers below and the calculator shows your bedtime instantly.
+Wake-up time (HH:MM) Sleep cycles 4 cycles (6 hours) 5 cycles (7.5 hours) 6 cycles (9 hours)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/sleep-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. BMI Calculator Calorie Calculator Body Fat Calculator BMR Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Fitness & Health Calculators The Complete Guide to Fitness and Health: BMI, Calories, and Training Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Ovulation Calculator Estimate your ovulation date and fertile window from your last period. Open Related Calculator → Pregnancy Calculator Find your due date, weeks pregnant, and trimester from your last period. Open Related Calculator → Due Date Calculator Calculate your due date from your last period or conception date. Open Related Calculator → BMI Calculator Calculate your Body Mass Index and see your weight category. Open Related Calculator → Pregnancy Conception Calculator Estimate your conception date and fertile window from your due date. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Sleep runs in cycles of about 90 minutes, and waking at the end of a cycle feels easier than waking in the middle of one. This calculator counts back from your wake-up time in 90-minute steps: bedtime is the wake-up time minus the number of cycles times 90 minutes, and total sleep is cycles times 1.5 hours.
+For a 7:00 wake-up with 5 cycles, that is 7.5 hours back to a 23:30 bedtime. With 6 cycles it is 9 hours back to 21:30, and with 4 cycles it is 6 hours back to 1:00. The bedtime shown is the previous evening, so allow a little extra time to fall asleep on top of it.
+Most adults do best with 5 or 6 cycles a night. If you keep waking up groggy, try shifting by one whole cycle — 90 minutes earlier or later — rather than by 15 or 30 minutes, so you still land at the end of a cycle.
+Example: To wake at 06:30 after 6 sleep cycles, the bedtime is 21:30, giving 9.0 hours of sleep.
+Worked example: With the wake-up time (hh:mm) of 07:00 and the sleep cycles of 5 cycles (7.5 hours), the bedtime is 23:30.
+Frequently asked questions
+How is my bedtime calculated? Sleep runs in cycles of about 90 minutes, and the sleep calculator counts back from your wake-up time in 90-minute steps. Bedtime is the wake-up time minus the number of cycles times 90 minutes.
+What bedtime does a 7:00 wake-up with 5 cycles give? Five cycles is 7.5 hours, so the bedtime is 23:30 the previous evening. Six cycles is 9 hours, giving a 21:30 bedtime for the same wake-up time.
+How many sleep cycles should I choose? Most adults do best with 5 or 6 cycles a night. If you keep waking up groggy, try shifting by one whole cycle, 90 minutes earlier or later, so you still land at the end of a cycle.
+How do I calculate my sleep time? Enter the wake-up time and sleep cycles, then click Calculate. The calculator shows your bedtime, total sleep, and sleep cycles. Find the best bedtime for your wake-up time using 90-minute sleep cycles, and see your total sleep hours.
+How do I calculate my sleep bedtime? Enter the wake-up time and sleep cycles, then click Calculate. The calculator shows your bedtime, total sleep, and sleep cycles. Find the best bedtime for your wake-up time using 90-minute sleep cycles, and see your total sleep hours.
+Methodology: uses the standard published formula shown in “How it works” above. The result is an estimate for information only — it is not medical advice.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Fitness & Health Calculators BMI Calculator Calorie Calculator Body Fat Calculator BMR Calculator Ideal Weight Calculator Bodybuilding & Fitness Macro Split Calculator (Per Day & Per Meal) One-Rep Max (1RM) Bench, Squat & Deadlift Percentage Calculator Pace Calculator Pregnancy Calculator Pregnancy Conception Calculator Due Date Calculator BAC Calculator Body Surface Area Calculator Calories Burned Calculator Carbohydrate Calculator Fat Intake Calculator Lean Body Mass Calculator Ovulation Calculator Period Calculator Pregnancy Weight Gain Calculator Protein Calculator Target Heart Rate Calculator Creatinine Clearance Calculator ASCVD Risk Calculator eGFR Calculator GFR Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

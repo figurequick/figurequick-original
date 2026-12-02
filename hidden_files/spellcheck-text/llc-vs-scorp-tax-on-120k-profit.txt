@@ -1,0 +1,65 @@
+LLC vs S-Corp Tax on $120,000 Profit (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+LLC vs S-Corp Tax Savings on $120,000 Net Profit
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/llc-vs-scorp-tax-on-120k-profit.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Tax & S-Corp Strategy Calculators
+LLC vs S-Corp Tax Savings on $120,000 Net Profit
+Use this LLC vs S Corp tax on $120,000 profit calculator to see the S Corp savings on $120,000 profit: FICA tax, K-1 distribution, and net annual savings. Enter a reasonable salary and admin costs to see your K-1 distribution and net annual savings. Enter your numbers below and the calculator shows your net annual S-Corp savings instantly.
+Annual Net Business Profit (Before Salary) ($) Reasonable S-Corp Owner W-2 Salary ($) Annual S-Corp Payroll & Tax Return Cost ($) Effective Federal + State Income Tax Rate (%)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/llc-vs-scorp-tax-on-120k-profit.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. LLC vs S-Corp Tax Calculator LLC vs S-Corp Tax Savings on $100,000 Net Profit LLC vs S-Corp Tax Savings on $150,000 Net Profit LLC vs S-Corp Tax Savings on $175,000 Net Profit Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Tax & S-Corp Strategy Calculators The Complete Guide to Taxes: Income Tax, Capital Gains, and Self-Employment Tax Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Capital Gains Tax Calculator Compare short-term vs long-term capital gains tax on a sale — and see what holding over a year saves you. Open Related Calculator → LLC vs S-Corp Tax Calculator See how much 15.3% FICA tax you save by splitting profit into a reasonable S-Corp salary and K-1 distributions. Open Related Calculator → 1099 Self-Employment Tax Calculator Work out your Schedule C profit, 15.3% self-employment tax, QBI deduction, and exact quarterly 1040-ES payments. Open Related Calculator → 1099 Self-Employment Tax on $110,000 Income Schedule C net profit, 15.3% SE tax, 20% QBI deduction, and quarterly 1040-ES payment on $110,000 of 1099 income. Open Related Calculator → 1099 Self-Employment Tax on $140,000 Income Schedule C net profit, 15.3% SE tax, 20% QBI deduction, and quarterly 1040-ES payment on $140,000 of 1099 income. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+As a sole proprietor or single-member LLC, you pay 15.3% self-employment tax on 92.35% of your entire net profit: 12.4% Social Security on the first $184,500 plus 2.9% Medicare on all of it. An S-Corp election changes only what the tax applies to. You pay yourself a reasonable W-2 salary — the IRS requires market-rate pay for the work you do, usually around 40–50% of net profit — and FICA applies to that salary alone. The rest of the profit comes out as a K-1 distribution, which is exempt from self-employment tax entirely.
+The saving is the FICA tax on the distribution minus the cost of running the S-Corp: payroll software and the 1120-S tax return, typically around $1,800 a year. Income tax itself is the same either way, because an S-Corp is still a pass-through — the calculator estimates it at your effective rate on 80% of profit, reflecting the 20% QBI deduction. On $140,000 of profit with a $60,000 salary, the FICA saving is about $10,601, leaving about $8,801 a year after costs.
+S-Corps usually only pay off once net profit is above roughly $65,000 a year; below that, the payroll and filing costs eat the saving. And the salary has to be defensible — paying yourself an unreasonably low salary to dodge FICA is the fastest way to attract an IRS audit, so keep it in line with what someone else would be paid for the same job.
+Example: With $140,000 in annual profit, a $60,000 owner salary, and $1,800 in annual payroll and tax-return costs, the S-Corp election saves $8,801.37 a year net — $19,781.37 in sole-prop/LLC self-employment tax versus $9,180.00 in S-Corp payroll FICA tax — leaving a $78,200.00 tax-free FICA distribution.
+Learn more in our guide: LLC vs S-Corp .
+Worked example: With the annual net business profit (before salary) of $120,000, the reasonable S-Corp owner w-2 salary of $50,400, the annual S-Corp payroll & tax return cost of $1,800 and the effective federal + state income tax rate of 22%, the net annual S-Corp savings is $7,444.26/yr.
+Frequently asked questions
+How much does an S-Corp save on $120,000 of business profit? For LLC vs S Corp tax on $120,000 profit, with a $50,400 reasonable salary and $1,800 a year in payroll and tax return costs, the calculator shows $7,444.26 a year in net S-Corp savings on $120,000 of profit. The K-1 distribution is $67,800.00, the sole prop or LLC self-employment tax is $16,955.46, and the S-Corp payroll FICA tax is $7,711.20.
+What is a reasonable S-Corp salary on $120,000 of profit? The IRS requires market-rate pay for the work you do, usually around 40 to 50 percent of net profit. The calculator starts with a $50,400 salary on $120,000 of profit, which is 42 percent, and the rest comes out as a K-1 distribution exempt from self-employment tax.
+Does income tax change with an S-Corp election on $120,000 of profit? No, income tax itself is the same either way, because an S-Corp is still a pass-through. The calculator estimates it at your effective rate on 80 percent of profit, reflecting the 20 percent QBI deduction, so only the FICA tax changes.
+Methodology: uses the 2026 Social Security wage base of $184,500 ( Social Security Administration ) and the 15.3% FICA rate described in “How it works” above.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Tax & S-Corp Strategy Calculators LLC vs S-Corp Tax Calculator LLC vs S-Corp Tax Savings on $100,000 Net Profit LLC vs S-Corp Tax Savings on $150,000 Net Profit LLC vs S-Corp Tax Savings on $175,000 Net Profit LLC vs S-Corp Tax Savings on $200,000 Net Profit LLC vs S-Corp Tax Savings on $250,000 Net Profit LLC vs S-Corp Tax Savings on $350,000 Net Profit LLC vs S-Corp Tax Savings on $80,000 Net Profit
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

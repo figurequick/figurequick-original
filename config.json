@@ -1,0 +1,56 @@
+{
+  "advertise_category": {
+    "name": "Reserve Category",
+    "price": "$99/mo",
+    "url": "https://pay.figurequick.com/b/dRm5kC7TCaSe1QMdtqfYY04"
+  },
+  "advertise_sitewide": {
+    "name": "Claim Sitewide",
+    "price": "$299/mo",
+    "url": "https://pay.figurequick.com/b/6oU5kC4Hq4tQfHCgFCfYY03"
+  },
+  "agency_annual": {
+    "name": "Agency Plan",
+    "price": "$790/yr",
+    "url": "https://pay.figurequick.com/b/3cI00i2zi7G28fafByfYY08"
+  },
+  "pro_annual": {
+    "name": "FigureQuick Pro (Annual)",
+    "price": "$39/yr",
+    "savings": "Save 35%",
+    "trial": "30 Days Free",
+    "url": "https://buy.stripe.com/8x2cN45Lud0mdzuahefYY0b"
+  },
+  "pro_monthly": {
+    "name": "FigureQuick Pro (Monthly)",
+    "price": "$4.99/mo",
+    "trial": "30 Days Free",
+    "url": "https://pay.figurequick.com/b/00weVcgq89Oacvq896fYY0a"
+  },
+  "retired_strings": [
+    "$9/mo",
+    "$0%",
+    "/brrrr-method-calculator",
+    "$90/yr"
+  ],
+  "retired_urls": [
+    "https://pay.figurequick.com/b/6oU7sK1ve5xUfHC4WUfYY00",
+    "https://pay.figurequick.com/b/cNi14mddWe4qbrmblifYY06"
+  ],
+  "whitelabel_agency_monthly": {
+    "name": "Agency",
+    "price": "$79/mo",
+    "url": "https://pay.figurequick.com/b/eVqaEWddW4tQ1QM752fYY02"
+  },
+  "whitelabel_professional_annual": {
+    "interval": "year",
+    "name": "White-Label Professional (Annual)",
+    "price": 290,
+    "url": "https://pay.figurequick.com/b/eVqbJ0gq8bWiani2OMfYY07"
+  },
+  "whitelabel_professional_monthly": {
+    "name": "Professional",
+    "price": "$29/mo",
+    "url": "https://pay.figurequick.com/b/7sY5kC8XGe4qcvqdtqfYY01"
+  }
+}

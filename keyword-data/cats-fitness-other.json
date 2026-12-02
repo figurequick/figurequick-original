@@ -1,0 +1,820 @@
+{
+ "age-calculator": {
+  "faq": [
+   {
+    "a": "Your age is the time between your date of birth and today, counted in calendar years, months, and days. A year counts when your birthday passes, and months count from the day of the month you were born on.",
+    "q": "How does the age calculator work out my exact age?"
+   },
+   {
+    "a": "The total days lived is the exact day count, which is why it is not simply years times 365: leap years add extra days.",
+    "q": "Why is my total days lived not just my age times 365?"
+   },
+   {
+    "a": "Your next birthday is the next occurrence of your birth month and day. If you were born on February 29, your birthday falls on February 28 in non-leap years — that is the rule this calculator uses, and the one most jurisdictions use for age-of-majority purposes.",
+    "q": "What if I was born on February 29?"
+   },
+   {
+    "q": "How do I work out the day of the week I was born?",
+    "a": "Enter your date of birth and the calculator shows the weekday next to \"Born on a\". Someone born January 1, 2000 was born on a Saturday; someone born February 29, 2000 was born on a Tuesday."
+   },
+   {
+    "q": "When do I turn 18, 21, or 65?",
+    "a": "Put the date you want to check in the \"Age at this date\" field and the calculator works out your exact age on that day. 18 is the voting age and the age of majority in most states, 21 is the alcohol purchase age nationwide, and 65 is Medicare eligibility."
+   },
+   {
+    "q": "How do I calculate my age on a future date?",
+    "a": "Put that date in the \"Age at this date\" field: the calculator works out your exact age on that day. It is handy for a license renewal date, a school enrollment cutoff, or a retirement eligibility date, where being a single day short can change the answer."
+   },
+   {
+    "q": "How many days old am I?",
+    "a": "The \"Total days lived\" row is your age in days — the exact day count from your date of birth to today. Someone born January 1, 2000 has lived 9,822 days by November 22, 2026."
+   },
+   {
+    "q": "What is a chronological age calculator?",
+    "a": "A chronological age calculator works out your age from your date of birth — your exact age in years, months and days, as opposed to a biological age, which is an estimate of how old your body is. This page is a chronological age calculator."
+   },
+   {
+    "q": "How many seconds have I been alive?",
+    "a": "The \"Total seconds lived\" row is your age in seconds — your total days lived times 86,400. Someone born January 1, 2000 has been alive 848,620,800 seconds by November 22, 2026. A billion seconds is 11,574 days, or about 31 years 8 months."
+   }
+  ],
+  "intro": "Use this free age calculator to work out your exact age in years, months and days, total days lived, and days until your next birthday — plus the weekday you were born.",
+  "meta": "Free age calculator: your exact age in years, months and days, total days lived, and days until your next birthday — plus the weekday you were born. No sign-up.",
+  "primary": "age calculator",
+  "variants": [
+   "how old am i",
+   "calculate age",
+   "chronological age calculator",
+   "how old am i calculator"
+  ]
+ },
+ "bmi-calculator": {
+  "faq": [
+   {
+    "a": "Enter your weight and height, in pounds and feet and inches or in kilograms and centimeters, then click Calculate. The calculator divides your weight in kilograms by your height in meters squared and shows your BMI, your weight category, and your healthy weight range.",
+    "q": "How do I calculate my BMI?"
+   },
+   {
+    "a": "The calculator uses these ranges: under 18.5 is underweight, 18.5 to 24.9 is the healthy range, 25 to 29.9 is overweight, and 30 or above is obese. BMI is a quick screening tool, not a diagnosis.",
+    "q": "What BMI is considered healthy?"
+   },
+   {
+    "a": "Yes. BMI does not measure body fat directly, so it can mislead for very muscular people, older adults, and children. Athletes with a lot of muscle can have a high BMI while being lean, so combine it with waist size and body fat percentage for a fuller picture.",
+    "q": "Can my BMI be high even if I am lean?"
+   },
+   {
+    "q": "Is there a BMI calculator for women?",
+    "a": "BMI is calculated the same way for women and men — weight divided by height squared — and the healthy range is the same too. This BMI calculator for women works exactly like the standard one: enter your weight and height and it shows your BMI, your weight category, and your healthy weight range."
+   },
+   {
+    "q": "Is this a BMI calculator UK users can use?",
+    "a": "Yes — UK users can use this BMI calculator with metric or imperial units: enter your weight in kilograms or pounds and your height in centimeters or feet and inches. The UK's NHS uses the same BMI ranges: 18.5 to 24.9 is the healthy range."
+   },
+   {
+    "q": "How do I calculate my body weight index?",
+    "a": "Enter the weight and height, then click Calculate. The calculator shows your BMI, and weight category. Calculate your Body Mass Index (BMI) from your weight and height and see which weight category you fall into."
+   },
+   {
+    "q": "How do I calculate my adult BMI?",
+    "a": "Enter the weight and height, then click Calculate. The calculator shows your BMI, and weight category. BMI does not measure body fat directly, so it can mislead for very muscular people, older adults, and children."
+   },
+   {
+    "q": "How do I calculate my body mass weight?",
+    "a": "Enter the weight and height, then click Calculate. The calculator shows your BMI, and weight category. Calculate your Body Mass Index (BMI) from your weight and height and see which weight category you fall into."
+   }
+  ],
+  "intro": "Use this free BMI calculator to find your body mass index from your weight and height and see which weight category you fall into. This body mass index calculator also shows your healthy weight range, so you can see where you stand at a glance.",
+  "meta": "Free BMI: Calculate your Body Mass Index and see your weight category. Try the BMI estimate — no sign-up.",
+  "primary": "bmi calculator",
+  "variants": [
+   "bmi estimate",
+   "body bmi",
+   "body index",
+   "body mass ratio"
+  ]
+ },
+ "bmr-calculator": {
+  "faq": [
+   {
+    "a": "Your Basal Metabolic Rate is the number of calories your body burns just to stay alive, breathing, keeping warm, and running your organs, before any movement. The calculator estimates it with the Mifflin-St Jeor equation from your gender, age, weight, and height.",
+    "q": "What is BMR?"
+   },
+   {
+    "a": "Multiply your BMR by an activity factor: 1.2 for a sedentary lifestyle, 1.375 for light exercise, 1.55 for moderate exercise, and 1.725 for very active. The calculator shows all of these totals for you.",
+    "q": "How does the BMR calculator find my total daily calorie needs?"
+   },
+   {
+    "a": "The guide on this page says to eat about 500 calories below your total daily needs per day to lose weight, and about 500 above it to gain. The result is an estimate, so treat it as a starting point.",
+    "q": "How many calories should I eat to lose weight?"
+   },
+   {
+    "q": "What is the difference between BMR and RMR?",
+    "a": "BMR and RMR are usually the same estimate under two names. BMR is measured under the strictest resting conditions — lying still, fully rested, fasting — while RMR is measured under looser ones and usually comes out slightly higher. The Mifflin-St Jeor equation was fitted to resting energy, so this resting metabolic rate calculator and a BMR calculator give the same kind of number."
+   },
+   {
+    "q": "How do I calculate my BMR female?",
+    "a": "Enter the gender, age, weight, and height, then click Calculate. The calculator shows your basal metabolic rate (BMR)."
+   },
+   {
+    "q": "How do I calculate my BMR male?",
+    "a": "Enter the gender, age, weight, and height, then click Calculate. The calculator shows your basal metabolic rate (BMR)."
+   },
+   {
+    "q": "How do I calculate my BMR to lose weight?",
+    "a": "Enter the gender, age, weight, and height, then click Calculate. The calculator shows your basal metabolic rate (BMR). The Mifflin-St Jeor equation is the most widely used estimate: for men, BMR = 10 × weight in kg + 6.25 × height in cm − 5 × age + 5; for women, the same formula ends with −161 instead of +5."
+   },
+   {
+    "q": "What is metabolic age?",
+    "a": "A metabolic age calculator takes your BMR and compares it with the average BMR for your chronological age — a metabolic age lower than your real age is generally read as a fitter metabolism. This calculator does not give you a metabolic-age number: it gives you the BMR, which is the number a metabolic-age estimate starts from. Use the BMR above as your starting point — a metabolic-age figure needs your BMR set against the average for your age group, which this calculator does not show."
+   }
+  ],
+  "intro": "Use this free BMR calculator to find your basal metabolic rate, the calories your body burns at rest each day, with the Mifflin-St Jeor equation. This basal metabolic rate calculator also shows your daily calorie needs at four activity levels.",
+  "meta": "Free BMR calculator: find the calories your body burns at rest with the Mifflin-St Jeor equation — no sign-up.",
+  "primary": "bmr calculator",
+  "variants": [
+   "bmr estimate",
+   "basal metabolic rate",
+   "metabolic rate",
+   "basal metabolic weight"
+  ]
+ },
+ "body-fat-calculator": {
+  "faq": [
+   {
+    "a": "For men, the U.S. Navy method uses height, neck, and waist; for women it adds the hips. Enter the measurements in inches or centimeters and the calculator estimates your body fat percentage.",
+    "q": "What measurements does the body fat calculator need?"
+   },
+   {
+    "a": "Men measure the waist at the navel; women measure at the smallest width of the waist. In both cases measure relaxed, without sucking in, with the tape level and snug but not tight. The neck goes just below the Adam's apple.",
+    "q": "How do I measure my waist for this calculator?"
+   },
+   {
+    "a": "The tape method is usually accurate within about 3 to 4 percentage points of lab measurements. Treat the result as an estimate, not a lab measurement.",
+    "q": "How accurate is the Navy method?"
+   },
+   {
+    "q": "How do I calculate my body fat percentage as a woman?",
+    "a": "Enter your gender, height, neck, waist, and hip measurements, then click Calculate. For women the Navy method adds the hips to the waist and neck, and the healthy range is 21 to 33%."
+   },
+   {
+    "q": "How do I calculate my body fat with the Navy method?",
+    "a": "Enter your height, neck, and waist — plus hips if you are a woman — and click Calculate. The Navy method estimates your body fat percentage from your height and circumference measurements."
+   },
+   {
+    "q": "What is a healthy body fat percentage?",
+    "a": "A healthy body fat percentage is 8 to 19% for men and 21 to 33% for women. Essential fat is 2 to 5% for men and 10 to 13% for women."
+   },
+   {
+    "q": "What is the difference between body fat percentage and BMI?",
+    "a": "BMI uses only your height and weight, so it cannot tell fat from muscle — a muscular person can have a high BMI and a low body fat percentage. Body fat percentage uses tape measurements, so it estimates fat itself. Use the BMI calculator for a quick weight check and this calculator for a fat estimate."
+   }
+  ],
+  "intro": "Use this free body fat calculator to estimate your body fat percentage with the U.S. Navy tape-measure method. Enter your height and neck, waist, and hip measurements and this body fat percentage calculator shows your result and category.",
+  "meta": "Free body fat calculator: this body fat percentage calculator estimates your result with the U.S. Navy method from tape measurements. No sign-up.",
+  "primary": "body fat calculator",
+  "variants": [
+   "body fat percentage",
+   "body fat percentage for women",
+   "body fat percentage for men",
+   "body fat percentage for women"
+  ]
+ },
+ "concrete-calculator": {
+  "faq": [
+   {
+    "a": "The concrete calculator treats a slab as a rectangular box, so its volume is length times width times depth. The calculator converts the depth from inches to feet, divides by 27 to get cubic yards, and adds your waste allowance, which covers spillage, an uneven subgrade, and over-excavation.",
+    "q": "How much concrete do I need for a slab?"
+   },
+   {
+    "a": "Each 80-lb premix bag yields about 0.60 cubic feet of concrete and each 60-lb bag about 0.45 cubic feet, so the bag count is the total cubic feet, including waste, divided by the yield per bag, always rounded up, because you cannot buy part of a bag.",
+    "q": "How many bags of concrete do I need?"
+   },
+   {
+    "a": "Once a pour passes about 1.5 cubic yards, a ready-mix truck is almost always cheaper than bags, and far faster, because mixing dozens of 80-lb bags by hand costs a full day of labor. The calculator shows both the truck cost and the bag cost so you can compare.",
+    "q": "When is a ready-mix truck cheaper than bags?"
+   },
+   {
+    "q": "How many 80 lb bags of concrete in a yard?",
+    "a": "It takes 45 bags of 80-lb premix to make one cubic yard of concrete. One cubic yard is 27 cubic feet, and each 80-lb bag yields 0.60 cubic feet, so 27 ÷ 0.60 = 45 bags. Add 5 to 10% extra for waste and spillage, which brings it to about 48 to 50 bags per yard in practice."
+   },
+   {
+    "q": "How many cubic feet in a yard of concrete?",
+    "a": "There are 27 cubic feet in one cubic yard of concrete. A cubic yard is a cube 3 feet long, 3 feet wide, and 3 feet high (3 × 3 × 3 = 27). At 4 inches thick, one cubic yard covers 81 square feet; at 6 inches thick it covers 54 square feet."
+   },
+   {
+    "q": "How thick should a concrete slab be?",
+    "a": "Use a 4-inch slab for patios, walkways, and shed floors, a 5-inch slab for a driveway for cars and light trucks, and a 6-inch slab for a garage floor or a driveway that regularly carries heavy vehicles. Footings are usually 12 to 24 inches deep. The compacted gravel base and the reinforcement matter as much as thickness — a 4-inch slab on a well-compacted base outlasts a 6-inch slab on soft soil."
+   }
+  ],
+  "intro": "Use this free concrete calculator to work out the cubic yards of ready-mix concrete, 80-lb and 60-lb premix bags, and turnkey cost for a slab, footing, round column, wall, or steps. Pick the shape, enter the dimensions and waste, and this concrete calculator shows your takeoff.",
+  "meta": "Free concrete calculator: concrete measurement — Cubic yards, 80-lb and 60-lb bags, and turnkey cost for a slab, footing, column, wall, or steps. No sign-up.",
+  "primary": "concrete calculator",
+  "variants": [
+   "concrete measurement",
+   "concrete yardage",
+   "yards of cement",
+   "yards of concrete needed"
+  ]
+ },
+ "conversion-calculator": {
+  "faq": [
+   {
+    "a": "Unit conversion is multiplication by a fixed ratio. To convert miles to kilometers, multiply by 1.60934; to convert pounds to kilograms, multiply by 0.45359237. Every unit in a family has an exact ratio to a base unit, so any pair can be converted through the base.",
+    "q": "How does the conversion calculator work?"
+   },
+   {
+    "a": "Temperature is different because the scales start at different zeros: to convert Fahrenheit to Celsius, subtract 32 and multiply by 5/9. So 32 degrees Fahrenheit is 0 degrees Celsius.",
+    "q": "How do I convert Fahrenheit to Celsius?"
+   },
+   {
+    "a": "No, pick two units of the same type: length, weight, or volume. Temperature can only convert to another temperature unit.",
+    "q": "Can I convert between different types of units?"
+   },
+   {
+    "q": "How do I calculate my miles to kilometers?",
+    "a": "Enter the value, from unit, and to unit, then click Calculate. The calculator shows your result. Convert between units of length, weight, temperature, and volume — miles to kilometers, pounds to kilograms, Fahrenheit to Celsius, and more."
+   },
+   {
+    "q": "How do I convert miles to KM?",
+    "a": "Enter the value, from unit, and to unit, then click Calculate. The calculator shows your result. Convert between units of length, weight, temperature, and volume — miles to kilometers, pounds to kilograms, Fahrenheit to Celsius, and more."
+   }
+  ],
+  "intro": "Use this free unit conversion calculator to convert between units of length, weight, temperature, and volume. This conversion calculator covers miles to kilometers, pounds to kilograms, Fahrenheit to Celsius, and more.",
+  "meta": "Free conversion calculator: measurement converter — Convert length, weight, temperature, and volume between common units. No sign-up.",
+  "primary": "conversion calculator",
+  "variants": [
+   "measurement converter",
+   "cm to inches converter height",
+   "converter feet to cm height",
+   "scale converter"
+  ]
+ },
+ "date-calculator": {
+  "faq": [
+   {
+    "a": "Pick the add-days mode, enter a date and the number of days to add, and the calculator counts forward on the calendar, skipping across month and year boundaries as needed. January 1 plus 100 days is April 11, for example.",
+    "q": "How do I add days to a date?"
+   },
+   {
+    "a": "The days-between calculation counts the days from the first date up to, but not including, the second date. Leap years matter: a date range that includes February 29 has one extra day.",
+    "q": "How are days between two dates counted?"
+   },
+   {
+    "a": "Use it to count down to a deadline, measure a project length, or check how long it has been since an event.",
+    "q": "What can I use this calculator for?"
+   },
+   {
+    "q": "How do I use a date calculator between two dates?",
+    "a": "Pick the days-between mode, enter the start date and the end date, and this date calculator between two dates counts the days from the first date up to, but not including, the second. The result also shows the same span in weeks."
+   },
+   {
+    "q": "Is this a date and time calculator?",
+    "a": "It works with dates: add days to a date or count the days between two dates. For times of day — adding hours and minutes, or working out how long something took — use the time calculator instead."
+   },
+   {
+    "q": "How many business days are in 2026?",
+    "a": "2026 has 251 business days — 261 weekdays minus the 10 U.S. federal holidays that fall on weekdays. July 4, 2026 falls on a Saturday, so it costs no business day. January 1 to December 31, 2026 is 364 calendar days, 260 weekdays, and 251 business days."
+   },
+   {
+    "q": "What is the difference between calendar days and business days?",
+    "a": "Calendar days count every day; business days count Monday to Friday, excluding U.S. federal holidays. A 100-day span is about 72 weekdays and 70 business days — January 1 to April 11, 2026 is 100 calendar days, 72 weekdays, and 70 business days."
+   },
+   {
+    "q": "How do I count the days between two dates inclusively?",
+    "a": "Pick \"Inclusive — count both dates\" and the calculator adds one day to the exclusive count, so January 1 to December 31, 2026 is 365 days instead of 364. The exclusive count — the default — runs from the first date up to, but not including, the second date."
+   },
+   {
+    "q": "Can I add business days to a date?",
+    "a": "Yes — pick \"Add business days\", enter a date and the number of business days, and the calculator skips weekends and U.S. federal holidays. October 1 plus 15 business days is October 23, 2026, a Friday, with the October 12 holiday excluded."
+   }
+  ],
+  "intro": "Use this free date calculator to add or subtract days from a date, count the days between two dates, and work out the business days — with the weekday and the years, months and days breakdown.",
+  "meta": "Free date calculator: add or subtract days from a date, count the days between two dates, and work out the business days — with the weekday and the years, months and days breakdown. No sign-up.",
+  "primary": "date calculator",
+  "variants": [
+   "days between dates calculator",
+   "days between two dates",
+   "add days to a date",
+   "calculate days between two dates"
+  ]
+ },
+ "due-date-calculator": {
+  "faq": [
+   {
+    "a": "From the first day of the last menstrual period, add 280 days, or 40 weeks. From the date of conception, add 266 days, or 38 weeks. Both methods land on the same date when the cycle is a typical 28 days.",
+    "q": "How does the due date calculator work out my due date?"
+   },
+   {
+    "a": "Because conception happens about 14 days after the last period starts in a typical 28-day cycle, so 280 days from the last period and 266 days from conception point to the same due date.",
+    "q": "Why do the two methods give the same date?"
+   },
+   {
+    "a": "No, a due date is an estimate: fewer than 4% of babies are born on it. A first-trimester ultrasound is the most accurate way to date a pregnancy, and your doctor may adjust the due date after it.",
+    "q": "Is the due date exact?"
+   },
+   {
+    "q": "What is an EDD?",
+    "a": "EDD stands for estimated due date — the date your baby is expected, worked out from your last period, conception date, or IVF transfer date. It is an estimate, not a deadline: fewer than 4% of babies arrive on it."
+   },
+   {
+    "q": "Which dating method is most accurate?",
+    "a": "A first-trimester ultrasound is the most accurate — it measures the crown-rump length, and your doctor may adjust the due date after it. Conception and IVF transfer dates are exact when known; the last-period method assumes a 28-day cycle."
+   },
+   {
+    "q": "What if my cycles are irregular?",
+    "a": "Naegele's rule assumes a 28-day cycle with ovulation on day 14. A 35-day cycle pushes the due date 7 days later; a 21-day cycle pulls it 7 days earlier. With irregular cycles, trust the first-trimester ultrasound."
+   },
+   {
+    "q": "How is the due date calculated for IVF?",
+    "a": "A Day-3 embryo transfer plus 263 days, a Day-5 transfer plus 261 days — the embryo's age plus the 14 days of dating before conception."
+   },
+   {
+    "q": "When will I actually go into labor?",
+    "a": "Most babies arrive within a week of the due date — 60% within a week, almost 90% within two weeks. The full-term window runs from 37 weeks to 41 weeks and 6 days."
+   },
+   {
+    "q": "Can the due date change after an ultrasound?",
+    "a": "Yes — if the first-trimester ultrasound disagrees with the last-period date, your doctor will usually adjust the due date to the ultrasound measurement, because it is the more accurate method."
+   }
+  ],
+  "intro": "Use this free due date calculator to find your baby's due date from the first day of your last period, from the date of conception, or from an IVF transfer date. Pick your starting date and the calculator shows your estimated due date, the likely conception date, the full-term window, and the trimester dates.",
+  "meta": "Free due date calculator: work out your baby's due date (EDD) from your last period, conception date, or IVF transfer date \\u2014 with trimester dates and the full-term window. No sign-up.",
+  "primary": "due date calculator",
+  "variants": [
+   "pregnancy due date calculator",
+   "edd calculator",
+   "estimated due date calculator",
+   "conception date calculator"
+  ]
+ },
+ "gpa-calculator": {
+  "faq": [
+   {
+    "a": "Enter one course per line as a letter grade and credit hours, for example A 3 on one line and B 3 on the next. The calculator works out your GPA, total credits, and total grade points.",
+    "q": "How do I enter my courses?"
+   },
+   {
+    "a": "A grade point average weights each grade by the course's credit hours: GPA equals total grade points divided by total credits. Letter grades map to points on the standard 4.0 scale, with A at 4.0, B at 3.0, C at 2.0, D at 1.0, and F at 0.",
+    "q": "How is GPA calculated?"
+   },
+   {
+    "a": "Yes, because grades are weighted by credits, a 4-credit course counts twice as much as a 2-credit course. An A in 3 credits plus a B in 3 credits gives 12 plus 9 divided by 6, or 3.5.",
+    "q": "Does a 4-credit course count more than a 2-credit course?"
+   },
+   {
+    "q": "Can I use this GPA calculator for college?",
+    "a": "Yes — this is the GPA calculator college students use to work out a semester or cumulative GPA from letter grades and credit hours. Enter one course per line as a letter grade and credit hours."
+   },
+   {
+    "q": "How do I calculate my cumulative GPA?",
+    "a": "Add up all grade points and all credits from every semester and divide once, rather than averaging the semester GPAs. Switch to the cumulative mode above and enter your previous GPA and credits to work out the new cumulative GPA."
+   },
+   {
+    "q": "What is a weighted GPA?",
+    "a": "A weighted GPA adds a bonus per course level — the common convention is Honors +0.5, AP/IB/college +1.0 — but there is no universal standard, and schools set their own weights. This calculator uses the unweighted 4.0 scale."
+   },
+   {
+    "q": "What if my school uses a different scale?",
+    "a": "Some tools use a 4.33 scale where A+ is worth 4.3; this page uses 4.0 for A+. A 5.0 weighted scale is a different system, where an AP A can be worth 5.0. Your school's own scale governs."
+   },
+   {
+    "q": "Do pass/fail courses count toward my GPA?",
+    "a": "No. Pass/no-pass (P/NP), withdrawal (W), and incomplete (I) grades are excluded — they add neither quality points nor credits. Enter only letter-graded courses."
+   },
+   {
+    "q": "What GPA do I need next semester to reach my target?",
+    "a": "Switch to the target mode above and enter your current GPA and credits, your target GPA, and the credits remaining. A 3.2 over 30 credits aiming for 3.4 after 15 more credits needs a 3.8 semester GPA."
+   }
+  ],
+  "intro": "Use this free college gpa calculator to work out your grade point average from your courses. Enter one course per line as a letter grade and credit hours and it shows your GPA, total credits, total grade points, and a per-course breakdown.",
+  "meta": "Free GPA calculator: work out your semester, cumulative, or target GPA from letter grades and credit hours, with a per-course breakdown. No sign-up.",
+  "primary": "gpa calculator",
+  "variants": [
+   "college gpa calculator",
+   "how to calculate gpa",
+   "weighted gpa calculator",
+   "cumulative gpa calculator"
+  ]
+ },
+ "grade-calculator": {
+  "faq": [
+   {
+    "a": "Your final grade is a weighted average: current grade times 1 minus final weight, plus final score times final weight. Solve for the final score: needed equals desired grade minus current grade times 1 minus weight, all divided by weight.",
+    "q": "How does the final grade calculator work out the score I need?"
+   },
+   {
+    "a": "If the answer comes out above 100, the target cannot be reached, even with a perfect final exam. For example, with an 85 average and a final worth 30% of the grade, reaching a 90 overall needs 101.67% on the final.",
+    "q": "What if the score I need is above 100?"
+   },
+   {
+    "a": "If the answer comes out below zero, you have already locked in the grade, so you have already reached your target grade.",
+    "q": "What if the score I need is below zero?"
+   },
+   {
+    "q": "What grade do I need on the final to keep an A?",
+    "a": "It depends on your current grade and the final's weight: needed equals 90 minus current grade times 1 minus weight, all divided by weight. With an 85 average and a final worth 30%, keeping an A needs 101.67% on the final, which is not reachable. With an 88 average and a final worth 20%, it needs 98.00%."
+   },
+   {
+    "q": "How do I calculate my test grade?",
+    "a": "Divide the score by the total and multiply by 100: a score of 17 out of 20 is 17 divided by 20 times 100, which is 85%, a B on the plain 10-point scale. To turn a percentage into a letter grade, use the scale in 'Letter grades and GPA' above."
+   },
+   {
+    "q": "What is the highest grade I can still get?",
+    "a": "Your current grade times 1 minus final weight, plus 100 times final weight. With an 85 average and a final worth 30%, a perfect 100 on the final lifts you only to 89.50%. The calculator shows this as the highest final grade still possible."
+   },
+   {
+    "q": "What if my school uses plus and minus grades?",
+    "a": "The plus and minus bands are in 'Letter grades and GPA' above: A+ 97 to 100%, A 93 to 96%, A- 90 to 92%, and so on, with GPA points from 4.3 down to 0. Schools set their own cutoffs, so use your syllabus when they differ."
+   },
+   {
+    "q": "How do I work out my GPA from my grades?",
+    "a": "Multiply each course's grade points by its credit hours, add them up, and divide by the total credit hours. The GPA calculator does it for you: enter one course per line as a letter grade and credit hours."
+   },
+   {
+    "q": "What if the final is my only grade?",
+    "a": "If the final is worth 100% of the grade, the score you need is the target itself: needed equals desired grade minus current grade times zero, divided by one, which is the desired grade. Set the final exam weight to 100 and the calculator shows it."
+   }
+  ],
+  "intro": "Use this free final grade calculator to find the score you need on your final exam to reach your target grade. Enter your current grade, the final exam weight, and your desired grade and this grade calculator shows the score you need — and the highest final grade still possible.",
+  "meta": "Free final grade calculator: find the score you need on your final exam to reach your target grade — or work out your final course grade if you already took it. No sign-up.",
+  "primary": "grade calculator",
+  "variants": [
+   "final grade calculator",
+   "final exam calculator",
+   "what grade do i need on the final"
+  ]
+ },
+ "height-calculator": {
+  "faq": [
+   {
+    "a": "Enter the child's gender and the mother's and father's heights in feet and inches, then click Calculate. The calculator uses the parents' heights to predict the child's adult height.",
+    "q": "How does the height calculator predict a child's adult height from the parents' heights?"
+   },
+   {
+    "a": "Yes. For a boy, double the height he reaches at age 2; for a girl, double the height she reaches at 18 months. Enter the height at that age and the calculator doubles it.",
+    "q": "Can I estimate adult height from a young child's height?"
+   },
+   {
+    "a": "Use the Height Converter on this page: enter feet and inches, or centimeters, and click Convert to see the same height in the other unit.",
+    "q": "How do I convert feet and inches to centimeters?"
+   }
+  ],
+  "intro": "Use this free height calculator to predict a child's adult height from the parents' heights, estimate it from a young child's height, and convert between feet and inches and centimeters. Enter the heights and this child height predictor shows the result.",
+  "meta": "Predict a child's adult height using the mid-parental formula and convert heights between feet, inches, and centimeters instantly.",
+  "primary": "height calculator",
+  "variants": [
+   "height in cm",
+   "height cm to feet",
+   "height predictor",
+   "weight for height"
+  ]
+ },
+ "hours-calculator": {
+  "faq": [
+   {
+    "a": "The work hours calculator takes the time from clock-in to clock-out minus unpaid breaks. A 9:00 to 17:00 shift is 8 hours; subtract a 30-minute lunch break and you worked 7.5 hours.",
+    "q": "How are hours worked calculated?"
+   },
+   {
+    "a": "Shifts that cross midnight are handled by adding 24 hours to the end time, so a shift from 22:00 to 06:00 still calculates correctly.",
+    "q": "What if my shift crosses midnight?"
+   },
+   {
+    "a": "Multiply the hours by your hourly wage: 7.5 hours at $25 an hour is $187.50 for the shift. Overtime rules vary by state and employer and are not included here.",
+    "q": "How do I turn hours into pay?"
+   },
+   {
+    "q": "Is this an hour calculator for a single shift?",
+    "a": "Yes — this is an hour calculator for one shift: enter the start and end times and it works out the hours between them, minus any unpaid break. For a whole week, add up each shift separately or use the timesheet calculator."
+   },
+   {
+    "q": "What is 7 hours 45 minutes in decimal hours?",
+    "a": "7 hours 45 minutes is 7.75 decimal hours: divide the minutes by 60, so 45 minutes is 0.75. The common mistake is writing 7:45 as 7.45."
+   },
+   {
+    "q": "Does the calculator round my hours?",
+    "a": "No, it shows the exact hours to two decimal places. Rounding to the nearest 5 minutes, tenth, quarter, or half hour is permitted under 29 CFR 785.48, provided the rounding averages out so employees are paid for all the time they worked."
+   },
+   {
+    "q": "Can I enter times in AM/PM?",
+    "a": "Yes. Enter times in 24-hour format (17:30) or 12-hour format (5:30 PM). 12:00 AM is midnight (00:00) and 12:00 PM is noon (12:00)."
+   },
+   {
+    "q": "What is the difference between this and the time card calculator?",
+    "a": "This page works out one shift's hours and pay. The time card calculator adds up a whole week's shifts in hours and minutes — the payslip check, with no pay. For the same week with pay and overtime, use the timesheet calculator."
+   },
+   {
+    "q": "How do I calculate hours for a whole week?",
+    "a": "Add up each shift separately, or use the timesheet calculator, which takes the hours for each day of the week and works out the total, regular pay, and overtime pay."
+   }
+  ],
+  "intro": "Use this free work hours calculator to work out the hours between a shift’s start and end time, minus any unpaid break. Enter your shift times and hourly rate and it shows your hours, decimal hours, shift pay, and a five-day projection.",
+  "meta": "Free hours calculator: work out the hours in a shift, minus any unpaid break, with decimal hours, shift pay, and a five-day projection. No sign-up.",
+  "primary": "hours calculator",
+  "variants": [
+   "work hours calculator",
+   "calculate hours",
+   "hours worked calculator",
+   "calculate hours worked"
+  ]
+ },
+ "ideal-weight-calculator": {
+  "faq": [
+   {
+    "a": "The Devine formula gives a single ideal weight for a height: for men, 50 kg for the first 5 feet plus 2.3 kg for each additional inch; for women, 45.5 kg for the first 5 feet plus 2.3 kg per inch. It was originally developed for medicine dosing, so treat it as a guide, not a rule.",
+    "q": "How does the ideal weight calculator work out my ideal weight?"
+   },
+   {
+    "a": "The healthy weight range is the weights that put your BMI between 18.5 and 24.9. That range is wide on purpose, because healthy weight depends on frame size, muscle, and age, not just height.",
+    "q": "What is the healthy weight range?"
+   },
+   {
+    "a": "Yes. If you are very muscular, you can be healthy above the range, and if you have little muscle, you can be healthy near the bottom of it. The calculator gives an estimate to use as a guide.",
+    "q": "Can I be healthy outside the range?"
+   },
+   {
+    "q": "How do I calculate my weight per height and age?",
+    "a": "Enter the gender and height, then click Calculate. The calculator shows your ideal weight (Devine formula). Find your ideal body weight with the Devine formula and see the healthy weight range for your height."
+   },
+   {
+    "q": "How do I calculate my ideal body weight for height?",
+    "a": "Enter the gender and height, then click Calculate. The calculator shows your ideal weight (Devine formula). Find your ideal body weight with the Devine formula and see the healthy weight range for your height."
+   }
+  ],
+  "intro": "Use this free ideal weight calculator to find your ideal body weight with the Devine formula and see the healthy weight range for your height. Enter your gender and height and this ideal body weight calculator shows both results in kilograms and pounds.",
+  "meta": "Free ideal weight calculator: this ideal body weight calculator finds your Devine formula weight and healthy weight range for your height.",
+  "primary": "ideal weight calculator",
+  "variants": [
+   "out ideal weight",
+   "ideal body weight",
+   "body percentage weight loss",
+   "optimal weight"
+  ]
+ },
+ "pace-calculator": {
+  "faq": [
+   {
+    "a": "Pace is time divided by distance. Run 10 kilometers in 50 minutes and your pace is 5 minutes per kilometer, or about 8 minutes per mile. Enter your distance and time and the calculator shows pace per kilometer, pace per mile, and speed.",
+    "q": "How does the pace calculator work out my running pace?"
+   },
+   {
+    "a": "Multiply your target pace by the distance: a 5:00 per kilometer pace over 10 kilometers is a 50-minute finish. To set a pace goal from a target time, divide the target time by the distance.",
+    "q": "How do I predict a race finish time?"
+   },
+   {
+    "a": "Pace is time per unit of distance, like minutes per kilometer, while speed is distance per unit of time, like kilometers per hour. The same 10-kilometer run in 50 minutes is a 5:00 per kilometer pace and 12 kilometers per hour.",
+    "q": "What is the difference between pace and speed?"
+   },
+   {
+    "q": "How do I calculate my race pace?",
+    "a": "Enter the distance, unit, time — hours, time — minutes, and time — seconds, then click Calculate. The calculator shows your pace per kilometer, pace per mile, and speed. To predict a race finish time, multiply your target pace by the distance: a 5:00 per kilometer pace over 10 kilometers is a 50-minute finish."
+   },
+   {
+    "q": "How do I calculate my mile pace?",
+    "a": "Enter the distance, unit, time — hours, time — minutes, and time — seconds, then click Calculate. The calculator shows your pace per kilometer, pace per mile, and speed. Calculate your running pace per kilometer or mile from distance and time, or find your finish time from a target pace."
+   }
+  ],
+  "intro": "Use this free running pace calculator to find your pace per kilometer or mile from distance and time, or work out your finish time from a target pace. Enter your distance and time and this pace calculator also shows your speed in km/h and mph.",
+  "meta": "Free pace calculator: out running pace — Calculate running pace per km or mile and speed from distance and time. No sign-up.",
+  "primary": "pace calculator",
+  "variants": [
+   "out running pace",
+   "pace marathon",
+   "convert running pace",
+   "running pace"
+  ]
+ },
+ "password-generator": {
+  "faq": [
+   {
+    "a": "Length matters most: each extra character multiplies the number of possible passwords, so a 16-character password is far stronger than an 8-character one, even before adding numbers and symbols. Mixing uppercase letters, numbers, and symbols adds more variety on top.",
+    "q": "How strong is a password from this password generator?"
+   },
+   {
+    "a": "No. Your password is generated entirely in your browser using your device's random number source and is never sent to any server.",
+    "q": "Is my password sent anywhere?"
+   },
+   {
+    "a": "No. Use a different password for every account, and store them in a password manager instead of reusing one everywhere.",
+    "q": "Should I reuse the same password for every account?"
+   }
+  ],
+  "intro": "Use this free password generator to create a strong random password with a length and character set you choose. Pick uppercase letters, numbers, and symbols and this random password generator makes a password in seconds.",
+  "meta": "Free password generator: this random password generator creates a strong password with your chosen length, letters, numbers, and symbols.",
+  "primary": "password generator",
+  "variants": [
+   "random password generator",
+   "strong password generator",
+   "secure password generator"
+  ]
+ },
+ "pregnancy-calculator": {
+  "faq": [
+   {
+    "a": "A typical pregnancy lasts 280 days, or 40 weeks, from the first day of your last menstrual period, so the due date is that date plus 280 days. Conception usually happens about two weeks after the last period starts, which is why the pregnancy is counted as 40 weeks.",
+    "q": "How does the pregnancy calculator work out my due date?"
+   },
+   {
+    "a": "The first trimester runs through week 13, the second through week 27, and the third through delivery. Enter your last period date and the calculator shows your trimester along with your weeks and days.",
+    "q": "What trimester am I in?"
+   },
+   {
+    "a": "Probably not exactly. Only about 1 in 20 babies arrives on the exact due date, and most arrive within two weeks before or after it. An early ultrasound gives a more precise due date than the last-period method, especially when cycles are irregular.",
+    "q": "Will my baby arrive on the due date?"
+   },
+   {
+    "q": "How do I calculate my pregnant month?",
+    "a": "Enter the first day of last menstrual period and today's date, then click Calculate. The calculator shows your estimated due date, how far along, and trimester. Find your due date, weeks pregnant, and trimester from your last period."
+   },
+   {
+    "q": "What is LMP?",
+    "a": "Pregnancy is dated from the first day of your last menstrual period (LMP), not from conception."
+   },
+   {
+    "q": "How do I calculate my pregnancy how far along?",
+    "a": "Enter the first day of last menstrual period and today's date, then click Calculate. The calculator shows your estimated due date, how far along, and trimester. Enter the first day of your last menstrual period to find your due date, how far along you are, and your current trimester."
+   }
+  ],
+  "intro": "Use this free pregnancy calculator to find your due date, how far along you are, and your current trimester from the first day of your last period. Enter your last menstrual period date and this pregnancy weeks calculator does the rest.",
+  "meta": "Free pregnancy: Find your due date, weeks pregnant, and trimester from your last period. Try the pregnancy estimator — no sign-up.",
+  "primary": "pregnancy calculator",
+  "variants": [
+   "pregnancy estimator",
+   "pregnancy term",
+   "edd pregnancy",
+   "pregnancy date"
+  ]
+ },
+ "pregnancy-conception-calculator": {
+  "faq": [
+   {
+    "a": "Conception happens about 266 days before the due date, or 38 weeks, because pregnancy is dated from the last menstrual period, about two weeks before conception. Counting back 266 days from the due date gives the estimated conception date.",
+    "q": "How does the pregnancy conception calculator estimate the conception date?"
+   },
+   {
+    "a": "The fertile window is the roughly six days ending on ovulation day: sperm can survive up to five days, so the window opens about five days before ovulation and closes the day after. The calculator shows it as a date range.",
+    "q": "What is the fertile window?"
+   },
+   {
+    "a": "This is an estimate. Ovulation timing varies, and only an ultrasound can date a pregnancy precisely, so treat the result as a guide.",
+    "q": "How accurate is this estimate?"
+   },
+   {
+    "q": "How do I calculate the estimated date of conception?",
+    "a": "Enter the estimated due date, then click Calculate. The calculator shows your estimated conception date. Enter your due date to estimate when conception happened and when your fertile window was."
+   }
+  ],
+  "intro": "Use this free pregnancy conception calculator to estimate when conception happened and when your fertile window was, from your due date. Enter your estimated due date and this conception date calculator shows your conception date and fertile window.",
+  "meta": "Free pregnancy conception calculator: out conception date — Estimate your conception date and fertile window from your due date. No sign-up.",
+  "primary": "pregnancy conception calculator",
+  "variants": [
+   "out conception date",
+   "date of fertilization",
+   "concept date",
+   "conception date"
+  ]
+ },
+ "subnet-calculator": {
+  "faq": [
+   {
+    "a": "The subnet calculator splits an IPv4 address range into a network part and a host part. The CIDR prefix says how many of the 32 bits are the network: /24 means the first 24 bits are the network and the last 8 bits are hosts.",
+    "q": "What is a subnet?"
+   },
+   {
+    "a": "A /24 has 254 usable hosts. The number of usable hosts is 2 raised to the number of host bits, minus 2, for the network and broadcast addresses themselves.",
+    "q": "How many usable hosts does a /24 have?"
+   },
+   {
+    "a": "The network address is the IP address with all host bits set to zero, and the broadcast address has all host bits set to one. The usable host range is everything between them.",
+    "q": "What are the network and broadcast addresses?"
+   },
+   {
+    "q": "How many usable hosts does a /31 have?",
+    "a": "2. A /31 has no network or broadcast address reserved — both addresses are usable, for point-to-point links (RFC 3021). A /32 is a single host."
+   },
+   {
+    "q": "How do I split a /24 into 4 subnets?",
+    "a": "Switch to the 'Split a network into subnets' mode, enter the /24 network address, and ask for 4 subnets. You get 4 /26 subnets — 192.168.1.0/26, 192.168.1.64/26, 192.168.1.128/26, and 192.168.1.192/26 — with 62 usable hosts each."
+   },
+   {
+    "q": "What is the wildcard mask?",
+    "a": "The inverse of the subnet mask — subtract each octet from 255. For a /24 the subnet mask is 255.255.255.0 and the wildcard mask is 0.0.0.255. It is used in Cisco access lists and OSPF."
+   },
+   {
+    "q": "What are the private IP address ranges?",
+    "a": "10.0.0.0/8, 172.16.0.0/12, and 192.168.0.0/16 (RFC 1918). These ranges are reserved for private networks and are not routed on the public internet."
+   },
+   {
+    "q": "What is VLSM?",
+    "a": "Variable Length Subnet Masking — dividing a network into subnets of different sizes, so each subnet gets the smallest block that fits its hosts. A /24 with needs of 100, 50, and 25 hosts gives a /25, a /26, and a /27."
+   },
+   {
+    "q": "Does this calculator do IPv6?",
+    "a": "No — this calculator is IPv4 only. IPv6 has no broadcast address and needs 128-bit arithmetic, so it is a different tool."
+   }
+  ],
+  "intro": "Use this free subnet calculator to find the network address, broadcast address, subnet mask, wildcard mask, and usable host range for any IPv4 address and CIDR prefix — or split a network into subnets. Enter an IP address and prefix and this IP calculator shows the full breakdown, with the subnet mask, network, and broadcast addresses.",
+  "meta": "Free subnet calculator: find the network address, broadcast address, subnet mask, wildcard mask, and usable hosts for any IPv4 subnet. No sign-up.",
+  "primary": "subnet calculator",
+  "variants": [
+   "subnet mask calculator",
+   "ip subnet calculator",
+   "cidr calculator",
+   "vlsm calculator"
+  ]
+ },
+ "tdee-calorie-calculator": {
+  "faq": [
+   {
+    "q": "What is TDEE?",
+    "a": "TDEE — Total Daily Energy Expenditure — is the total number of calories your body burns in a day: your resting metabolism (BMR) plus the calories from daily movement, exercise, and digesting food. Eat at your TDEE and your weight holds steady; eat below it and you lose weight."
+   },
+   {
+    "q": "How does the calorie target work?",
+    "a": "The calorie calculator sets your daily target as your TDEE plus your goal: a 500-calorie daily deficit burns roughly a pound of fat a week, since a pound of body fat stores about 3,500 calories. The target never drops below 1,500 calories a day for men or 1,200 for women."
+   },
+   {
+    "q": "How are the macros split?",
+    "a": "The macro split divides your target into protein at 1 gram per pound of body weight, fats at 26% of calories, and the remaining calories as carbohydrates. Protein is set first because it protects muscle and keeps you full while cutting."
+   },
+   {
+    "q": "What is the difference between TDEE and BMR?",
+    "a": "BMR is the calories your body burns at complete rest — just keeping you alive, breathing, and warm. TDEE is BMR multiplied by an activity factor (1.2 to 1.9), so it includes everything you do in a day. BMR is the floor; TDEE is the number you actually plan your eating around."
+   },
+   {
+    "q": "How accurate is a TDEE calculator?",
+    "a": "A TDEE calculator is a starting point, not a measurement. The Mifflin-St Jeor equation predicts resting metabolism within about 10% for most adults, and the activity factor adds more uncertainty, so your real TDEE can differ by 10–20%. Track your weight for 2–4 weeks at the target, then adjust by 100–200 calories if it does not move."
+   },
+   {
+    "q": "What activity level should I pick?",
+    "a": "Pick the level that matches your whole week, not your hardest day. A desk job with one or two workouts a week is lightly active (1.375x), not very active. Most people pick a level too high — if your weight does not move after two or three weeks, the level was probably the problem, not the calculator."
+   },
+   {
+    "q": "How many calories should I eat to lose a pound a week?",
+    "a": "Eat about 500 calories below your TDEE. A pound of body fat stores roughly 3,500 calories, so a 500-calorie daily deficit adds up to about a pound a week. The calculator’s Standard Cut does this for you, and it never drops your target below 1,500 calories a day for men or 1,200 for women."
+   },
+   {
+    "q": "Does my TDEE change as I lose weight?",
+    "a": "Yes — as you lose weight your BMR falls, so your TDEE falls with it. Re-run the calculator every few weeks with your new weight. The 12-week projection assumes the same deficit every week, so treat it as a direction of travel, not a promise."
+   }
+  ],
+  "intro": "Use this tdee calculator free of charge to find your maintenance calories, resting BMR, daily macro targets, and a 12-week weight projection from the Mifflin-St Jeor equation. This tdee calorie calculator takes your weight, height, age, activity level, and goal.",
+  "meta": "TDEE Calculator — find your maintenance calories, BMR, daily macros, and 12-week weight projection from the Mifflin-St Jeor equation. Free, no sign-up.",
+  "primary": "tdee calculator",
+  "variants": [
+   "tdee calculator free",
+   "calculate tdee",
+   "tdee calculator for weight loss",
+   "tdee calculator with macros"
+  ]
+ },
+ "time-calculator": {
+  "faq": [
+   {
+    "a": "Time math is easiest in minutes: convert each time to minutes since midnight, add or subtract, then convert back. 9:30 is 570 minutes; adding 2 hours 45 minutes, or 165 minutes, gives 735 minutes, which is 12:15.",
+    "q": "How does the time calculator work?"
+   },
+   {
+    "a": "Times wrap around midnight, so subtracting past 00:00 rolls back to the previous evening, and adding past 24:00 rolls into the next morning. The Day change row says which day the result falls on — \"Same day\", \"Next day (+1 day)\", or \"Previous day (−1 day)\".",
+    "q": "What happens if the result passes midnight?"
+   },
+   {
+    "a": "Enter the start time as hours and minutes in 24-hour format, like 9:30, then choose to add or subtract and enter the hours and minutes. The result shows both 24-hour and 12-hour AM and PM formats.",
+    "q": "What format should I enter the time in?"
+   },
+   {
+    "q": "Can I use this as a time clock calculator?",
+    "a": "It works with times of day rather than clock-in and clock-out: add or subtract hours and minutes from any time, and it shows the result in both 24-hour and 12-hour formats. If you need to work out hours between clock-in and clock-out times, use the time card calculator instead."
+   },
+   {
+    "q": "How do I convert minutes to decimal hours?",
+    "a": "Divide the minutes by 60: 15 minutes is 0.25 hours, 30 minutes is 0.5 hours, and 45 minutes is 0.75 hours. 7 hours 45 minutes is 7.75 hours. The calculator shows the decimal-hours row for every result."
+   },
+   {
+    "q": "What is 12 AM in 24-hour time?",
+    "a": "12:00 AM is midnight, which is 00:00 in 24-hour time. 12:00 PM is noon, which is 12:00. 2:00 PM is 14:00 and 11:59 PM is 23:59."
+   },
+   {
+    "q": "What time will it be in 2 hours?",
+    "a": "Enter the current time as the start time, choose Add time, enter 2 hours, and click Calculate. The result shows the new time in 24-hour and 12-hour formats, and the Day change row says whether it falls on the same day or the next."
+   },
+   {
+    "q": "Can I add seconds?",
+    "a": "Yes — enter the seconds in the Seconds field and the result shows them in HH:MM:SS format. 9:30 plus 1 hour 45 minutes 30 seconds is 11:15:30."
+   },
+   {
+    "q": "How do I work out the time between two times?",
+    "a": "Use the time duration calculator: enter a start time and an end time and it shows the duration in hours and minutes, decimal hours, and total minutes. This page adds or subtracts a length of time from a single time of day."
+   }
+  ],
+  "intro": "Use this free time calculator to add or subtract hours, minutes and seconds from any time of day — and see the result in 24-hour and 12-hour formats, whether it falls on the same day or the next, and how many decimal hours it is.",
+  "meta": "Free time calculator: add or subtract hours, minutes and seconds from a time of day — with the day change, decimal hours, and total minutes and seconds. No sign-up.",
+  "primary": "time calculator",
+  "variants": [
+   "time duration calculator",
+   "hours calculator",
+   "add time calculator",
+   "time between two times calculator"
+  ]
+ }
+}

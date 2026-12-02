@@ -1,0 +1,63 @@
+IBAN Calculator — Validate Check Digits (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+IBAN Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/iban-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Financial Calculators
+IBAN Calculator
+Use this free IBAN calculator to validate any International Bank Account Number with the mod-97 check, and to work out the two check digits from a country code and BBAN. A valid IBAN only proves the number is well formed, not that the account exists. Enter your numbers below and the calculator shows your iban valid instantly.
+IBAN to Validate Country Code (for Check Digits) BBAN — Basic Bank Account Number
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/iban-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Mortgage Calculator Loan Calculator Auto Loan Calculator Interest Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Financial Calculators The Complete Guide to Personal Finance: Loans, Interest, Debt, and Savings Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Interest Calculator Calculate simple interest or compound interest on savings or loans. Open Related Calculator → Mortgage Calculator Calculate your monthly mortgage payment with taxes, PMI, and amortization. Open Related Calculator → Loan Calculator Calculate monthly payments, total paid, and total interest on any loan. Open Related Calculator → Retirement Calculator Estimate your retirement savings from current savings, contributions, and return. Open Related Calculator → Inflation Calculator See what money will cost in the future and what it will be worth. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+An IBAN (International Bank Account Number) starts with a two-letter country code, then two check digits, then the BBAN — the basic bank account number used inside that country. IBANs are 15 to 34 characters long depending on the country, and the check digits are what catch typing mistakes before money is sent to the wrong account.
+Validation uses the mod-97 check from the ISO 13616 standard. Move the first four characters to the end, convert every letter to a number (A = 10 through Z = 35), and divide the long number by 97: a valid IBAN leaves a remainder of exactly 1. The check digits themselves are worked out the other way round — take the BBAN plus the country code plus 00, find its remainder mod 97, and subtract that from 98.
+A valid IBAN only proves the number is well formed, not that the account exists or belongs to the person you expect. Always confirm the recipient details separately before sending money, and never share a full IBAN in a public place. Worked example: GB29 NWBK 6016 1331 9268 19 rearranges to NWBK60161331926819GB29, converts to a long number, and leaves a remainder of 1 when divided by 97, so it is Valid . The check digits for country code GB and BBAN NWBK60161331926819 are 29 , because 98 minus the mod-97 remainder of the BBAN plus GB00 is 29.
+Frequently asked questions
+What is an IBAN? An IBAN (International Bank Account Number) starts with a two-letter country code, then two check digits, then the BBAN — the basic bank account number used inside that country. IBANs are 15 to 34 characters long depending on the country.
+How does the IBAN calculator validate an IBAN? Move the first four characters to the end, convert every letter to a number (A = 10 through Z = 35), and divide by 97. A valid IBAN leaves a remainder of exactly 1 — that is the mod-97 check from the ISO 13616 standard.
+How are IBAN check digits worked out? Take the BBAN plus the country code plus 00, find its remainder when divided by 97, and subtract that from 98. For country code GB and BBAN NWBK60161331926819 the check digits are 29.
+How do I calculate my IBAN account checker? Enter the IBAN to validate, country code, and bban — basic bank account number, then click Calculate. The calculator shows your IBAN valid, formatted IBAN, and country code. Free IBAN calculator: validate any International Bank Account Number with the mod-97 check and work out the two check digits from a country code and BBAN.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Financial Calculators Mortgage Calculator Loan Calculator Auto Loan Calculator Interest Calculator Payment Calculator Retirement Calculator Amortization Calculator Investment Calculator Inflation Calculator Finance Calculator Income Tax Calculator Compound Interest Calculator Salary Calculator Interest Rate Calculator Sales Tax Calculator Annuity Calculator Annuity Payout Calculator APR Calculator Budget Calculator College Cost Calculator Credit Card Calculator Credit Card Payoff Calculator Debt Consolidation Calculator Debt-to-Income Ratio Calculator Discount Calculator Future Value Calculator Personal Loan Calculator Present Value Calculator Loan Repayment Calculator Savings Calculator Simple Interest Calculator Student Loan Calculator Take-Home Pay Calculator EMI Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

@@ -1,0 +1,64 @@
+Investment Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Investment Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/investment-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Financial Calculators
+Investment Calculator
+Use this free investment calculator to estimate how an investment grows from an initial deposit, regular monthly contributions, and an expected annual return. Enter the deposit, monthly contribution, return, and years to see the future value and investment growth. Enter your numbers below and the calculator shows your future value instantly.
+Initial investment ($) Monthly contribution ($) Expected annual return (%) Years to invest
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/investment-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Mortgage Calculator Loan Calculator Auto Loan Calculator Interest Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Financial Calculators The Complete Guide to Personal Finance: Loans, Interest, Debt, and Savings Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Interest Rate Calculator Find the interest rate on a loan from the amount, payment, and term. Open Related Calculator → Compound Interest Calculator See what your money grows to with regular monthly contributions, compounding, and inflation taken into account. Open Related Calculator → Loan Calculator Calculate monthly payments, total paid, and total interest on any loan. Open Related Calculator → Mortgage Calculator Calculate your monthly mortgage payment with taxes, PMI, and amortization. Open Related Calculator → Retirement Calculator Estimate your retirement savings from current savings, contributions, and return. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+An investment grows through compounding: returns are earned not only on the money you put in, but on all the returns earned in earlier years. The future value is the initial deposit grown at the annual return, plus every monthly contribution grown for the time remaining after it was made.
+Two things drive the result more than anything else: time and the return rate. Small differences in the return rate compound into large differences over 20 or 30 years, which is why fees matter — a 1% annual fee can take a large share of the final balance. Returns are never guaranteed, so use a conservative rate when planning. The investment growth figure is the part of the final balance that came from returns rather than from money you put in, and it is where time does its heaviest work: in the early years your contributions dominate, and in the later years the growth dominates. Treat the return as a long-run average and check the result at a lower rate as well, since a single bad decade early on changes the outcome. Taxes on gains are not included here, so a taxable account will keep less than the figure shown. Worked example: invest $5,000 up front and add $300 a month at an 8% annual return for 20 years. The future value is $201,340.14 on $77,000.00 of total contributions, so investment growth adds $124,340.14 . Learn more in our guide: How to Calculate Compound Interest .
+Frequently asked questions
+How does an investment grow over time? The investment calculator shows growth through compounding: returns are earned not only on the money you put in, but on all the returns earned in earlier years. The future value is the initial deposit grown at the annual return, plus every monthly contribution grown for the time remaining after it was made.
+What matters most for the final balance? Two things drive the result more than anything else: time and the return rate. Small differences in the return rate compound into large differences over 20 or 30 years, which is why fees matter, since a 1% annual fee can take a large share of the final balance.
+Are the returns guaranteed? No. Returns are never guaranteed, so use a conservative rate when planning. The calculator shows Future Value, Total Contributions, and Investment Growth as estimates.
+How do I calculate my compound investment? Enter the initial investment, monthly contribution, expected annual return, and years to invest, then click Calculate. The calculator shows your future value. Small differences in the return rate compound into large differences over 20 or 30 years, which is why fees matter — a 1% annual fee can take a large share of the final balance.
+How do I calculate my investment account? Enter the initial investment, monthly contribution, expected annual return, and years to invest, then click Calculate. The calculator shows your future value. Taxes on gains are not included here, so a taxable account will keep less than the figure shown.
+How do I calculate my money growth? Enter the initial investment, monthly contribution, expected annual return, and years to invest, then click Calculate. The calculator shows your future value. An investment grows through compounding: returns are earned not only on the money you put in, but on all the returns earned in earlier years.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Financial Calculators Mortgage Calculator Loan Calculator Auto Loan Calculator Interest Calculator Payment Calculator Retirement Calculator Amortization Calculator Inflation Calculator Finance Calculator Income Tax Calculator Compound Interest Calculator Salary Calculator Interest Rate Calculator Sales Tax Calculator Annuity Calculator Annuity Payout Calculator APR Calculator Budget Calculator College Cost Calculator Credit Card Calculator Credit Card Payoff Calculator Debt Consolidation Calculator Debt-to-Income Ratio Calculator Discount Calculator Future Value Calculator Personal Loan Calculator Present Value Calculator Loan Repayment Calculator Savings Calculator Simple Interest Calculator Student Loan Calculator Take-Home Pay Calculator EMI Calculator IBAN Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

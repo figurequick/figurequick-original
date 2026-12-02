@@ -1,0 +1,21 @@
+# Netlify configuration for figurequick.com
+# Publish directory is the pre-built static site in site/.
+# Functions live in netlify/functions/ and are deployed by the Netlify CLI
+# (`netlify deploy --prod`). Drag-and-drop zip deploys do NOT deploy functions,
+# so the go-live deploy for the post-sale automation must use the CLI.
+
+[build]
+  publish = "site"
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
+
+# P1-2: daily Pro trial-expiry reminders. The deploy script uploads
+# function bundles via the API (not the CLI), so the schedule also lives
+# in the function's own config export (trial-reminder.js) — this entry is
+# the same schedule for CLI deploys. After a deploy, confirm the first
+# scheduled run fires (Netlify → Functions → trial-reminder → logs); if it
+# never fires, trigger it with a daily HTTP call to its URL instead.
+[functions."trial-reminder"]
+  schedule = "@daily"

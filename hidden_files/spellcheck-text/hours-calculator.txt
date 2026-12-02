@@ -1,0 +1,67 @@
+Hours Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Hours Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/hours-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Other Calculators
+Hours Calculator
+Use this free hours calculator to work out the hours between a shift's start and end time, minus any unpaid break. Enter your shift times and this work hours calculator shows your hours and total minutes. Enter your numbers below and the calculator shows your hours worked instantly.
+Start time (HH:MM, 24-hour) End time (HH:MM, 24-hour) Unpaid break (minutes)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/hours-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Age Calculator Date Calculator Time Calculator GPA Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Other Calculators The Complete Guide to Everyday Numbers: Age, Dates, Time, Grades, and Conversions Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Time Card Calculator Turn clock-in and clock-out times into hours worked. Open Related Calculator → Time Calculator Add or subtract hours and minutes from a time. Open Related Calculator → Distance Calculator Find the distance between two points and the midpoint between them. Open Related Calculator → Time Duration Calculator Find the time between a start time and an end time. Open Related Calculator → Time Zone Calculator Convert a time from your time zone to any UTC offset. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Hours worked is the time from clock-in to clock-out minus unpaid breaks. A 9:00 to 17:00 shift is 8 hours; subtract a 30-minute lunch break and you worked 7.5 hours. Shifts that cross midnight are handled by adding 24 hours to the end time.
+To turn hours into pay, multiply the hours by your hourly wage — 7.5 hours at $25 an hour is $187.50 for the shift. Overtime rules vary by state and employer and are not included here.
+Worked example: With the start time (hh:mm, 24-hour) of 9:00, the end time (hh:mm, 24-hour) of 17:00 and the unpaid break (minutes) of 30, the hours worked is 7.50 hours (450 minutes).
+Frequently asked questions
+How are hours worked calculated? The work hours calculator takes the time from clock-in to clock-out minus unpaid breaks. A 9:00 to 17:00 shift is 8 hours; subtract a 30-minute lunch break and you worked 7.5 hours.
+What if my shift crosses midnight? Shifts that cross midnight are handled by adding 24 hours to the end time, so a shift from 22:00 to 06:00 still calculates correctly.
+How do I turn hours into pay? Multiply the hours by your hourly wage: 7.5 hours at $25 an hour is $187.50 for the shift. Overtime rules vary by state and employer and are not included here.
+Is this an hour calculator for a single shift? Yes — this is an hour calculator for one shift: enter the start and end times and it works out the hours between them, minus any unpaid break. For a whole week, add up each shift separately or use the timesheet calculator.
+How do I calculate my time for work hours? Enter the start time, end time, and unpaid break, then click Calculate. The calculator shows your hours worked. Calculate hours worked between a start and end time, minus any break.
+How do I calculate my hours and minutes? Enter the start time, end time, and unpaid break, then click Calculate. The calculator shows your hours worked. A 9:00 to 17:00 shift is 8 hours; subtract a 30-minute lunch break and you worked 7.5 hours.
+How do I calculate my hours with lunch? Enter the start time, end time, and unpaid break, then click Calculate. The calculator shows your hours worked. A 9:00 to 17:00 shift is 8 hours; subtract a 30-minute lunch break and you worked 7.5 hours.
+How do I calculate my 8-hour shift? Enter the start time, end time, and unpaid break, then click Calculate. The calculator shows your hours worked. A 9:00 to 17:00 shift is 8 hours; subtract a 30-minute lunch break and you worked 7.5 hours.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Other Calculators Age Calculator Date Calculator Time Calculator GPA Calculator Grade Calculator Height Calculator Concrete Calculator IP Subnet Calculator Password Generator Conversion Calculator Day Counter Calculator Day of the Week Calculator Density Calculator Distance Calculator GDP Calculator Molarity Calculator Molecular Weight Calculator Speed Calculator Time Card Calculator Time Duration Calculator Time Zone Calculator Currency Calculator BAH Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

@@ -1,0 +1,26 @@
+How to Calculate Your BMI — FigureQuick
+Home All Calculators About Disclosure
+← Fitness & Health Calculators
+How to Calculate Your BMI
+Learning how to calculate your BMI starts with two numbers: your weight and your height. BMI is a quick screening tool, not a diagnosis — but it is useful to know how the number is worked out and what it means.
+The BMI formula
+BMI is your weight divided by your height squared. In metric units the formula is weight in kilograms divided by height in meters squared. In US units it is 703 × weight in pounds divided by height in inches squared. The 703 is a conversion factor that makes the US-unit result match the metric one.
+Take a worked example. A person who weighs 154 pounds and is 5 feet 9 inches tall is 69 inches tall. The calculation is 703 × 154 / 69 2 , which is 703 × 154 / 4,761, giving a BMI of about 22.7. The same person at 180 pounds would have a BMI of about 26.6, and at 200 pounds about 29.5. A few pounds make a real difference to the number, because height is squared in the formula.
+You do not need to do the arithmetic by hand. Our BMI calculator on this site does it for you in either US or metric units, and shows your category straight away. But knowing the formula helps you see why the number moves the way it does: weight counts directly, and height counts twice over.
+What the BMI categories mean
+For adults, the standard BMI categories are: under 18.5 is underweight, 18.5 to 24.9 is the healthy weight range, 25.0 to 29.9 is overweight, and 30.0 and above is obese. These cut-offs are the ones used by the World Health Organization and the US Centers for Disease Control and Prevention. For the 5 foot 9 inch person in the example, the healthy range works out to roughly 125 to 169 pounds.
+BMI is a screening tool, not a measure of body fat and not a diagnosis. It does not distinguish muscle from fat, so a very muscular person can have a high BMI while carrying little body fat. It also does not say where fat is carried, and fat around the waist carries more health risk than fat elsewhere. Age, sex, and ethnicity also affect what a given BMI means. Doctors use BMI alongside waist measurement, blood pressure, blood sugar, and cholesterol to judge health risk — the number on its own is only a starting point.
+Children and teenagers use a different system: their BMI is compared with other children of the same age and sex, using percentile charts, because their bodies are still growing. The adult categories in this guide do not apply to them. If your BMI is outside the healthy range, or if you are unsure what it means for you, talk to a doctor rather than trying to fix the number on your own.
+Frequently asked questions
+How to calculate your BMI? Divide your weight in kilograms by your height in meters squared, or use 703 x weight in pounds divided by height in inches squared. For example, 154 pounds at 5 feet 9 inches gives a BMI of about 22.7.
+What is a healthy BMI? For adults, the standard healthy range is a BMI of 18.5 to 24.9. Below 18.5 is underweight, 25.0 to 29.9 is overweight, and 30.0 and above is obese, using the categories from the World Health Organization and the CDC.
+Is BMI accurate for everyone? No. BMI does not distinguish muscle from fat, so very muscular people can score high while carrying little body fat. It also does not account for where fat is carried, or for age, sex, and ethnicity. Doctors use it alongside other measures, not on its own.
+More Fitness & Health Calculators BMI Calculator Body Fat Calculator Ideal Weight Calculator Calorie Calculator BMR Calculator
+← Back to all calculators
+Home About Contact FTC Affiliate Disclosure Privacy Policy Terms White-Label Calculators
+Financial Calculators Fitness & Health Calculators Math Calculators Other Calculators
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

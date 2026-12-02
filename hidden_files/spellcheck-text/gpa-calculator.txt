@@ -1,0 +1,64 @@
+GPA Calculator — Grade Point Average — FigureQuick
+Home All Calculators About Media Kit Disclosure
+GPA Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/gpa-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Other Calculators
+GPA Calculator
+Use this free GPA calculator to work out your grade point average from your courses. Enter one course per line as a letter grade and credit hours and this grade point average calculator shows your GPA, total credits, and total grade points. Enter your numbers below and the calculator shows your GPA instantly.
+Courses — one per line, e.g. "A 3" A 3
+B 3
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/gpa-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Age Calculator Date Calculator Time Calculator Hours Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Other Calculators The Complete Guide to Everyday Numbers: Age, Dates, Time, Grades, and Conversions Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Subnet Calculator Find the network, broadcast, mask, and usable hosts for any IPv4 subnet. Open Related Calculator → Distance Calculator Find the distance between two points and the midpoint between them. Open Related Calculator → Height Calculator Predict a child's adult height and convert heights between feet/inches and centimeters. Open Related Calculator → Age Calculator Calculate your exact age in years, months, and days. Open Related Calculator → Date Calculator Add days to a date or find the days between two dates. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+A grade point average weights each grade by the course's credit hours: GPA = total grade points ÷ total credits. Letter grades map to points on the standard 4.0 scale: A is 4.0, A− is 3.7, B+ is 3.3, B is 3.0, B− is 2.7, C+ is 2.3, C is 2.0, C− is 1.7, D+ is 1.3, D is 1.0, and F is 0.
+Because grades are weighted by credits, a 4-credit course counts twice as much as a 2-credit course. An A in 3 credits plus a B in 3 credits gives (12 + 9) ÷ 6 = 3.5. Some schools add extra weight for honors or AP classes; this calculator uses the unweighted scale. One low grade hurts more in a heavy course than in a light one, so protect the courses with the most credits first. If your school lets you retake a course, check whether the new grade replaces the old one or is averaged with it, because the two policies give very different results. To get a cumulative GPA across semesters, add up all grade points and all credits from every semester and divide once, rather than averaging the semester GPAs. Worked example: an A in a 4-credit course (16 points), a B+ in a 3-credit course (9.9 points), and a C in a 3-credit course (6 points) give 31.9 total grade points over 10 credits, for a GPA of 3.19 .
+Frequently asked questions
+How do I enter my courses? Enter one course per line as a letter grade and credit hours, for example A 3 on one line and B 3 on the next. The calculator works out your GPA, total credits, and total grade points.
+How is GPA calculated? A grade point average weights each grade by the course's credit hours: GPA equals total grade points divided by total credits. Letter grades map to points on the standard 4.0 scale, with A at 4.0, B at 3.0, C at 2.0, D at 1.0, and F at 0.
+Does a 4-credit course count more than a 2-credit course? Yes, because grades are weighted by credits, a 4-credit course counts twice as much as a 2-credit course. An A in 3 credits plus a B in 3 credits gives 12 plus 9 divided by 6, or 3.5.
+Can I use this GPA calculator for college? Yes — this is the GPA calculator college students use to work out a semester or cumulative GPA from letter grades and credit hours. Enter one course per line as a letter grade and credit hours.
+How do I calculate my GPA with grades? Enter the courses — one per line, e.g. "a 3", then click Calculate. The calculator shows your GPA, and total credits. Calculate your grade point average from your courses.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Other Calculators Age Calculator Date Calculator Time Calculator Hours Calculator Grade Calculator Height Calculator Concrete Calculator IP Subnet Calculator Password Generator Conversion Calculator Day Counter Calculator Day of the Week Calculator Density Calculator Distance Calculator GDP Calculator Molarity Calculator Molecular Weight Calculator Speed Calculator Time Card Calculator Time Duration Calculator Time Zone Calculator Currency Calculator BAH Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

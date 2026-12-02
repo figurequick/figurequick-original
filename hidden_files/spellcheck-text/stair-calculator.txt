@@ -1,0 +1,67 @@
+Stair Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Stair Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/stair-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Construction & Home Improvement Calculators
+Stair Calculator
+Use this free stair calculator to plan a staircase from the total rise and tread depth. Enter the measurements to find the number of risers and treads, the riser height, and the total run, all based on the standard 7.5 inch riser height. Enter your numbers below and the calculator shows your number of risers instantly.
+Total rise (in) Tread depth (in)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/stair-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Roofing Calculator Flooring & Tile Calculator BTU Calculator Electricity Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Construction & Home Improvement Calculators The Complete Guide to Construction Costs: Concrete, Roofing, Flooring, and More Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Square Footage Calculator Find the area of a room or plot in square feet, yards, and acres. Open Related Calculator → Flooring & Tile Calculator Net room area, waste allowance, full cartons to buy, and installed cost for flooring or tile. Open Related Calculator → Mulch Calculator Find how much mulch a garden bed needs, in bulk or by the bag. Open Related Calculator → Gravel Calculator Find how much gravel a driveway, path, or patio needs. Open Related Calculator → BTU Calculator Work out how many BTUs a room needs to heat or cool it. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+A staircase is planned from its total rise, the vertical distance from one finished floor to the next, and its tread depth, the horizontal depth of each step. The number of risers is found by dividing the total rise by the standard riser height of 7.5 inches and rounding up, so every step is the same height and none is taller than the standard. The actual riser height is then the total rise divided by that number of risers.
+There is always one fewer tread than there are risers, because the top step lands on the upper floor itself. The total run, the horizontal length the staircase takes up, is the number of treads multiplied by the tread depth.
+Keep every riser the same height: even a small difference between steps is a tripping hazard, because people expect each step to feel the same. If the total rise does not divide evenly, the calculator spreads the difference across all the risers rather than leaving one odd step at the top or bottom.
+Example: For a total rise of 60 inches with a 10-inch tread, the calculator gives 8 risers of 7.50 inches each, 7 treads, and a total run of 70.00 inches.
+Worked example: With the total rise (in) of 60 and the tread depth (in) of 10, the number of risers is 8.
+Frequently asked questions
+How do I calculate how many steps I need? Divide the total rise by the standard riser height of 7.5 inches and round up. Enter the total rise and tread depth and the calculator shows the number of risers and treads, the riser height, and the total run.
+Why does a staircase have one fewer tread than risers? The top step lands on the upper floor itself, so it does not need a tread of its own. The total run is the number of treads multiplied by the tread depth.
+Why should every riser be the same height? Even a small difference between steps is a tripping hazard, because people expect each step to feel the same. The stair calculator spreads any unevenness across all the risers instead of leaving one odd step.
+How do I calculate my stair? Enter the total rise and tread depth, then click Calculate. The calculator shows your number of risers, riser height (in), and number of treads.
+How do I calculate my rise and run for stairs? Enter the total rise and tread depth, then click Calculate. The calculator shows your number of risers, riser height (in), and number of treads. Work out the number of risers and treads, the riser height, and the total run for a staircase from the total rise and the tread depth.
+How do I calculate my stair treads? Enter the total rise and tread depth, then click Calculate. The calculator shows your number of risers, riser height (in), and number of treads. Work out the number of risers and treads, the riser height, and the total run for a staircase from the total rise and the tread depth.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Construction & Home Improvement Calculators Roofing Calculator Flooring & Tile Calculator BTU Calculator Electricity Calculator Gravel Calculator Mulch Calculator Square Footage Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

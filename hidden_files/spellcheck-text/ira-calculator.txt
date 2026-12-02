@@ -1,0 +1,66 @@
+IRA Calculator — Retirement Savings Growth — FigureQuick
+Home All Calculators About Media Kit Disclosure
+IRA Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/ira-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Personal Finance & Retirement Calculators
+IRA Calculator
+Use this free IRA calculator to project your IRA balance at retirement from your current savings, yearly contributions, and expected return. See your total contributions, investment growth, and the after-tax value of your nest egg. Enter your numbers below and the calculator shows your IRA balance at age 65 instantly.
+Current Age (yrs) Target Retirement Age (yrs) Current IRA Balance ($) Annual Contribution ($) Expected Annual Return (%) Tax Rate at Withdrawal (%)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/ira-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. FIRE Retirement Calculator 401(k) Calculator Debt Payoff Calculator Pension Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Personal Finance & Retirement Calculators The Complete Guide to Retirement Savings: 401(k)s, IRAs, and Social Security Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Roth IRA Calculator Project your Roth IRA balance at retirement — contributions and growth come out tax-free. Open Related Calculator → 401(k) Calculator Project your 401(k) nest egg at retirement and see how much free wealth your employer match compounds into. Open Related Calculator → Required Minimum Distribution (RMD) Calculator Work out your required minimum distribution from your account balance and life expectancy factor. Open Related Calculator → Social Security Calculator Estimate your monthly Social Security benefit at any claiming age, from your full retirement age benefit. Open Related Calculator → Pension Calculator Work out your yearly and monthly pension from your years of service and final salary. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+An IRA grows from two sources at once: your current balance compounding and your yearly contributions compounding after each deposit. The future value is FV = Balance × (1 + r)^n + Contribution × [((1 + r)^n − 1) / r], where r is the annual return and n is the number of years until retirement. Contributions are assumed to be made at the end of each year.
+Because a traditional IRA is funded with pre-tax dollars, the whole balance is taxed when you take it out. The calculator applies the tax rate you enter to the final balance to show the after-tax value — the number that actually matters for retirement spending. A lower withdrawal tax rate, or years of tax-free growth in a Roth IRA, can change that final figure by tens of thousands of dollars.
+The result is very sensitive to the return assumption and to starting early. The same $7,000 a year started at 35 instead of 45 is worth roughly $360,000 more at 65, because the extra decade compounds every contribution several times over. Try raising the contribution by $1,000 a year and watch how much of the extra final balance comes from growth rather than the extra deposits themselves.
+Example: Starting at 35 with a $50,000 balance and $7,000 a year at a 7% return, the IRA reaches $1,041,838.26 at 65 — $210,000.00 of contributions plus $781,838.26 of growth — worth $812,633.84 after 22% tax at withdrawal.
+Worked example: With the current age (yrs) of 35, the target retirement age (yrs) of 65, the current IRA balance of $50,000, the annual contribution of $7,000, the expected annual return of 7% and the tax rate at withdrawal of 22%, the IRA balance at age 65 is $1,041,838.26.
+Frequently asked questions
+How does this IRA calculator work out my balance at retirement? Enter your current age, retirement age, current balance, annual contribution, and expected return, then click Calculate. The calculator shows your projected balance, total contributions, and investment growth.
+What is the after-tax value of an IRA? The after-tax value is your projected balance minus the estimated tax at withdrawal, using the tax rate you enter. The calculator shows both figures so you can see what your IRA is really worth for retirement spending.
+Does starting an IRA earlier make a big difference? Yes. The same yearly contribution started ten years earlier can be worth hundreds of thousands more at retirement, because the extra years compound every contribution several times over.
+How do I calculate the growth of IRA? Enter the current age, target retirement age, current IRA balance, annual contribution, expected annual return, and tax rate at withdrawal, then click Calculate. The calculator shows your IRA balance at age 65, total contributions, and investment growth. A lower withdrawal tax rate, or years of tax-free growth in a Roth IRA, can change that final figure by tens of thousands of dollars.
+How do I calculate my withdrawal IRA? Enter the current age, target retirement age, current IRA balance, annual contribution, expected annual return, and tax rate at withdrawal, then click Calculate. The calculator shows your IRA balance at age 65, total contributions, and investment growth. A lower withdrawal tax rate, or years of tax-free growth in a Roth IRA, can change that final figure by tens of thousands of dollars.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Personal Finance & Retirement Calculators FIRE Retirement Calculator 401(k) Calculator Debt Payoff Calculator Pension Calculator Required Minimum Distribution (RMD) Calculator Roth IRA Calculator Social Security Calculator Gratuity Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

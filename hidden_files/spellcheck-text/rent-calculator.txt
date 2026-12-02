@@ -1,0 +1,66 @@
+Rent Calculator — How Much Rent Can I Afford — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Rent Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/rent-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Real Estate & Mortgages Calculators
+Rent Calculator
+Use this free rent calculator to work out how much rent you can afford on your income. Enter your monthly income and current rent to see your affordable rent, rent burden, and what is left over each month. Enter your numbers below and the calculator shows your max affordable rent (30% rule) instantly.
+Monthly Gross Income ($) Current Monthly Rent ($)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/rent-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Rental Property ROI Calculator Mortgage Refinance Calculator House Flipping Calculator Down Payment Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Real Estate & Mortgages Calculators The Complete Guide to Mortgage Costs and Home Buying Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Mortgage Payoff Calculator Find out how much faster your mortgage disappears with extra monthly payments. Open Related Calculator → Rental Property ROI Calculator Work out a rental property's cash flow, cap rate, and cash-on-cash return. Open Related Calculator → FHA Loan Calculator Work out your FHA loan payment, including the upfront MIP and monthly MIP. Open Related Calculator → House Affordability Calculator See the most house your income can carry, using the 28/36 affordability rules. Open Related Calculator → Down Payment Calculator See what your down payment buys you: loan size, LTV, and PMI, at any percentage. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+The 30% rule is the standard rent affordability screen: your rent should stay at or under 30% of your gross monthly income. On a $6,000 monthly income, that means a maximum rent of $1,800. The rule exists because rent is usually the biggest fixed bill, and once it passes 30%, there is little room left for savings, debt payments, and everything else.
+Rent burden is your current rent divided by your income, shown as a percentage. At 30% you are at the line; above it you are rent-burdened, and above 50% you are severely burdened, which is the point where most budgets start breaking. The leftover after rent is what your income actually leaves you to live on — the number that matters more than the rent itself.
+The annual rent cost puts the decision in yearly terms: $1,800 a month is $21,600 a year. That makes it easy to compare a cheaper place further out against a pricier one close to work — if the cheaper rent saves $200 a month but adds $150 a month in commuting, the real saving is only $50, and the extra time may not be worth it.
+Example: On $6,000 of monthly income with $1,800 rent, the rent burden is 30.00% — exactly at the 30% rule's $1,800.00 maximum — leaving $4,200.00 a month after rent, or $21,600.00 of rent a year.
+Worked example: With the monthly gross income of $6,000 and the current monthly rent of $1,800, the max affordable rent (30% rule) is $1,800.00.
+Frequently asked questions
+How does a rent calculator work out how much rent I can afford? The 30% rule says rent should stay at or under 30% of your gross monthly income. Enter your monthly income and the calculator shows the maximum affordable rent.
+What is rent burden? Rent burden is your current rent divided by your monthly income, shown as a percentage. At 30% you are at the affordability line, and above it you are rent-burdened.
+How much rent do I pay in a year? The calculator shows your annual rent cost, which is your monthly rent times 12. That makes it easy to compare a cheaper place against the cost of a longer commute.
+How do I calculate my income and rent? Enter the monthly gross income and current monthly rent, then click Calculate. The calculator shows your max affordable rent (30% rule), rent burden, and monthly leftover after rent. Check how much rent you can afford on your income, what share of your pay your current rent takes, and what is left over each month.
+How do I calculate my rent budget? Enter the monthly gross income and current monthly rent, then click Calculate. The calculator shows your max affordable rent (30% rule), rent burden, and monthly leftover after rent. At 30% you are at the line; above it you are rent-burdened, and above 50% you are severely burdened, which is the point where most budgets start breaking.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Real Estate & Mortgages Calculators Rental Property ROI Calculator Mortgage Refinance Calculator House Flipping Calculator Down Payment Calculator FHA Loan Calculator HELOC Calculator Home Equity Loan Calculator House Affordability Calculator Mortgage Payoff Calculator Rent vs Buy Calculator VA Mortgage Calculator Stamp Duty Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

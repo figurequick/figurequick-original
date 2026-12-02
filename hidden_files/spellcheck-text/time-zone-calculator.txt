@@ -1,0 +1,65 @@
+Time Zone Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Time Zone Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/time-zone-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Other Calculators
+Time Zone Calculator
+Use this free time zone calculator to convert a time from your time zone to another UTC offset. It reads your local time zone from your browser, so just enter a time and pick the target offset from UTC-12 to UTC+14 to see the converted time. Enter your numbers below and the calculator shows your local time instantly.
+Your local time (HH:MM) Target UTC offset UTC-12 UTC-11 UTC-10 UTC-9 UTC-8 UTC-7 UTC-6 UTC-5 UTC-4 UTC-3 UTC-2 UTC-1 UTC+0 UTC+1 UTC+2 UTC+3 UTC+4 UTC+5 UTC+6 UTC+7 UTC+8 UTC+9 UTC+10 UTC+11 UTC+12 UTC+13 UTC+14
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/time-zone-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Age Calculator Date Calculator Time Calculator Hours Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Other Calculators The Complete Guide to Everyday Numbers: Age, Dates, Time, Grades, and Conversions Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Distance Calculator Find the distance between two points and the midpoint between them. Open Related Calculator → Time Duration Calculator Find the time between a start time and an end time. Open Related Calculator → Hours Calculator Calculate hours worked from start and end times, minus breaks. Open Related Calculator → Time Card Calculator Turn clock-in and clock-out times into hours worked. Open Related Calculator → Time Calculator Add or subtract hours and minutes from a time. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Time zones are measured as offsets from Coordinated Universal Time, or UTC. Your browser already knows your own offset, so this calculator reads it straight from your device: it takes the time you enter, works out the difference between your offset and the target offset, and shifts the time by that difference.
+Pick the target offset from UTC-12 to UTC+14. If the shift pushes the time past midnight, the calculator tells you the result falls on the next day; if it pushes it before midnight, it falls on the previous day. The converted time and the day shift are shown together, so a meeting time cannot be read as the wrong day by mistake.
+Because it uses your browser time zone, there is nothing to set up — the calculator already knows where you are. One thing to keep in mind is that fixed UTC offsets do not track daylight saving time, so check whether the place you are converting to is currently on summer time before relying on the result.
+Example: When your local time is 12:00 at UTC+0, the time at UTC+5 is 17:00 on the same day.
+Worked example: With the local time (hh:mm) of 12:00 and the target utc offset of UTC+5, the local time is 12:00 (UTC+0).
+Frequently asked questions
+How does the time zone calculator know my time zone? It reads the offset straight from your browser, so there is nothing to set up. Enter a time, pick the target UTC offset from UTC-12 to UTC+14, and it shifts the time by the difference between the two offsets.
+What if the converted time passes midnight? The calculator tells you the result falls on the next day if the shift pushes the time past midnight, or the previous day if it pushes it before midnight, so a meeting time cannot be read as the wrong day by mistake.
+Does it account for daylight saving time? No. Fixed UTC offsets do not track daylight saving time, so check whether the place you are converting to is currently on summer time before relying on the result.
+How do I calculate my local time? Enter the local time and target utc offset, then click Calculate. The calculator shows your local time, time at utc+5, and day shift. Convert a time from your local time zone to another UTC offset, with this free time zone calculator - it uses your browser time zone.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Other Calculators Age Calculator Date Calculator Time Calculator Hours Calculator GPA Calculator Grade Calculator Height Calculator Concrete Calculator IP Subnet Calculator Password Generator Conversion Calculator Day Counter Calculator Day of the Week Calculator Density Calculator Distance Calculator GDP Calculator Molarity Calculator Molecular Weight Calculator Speed Calculator Time Card Calculator Time Duration Calculator Currency Calculator BAH Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

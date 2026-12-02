@@ -1,0 +1,64 @@
+Derivative Calculator - Differentiate f(x) (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Derivative Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/derivative-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Math Calculators
+Derivative Calculator
+Use this free derivative calculator at a point to find the derivative of f(x), the slope of the curve there. It uses the central difference method, so it works for any function you can type, and it shows the formula used. Enter your numbers below and the calculator shows your derivative f'(a) instantly.
+Function f(x) Point a (find f'(a))
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/derivative-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Scientific Calculator Fraction Calculator Percentage Calculator Random Number Generator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Math Calculators The Complete Guide to Everyday Math: Percentages, Algebra, Geometry, and Statistics Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Integral Calculator Work out the definite integral of f(x) from a to b with Simpson's rule. Open Related Calculator → Quadratic Formula Calculator Find the roots of a quadratic equation. Open Related Calculator → Algebra Calculator Solve linear and quadratic equations — roots, discriminant, and steps. Open Related Calculator → Log Calculator Find the log of any number to any base you choose. Open Related Calculator → Fraction Calculator Add, subtract, multiply, and divide fractions with simplified answers. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+The derivative of f(x) at a point is the slope of the curve there — how fast the function is changing at that exact x. This calculator works it out numerically with the central difference method: it evaluates the function a tiny step above and below the point (h = 0.00001) and divides the difference by the width of the step, which is the slope of the line joining those two nearby points.
+Trigonometry here uses radians, which is the standard for calculus: sin(x) completes one full wave from 0 to about 6.28 (2π). Type the function with x as the variable — x^2, sin(x), e^x — using * for multiplication and ^ for powers. The calculator understands sin, cos, tan, log (base 10), ln (natural log), sqrt, abs, exp, pi, and e.
+A positive derivative means the function is rising at that point; a negative one means it is falling; zero means it is momentarily flat — the top of a hill or the bottom of a valley. The derivative of x^2 is 2x, so at x = 3 the slope is 6, and at x = 0 it is 0, which is the bottom of the parabola. A derivative only exists where the curve is smooth: at a sharp corner or a break, like 1/x at x = 0, there is no single slope to find. Worked example: the derivative of x^2 at x = 3 is 6.0000 , and the derivative of sin(x) at x = 0 is 1.0000 — the sine curve rises at 45 degrees as it crosses the origin.
+Frequently asked questions
+What does the derivative tell me? It is how fast the function is changing at that exact point. A positive derivative means the function is rising there, a negative one means it is falling, and zero means it is momentarily flat — the top of a hill or the bottom of a valley.
+How is the derivative calculated? With the central difference method: the derivative calculator evaluates the function a tiny step above and below the point (h = 0.00001) and divides the difference by the width of the step, which is the slope of the line joining those two nearby points.
+What if the derivative does not exist? A derivative only exists where the curve is smooth. At a sharp corner or a break — like 1/x at x = 0 — there is no single slope to find, and the calculator says the derivative is undefined at that point.
+How do I calculate my derivative function? Enter the function f and point a ), then click Calculate. The calculator shows your derivative f'(a), and method. The derivative of f(x) at a point is the slope of the curve there — how fast the function is changing at that exact x.
+How do I calculate my derivative with steps? Enter the function f and point a ), then click Calculate. The calculator shows your derivative f'(a), and method. This calculator works it out numerically with the central difference method: it evaluates the function a tiny step above and below the point (h = 0.00001) and divides the difference by the width of the step, which is the slope of the line joining those two nearby points.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Math Calculators Scientific Calculator Fraction Calculator Percentage Calculator Random Number Generator Triangle Calculator Standard Deviation Calculator Area Calculator Average Calculator Binary Calculator Circle Calculator Common Factor Calculator Confidence Interval Calculator Exponent Calculator Factor Calculator GCF Calculator Half-Life Calculator Hex Calculator LCM Calculator Log Calculator Long Division Calculator Matrix Calculator Mean, Median, Mode & Range Calculator Number Sequence Calculator P-Value Calculator Percent Error Calculator Percent Off Calculator Permutation & Combination Calculator Prime Factorization Calculator Probability Calculator Pythagorean Theorem Calculator Quadratic Formula Calculator Ratio Calculator Right Triangle Calculator Root Calculator Rounding Calculator Sample Size Calculator Scientific Notation Calculator Slope Calculator Statistics Calculator Surface Area Calculator Volume Calculator Z-Score Calculator Big Number Calculator Graphing Calculator Integral Calculator Algebra Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

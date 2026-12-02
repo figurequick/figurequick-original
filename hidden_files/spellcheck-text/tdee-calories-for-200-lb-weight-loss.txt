@@ -1,0 +1,62 @@
+TDEE Calculator for 200 lb Weight Loss (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+TDEE & Calorie Deficit Calculator for 200 lbs (Maintenance & Fat Loss)
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/tdee-calories-for-200-lb-weight-loss.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Fitness & Health Calculators
+TDEE & Calorie Deficit Calculator for 200 lbs (Maintenance & Fat Loss)
+Use this free TDEE calculator for 200 lb weight loss to find your daily maintenance calories, your fat-loss calorie deficit target, and your daily protein grams. Enter your height, age, and activity level to see how many calories to lose weight at 200 lbs. Enter your numbers below and the calculator shows your daily target calories instantly.
+Biological Sex (Mifflin-St Jeor Constant) Male (+5 Mifflin-St Jeor Constant) Female (-161 Mifflin-St Jeor Constant) Current Body Weight (lbs) Height in Total Inches (e.g. 5'10" = 70) Age (Years) Weekly Activity Level Sedentary (Desk job, little exercise — 1.2x) Lightly Active (1–2 workouts/wk — 1.375x) Moderately Active (3–4 workouts/wk — 1.55x) Very Active (5–6 hard workouts/wk — 1.725x) Athlete / Physical Labor (2x/day — 1.9x) Calorie Goal (Deficit or Surplus) Aggressive Fat Loss (-750 kcal/day → -1.5 lb/wk) Standard Cut (-500 kcal/day → -1.0 lb/wk) Mild Recomp Cut (-250 kcal/day → -0.5 lb/wk) Maintenance (0 kcal delta) Lean Muscle Bulk (+300 kcal/day → +0.6 lb/wk)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/tdee-calories-for-200-lb-weight-loss.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Calorie Calculator TDEE & Calorie Deficit Calculator for 140 lbs (Maintenance & Fat Loss) TDEE & Calorie Deficit Calculator for 160 lbs (Maintenance & Fat Loss) TDEE & Calorie Deficit Calculator for 180 lbs (Maintenance & Fat Loss) Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Fitness & Health Calculators The Complete Guide to Fitness and Health: BMI, Calories, and Training Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → BMI Calculator Calculate your Body Mass Index and see your weight category. Open Related Calculator → Body Fat Calculator Estimate body fat percentage with the U.S. Navy tape-measure method. Open Related Calculator → BMR Calculator Calculate the calories your body burns at rest each day. Open Related Calculator → Ideal Weight Calculator Find your ideal weight and healthy weight range for your height. Open Related Calculator → Pace Calculator Calculate running pace per km or mile and speed from distance and time. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Your Basal Metabolic Rate (BMR) is the calories your body burns at complete rest, estimated by the Mifflin-St Jeor equation: BMR = 10 × weight in kg + 6.25 × height in cm − 5 × age + 5 for men, or −161 for women. Your Total Daily Energy Expenditure (TDEE) is BMR multiplied by an activity factor — 1.2 for a desk-bound lifestyle up to 1.9 for athletes and heavy physical labor. Eat at TDEE and your weight holds steady.
+Your daily target is TDEE plus your goal: a 500-calorie daily deficit burns roughly a pound of fat a week, since a pound of body fat stores about 3,500 calories, and the target never drops below 1,200 calories a day. The macro split then divides that target into protein at 1 gram per pound of body weight, fats at 26% of calories (9 calories per gram), and the remaining calories as carbohydrates (4 calories per gram). Protein is set first because it protects muscle and keeps you full while cutting.
+The 12-week projection assumes the same daily deficit every week, which is a simplification — as you lose weight your BMR falls, so real fat loss slows down over time. Re-run the numbers every few weeks with your new weight, and treat the projection as a direction of travel, not a promise. If the target ever feels unsustainable, a smaller deficit you can hold for 12 weeks beats an aggressive one you quit in two. The activity factor is the easiest input to get wrong, and most people pick a level higher than their real life: a desk job with three workouts a week is lightly active, not very active. If your weight does not move after two or three weeks at the target, adjust by 100 to 200 calories rather than overhauling everything, since small, steady corrections work better than big swings. Re-run the numbers whenever your weight changes by more than a few pounds, because your BMR changes with it. Worked example: a 35-year-old man weighing 200 pounds, 72 inches tall, lightly active (1.375x), aiming to lose weight has a BMR of 1,880 kcal and a TDEE of 2,585 kcal . With a 500-calorie daily deficit his target is 2,085 kcal a day, with macros of 200g protein, 186g carbs, and 60g fat, and a 12-week projected weight of 188.0 lbs .
+Frequently asked questions
+How many calories should a 200 lb person eat to lose weight? With the default settings (male, 5 foot 10, age 32, moderately active), the standard cut of 500 calories below maintenance gives a daily target of 2,388 calories. A 500-calorie daily deficit burns roughly a pound of fat a week, since a pound of body fat stores about 3,500 calories.
+What is the difference between BMR and TDEE? BMR is the calories your body burns at complete rest, estimated by the Mifflin-St Jeor equation. TDEE is BMR multiplied by an activity factor, from 1.2 for a desk-bound lifestyle up to 1.9 for athletes and heavy physical labor.
+What other calorie goals can I pick at 200 lbs? Besides the standard cut, the TDEE calculator for 200 lb weight loss offers an aggressive fat loss of 750 calories a day (about 1.5 lb a week), a mild recomp cut of 250 calories a day (about 0.5 lb a week), maintenance with no change, and a lean muscle bulk of 300 extra calories a day. The daily target never drops below 1,200 calories a day.
+Methodology: uses the standard published formula shown in “How it works” above. The result is an estimate for information only — it is not medical advice.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Fitness & Health Calculators Calorie Calculator TDEE & Calorie Deficit Calculator for 140 lbs (Maintenance & Fat Loss) TDEE & Calorie Deficit Calculator for 160 lbs (Maintenance & Fat Loss) TDEE & Calorie Deficit Calculator for 180 lbs (Maintenance & Fat Loss) TDEE & Calorie Deficit Calculator for 220 lbs (Maintenance & Fat Loss) TDEE & Calorie Deficit Calculator for 240 lbs (Maintenance & Fat Loss)
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

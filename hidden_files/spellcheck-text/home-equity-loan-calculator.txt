@@ -1,0 +1,67 @@
+Home Equity Loan Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Home Equity Loan Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/home-equity-loan-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Real Estate & Mortgages Calculators
+Home Equity Loan Calculator
+Use this free home equity loan calculator to work out how much you can borrow against your home and what it costs each month. Enter your home value, mortgage balance, and rate to see your payment and total interest. Enter your numbers below and the calculator shows your maximum available to borrow (80% ltv) instantly.
+Current Home Value ($) Current Mortgage Balance ($) Home Equity Loan Amount ($) Interest Rate (APR) (%) Loan Term (years) 10-Year Fixed 15-Year Fixed 20-Year Fixed 30-Year Fixed
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/home-equity-loan-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Rental Property ROI Calculator Mortgage Refinance Calculator House Flipping Calculator Down Payment Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Real Estate & Mortgages Calculators The Complete Guide to Mortgage Costs and Home Buying Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → HELOC Calculator See how much you can borrow with a HELOC and what each phase of the loan costs. Open Related Calculator → Mortgage Payoff Calculator Find out how much faster your mortgage disappears with extra monthly payments. Open Related Calculator → FHA Loan Calculator Work out your FHA loan payment, including the upfront MIP and monthly MIP. Open Related Calculator → Down Payment Calculator See what your down payment buys you: loan size, LTV, and PMI, at any percentage. Open Related Calculator → VA Mortgage Calculator Work out your VA loan payment, funding fee, and total loan — no PMI, no down payment needed. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+A home equity loan is a lump-sum second mortgage: you borrow a fixed amount against the equity in your home and pay it back in fixed monthly payments. How much you can borrow is capped by the 80% rule used here: Maximum Available = Home Value × 80% − Current Mortgage Balance. On a $450,000 home with a $250,000 mortgage, that leaves $110,000 available.
+The combined loan-to-value (CLTV) is the first mortgage plus the new loan, divided by the home value. Lenders watch it because it shows how much of the home is financed in total — here 73.33% on an $80,000 loan. Staying at or under 80% combined is the usual comfort zone, and borrowing beyond it typically means a higher rate or no approval at all.
+The monthly payment uses the standard amortization formula M = P × r / (1 − (1 + r) −n ), and the total interest is simply the monthly payment times the number of payments minus the amount borrowed. A shorter term raises the monthly payment but cuts the total interest sharply: the same $80,000 at 8.25% costs far less over 10 years than over 20, because the balance shrinks faster and less interest accrues.
+Example: On a $600,000 home with a $350,000 mortgage, up to $130,000.00 is available to borrow; a $100,000 loan at 7.5% over 20 years gives a combined loan-to-value of 75.00%, a $805.59 monthly payment, and $93,342.37 of total interest.
+Worked example: With the current home value of $450,000, the current mortgage balance of $250,000, the home equity loan amount of $80,000, the interest rate (APR) of 8.25% and the loan term (years) of 15-Year Fixed, the maximum available to borrow (80% ltv) is $110,000.00.
+Frequently asked questions
+How does a home equity loan calculator work out how much I can borrow? This calculator uses an 80% limit: multiply your home value by 80% and subtract your current mortgage balance. The result is shown as the maximum available to borrow.
+What is combined loan-to-value? Combined loan-to-value is your first mortgage plus the home equity loan, divided by the home value. The calculator shows it as a percentage so you can see how much of the home is financed in total.
+What does the total interest paid include? Total interest paid is the monthly payment times the number of payments, minus the loan amount. The calculator also shows the total amount paid over the full term.
+How do I calculate my home equity payment estimator? Enter the current home value, current mortgage balance, home equity loan amount, interest rate, and loan term, then click Calculate. The calculator shows your maximum available to borrow (80% LTV), combined loan-to-value, and monthly payment. See how much you can borrow against your home equity, your combined loan-to-value, and your monthly payment and total interest.
+How do I calculate my home equity mortgage? Enter the current home value, current mortgage balance, home equity loan amount, interest rate, and loan term, then click Calculate. The calculator shows your maximum available to borrow (80% LTV), combined loan-to-value, and monthly payment. A home equity loan is a lump-sum second mortgage: you borrow a fixed amount against the equity in your home and pay it back in fixed monthly payments.
+How do I calculate my home equity rate? Enter the current home value, current mortgage balance, home equity loan amount, interest rate, and loan term, then click Calculate. The calculator shows your maximum available to borrow (80% LTV), combined loan-to-value, and monthly payment. Staying at or under 80% combined is the usual comfort zone, and borrowing beyond it typically means a higher rate or no approval at all.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Real Estate & Mortgages Calculators Rental Property ROI Calculator Mortgage Refinance Calculator House Flipping Calculator Down Payment Calculator FHA Loan Calculator HELOC Calculator House Affordability Calculator Mortgage Payoff Calculator Rent Calculator Rent vs Buy Calculator VA Mortgage Calculator Stamp Duty Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

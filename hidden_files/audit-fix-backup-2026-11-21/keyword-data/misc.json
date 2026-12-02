@@ -1,0 +1,31 @@
+{
+  "debt-payoff-calculator": {
+    "primary": "debt payoff calculator",
+    "variants": [
+      "loan pay off",
+      "pay off debt",
+      "debt payoff estimator",
+      "debt to earnings ratio"
+    ],
+    "intro": "Use this free debt payoff calculator to see how much faster you can be debt-free, and how much interest you save, by adding an extra monthly payment. Enter your balance, rate, and minimum payment to compare minimum-only payoff with the snowball and avalanche methods.",
+    "meta": "Free debt payoff calculator: loan pay off — See how many months and thousands of dollars in interest you save by adding an extra monthly payment. No sign-up.",
+    "faq": [
+      {
+        "q": "How does an extra payment save me interest?",
+        "a": "Every extra dollar goes straight to principal, so the lender charges interest on a smaller balance in every month after it. On an $18,000 balance at 21.9% APR, adding $350 a month to a $450 minimum payment finishes the debt in 30 months instead of 73 and saves about $9,192 in interest."
+      },
+      {
+        "q": "What is the difference between the snowball and avalanche methods?",
+        "a": "The avalanche attacks the highest interest rate first, which saves the most money. The snowball attacks the smallest balance first, which gives quick wins that keep people motivated. The calculator shows the same payoff comparison for either order, and the important part is paying more than the minimum every month."
+      },
+      {
+        "q": "Can a debt be impossible to pay off with minimum payments?",
+        "a": "Yes. If the monthly payment is smaller than one month's interest, the balance never shrinks. The debt payoff calculator flags this as Never (Min < Interest!) so you can see when the minimum payment is not enough."
+      },
+      {
+        "q": "How do I calculate my debt payoff?",
+        "a": "Enter the total debt balance, weighted average interest rate, current minimum monthly payment, and extra monthly payment toward principal, then click Calculate. The calculator shows your interest saved w/ extra payment, debt-free payoff time, and time shaved off debt."
+      }
+    ]
+  }
+}

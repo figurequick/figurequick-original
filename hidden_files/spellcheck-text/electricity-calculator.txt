@@ -1,0 +1,69 @@
+Electricity Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Electricity Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/electricity-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Construction & Home Improvement Calculators
+Electricity Calculator
+Use this free electricity calculator to work out how much energy an appliance uses and what it costs. Enter the watts, hours per day, and price per kWh to find the daily and monthly kWh cost, plus the current in amps. Enter your numbers below and the calculator shows your daily energy use (kwh) instantly.
+Power (watts) Hours used per day Price per kWh ($) Voltage (volts)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/electricity-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Roofing Calculator Flooring & Tile Calculator BTU Calculator Gravel Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Construction & Home Improvement Calculators The Complete Guide to Construction Costs: Concrete, Roofing, Flooring, and More Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Square Footage Calculator Find the area of a room or plot in square feet, yards, and acres. Open Related Calculator → BTU Calculator Work out how many BTUs a room needs to heat or cool it. Open Related Calculator → Flooring & Tile Calculator Net room area, waste allowance, full cartons to buy, and installed cost for flooring or tile. Open Related Calculator → Roofing Calculator Turn a house footprint into roofing squares, shingle bundles, and a full replacement cost — pitch and waste included. Open Related Calculator → Gravel Calculator Find how much gravel a driveway, path, or patio needs. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Electricity use is measured in kilowatt-hours: one kilowatt-hour is 1,000 watts used for one hour. To find an appliance's daily use, multiply its wattage by the hours it runs each day and divide by 1,000. Multiply that daily figure by 30 for a month, then multiply by your price per kilowatt-hour to get the cost. The current the appliance draws is its watts divided by the voltage of the circuit it is plugged into.
+The daily and monthly costs are estimates based on the hours you enter, so they are only as accurate as that guess. A device that runs in bursts, like a refrigerator or a heater with a thermostat, does not draw its full wattage all the time, so its real cost will be lower than a figure based on its rated watts running nonstop.
+Use the amps figure to check a circuit before plugging in a heavy appliance. A standard household circuit is usually rated for 15 or 20 amps, and the total current of everything on that circuit should stay comfortably below that rating.
+Example: A 100-watt bulb running 5 hours a day uses 0.50 kWh per day (15.00 kWh a month), which costs $2.25 a month at $0.15 per kWh.
+Worked example: With the power (watts) of 100, the hours used per day of 5, the price per kwh of $0.15 and the voltage (volts) of 120, the daily energy use (kwh) is 0.50.
+Frequently asked questions
+How do I calculate how much electricity an appliance uses? Multiply the appliance's watts by the hours it runs each day and divide by 1,000 to get kilowatt-hours per day. Multiply by 30 for the month, then by your price per kWh to get the cost.
+How do I find the amps an appliance draws? Divide the watts by the voltage of the circuit. Enter the watts and the voltage and the electricity calculator shows the current in amps.
+Why is my electricity cost lower than the calculator shows? The calculator assumes the appliance draws its full rated watts for every hour you enter. Devices that cycle on and off, like refrigerators and heaters, use less than their full wattage in practice.
+How do I calculate my energy cost? Enter the power, hours used per day, price per kWh, and voltage, then click Calculate. The calculator shows your daily energy use (kWh), monthly energy use (kWh), and daily cost. Work out how much electricity an appliance uses in kilowatt-hours per day and month, what it costs at your price per kWh, and the current it draws in amps.
+How do I calculate my kilowatt hour? Enter the power, hours used per day, price per kWh, and voltage, then click Calculate. The calculator shows your daily energy use (kWh), monthly energy use (kWh), and daily cost. Work out how much electricity an appliance uses in kilowatt-hours per day and month, what it costs at your price per kWh, and the current it draws in amps.
+How do I calculate my power? Enter the power, hours used per day, price per kWh, and voltage, then click Calculate. The calculator shows your daily energy use (kWh), monthly energy use (kWh), and daily cost.
+How do I calculate my cost per kWh? Enter the power, hours used per day, price per kWh, and voltage, then click Calculate. The calculator shows your daily energy use (kWh), monthly energy use (kWh), and daily cost. Work out how much electricity an appliance uses in kilowatt-hours per day and month, what it costs at your price per kWh, and the current it draws in amps.
+How do I calculate my kilowatt cost? Enter the power, hours used per day, price per kWh, and voltage, then click Calculate. The calculator shows your daily energy use (kWh), monthly energy use (kWh), and daily cost. Work out how much electricity an appliance uses in kilowatt-hours per day and month, what it costs at your price per kWh, and the current it draws in amps.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Construction & Home Improvement Calculators Roofing Calculator Flooring & Tile Calculator BTU Calculator Gravel Calculator Mulch Calculator Square Footage Calculator Stair Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

@@ -1,0 +1,66 @@
+Homeowners Insurance Calculator (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Homeowners Insurance Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/homeowners-insurance-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Insurance Calculators
+Homeowners Insurance Calculator
+Use this free homeowners insurance calculator to estimate your dwelling Coverage A rebuild cost, personal property Coverage C, loss of use, and the 80% co-insurance threshold. Enter your square footage and local rebuild cost to size your coverage. Enter your numbers below and the calculator shows your dwelling rebuild (coverage a) instantly.
+Total Heated Living Area (sq ft) Local Construction Rebuild Cost / Sq Ft ($) Detached Structures Coverage (% of Dwelling) Personal Property Coverage (% of Dwelling) Personal Liability Limit $300,000 Liability $500,000 Liability (Recommended) $1,000,000 Liability Policy Deductible $500 Deductible $1,000 Deductible $2,500 Deductible (Saves ~14%) $5,000 Deductible (Saves ~22%)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/homeowners-insurance-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Life Insurance Calculator Insurance Deductible Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Insurance Calculators The Complete Guide to Insurance: Life and Homeowners Coverage Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Life Insurance Calculator Find your life insurance protection gap with the DIME method — debt, income, mortgage, education minus assets. Open Related Calculator → Insurance Deductible Calculator Compare low vs high deductibles to see how fast premium savings cover the added risk. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Homeowners insurance should cover what it costs to rebuild, not what the house would sell for — land is not insurable, but construction is. The formula is Dwelling Coverage A = Total Heated Sq Ft × Local Per-Sq-Ft Reconstruction Cost, and the other coverages are set as percentages of it: other structures at your chosen percent, personal property at your chosen percent, and loss of use at a flat 20% for hotel and living expenses while the home is rebuilt.
+The number to respect is the 80% co-insurance rule: Minimum Safe Coverage = 80% × Coverage A. If your Coverage A limit falls below 80% of replacement cost, the insurer can penalize even a partial claim, paying only a fraction of the damage. Insuring the full rebuild cost avoids the penalty entirely.
+The premium estimate starts at $4.15 per $1,000 of Coverage A and is adjusted for the deductible — a $2,500 deductible saves about 14% and a $5,000 deductible about 22% versus the $1,000 baseline, while a $500 deductible costs about 12% more. Rebuild costs run roughly $180–$250 per square foot in 2026, so check local contractor rates rather than guessing.
+Example: A 2,200 sq ft home at a $195 per sq ft rebuild cost needs $429,000.00 in dwelling coverage and $214,500.00 in personal property coverage, with an 80% co-insurance minimum of $343,200.00 and an estimated annual premium of $1,780.35.
+Worked example: With the total heated living area (sq ft) of 2,200, the local construction rebuild cost / sq ft of $195, the detached structures coverage (% of dwelling) of 10, the personal property coverage (% of dwelling) of 50, the personal liability limit of $300,000 Liability and the policy deductible of $1,000 Deductible, the dwelling rebuild (coverage a) is $429,000.00.
+Frequently asked questions
+Should I insure for market value or rebuild cost? The homeowners insurance calculator sizes coverage on what it costs to rebuild, not what the house would sell for: land is not insurable, but construction is. Dwelling Coverage A equals total heated square feet times the local per-square-foot reconstruction cost.
+What is the 80% co-insurance rule? The minimum safe coverage is 80% of Coverage A. If your Coverage A limit falls below 80% of replacement cost, the insurer can penalize even a partial claim, paying only a fraction of the damage. Insuring the full rebuild cost avoids the penalty entirely.
+How does my deductible change the premium? The premium estimate starts at $4.15 per $1,000 of Coverage A and is adjusted for the deductible: a $2,500 deductible saves about 14% and a $5,000 deductible about 22% versus the $1,000 baseline, while a $500 deductible costs about 12% more.
+How do I calculate my homeowners insurance? Enter the total heated living area, local construction rebuild cost / sq ft, detached structures coverage, personal property coverage, personal liability limit, and policy deductible, then click Calculate. The calculator shows your dwelling rebuild (coverage a), personal property (cov c), and 80% rule co-insurance min.
+How do I calculate my home property insurance? Enter the total heated living area, local construction rebuild cost / sq ft, detached structures coverage, personal property coverage, personal liability limit, and policy deductible, then click Calculate. The calculator shows your dwelling rebuild (coverage a), personal property (cov c), and 80% rule co-insurance min. Estimate Dwelling Coverage A rebuild cost, Personal Property Coverage C, Loss of Use, and the 80% co-insurance threshold.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Insurance Calculators Life Insurance Calculator Insurance Deductible Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

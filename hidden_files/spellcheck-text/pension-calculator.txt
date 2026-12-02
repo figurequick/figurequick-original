@@ -1,0 +1,66 @@
+Pension Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Pension Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/pension-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Personal Finance & Retirement Calculators
+Pension Calculator
+Use this free pension calculator to work out your yearly and monthly pension from your years of service, final salary, and benefit multiplier. See your pension replacement rate and your estimated lifetime pension payout. Enter your numbers below and the calculator shows your annual pension instantly.
+Years of Service (yrs) Final Average Salary ($) Benefit Multiplier (% per Year) Retirement Age (yrs) Life Expectancy (yrs)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/pension-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. FIRE Retirement Calculator 401(k) Calculator Debt Payoff Calculator IRA Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Personal Finance & Retirement Calculators The Complete Guide to Retirement Savings: 401(k)s, IRAs, and Social Security Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → 401(k) Calculator Project your 401(k) nest egg at retirement and see how much free wealth your employer match compounds into. Open Related Calculator → IRA Calculator Project your IRA balance at retirement and see what it is worth after tax. Open Related Calculator → Roth IRA Calculator Project your Roth IRA balance at retirement — contributions and growth come out tax-free. Open Related Calculator → Social Security Calculator Estimate your monthly Social Security benefit at any claiming age, from your full retirement age benefit. Open Related Calculator → Gratuity Calculator Work out your gratuity under the Payment of Gratuity Act. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Most traditional pensions use one simple formula: Annual Pension = Years of Service × Benefit Multiplier × Final Average Salary. With 30 years of service, a 2% multiplier, and an $80,000 final salary, that works out to 30 × 2% × $80,000 = $48,000 a year, or $4,000 a month.
+The replacement rate tells you how much of your working income the pension replaces — the annual pension divided by your final salary. A 60% replacement rate means the pension covers about three-fifths of your final pay, so most retirees still need savings, Social Security, or part-time income to cover the rest.
+The lifetime payout multiplies the annual pension by the years you expect to collect it, from your retirement age to your life expectancy. Every extra year of service raises the pension twice over: it adds another year to the multiplier and it usually raises the final salary the formula is based on. Check your own plan documents for your exact multiplier, since plans differ.
+Example: With 30 years of service, a 2% benefit multiplier, and an $80,000 final average salary, the annual pension is $48,000.00 ($4,000.00 a month) — a 60.0% replacement rate, or $960,000.00 over 20 years of retirement from age 65 to 85.
+Worked example: With the years of service (yrs) of 30, the final average salary of $80,000, the benefit multiplier (% per year) of 2, the retirement age (yrs) of 65 and the life expectancy (yrs) of 85, the annual pension is $48,000.00.
+Frequently asked questions
+How does a pension calculator work out my pension? Most pensions use one formula: years of service times the benefit multiplier times your final average salary. Enter those three numbers and the calculator shows your annual and monthly pension.
+What is a pension replacement rate? The replacement rate is your annual pension divided by your final salary. It tells you how much of your working income the pension replaces — for example, a 60% rate covers about three-fifths of your final pay.
+What is the lifetime pension payout? The lifetime payout is your annual pension multiplied by the years from your retirement age to your life expectancy. It shows the total amount you can expect to collect over your retirement.
+How do I calculate my pension benefits? Enter the years of service, final average salary, benefit multiplier, retirement age, and life expectancy, then click Calculate. The calculator shows your annual pension, monthly pension, and pension replacement rate. Work out your yearly and monthly pension from your years of service, final salary, and benefit multiplier — plus the lifetime payout.
+How do I calculate my pension savings? Enter the years of service, final average salary, benefit multiplier, retirement age, and life expectancy, then click Calculate. The calculator shows your annual pension, monthly pension, and pension replacement rate. A 60% replacement rate means the pension covers about three-fifths of your final pay, so most retirees still need savings, Social Security, or part-time income to cover the rest.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Personal Finance & Retirement Calculators FIRE Retirement Calculator 401(k) Calculator Debt Payoff Calculator IRA Calculator Required Minimum Distribution (RMD) Calculator Roth IRA Calculator Social Security Calculator Gratuity Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

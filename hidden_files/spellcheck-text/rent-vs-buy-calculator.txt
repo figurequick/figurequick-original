@@ -1,0 +1,65 @@
+Rent vs Buy Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Rent vs Buy Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/rent-vs-buy-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Real Estate & Mortgages Calculators
+Rent vs Buy Calculator
+Use this free rent vs buy calculator to compare renting and buying over the years you plan to stay. Enter the home price, rate, and rent to see monthly costs, equity built, and the net cost of each choice. Enter your numbers below and the calculator shows your monthly cost to buy instantly.
+Home Purchase Price ($) Down Payment (%) Interest Rate (APR) (%) Loan Term (years) 30-Year Fixed 20-Year Fixed 15-Year Fixed Annual Property Taxes ($) Annual Homeowners Insurance ($) Monthly HOA Dues ($) Monthly Rent ($) Years You Plan to Stay
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/rent-vs-buy-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Rental Property ROI Calculator Mortgage Refinance Calculator House Flipping Calculator Down Payment Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Real Estate & Mortgages Calculators The Complete Guide to Mortgage Costs and Home Buying Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Stamp Duty Calculator Work out SDLT on a home purchase, with reliefs and surcharges. Open Related Calculator → Rent Calculator See how much rent fits your income and what your current rent really costs you. Open Related Calculator → Down Payment Calculator See what your down payment buys you: loan size, LTV, and PMI, at any percentage. Open Related Calculator → FHA Loan Calculator Work out your FHA loan payment, including the upfront MIP and monthly MIP. Open Related Calculator → HELOC Calculator See how much you can borrow with a HELOC and what each phase of the loan costs. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Renting and buying look very different month to month, and the monthly comparison is only half the story. The monthly cost to buy is principal and interest — M = P × r / (1 − (1 + r) −n ) — plus property taxes, homeowners insurance, and HOA dues. On a $350,000 home with 10% down at 6.5%, that totals about $2,516 a month against $1,800 in rent, so buying costs $716 more each month.
+The other half is equity. Every mortgage payment pays down a little principal, and after 7 years the remaining balance is lower than the original loan by the equity built — about $30,189 here. That equity is wealth you keep, so the net cost of buying subtracts it: total monthly costs plus the down payment, minus the equity built. Rent builds no equity at all, which is why buying can still come out ahead even when its monthly payment is higher.
+Time is what decides the answer. Over a short stay, the down payment and the higher monthly cost are not repaid by the small amount of equity built, so renting wins. Over a long stay, the equity grows and the monthly gap matters less. If you expect to move within a few years, rent; if you will stay put for many years, run the numbers for that exact horizon before deciding.
+Example: Buying a $350,000 home with 10% down at 6.5% over 30 years costs $2,516.01 a month versus $1,800.00 to rent — $716.01 more — but builds $30,188.83 of equity over 7 years, so buying costs $64,956.37 extra over that period.
+Worked example: With the home purchase price of $350,000, the down payment of 10%, the interest rate (APR) of 6.5%, the loan term (years) of 30-Year Fixed, the annual property taxes of $4,200, the annual homeowners insurance of $1,500, the monthly HOA dues of $50, the monthly rent of $1,800 and the years you plan to stay of 7, the monthly cost to buy is $2,516.01.
+Frequently asked questions
+What is included in the monthly cost to buy? The monthly cost to buy is principal and interest plus property taxes, homeowners insurance, and HOA dues. This rent vs buy calculator shows it next to the monthly rent so you can compare the two directly.
+Why does buying build equity while renting does not? Every mortgage payment pays down a little principal, and the calculator shows the equity built over the years you plan to stay. Rent builds no equity, so the net cost of buying subtracts the equity built.
+How does how long I stay change the answer? Over a short stay, the down payment and higher monthly cost are not repaid by the small amount of equity built, so renting usually wins. Over a long stay the equity grows, so buying can come out ahead.
+Should I rent or buy? Enter the home purchase price, down payment, interest rate, loan term, annual property taxes, annual homeowners insurance, monthly HOA dues, monthly rent, and years you plan to stay, then click Calculate. The calculator shows your monthly cost to buy, monthly rent, and monthly difference (buy - rent).
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Real Estate & Mortgages Calculators Rental Property ROI Calculator Mortgage Refinance Calculator House Flipping Calculator Down Payment Calculator FHA Loan Calculator HELOC Calculator Home Equity Loan Calculator House Affordability Calculator Mortgage Payoff Calculator Rent Calculator VA Mortgage Calculator Stamp Duty Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

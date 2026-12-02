@@ -1,0 +1,64 @@
+Binary Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Binary Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/binary-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Math Calculators
+Binary Calculator
+Use this free binary calculator to convert between decimal and binary in either direction. Choose decimal to binary or binary to decimal, enter the number, and get the converted result right away. It also checks binary input, so a digit other than 0 or 1 is flagged. Enter your numbers below and the calculator shows your result instantly.
+Number Direction Decimal to Binary Binary to Decimal
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/binary-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Scientific Calculator Fraction Calculator Percentage Calculator Random Number Generator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Math Calculators The Complete Guide to Everyday Math: Percentages, Algebra, Geometry, and Statistics Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Scientific Notation Calculator Write any number as a mantissa times a power of 10. Open Related Calculator → Fraction Calculator Add, subtract, multiply, and divide fractions with simplified answers. Open Related Calculator → Log Calculator Find the log of any number to any base you choose. Open Related Calculator → Quadratic Formula Calculator Find the roots of a quadratic equation. Open Related Calculator → Standard Deviation Calculator Find the mean, population and sample standard deviation of any list. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Binary is the base-2 number system computers use, with only the digits 0 and 1. Each place in a binary number is worth twice the place to its right, just as each place in decimal is worth ten times the place to its right. So the binary number 1010 means 8 + 0 + 2 + 0, which is 10 in decimal.
+To convert decimal to binary, repeatedly divide by 2 and read the remainders backwards. To convert binary to decimal, add up the place values of every 1 bit. This calculator does both directions: choose decimal to binary and enter an ordinary number, or choose binary to decimal and enter a string of 0s and 1s.
+If the binary input contains any digit other than 0 or 1, the calculator says so instead of guessing. That check matters because a single wrong digit, like a 2 in 102, is not a binary number at all and has no decimal value.
+Example: Converting the decimal number 42 to binary gives 101010.
+Worked example: With the number of 42 and the direction of Decimal to Binary, the result is 101010.
+Frequently asked questions
+How do I convert decimal to binary? Repeatedly divide by 2 and read the remainders backwards. Choose Decimal to Binary, enter the number, and the binary calculator does it for you.
+What happens if I enter a number that is not binary? The calculator tells you the input is invalid instead of guessing. Binary numbers use only the digits 0 and 1, so any other digit is rejected.
+How do I calculate my bit binary? Enter the number and direction, then click Calculate. The calculator shows your result. To convert binary to decimal, add up the place values of every 1 bit.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Math Calculators Scientific Calculator Fraction Calculator Percentage Calculator Random Number Generator Triangle Calculator Standard Deviation Calculator Area Calculator Average Calculator Circle Calculator Common Factor Calculator Confidence Interval Calculator Exponent Calculator Factor Calculator GCF Calculator Half-Life Calculator Hex Calculator LCM Calculator Log Calculator Long Division Calculator Matrix Calculator Mean, Median, Mode & Range Calculator Number Sequence Calculator P-Value Calculator Percent Error Calculator Percent Off Calculator Permutation & Combination Calculator Prime Factorization Calculator Probability Calculator Pythagorean Theorem Calculator Quadratic Formula Calculator Ratio Calculator Right Triangle Calculator Root Calculator Rounding Calculator Sample Size Calculator Scientific Notation Calculator Slope Calculator Statistics Calculator Surface Area Calculator Volume Calculator Z-Score Calculator Big Number Calculator Graphing Calculator Integral Calculator Derivative Calculator Algebra Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

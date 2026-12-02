@@ -1,0 +1,1475 @@
+{
+ "annuity-calculator": {
+  "primary": "annuity calculator",
+  "variants": [
+   "30-year annuity",
+   "5-year annuity",
+   "annuity loan",
+   "annuity monthly payment"
+  ],
+  "intro": "Use this free annuity calculator to work out what regular annuity payments grow to over time. Enter the payment, interest rate, and years in this annuity future value calculator to see the future value, your total contributions, and the interest earned.",
+  "meta": "Free annuity calculator: this annuity future value calculator shows what regular payments grow to, plus contributions and interest earned.",
+  "faq": [
+   {
+    "q": "How do I use an annuity calculator to find the future value?",
+    "a": "Enter the payment amount, the annual interest rate, and the number of years. The calculator uses FV = P x [((1 + r)^n - 1) / r], where P is the payment each period and r is the rate per period."
+   },
+   {
+    "q": "What is the difference between total contributions and interest earned?",
+    "a": "Total Contributions is your payment times the number of payments. Total Interest Earned is the future value minus those contributions, so it shows how much of the final value came from compounding."
+   },
+   {
+    "q": "Does paying monthly or annually change the result?",
+    "a": "Yes. Monthly payments start earning interest sooner, so the same yearly amount paid monthly grows to a larger future value than the same amount paid once a year."
+   },
+   {
+    "q": "How do I calculate my 30-year annuity?",
+    "a": "Enter the payment amount, annual interest rate, years to grow, and payments per year, then click Calculate. The calculator shows your future value, total contributions, and total interest earned. The interest share grows fast with time: the same $500 a month at 6% is worth far more after 30 years than after 10, because every payment earns interest on interest for years."
+   },
+   {
+    "q": "How do I calculate my annuity monthly payment?",
+    "a": "Enter the payment amount, annual interest rate, years to grow, and payments per year, then click Calculate. The calculator shows your future value, total contributions, and total interest earned. Work out what regular annuity payments grow to over time with compound interest, and how much of the total is interest."
+   }
+  ]
+ },
+ "annuity-payout-calculator": {
+  "primary": "annuity payout calculator",
+  "variants": [
+   "annuity payout lifetime",
+   "life annuity payout",
+   "fixed annuity payout",
+   "fixed index annuity payout"
+  ],
+  "intro": "Use this free annuity payout calculator to turn a lump sum into a steady payout. Enter the lump sum, interest rate, and payout period in this lump sum to monthly payout calculator to see the payment per period, total payouts, and interest earned.",
+  "meta": "Free annuity payout calculator: this annuity payment calculator turns a lump sum into a steady payout, payment per period and total included.",
+  "faq": [
+   {
+    "q": "How does this annuity payout calculator work out my payout?",
+    "a": "The calculator uses PMT = PV x r / (1 - (1 + r)^-n), where PV is the lump sum, r is the rate per period, and n is the number of payments. The remaining balance keeps earning interest while it is paid out."
+   },
+   {
+    "q": "What does Total Interest Earned mean here?",
+    "a": "Total Interest Earned is Total Payouts minus the starting lump sum. It is the extra money the balance earned while it was being drawn down over the payout period."
+   },
+   {
+    "q": "Does a longer payout period mean smaller payments?",
+    "a": "Yes. Spreading the same lump sum over more years lowers each payment, while a shorter period raises each payment and lowers the total interest earned."
+   },
+   {
+    "q": "How do I calculate my lump sum annuity payout?",
+    "a": "Enter the present value / lump sum, annual interest rate, payout period, and payments per year, then click Calculate. The calculator shows your payout per period, total payouts, and total interest earned. Turn a lump sum into a steady payout: work out the payment each period, the total paid out, and the interest earned."
+   }
+  ]
+ },
+ "apr-calculator": {
+  "primary": "apr calculator",
+  "variants": [
+   "annual apr",
+   "apr rate",
+   "annual percentage rate",
+   "annual percentage"
+  ],
+  "intro": "Use this free APR calculator to find the true annual percentage rate of a loan from the numbers you already know. Enter the loan amount, monthly payment, and term in this loan apr calculator to see the APR, total paid, and total interest.",
+  "meta": "Free APR calculator: find the true annual percentage rate of a loan from the amount, payment, and term — fees included. No sign-up.",
+  "faq": [
+   {
+    "q": "How do I use an APR calculator to find APR from a monthly payment?",
+    "a": "Enter the loan amount, the monthly payment, and the term in months. The calculator finds the yearly rate that makes the standard loan payment formula match your monthly payment."
+   },
+   {
+    "q": "What is the difference between APR and interest rate?",
+    "a": "The interest rate is the cost of borrowing the money itself. APR is the yearly rate that explains the whole loan, including the effect of fees rolled into the payment, so it is the fair way to compare loans."
+   },
+   {
+    "q": "Why does a longer term change the APR?",
+    "a": "With the same monthly payment, a longer term means more total interest on the same amount borrowed. The APR rises to reflect that extra cost, even though the payment stays the same."
+   },
+   {
+    "q": "How do I calculate my annual percentage rate and interest rate?",
+    "a": "Enter the loan amount, monthly payment, and loan term, then click Calculate. The calculator shows your annual percentage rate (APR), total paid, and total interest. Total Paid is the monthly payment times the number of months, and Total Interest is that total minus the amount borrowed."
+   }
+  ]
+ },
+ "budget-calculator": {
+  "primary": "budget calculator",
+  "variants": [
+   "budget creator",
+   "fuel budget",
+   "monthly budget planner",
+   "budget maker"
+  ],
+  "intro": "Use this free monthly budget calculator to add up your monthly spending against your income and see where your money goes. Enter your income and expenses to see total spending, money left over, and your savings rate.",
+  "meta": "Free budget calculator: budget creator \u2014 Add up monthly spending against income \u2014 see what is left over. No sign-up.",
+  "faq": [
+   {
+    "q": "How do I use a budget calculator for my monthly budget?",
+    "a": "Enter your monthly income and your spending on housing, food, transportation, and other expenses. The calculator adds up the spending and subtracts it from income to show what is left over."
+   },
+   {
+    "q": "What is a savings rate?",
+    "a": "The savings rate is the money left over each month as a share of your income. A 10% savings rate on $5,000 of monthly income means $500 a month is not spent."
+   },
+   {
+    "q": "What should I do if my money left over is negative?",
+    "a": "A negative result means spending is higher than income. Look at the biggest categories first, usually housing and food, and trim there before cutting small expenses."
+   },
+   {
+    "q": "How do I calculate my expense?",
+    "a": "Enter the monthly income, housing, food & groceries, transportation, and other expenses, then click Calculate. The calculator shows your total monthly expenses, money left over, and savings rate. Total Monthly Expenses adds up housing, food, transportation, and everything else you enter, and Money Left Over is your income minus that total."
+   }
+  ]
+ },
+ "college-cost-calculator": {
+  "primary": "college cost calculator",
+  "variants": [
+   "college tuition calculator",
+   "cost of college calculator"
+  ],
+  "intro": "Use this free college cost calculator to project what college will cost by enrollment. Enter the current cost, years until enrollment, and cost increase in this college savings calculator to see the first-year cost, total cost, and monthly savings needed.",
+  "meta": "Free college cost calculator: project future costs and the total for the degree - this college savings calculator shows monthly savings needed.",
+  "faq": [
+   {
+    "q": "How do I use a college cost calculator to estimate future costs?",
+    "a": "Enter the current annual cost, the years until enrollment, and the expected annual cost increase. The calculator grows the cost year by year until enrollment and adds up all the years of the degree."
+   },
+   {
+    "q": "What does Monthly Savings Needed mean?",
+    "a": "It is the total college cost divided by the number of months until enrollment. It is the plain amount to set aside each month to have the full total on hand when college starts."
+   },
+   {
+    "q": "Why is the total cost higher than four times the first year?",
+    "a": "Because costs keep rising each year of the degree. The second year costs more than the first, the third more than the second, so the four-year total is more than four times the first-year cost."
+   }
+  ]
+ },
+ "credit-card-calculator": {
+  "primary": "credit card calculator",
+  "variants": [
+   "credit card interest",
+   "cc interest",
+   "credit card debt consolidation loan",
+   "credit card minimum payment"
+  ],
+  "intro": "Use this free credit card calculator to see how long a card balance takes to pay off at a fixed monthly payment. Enter the balance, APR, and monthly payment in this credit card payoff calculator to see the months to pay off, total interest, and total paid.",
+  "meta": "Free credit card calculator: credit card interest \u2014 See how long a card balance takes to clear \u2014 and what the interest costs. No sign-up.",
+  "faq": [
+   {
+    "q": "How does this credit card calculator work out how long it takes to pay off my card?",
+    "a": "Enter the balance, the APR, and your monthly payment. The calculator works month by month, adding interest and subtracting your payment, until the balance reaches zero."
+   },
+   {
+    "q": "Why is the total paid more than my balance?",
+    "a": "Total Paid is your starting balance plus all the interest charged while you pay it off. The slower the payoff, the more months of interest are added."
+   },
+   {
+    "q": "Does paying more each month really help?",
+    "a": "Yes. A bigger payment shrinks the balance faster, so less interest is charged in every following month. It cuts both the payoff time and the total interest."
+   },
+   {
+    "q": "How do I calculate my credit card monthly payment?",
+    "a": "Enter the card balance, annual percentage rate, and monthly payment, then click Calculate. The calculator shows your months to pay off, total interest, and total paid. See how long a credit card balance takes to pay off at a fixed monthly payment, and how much interest it costs."
+   },
+   {
+    "q": "What is APR?",
+    "a": "APR \u2014 annual percentage rate \u2014 is the yearly cost of borrowing, including the interest rate and most lender fees, expressed as a single percentage. A lower APR means a cheaper loan at the same amount and term; the calculator uses the APR you enter as the monthly rate (APR \u00f7 12)."
+   },
+   {
+    "q": "How do I calculate my credit card interest rate?",
+    "a": "Enter the card balance, annual percentage rate, and monthly payment, then click Calculate. The calculator shows your months to pay off, total interest, and total paid. A card balance is paid off month by month: each month interest is added at the monthly rate (APR divided by 12), then your payment comes off."
+   }
+  ]
+ },
+ "credit-card-payoff-calculator": {
+  "primary": "credit card payoff calculator",
+  "variants": [
+   "credit card pay off",
+   "credit card debt pay off",
+   "credit card payment payoff",
+   "cc pay off"
+  ],
+  "intro": "Use this free credit card payoff calculator to pick a payoff date for a card balance and plan around it. Enter the balance, APR, and payoff time in this credit card debt payoff plan calculator to see the monthly payment, total interest, and total paid.",
+  "meta": "Free credit card payoff calculator: credit card pay off \u2014 Pick a payoff date \u2014 find the monthly payment that clears the card. No sign-up.",
+  "faq": [
+   {
+    "q": "How does this credit card payoff calculator work out my monthly payment?",
+    "a": "Enter the balance, the APR, and the number of months until your target date. The calculator uses the level-payment formula to find the fixed monthly payment that clears the balance in that time."
+   },
+   {
+    "q": "Does a shorter payoff time save money?",
+    "a": "Yes. A shorter payoff time means a bigger monthly payment but less total interest, because the balance is charged interest for fewer months."
+   },
+   {
+    "q": "What is Total Interest on a payoff plan?",
+    "a": "Total Interest is the monthly payment times the number of months, minus the starting balance. It is the full cost of carrying the balance until it is paid off."
+   },
+   {
+    "q": "What is APR?",
+    "a": "APR \u2014 annual percentage rate \u2014 is the yearly cost of borrowing, including the interest rate and most lender fees, expressed as a single percentage. A lower APR means a cheaper loan at the same amount and term; the calculator uses the APR you enter as the monthly rate (APR \u00f7 12)."
+   },
+   {
+    "q": "How do I calculate my balance payoff?",
+    "a": "Enter the card balance, annual percentage rate, and payoff time, then click Calculate. The calculator shows your monthly payment, total interest, and total paid. Pick a payoff date for a credit card balance and find the fixed monthly payment that clears it, plus the interest cost."
+   }
+  ]
+ },
+ "debt-consolidation-calculator": {
+  "primary": "debt consolidation calculator",
+  "variants": [
+   "credit card consolidation loan",
+   "personal debt consolidation loan",
+   "debt consolidation estimate",
+   "credit card consolidation"
+  ],
+  "intro": "Use this free debt consolidation calculator to compare your current debt payments with a consolidation loan. Enter the total debt, rates, and terms in this debt consolidation loan savings calculator to see the monthly savings and total interest saved.",
+  "meta": "Free debt consolidation calculator: credit card consolidation loan \u2014 Compare current debt payments with a consolidation loan \u2014 see the savings. No sign-up.",
+  "faq": [
+   {
+    "q": "How does a debt consolidation calculator show whether consolidation saves money?",
+    "a": "Enter the total debt, your current rate and remaining term, and the new loan rate and term. The calculator compares both monthly payments and both total interest amounts."
+   },
+   {
+    "q": "Can consolidation lower my payment but cost more overall?",
+    "a": "Yes. Stretching the same debt over more years lowers the monthly payment while adding interest. Check Total Interest Saved: if it is negative, the lower payment costs more in total."
+   },
+   {
+    "q": "What is Monthly Savings on a consolidation loan?",
+    "a": "Monthly Savings is your current monthly payment minus the new loan payment. It shows how much less you pay each month after consolidating."
+   },
+   {
+    "q": "How do I work out whether consolidation saves me money?",
+    "a": "Compare the total interest on both paths. Add up the interest on your current debts, then work out the interest on the new loan at its rate and term. If the new loan's total interest is lower, consolidation saves money \u2014 the difference is the Total Interest Saved this calculator shows."
+   },
+   {
+    "q": "Do debt consolidation rates depend on my credit score?",
+    "a": "Yes. Lenders set the rate on a debt consolidation loan mainly from your credit score, your income, and how much you already owe \u2014 a higher score usually means a lower rate. This calculator takes the rate as an input, so enter the rate each lender quotes you and compare the Total Interest Saved: the same debt at a lower rate is where the saving comes from."
+   }
+  ]
+ },
+ "debt-ratio-calculator": {
+  "primary": "debt to income ratio calculator",
+  "variants": [
+   "debt to income ratio",
+   "debt to income",
+   "out dti",
+   "dti ratio"
+  ],
+  "intro": "Use this free debt to income ratio calculator to work out your DTI from monthly income and debts and see how much room a new payment leaves. Enter your income and debt payments in this dti calculator to see your DTI, total monthly debt, and housing ratio.",
+  "meta": "Free debt to income ratio calculator: this dti calculator works out your DTI from monthly income and debt payments.",
+  "faq": [
+   {
+    "q": "How does this debt to income ratio calculator work out my DTI?",
+    "a": "Add up your monthly debt payments for housing, car, and other debts, then divide by your gross monthly income and multiply by 100. The calculator does the adding and dividing for you."
+   },
+   {
+    "q": "Should I use gross income or take-home pay?",
+    "a": "Use gross monthly income before taxes. That is the income lenders measure debt against, so using take-home pay would make the ratio look higher than a lender would calculate it."
+   },
+   {
+    "q": "What is the Housing Ratio?",
+    "a": "The Housing Ratio is your housing payment alone as a share of gross monthly income. It shows how much of your income the home itself takes before any other debts."
+   },
+   {
+    "q": "What is the difference between front-end and back-end DTI?",
+    "a": "Front-end DTI counts only the housing payment against your income; back-end DTI counts all monthly debt payments, housing included. In the example on this page they are 30.0% and 42.5%."
+   },
+   {
+    "q": "What is a good debt-to-income ratio?",
+    "a": "36% or less for all debts is the usual guideline, with housing at 28% or less. Most mortgages allow up to 43% to 50% depending on the loan program, but above 50% most lenders will not approve a new loan."
+   }
+  ]
+ },
+ "discount-calculator": {
+  "primary": "discount calculator",
+  "variants": [
+   "discount percentage",
+   "discounted value",
+   "discount price",
+   "discount rate"
+  ],
+  "intro": "Use this free discount calculator to work out a discount amount, sale price, and final price with tax before you buy. Enter the original price, discount percent, and sales tax in this sale price calculator to see what you save and what you pay.",
+  "meta": "Free discount calculator: this sale price calculator works out the discount amount, sale price, and final price with sales tax.",
+  "faq": [
+   {
+    "q": "How do I use a discount calculator to work out a sale price?",
+    "a": "Multiply the original price by the discount percent to get the amount saved, then subtract it from the price. A 25% discount on $120 saves $30, so the sale price is $90."
+   },
+   {
+    "q": "Is sales tax charged on the original price or the sale price?",
+    "a": "Tax is charged on the sale price, after the discount. The calculator applies the discount first and then adds tax to the discounted price."
+   },
+   {
+    "q": "What does You Save mean?",
+    "a": "You Save is the discount amount in dollars: the original price times the discount percent. It is the money you keep compared with paying full price."
+   },
+   {
+    "q": "How do I calculate my discount percentage?",
+    "a": "Subtract the sale price from the original price, divide that saving by the original price, then multiply by 100. A $120.00 item on sale for $90.00 is (120 − 90) ÷ 120 × 100 = 25% off."
+   }
+  ]
+ },
+ "future-value-calculator": {
+  "primary": "future value calculator",
+  "variants": [
+   "future valuation",
+   "future worth",
+   "fv value",
+   "future amount"
+  ],
+  "intro": "Use this free future value calculator to project what a lump sum plus monthly contributions grows to. Enter the starting amount, rate, and years in this future value of investment calculator to see the future value, total contributions, and interest earned.",
+  "meta": "Free future value calculator: see what a lump sum plus monthly contributions grows to \u2014 future value of money calculator, no sign-up.",
+  "faq": [
+   {
+    "q": "How do I use a future value calculator with monthly contributions?",
+    "a": "Enter the present value, annual interest rate, years, and monthly contribution. The calculator compounds the starting amount and each monthly contribution at the monthly rate for the full period."
+   },
+   {
+    "q": "What is the difference between total contributions and interest earned?",
+    "a": "Total Contributions is the starting amount plus every monthly payment you put in. Total Interest Earned is the future value minus that total, so it shows what compounding added."
+   },
+   {
+    "q": "Why does starting earlier matter so much?",
+    "a": "Compounding builds on itself, so extra years let every dollar earn interest many more times. The same monthly contribution over 20 years grows to far more than twice what it reaches in 10 years."
+   },
+   {
+    "q": "How do I calculate my FV value?",
+    "a": "Enter the present value, annual interest rate, years to grow, and monthly contribution, then click Calculate. The calculator shows your future value, total contributions, and total interest earned. Future value combines two growing piles: the starting amount compounding on its own, FV = PV \u00d7 (1 + r)^n, and the monthly contributions compounding as they are added, FV = PMT \u00d7 [((1 + r)^n \u2212 1) / r]."
+   },
+   {
+    "q": "What is the future value of an annuity?",
+    "a": "The monthly-contributions term is the future value of an annuity: the stream of equal monthly deposits, each compounding until the end. At the defaults \u2014 $10,000 to start, $200 a month, 7% a year for 20 years \u2014 the annuity part is $104,185.33 of the $144,572.72 total."
+   },
+   {
+    "q": "What is the future value in today's money?",
+    "a": "The future value in today's money is the nominal future value adjusted for inflation. At 3% inflation the defaults are worth $94,117.87 in today's dollars, not $144,572.72. Enter your own inflation rate in the future value with inflation calculator above to see both numbers."
+   }
+  ]
+ },
+ "personal-loan-calculator": {
+  "primary": "personal loan calculator",
+  "variants": [
+   "bank rate personal loan",
+   "personal loan rate",
+   "personal loan repayment",
+   "fixed rate personal loan"
+  ],
+  "intro": "Use this free personal loan calculator to work out the monthly payment, total interest, and total cost of a loan before you borrow. Enter the amount, rate, and term in this personal loan payment calculator to see what the loan costs each month and overall.",
+  "meta": "Calculate your personal loan monthly payment, total interest, and true APR after origination fees. Compare 2-, 3-, 5-, and 7-year loan terms instantly.",
+  "faq": [
+   {
+    "q": "How does this personal loan calculator work out my monthly payment?",
+    "a": "Enter the loan amount, the annual interest rate, and the term in years. The calculator uses PMT = Loan x r / (1 - (1 + r)^-n), where r is the monthly rate and n is the number of payments."
+   },
+   {
+    "q": "Does a longer loan term save money?",
+    "a": "No. A longer term lowers the monthly payment but raises the total interest, because the balance is charged interest for more months. A $15,000 loan at 9% costs about twice the interest over 10 years as over 5."
+   },
+   {
+    "q": "What is Total Interest on a personal loan?",
+    "a": "Total Interest is the monthly payment times the number of months, minus the amount borrowed. It is the full cost of borrowing on top of the loan itself."
+   },
+   {
+    "q": "What is an origination fee on a personal loan?",
+    "a": "An origination fee is a one-off charge the lender takes out of the loan when it is paid out \u2014 a 5% fee on a $15,000 loan is $750, so $14,250 reaches your account. The fee raises the true APR: at 9% over 5 years the true APR is 11.22% with a 5% fee, against 9% with no fee."
+   },
+   {
+    "q": "How much is the monthly payment on a personal loan?",
+    "a": "It depends on the amount, the rate, and the term. A $15,000 loan at 9% over 5 years costs $311.38 a month, with $3,682.52 of total interest and $18,682.52 paid overall. Enter your own amount, rate, and term above to see your payment. A shorter term raises the payment but cuts the total interest."
+   },
+   {
+    "q": "How much does a personal loan cost in total?",
+    "a": "The total cost is the payment times the number of months. A $15,000 loan at 9% costs $3,682.52 in interest over 5 years ($18,682.52 paid overall) but $7,801.64 over 10 years ($22,801.64 overall). Stretching from 5 years to 10 cuts the payment from $311.38 to $190.01 a month, but adds $4,119.12 of interest, so take the shortest term whose payment fits your budget."
+   }
+  ]
+ },
+ "present-value-calculator": {
+  "primary": "present value calculator",
+  "variants": [
+   "time and value of money",
+   "value of z",
+   "present day value",
+   "net present value"
+  ],
+  "intro": "Use this free present value calculator to discount a future amount back to today. Enter the future value, discount rate, and years in this present value of future money calculator to see the present value of the lump sum and of monthly contributions.",
+  "meta": "Free net present value calculator: discount a future sum back to today, check inflation and NPV. No sign-up.",
+  "faq": [
+   {
+    "q": "How do I use a present value calculator?",
+    "a": "Enter the future value, the annual discount rate, and the years until receipt. The calculator discounts the amount with PV = FV / (1 + r)^n, where r is the monthly rate and n is the number of months."
+   },
+   {
+    "q": "Why is present value smaller than future value?",
+    "a": "Because money today can earn interest. At 6%, about $55,000 today grows to $100,000 in 10 years, so the future $100,000 is worth about $55,000 now."
+   },
+   {
+    "q": "What is the Present Value of Contributions?",
+    "a": "It is the value today of a stream of monthly contributions, discounted at the same rate. It shows what the future contributions are worth as a single amount right now."
+   },
+   {
+    "q": "Is this investment worth it?",
+    "a": "Compare the present value with what you pay today. With no monthly contributions, $100,000 in 10 years at 6% is worth $54,963.27 today, so paying $50,000 for it leaves a net present value of +$4,963.27 \u2014 the investment is worth more than it costs. Enter your cost in the Cost Today field and the calculator shows the net present value."
+   }
+  ]
+ },
+ "repayment-calculator": {
+  "primary": "loan repayment calculator",
+  "variants": [
+   "loan and repayment",
+   "student debt repayment",
+   "loan repayment interest",
+   "mortgage repayment"
+  ],
+  "intro": "Use this free loan repayment calculator to see how long a loan takes to repay at a fixed monthly payment. Enter the loan amount, rate, and monthly payment in this loan payoff time calculator to see the months to repay, total interest, and total paid.",
+  "meta": "Free loan repayment calculator: see your payoff date, months to repay, and total interest \u2014 and what extra payments save. No sign-up.",
+  "faq": [
+   {
+    "q": "How does a loan repayment calculator work out how long it takes to repay my loan?",
+    "a": "Enter the loan amount, the annual interest rate, and your monthly payment. The calculator works month by month, adding interest and subtracting your payment, until the balance reaches zero."
+   },
+   {
+    "q": "What happens if my payment is too small?",
+    "a": "The payment must be bigger than the first month of interest or the balance never falls. On a $10,000 loan at 8%, the first month of interest is about $67, so any payment above that starts paying the loan down."
+   },
+   {
+    "q": "Does a bigger monthly payment save interest?",
+    "a": "Yes. A bigger payment shrinks the balance faster, so less interest is charged in every following month. It cuts both the repayment time and the total interest."
+   },
+   {
+    "q": "How do I calculate my loan repayment interest?",
+    "a": "Month by month: each month the loan is charged one month of interest, then your payment comes off the balance. On a $10,000 loan at 8% repaid at $250 a month, the first month's interest is $66.67 and $183.33 of the $250 payment goes to principal, leaving a balance of $9,816.67. The calculator repeats that until the balance reaches zero and adds up the interest."
+   }
+  ]
+ },
+ "savings-calculator": {
+  "primary": "savings calculator",
+  "variants": [
+   "high yield savings account",
+   "savings calculator with interest",
+   "how much will my savings grow",
+   "compound interest savings calculator",
+   "savings calculator with monthly deposits"
+  ],
+  "intro": "Use this free savings calculator to project what your savings grow to over time. Enter the initial deposit, monthly deposit, rate, and years in this savings growth calculator to see the future value, total deposits, and interest earned.",
+  "meta": "Savings Calculator \u2014 project what your savings grow to from an initial deposit, monthly deposits, and compound interest. Free, no sign-up.",
+  "faq": [
+   {
+    "q": "What is a savings calculator?",
+    "a": "A savings calculator projects what your savings grow to from an initial deposit plus regular monthly deposits, compounded at the interest rate you enter. Enter the starting amount, what you add each month, the annual rate, and how many years you will save, and it shows the future value, the total you deposited, and the interest earned."
+   },
+   {
+    "q": "How much will $5,000 grow to in 10 years?",
+    "a": "At 5% with $300 a month, $5,000 grows to $54,819.73 in 10 years ($41,000.00 of deposits and $13,819.73 of interest). At the FDIC national average rate of 0.39%, the same inputs grow to only $41,903.95, and at a 4% high-yield rate they grow to $51,629.10."
+   },
+   {
+    "q": "What is the average savings account interest rate?",
+    "a": "The FDIC national average savings rate is 0.39% APY (November 2026). At that rate, $10,000 earns $39 a year. A high-yield savings account paying 4% earns $400 a year on the same $10,000 \\u2014 about 10 times as much."
+   },
+   {
+    "q": "How much do I need to save each month to reach $50,000?",
+    "a": "Saving $754.16 a month at 4% for 5 years from nothing reaches $50,000. To reach $100,000 in 10 years at 5% from a $5,000 start takes $590.96 a month. The time it takes depends on the rate: the higher the rate, the less you need to save each month."
+   },
+   {
+    "q": "How much interest will I earn on $10,000 in a savings account?",
+    "a": "At the FDIC national average of 0.39% APY, $10,000 earns $39 a year. At a 4% high-yield rate it earns $400 a year. Over 10 years with $300 a month added, the national average pays $903.95 of interest while 4% pays $10,629.10 \\u2014 almost 12 times as much."
+   },
+   {
+    "q": "Does the monthly deposit matter more than the starting amount?",
+    "a": "Usually yes. With a $5,000 start and $300 a month at 5% for 10 years, the deposits total $41,000 and the interest adds about $13,800, so the steady deposit does most of the work. Raising the monthly deposit moves the final balance far more than raising the starting amount by the same total."
+   },
+   {
+    "q": "What is the difference between total deposits and interest earned?",
+    "a": "Total Deposits is the initial deposit plus every monthly deposit you put in. Interest Earned is the future value minus that total, so it shows what compounding added on top of your own money. With the defaults above ($5,000 start, $300 a month at 5% for 10 years), deposits are $41,000.00 and interest is $13,819.73."
+   },
+   {
+    "q": "How do I calculate compound interest on savings?",
+    "a": "Use FV = Deposit \\u00d7 (1 + r)^n + Monthly \\u00d7 [((1 + r)^n \\u2212 1) / r], where r is the monthly rate (the annual rate divided by 12) and n is the number of months. Or enter the initial deposit, monthly deposit, annual rate, and years above and click Calculate \\u2014 the calculator shows the future value, total deposits, and interest earned."
+   }
+  ]
+ },
+ "simple-interest-calculator": {
+  "primary": "simple interest calculator",
+  "variants": [
+   "how to calculate simple interest",
+   "simple interest formula",
+   "simple interest on a loan",
+   "calculate simple interest"
+  ],
+  "intro": "Use this simple interest calculator (2026) to work out the interest on a principal amount \u2014 no compounding, just principal, rate, and time. Enter the numbers to see the interest earned and the total amount.",
+  "meta": "Simple interest calculator (2026): work out interest on a principal amount with no compounding. Enter principal, rate, and time. Free, no sign-up.",
+  "faq": [
+   {
+    "q": "How do I use this simple interest calculator?",
+    "a": "Multiply the principal by the annual rate by the time in years: I = P \u00d7 r \u00d7 t. On $10,000 at 5% for 3 years, the interest is $10,000 \u00d7 0.05 \u00d7 3 = $1,500, for a total of $11,500."
+   },
+   {
+    "q": "What is the difference between simple and compound interest?",
+    "a": "Simple interest is charged only on the original principal, so the interest is the same every year. Compound interest is charged on the principal plus all interest earned so far, so the balance grows faster. On $10,000 at 5% for 3 years, simple interest is $1,500 and compound interest is $1,576.25 compounded annually. Use the <a href=\"./interest-calculator.html\">interest calculator</a> to compare them."
+   },
+   {
+    "q": "When is simple interest used?",
+    "a": "Simple interest shows up in short-term loans and some savings products. If a loan quotes simple interest, the cost is easy to check by hand \u2014 and comparing it with the compound-interest result shows exactly what compounding would have added."
+   },
+   {
+    "q": "How do I calculate simple interest for months or days?",
+    "a": "The rate is a yearly rate, so the time has to be in years. For months, divide by 12: 18 months is 1.5 years, and $10,000 at 5% for 18 months earns $10,000 \u00d7 0.05 \u00d7 1.5 = $750.00. For days, divide the number of days by the days in a year: 90 days is 90 \u00f7 360 = 0.25 years on a 360-day year, earning $10,000 \u00d7 0.05 \u00d7 0.25 = $125.00, or 90 \u00f7 365 = 0.2466 years on a 365-day year, earning $123.29. Use the year count in your agreement \u2014 some count a 360-day year, others 365."
+   },
+   {
+    "q": "How do I find the principal, rate, or time?",
+    "a": "Because the formula has four linked quantities, knowing any three lets you find the fourth: to find the principal, P = I \u00f7 (r \u00d7 t); to find the rate, r = I \u00f7 (P \u00d7 t) \u00d7 100; to find the time, t = I \u00f7 (P \u00d7 r). Example: to earn $1,500 at 5% in 3 years you need $1,500 \u00f7 (0.05 \u00d7 3) = $10,000.00 of principal; turning $10,000 into $11,500 in 3 years needs a rate of ($11,500 \u00f7 $10,000 − 1) \u00f7 3 \u00d7 100 = 5.00%."
+   }
+  ]
+ },
+ "student-loan-calculator": {
+  "primary": "student loan calculator",
+  "variants": [
+   "out student loan payments",
+   "loan student loans",
+   "student loan repayment",
+   "education loan"
+  ],
+  "intro": "Use this free student loan calculator to work out the monthly payment, total interest, and total cost of a student loan. Enter the amount, rate, and term in this student loan payment calculator to see what the loan costs each month and overall.",
+  "meta": "Free student loan repayment calculator: work out your monthly payment, total interest, and total cost. No sign-up.",
+  "faq": [
+   {
+    "q": "How does this student loan calculator work out my monthly payment?",
+    "a": "Enter the loan amount, the annual interest rate, and the term in years. The calculator uses PMT = Loan x r / (1 - (1 + r)^-n), where r is the monthly rate and n is the number of payments."
+   },
+   {
+    "q": "How much interest will I pay on a student loan?",
+    "a": "Total Interest is the monthly payment times the number of months, minus the amount borrowed. A $30,000 loan at 6.5% over 10 years costs about $10,900 in interest."
+   },
+   {
+    "q": "Does a longer student loan term save money?",
+    "a": "No. A longer term lowers the monthly payment but raises the total interest. The same $30,000 loan over 20 years instead of 10 adds about $12,800 of interest."
+   },
+   {
+    "q": "How do I calculate the monthly cost of student loans?",
+    "a": "Take the first month as the example. On a $30,000 loan at 6.5% over 10 years, the monthly payment is $340.64. The first month's interest is $162.50 (the $30,000 balance times 6.5% divided by 12), so $178.14 of the payment goes to principal and the balance falls to $29,821.86. Each month after that, the interest is a little smaller and the principal a little larger, until the balance reaches zero."
+   },
+   {
+    "q": "How do I calculate my student loan amount?",
+    "a": "This calculator cannot work out your loan amount — the amount borrowed is one of the inputs, not an output. Enter the amount you borrowed (or plan to borrow), the annual interest rate, and the term in years, and it works out the monthly payment, total interest, and total cost. If you have a monthly payment in mind instead, try a smaller loan amount until the payment fits your budget."
+   }
+  ]
+ },
+ "take-home-pay-calculator": {
+  "primary": "take home pay calculator",
+  "variants": [
+   "bring home pay",
+   "salary from take home pay",
+   "net pay",
+   "take home income"
+  ],
+  "intro": "Work out your net pay after taxes and deductions with this free take-home pay calculator. Enter your gross salary, filing status, pay frequency, state tax rate, and other annual deductions to see your annual and monthly take-home pay \u2014 before payday arrives.",
+  "meta": "Take-home pay calculator (2026): work out your net pay after 2026 federal tax brackets, FICA, and state tax. Free, no sign-up.",
+  "faq": [
+   {
+    "q": "How does the take home pay calculator work?",
+    "a": "Enter your gross annual salary, filing status, pay frequency, state tax rate, and other annual deductions. The calculator subtracts the taxes and deductions from the salary to show annual and monthly take-home pay."
+   },
+   {
+    "q": "What is Total Annual Taxes?",
+    "a": "Total Annual Taxes is your federal income tax (from the 2026 progressive brackets, after the standard deduction) plus Social Security, Medicare, and state income tax. It is the tax part of the deductions, before any other deductions are subtracted. It is the tax part of the deductions, before any other deductions are subtracted."
+   },
+   {
+    "q": "Is this an exact tax calculation?",
+    "a": "It is a close estimate using the real 2026 federal brackets, the standard deduction for your filing status, and FICA. State tax is a flat rate you enter, so it is only as accurate as that rate, and the calculator does not model health premiums, an HSA, or local income tax."
+   },
+   {
+    "q": "Is this the same as a paycheck calculator?",
+    "a": "Yes \u2014 this take-home pay calculator is a paycheck calculator: enter your gross annual salary and it works out your net pay after taxes and deductions, annually and monthly."
+   },
+   {
+    "q": "How is take-home pay calculated?",
+    "a": "Take-home pay is gross salary minus federal income tax, Social Security, Medicare, state income tax, and other deductions. Federal tax uses the 2026 progressive brackets after the standard deduction, Social Security is 6.2% of wages up to $184,500, and Medicare is 1.45% of all wages."
+   },
+   {
+    "q": "What is FICA?",
+    "a": "FICA is the payroll tax that funds Social Security and Medicare. Employees pay 6.2% for Social Security on wages up to $184,500 in 2026, plus 1.45% for Medicare on all wages, plus 0.9% extra Medicare on wages over $200,000 for single filers. Your employer pays a matching share."
+   },
+   {
+    "q": "How much is $60,000 after taxes in 2026?",
+    "a": "A single filer earning $60,000 with no state income tax takes home $50,390 a year ($4,199.17 a month) after $5,020 of federal income tax and $4,590 of FICA, before any other deductions. The effective federal rate is 8.37%."
+   },
+   {
+    "q": "How much is $75,000 after taxes in 2026?",
+    "a": "A single filer earning $75,000 with no state income tax takes home $61,592.50 a year ($2,368.94 every two weeks) after $7,670 of federal income tax and $5,737.50 of FICA, before any other deductions."
+   }
+  ]
+ },
+ "average-return-calculator": {
+  "faq": [
+   {
+    "a": "Enter the starting value, the ending value, and the number of years held, then click Calculate. The calculator shows your total return, your total return as a percentage, and your simple average annual return.",
+    "q": "How do I use an average return calculator?"
+   },
+   {
+    "a": "The simple average divides the total return percentage by the number of years, spreading the gain evenly. CAGR is the steady yearly rate that would have grown the starting value into the ending value, so it accounts for compounding.",
+    "q": "What is the difference between simple average return and CAGR?"
+   },
+   {
+    "a": "A negative result means the ending value was lower than the starting value, so the investment lost money over the period. The total return, CAGR, and simple average will all be negative.",
+    "q": "What does a negative average return mean?"
+   },
+   {
+    "q": "How do I calculate my total return?",
+    "a": "Enter the starting value, ending value, and years held, then click Calculate. The calculator shows your total return, total return (%), and compound annual growth rate (CAGR). Work out the total return, simple average annual return, and compound annual growth rate (CAGR) from a starting value, an ending value, and the years held."
+   }
+  ],
+  "intro": "Use this free average return calculator to turn a starting value, an ending value, and the years held into a total return, a simple average, and a CAGR. As an average annual return calculator it shows what your investment really earned each year.",
+  "meta": "Free average return calculator and average annual return calculator: find your total return, simple average, and CAGR from starting and ending values.",
+  "primary": "average return calculator",
+  "variants": [
+   "annual rate of return",
+   "expected return",
+   "average return for 401k",
+   "share return"
+  ]
+ },
+ "bond-calculator": {
+  "faq": [
+   {
+    "a": "Enter the face value, the coupon rate, the years to maturity, and the yield to maturity, then click Calculate. The calculator discounts every future coupon payment and the face value at the yield to give the bond price.",
+    "q": "How do I use a bond calculator to price a bond?"
+   },
+   {
+    "a": "When the yield to maturity is higher than the coupon rate, the bond sells at a discount, below face value. Buyers demand a better return than the coupon alone provides, so the price falls until the yield matches.",
+    "q": "Why would a bond sell below its face value?"
+   },
+   {
+    "a": "Current yield is the annual coupon payment divided by the bond price you actually pay. A cheaper bond pays a higher current yield on the same coupon, because the same payment is spread over a smaller price.",
+    "q": "What is current yield?"
+   },
+   {
+    "q": "How do I calculate my bond rate?",
+    "a": "Enter the face value, coupon rate, years to maturity, and yield to maturity, then click Calculate. The calculator shows your bond price, annual coupon payment, and current yield. Price a bond from its face value, coupon rate, years to maturity, and yield to maturity, and see the annual coupon payment and current yield."
+   },
+   {
+    "q": "How do I calculate my bond payment?",
+    "a": "Enter the face value, coupon rate, years to maturity, and yield to maturity, then click Calculate. The calculator shows your bond price, annual coupon payment, and current yield. Price a bond from its face value, coupon rate, years to maturity, and yield to maturity, and see the annual coupon payment and current yield."
+   }
+  ],
+  "intro": "Use this free bond calculator to price a bond from its face value, coupon rate, years to maturity, and yield to maturity. This bond price calculator shows the bond price, the annual coupon payment, the current yield, and total coupon payments.",
+  "meta": "Free bond calculator: this bond price calculator works out the bond price, coupon payment, and current yield from face value, coupon rate, and yield.",
+  "primary": "bond calculator",
+  "variants": [
+   "bond price",
+   "bond interest",
+   "bond rate",
+   "bond payment"
+  ]
+ },
+ "cd-calculator": {
+  "faq": [
+   {
+    "a": "Enter the deposit amount, the annual interest rate, and the term in months, then click Calculate. The calculator compounds the rate monthly and shows the maturity value and the interest earned.",
+    "q": "How does the CD calculator work out what a CD will be worth at maturity?"
+   },
+   {
+    "a": "The effective annual yield, or APY, is the yearly return after monthly compounding. It is slightly higher than the stated annual rate, because interest earned in earlier months goes on to earn interest of its own.",
+    "q": "What is the effective annual yield of a CD?"
+   },
+   {
+    "a": "Compare them by maturity value when the deposit and term are the same. When the terms differ, compare the effective annual yield, which puts every option on the same one-year footing.",
+    "q": "How do I compare two CDs with different terms?"
+   },
+   {
+    "q": "What is the difference between APY and the interest rate?",
+    "a": "The APY is the return over one full year after compounding; the rate is what the bank applies each period. A 4.5% rate compounded monthly is a 4.59% APY, and $10,000 grows to $10,459.40 on the rate but $10,450.00 on a 4.5% APY."
+   },
+   {
+    "q": "Does compounding frequency change what a CD earns?",
+    "a": "Yes, but only a little at CD rates. On $10,000 at 4.5% for 12 months, daily compounding gives $10,460.25, monthly $10,459.40, quarterly $10,457.65, and annual $10,450.00."
+   },
+   {
+    "q": "What is a CD ladder?",
+    "a": "Splitting one deposit across CDs with staggered maturities \u2014 for example five $2,000 rungs for 1, 2, 3, 4, and 5 years \u2014 so a rung matures every year and you can reinvest it at the rate then available."
+   },
+   {
+    "q": "What is the early withdrawal penalty on a CD?",
+    "a": "A penalty set by the bank, commonly 3 to 12 months of interest. Three months of interest on $10,000 at 4.5% is $112.50."
+   },
+   {
+    "q": "Is CD interest taxed?",
+    "a": "Yes \u2014 CD interest is ordinary income, taxed in the year it is credited even if it stays in the CD. $459.40 of interest at a 22% tax rate is $101.07 of tax."
+   },
+   {
+    "q": "Are CDs FDIC insured?",
+    "a": "Yes \u2014 up to $250,000 per depositor per insured bank."
+   }
+  ],
+  "intro": "Use this free CD calculator to work out what a certificate of deposit will be worth at maturity. Enter the deposit amount, the rate or APY the bank quotes, and the term in months to see the maturity value, the interest earned, and the effective annual yield \u2014 with the interest after tax and the early-withdrawal penalty.",
+  "meta": "Free CD calculator: work out what a certificate of deposit will be worth at maturity, how much interest it earns, and the effective annual yield. No sign-up.",
+  "primary": "cd calculator",
+  "variants": [
+   "certificate of deposit calculator",
+   "cd interest calculator",
+   "cd rates calculator",
+   "cd ladder calculator"
+  ]
+ },
+ "irr-calculator": {
+  "faq": [
+   {
+    "a": "Enter the initial investment and the cash flow for each of the next five years, then click Calculate. The calculator finds the discount rate that makes the net present value of the investment exactly zero.",
+    "q": "How do I use an IRR calculator?"
+   },
+   {
+    "a": "The IRR is the yearly rate of return the investment earns on its cash flows. An IRR above the return you could earn elsewhere means the investment clears your hurdle, while an IRR below it means the money would do better in the alternative.",
+    "q": "What does the IRR tell me?"
+   },
+   {
+    "a": "Enter zero for any year with no cash flow, and keep the cash flows in year order. A dollar received in year 1 counts for more in present-value terms than the same dollar in year 5.",
+    "q": "What should I enter for a year with no cash flow?"
+   },
+   {
+    "q": "How do I calculate the IRR of investment?",
+    "a": "Enter the initial investment, year 1 cash flow, year 2 cash flow, year 3 cash flow, year 4 cash flow, and year 5 cash flow, then click Calculate. The calculator shows your internal rate of return (IRR), total cash inflows, and net profit. Find the internal rate of return (IRR) for an investment from the initial outlay and the cash flow in each of the next five years."
+   },
+   {
+    "q": "How do I calculate my IRR with cash flows?",
+    "a": "Enter the initial investment, year 1 cash flow, year 2 cash flow, year 3 cash flow, year 4 cash flow, and year 5 cash flow, then click Calculate. The calculator shows your internal rate of return (IRR), total cash inflows, and net profit. Find the internal rate of return (IRR) for an investment from the initial outlay and the cash flow in each of the next five years."
+   }
+  ],
+  "intro": "Use this free irr calculator, an internal rate of return calculator, to find the IRR for an investment. Enter the initial investment and the cash flow for each of the next five years to see the IRR, the total cash inflows, and the net profit.",
+  "meta": "Free irr calculator: this internal rate of return calculator finds the IRR from the initial investment and five years of cash flows.",
+  "primary": "irr calculator",
+  "variants": [
+   "internal rate of return",
+   "irr return",
+   "financial to irr",
+   "financial internal rate of return"
+  ]
+ },
+ "margin-calculator": {
+  "faq": [
+   {
+    "a": "Enter the selling price and the cost, then click Calculate. Gross margin is the profit divided by the selling price, times 100. A $100 sale with a $60 cost leaves $40 of profit, which is a 40% margin.",
+    "q": "How does the margin calculator work out gross margin?"
+   },
+   {
+    "a": "Margin divides the profit by the selling price, while markup divides the same profit by the cost. The same $100 sale with a $60 cost is a 40% margin but a 66.67% markup, so the two numbers must not be swapped when pricing.",
+    "q": "What is the difference between margin and markup?"
+   },
+   {
+    "a": "Yes. Markup divides the profit by the cost, so it can exceed 100% when the selling price is more than double the cost. Gross margin can never exceed 100%, because the profit can never be larger than the selling price.",
+    "q": "Can markup be over 100%?"
+   },
+   {
+    "q": "How do I convert markup to margin?",
+    "a": "Margin equals markup divided by (1 + markup). A 25% markup on cost is a 20% margin on price, and a 50% markup is a 33.33% margin. The conversion table above lists the common pairs."
+   },
+   {
+    "q": "What is a good gross margin?",
+    "a": "It depends on the business. Indicative ranges: grocery 25-30%, general retail 30-50%, restaurants 60-70%, software 70-85% gross margin. A low-margin business can still be profitable on volume."
+   },
+   {
+    "q": "How do I price for a target margin?",
+    "a": "Switch to the 'Find the price for a target margin' mode above and enter your cost and the margin you want. The price is cost divided by (1 - margin): a cost of $80 at a 40% margin needs a price of $133.33."
+   },
+   {
+    "q": "Does the calculator include tax or fees?",
+    "a": "No. Gross margin uses only the cost of goods sold \u2014 wages, rent, marketing, overheads, tax, interest, and depreciation are not subtracted. Platform fees belong to the e-commerce profit margin calculator."
+   },
+   {
+    "q": "Can margin be more than 100%?",
+    "a": "No. Gross margin can never exceed 100%, because the profit can never be larger than the selling price. Markup can exceed 100% \u2014 it does when the selling price is more than double the cost."
+   },
+   {
+    "q": "How do I work out the max cost for a target margin?",
+    "a": "Switch to the 'Find the max cost for a target margin' mode above and enter the selling price and the margin you want. The max cost is price times (1 - margin): a $100 sale at a 40% margin leaves a max cost of $60.00."
+   }
+  ],
+  "intro": "Use this free margin calculator to work out gross profit, gross margin, and markup from a selling price and a cost. As a profit margin calculator it shows the same profit three ways, so you can see how margin and markup differ and price with confidence.",
+  "meta": "Free margin calculator, profit margin calculator, and gross margin calculator: work out gross profit, gross margin, and markup from a selling price and a cost, or find the price for a target margin.",
+  "primary": "margin calculator",
+  "variants": [
+   "profit margin calculator",
+   "how to calculate profit margin",
+   "gross margin calculator",
+   "calculate profit margin"
+  ]
+ },
+ "mutual-fund-calculator": {
+  "faq": [
+   {
+    "a": "Enter the initial investment, the monthly contribution, the expected annual return, the expense ratio, and the investment period, then click Calculate. The calculator compounds the balance monthly and shows the final value, total contributions, and investment growth.",
+    "q": "How does a mutual fund calculator project my fund growth?"
+   },
+   {
+    "a": "The calculator subtracts the expense ratio from the annual return before compounding, because the fund takes its fee out of the return every year. A fund returning 8% with a 0.5% expense ratio grows at an effective 7.5% a year.",
+    "q": "How does the expense ratio affect my return?"
+   },
+   {
+    "a": "Investment growth is the final value minus the total contributions. It is the part of the ending balance that came from compounding rather than from money paid in.",
+    "q": "What is investment growth in the results?"
+   },
+   {
+    "q": "How do I calculate my mutual fund return?",
+    "a": "Enter the initial investment, monthly contribution, expected annual return, expense ratio, and investment period, then click Calculate. The calculator shows your final value, total contributions, and investment growth. Project how a mutual fund investment grows from an initial investment and monthly contributions, with the annual return reduced by the expense ratio."
+   },
+   {
+    "q": "How do I calculate my mutual fund investment?",
+    "a": "Enter the initial investment, monthly contribution, expected annual return, expense ratio, and investment period, then click Calculate. The calculator shows your final value, total contributions, and investment growth. Project how a mutual fund investment grows from an initial investment and monthly contributions, with the annual return reduced by the expense ratio."
+   }
+  ],
+  "intro": "Use this free mutual fund calculator to project how a mutual fund investment grows. As a mutual fund returns calculator it takes the initial investment, monthly contribution, expected annual return, expense ratio, and years, and shows the final value, total contributions, and investment growth.",
+  "meta": "Free mutual fund calculator: this mutual fund returns calculator projects final value, total contributions, and investment growth.",
+  "primary": "mutual fund calculator",
+  "variants": [
+   "average mutual fund return",
+   "index fund",
+   "mutual fund sip",
+   "mutual fund return"
+  ]
+ },
+ "payback-period-calculator": {
+  "faq": [
+   {
+    "a": "Enter the initial investment and the annual cash flow, then click Calculate. The payback period is the initial investment divided by the annual cash flow. A $50,000 investment producing $12,500 a year pays for itself in 4 years.",
+    "q": "How do I use a payback period calculator?"
+   },
+   {
+    "a": "Shorter is generally better, because the money is at risk for less time and is free sooner to be put to work elsewhere. But payback alone is a rough screen, since it treats a dollar in year 1 the same as a dollar in year 10.",
+    "q": "Is a shorter payback period better?"
+   },
+   {
+    "a": "It ignores the time value of money and says nothing about what the investment earns after the payback point. Use it to compare options side by side and to sanity-check a project, not as the whole verdict.",
+    "q": "What does the payback period not tell me?"
+   },
+   {
+    "q": "How do I calculate my cash flow payback period?",
+    "a": "Enter the initial investment and annual cash flow, then click Calculate. The calculator shows your payback period, payback period (months), and cash flow over 10 years. Work out how long it takes an investment to pay for itself from the initial investment and the annual cash flow it produces."
+   },
+   {
+    "q": "How do I calculate my investment payback?",
+    "a": "Enter the initial investment and annual cash flow, then click Calculate. The calculator shows your payback period, payback period (months), and cash flow over 10 years. Work out how long it takes an investment to pay for itself from the initial investment and the annual cash flow it produces."
+   }
+  ],
+  "intro": "Use this free payback period calculator to work out how long an investment takes to pay for itself. It shows how to calculate payback period from the initial investment and the annual cash flow, with the result in years and months plus the cash flow over 10 years.",
+  "meta": "Free payback period calculator: learn how to calculate payback period from the initial investment and annual cash flow, in years and months.",
+  "primary": "payback period calculator",
+  "variants": [
+   "payback period for each project",
+   "discounted payback period",
+   "discounted payback",
+   "payback analysis"
+  ]
+ },
+ "roi-calculator": {
+  "faq": [
+   {
+    "a": "Enter the amount invested, the amount returned, and the years held, then click Calculate. ROI is the profit divided by the amount invested, times 100. Invest $10,000, get back $15,000, and the ROI is 50%.",
+    "q": "How do I use an ROI calculator?"
+   },
+   {
+    "a": "Annualized ROI spreads the return evenly over each year held, so returns over different holding periods can be compared. The same 50% gain is 14.47% a year over 3 years, but only 8.45% a year over 5 years.",
+    "q": "What is annualized ROI?"
+   },
+   {
+    "a": "A negative ROI means the amount returned was less than the amount invested, so the investment lost money. It is a loss, not a calculation error.",
+    "q": "What does a negative ROI mean?"
+   },
+   {
+    "q": "How do I calculate my ROI over time?",
+    "a": "Enter the amount invested, amount returned, and years held, then click Calculate. The calculator shows your net profit, return on investment (ROI), and annualized ROI. That headline figure ignores time, which is why the calculator also shows an annualized ROI: Annualized ROI = (Amount Returned / Amount Invested)^(1 / Years) \u2212 1."
+   },
+   {
+    "q": "How do I calculate my return on investment over time?",
+    "a": "Enter the amount invested, amount returned, and years held, then click Calculate. The calculator shows your net profit, return on investment (ROI), and annualized ROI. That headline figure ignores time, which is why the calculator also shows an annualized ROI: Annualized ROI = (Amount Returned / Amount Invested)^(1 / Years) \u2212 1."
+   }
+  ],
+  "intro": "Use this free roi calculator, a return on investment calculator, to work out the return for any purchase or project. Enter the amount invested, the amount returned, and the years held to see the net profit, the ROI, and the annualized ROI.",
+  "meta": "Free ROI calculator: ROI in investment \u2014 Work out return on investment, net profit, and annualized ROI from the amount invested and the amount. No sign-up.",
+  "primary": "roi calculator",
+  "variants": [
+   "roi in investment",
+   "return roi",
+   "roi return on investment",
+   "return on investment"
+  ]
+ },
+ "down-payment-calculator": {
+  "faq": [
+   {
+    "a": "Multiply the home price by the down payment percentage. The calculator shows the down payment amount, the loan amount, and the loan-to-value ratio, so you can compare down payment options side by side.",
+    "q": "How does a down payment calculator work out a down payment on a house?"
+   },
+   {
+    "a": "Your loan amount is larger and most lenders add private mortgage insurance (PMI), estimated here at 0.65% of the loan amount per year. The calculator shows the estimated monthly PMI for each down payment level.",
+    "q": "What happens if my down payment is less than 20%?"
+   },
+   {
+    "a": "Loan-to-value (LTV) is the loan amount divided by the home price, shown as a percentage. A 10% down payment means a 90% LTV. The calculator shows your LTV for the down payment you enter.",
+    "q": "What is loan-to-value ratio?"
+   },
+   {
+    "q": "How do I calculate my mortgage down payment?",
+    "a": "Enter the home purchase price and down payment, then click Calculate. The calculator shows your down payment amount, loan amount, and loan-to-value (LTV). The bigger the down payment, the smaller the loan and the less interest you pay over the life of the mortgage."
+   }
+  ],
+  "intro": "Use this free down payment calculator to work out your down payment, loan amount, and loan-to-value ratio for any home price. Enter the price and down payment percentage to see your loan amount and estimated monthly PMI in seconds.",
+  "meta": "Free down payment calculator: work out your down payment, loan amount, and LTV for any home price. Try the house down payment calculator \u2014 no sign-up.",
+  "primary": "down payment calculator",
+  "variants": [
+   "down payment estimator",
+   "down payment for a house",
+   "down payment for home",
+   "down payment car"
+  ]
+ },
+ "fha-loan-calculator": {
+  "faq": [
+   {
+    "a": "Enter the home price and down payment percentage to see the down payment amount. The calculator defaults to 3.5%, the smallest down payment this calculator uses for an FHA loan.",
+    "q": "How does this FHA loan calculator work out the down payment?"
+   },
+   {
+    "a": "The upfront mortgage insurance premium is estimated here at 1.75% of the base loan and is usually financed into the loan. The calculator shows it as a separate line and adds it to the total loan amount.",
+    "q": "What is the upfront MIP on an FHA loan?"
+   },
+   {
+    "a": "The total monthly payment shown is the monthly principal and interest plus the monthly MIP, estimated at 0.55% of the base loan per year. Property taxes and insurance are not included.",
+    "q": "What is included in the FHA loan monthly payment?"
+   },
+   {
+    "q": "How do I calculate my FHA mortgage payment?",
+    "a": "Enter the home purchase price, down payment, interest rate, and loan term, then click Calculate. The calculator shows your down payment, base loan amount, and upfront mip (1.75%, financed). Calculate your FHA loan down payment, upfront mortgage insurance premium, monthly MIP, and total monthly payment."
+   },
+   {
+    "q": "How do I calculate my FHA home?",
+    "a": "Enter the home purchase price, down payment, interest rate, and loan term, then click Calculate. The calculator shows your down payment, base loan amount, and upfront mip (1.75%, financed). That is why the FHA payment is a little higher than a conventional loan for the same price and rate: you are paying interest on the upfront MIP as well as on the home itself."
+   },
+   {
+    "q": "How do I calculate my FHA loan mortgage?",
+    "a": "Enter the home purchase price, down payment, interest rate, and loan term, then click Calculate. The calculator shows your down payment, base loan amount, and upfront mip (1.75%, financed). Calculate your FHA loan down payment, upfront mortgage insurance premium, monthly MIP, and total monthly payment."
+   }
+  ],
+  "intro": "Use this free FHA loan calculator to work out your down payment, upfront mortgage insurance premium, and monthly MIP. Enter the home price, rate, and term to see your FHA loan monthly payment in seconds.",
+  "meta": "Free FHA loan calculator: FHA mortgage payment \u2014 Work out your FHA loan payment, including the upfront MIP and monthly MIP. No sign-up.",
+  "primary": "fha loan calculator",
+  "variants": [
+   "fha mortgage payment",
+   "fha loan payment",
+   "fha payment",
+   "fha financing"
+  ]
+ },
+ "heloc-calculator": {
+  "faq": [
+   {
+    "a": "Multiply your home value by the maximum combined loan-to-value percentage, then subtract your current mortgage balance. The calculator shows the maximum credit line and the credit left after your planned draw.",
+    "q": "How does this HELOC calculator work out my credit limit?"
+   },
+   {
+    "a": "During the draw period you usually pay interest only on the amount you drew. The calculator shows that payment as the draw amount times the rate divided by 12.",
+    "q": "What is the interest-only payment on a HELOC?"
+   },
+   {
+    "a": "Once the repayment period starts, the drawn balance is paid back like a normal loan, so the payment includes principal as well as interest. The calculator shows both payments so you can plan for the jump.",
+    "q": "How is the HELOC repayment payment different?"
+   },
+   {
+    "q": "Can I use a HELOC to pay off my mortgage faster?",
+    "a": "Yes. You draw from the credit line and put the lump sum toward your mortgage principal, which cuts the interest the mortgage charges. On a $500,000 home with a $300,000 mortgage at an 80% limit, the credit line is $100,000. Drawing $50,000 at 8.5% costs $354.17 a month interest-only during the draw period, then $433.91 a month over 20 years once repayment starts, so the plan only works if that repayment payment fits your budget, and the rate is usually variable."
+   },
+   {
+    "a": "A HELOC is a revolving line of credit you draw from as needed during a draw period, usually at a variable rate, so you only pay interest on the amount you have actually borrowed. A home equity loan gives you a single lump sum up front at a fixed rate, repaid in equal monthly payments of principal and interest over a set term. Choose a HELOC when you need flexible access to funds over time, and a home equity loan when you want one fixed amount with predictable payments.",
+    "q": "What is the difference between a HELOC and a home equity loan?"
+   },
+   {
+    "a": "Most HELOC lenders cap combined loan-to-value at 80% to 85%, meaning your mortgage balance plus the HELOC credit line cannot exceed 80% to 85% of your home's value. Your equity is the home's value minus what you still owe on the mortgage, so a larger equity cushion usually qualifies you for a bigger credit line and a lower rate. This calculator uses the maximum CLTV you enter to work out your credit limit as home value times max CLTV minus your current mortgage balance.",
+    "q": "What combined loan-to-value (CLTV) limit do most HELOC lenders require?"
+   },
+   {
+    "a": "Under IRS Publication 936, HELOC interest is generally deductible only when the borrowed funds are used to buy, build, or substantially improve the home that secures the loan. Interest on money used for other purposes, such as paying off credit cards or funding a holiday, is generally not deductible. This is general information only, not tax advice, so check your own situation with a qualified tax professional before claiming a deduction.",
+    "q": "Are HELOC interest payments tax-deductible?"
+   }
+  ],
+  "intro": "Use this free HELOC calculator to work out your maximum credit line, available credit, and monthly payments. Enter your home value and mortgage balance to see how much you can borrow with a HELOC and what each phase costs.",
+  "meta": "See how much home equity you can borrow with a HELOC (80%-85% CLTV), interest-only draw period payments, and full principal-and-interest repayment costs.",
+  "primary": "heloc calculator",
+  "variants": [
+   "heloc payment",
+   "payment for home equity line of credit",
+   "heloc estimate",
+   "heloc loan"
+  ]
+ },
+ "home-equity-loan-calculator": {
+  "faq": [
+   {
+    "a": "This calculator uses an 80% limit: multiply your home value by 80% and subtract your current mortgage balance. The result is shown as the maximum available to borrow.",
+    "q": "How does a home equity loan calculator work out how much I can borrow?"
+   },
+   {
+    "a": "Combined loan-to-value is your first mortgage plus the home equity loan, divided by the home value. The calculator shows it as a percentage so you can see how much of the home is financed in total.",
+    "q": "What is combined loan-to-value?"
+   },
+   {
+    "a": "Total interest paid is the monthly payment times the number of payments, minus the loan amount. The calculator also shows the total amount paid over the full term.",
+    "q": "What does the total interest paid include?"
+   },
+   {
+    "q": "How do I calculate my home equity payment estimator?",
+    "a": "Enter the current home value, current mortgage balance, home equity loan amount, interest rate, and loan term, then click Calculate. The calculator shows your maximum available to borrow (80% LTV), combined loan-to-value, and monthly payment. See how much you can borrow against your home equity, your combined loan-to-value, and your monthly payment and total interest."
+   },
+   {
+    "q": "How do I calculate my home equity mortgage?",
+    "a": "Enter the current home value, current mortgage balance, home equity loan amount, interest rate, and loan term, then click Calculate. The calculator shows your maximum available to borrow (80% LTV), combined loan-to-value, and monthly payment. A home equity loan is a lump-sum second mortgage: you borrow a fixed amount against the equity in your home and pay it back in fixed monthly payments."
+   },
+   {
+    "q": "How do I calculate my home equity rate?",
+    "a": "Enter the current home value, current mortgage balance, home equity loan amount, interest rate, and loan term, then click Calculate. The calculator shows your maximum available to borrow (80% LTV), combined loan-to-value, and monthly payment. Staying at or under 80% combined is the usual comfort zone, and borrowing beyond it typically means a higher rate or no approval at all."
+   }
+  ],
+  "intro": "Use this free home equity loan calculator to work out how much you can borrow against your home and what it costs each month. Enter your home value, mortgage balance, and rate to see your payment and total interest.",
+  "meta": "Free home equity loan: Work out your home equity loan payment, total interest, and combined loan-to-value. Try the home equity payment estimator \u2014 no sign-up.",
+  "primary": "home equity loan calculator",
+  "variants": [
+   "home equity payment estimator",
+   "home equity home loan",
+   "home loan",
+   "home equity finance"
+  ]
+ },
+ "house-affordability-calculator": {
+  "faq": [
+   {
+    "a": "Enter your annual gross income, monthly debts, down payment, rate, and term. The calculator applies the 28% and 36% rules and shows your maximum monthly housing payment and maximum home price.",
+    "q": "How does a house affordability calculator work out how much house I can afford?"
+   },
+   {
+    "a": "The 28% rule says housing costs should stay under 28% of gross monthly income, and the 36% rule says all debts together should stay under 36%. The calculator uses the smaller of the two limits.",
+    "q": "What are the 28% and 36% rules?"
+   },
+   {
+    "a": "Yes. Taxes, insurance, and HOA dues come out of the housing budget first, and only what is left can go toward principal and interest. The calculator subtracts them before working out the maximum loan.",
+    "q": "Do property taxes and insurance count toward affordability?"
+   },
+   {
+    "q": "How do I calculate my home loan affordability?",
+    "a": "Enter the annual gross income, other monthly debt payments, down payment saved, interest rate, loan term, annual property taxes, annual homeowners insurance, and monthly HOA dues, then click Calculate. The calculator shows your max monthly housing payment (28% rule), max home price, and max loan amount. The 36% rule says all debts together, housing plus car loans, student loans, and cards, should stay under 36%."
+   },
+   {
+    "q": "How do I calculate my housing loan affordability?",
+    "a": "Enter the annual gross income, other monthly debt payments, down payment saved, interest rate, loan term, annual property taxes, annual homeowners insurance, and monthly HOA dues, then click Calculate. The calculator shows your max monthly housing payment (28% rule), max home price, and max loan amount. The 28% rule says housing costs \u2014 principal, interest, taxes, insurance, and HOA \u2014 should stay under 28% of your gross monthly income."
+   }
+  ],
+  "intro": "Use this free house affordability calculator to work out how much house you can afford from your income and debts. Enter your income, down payment, and rate to see your maximum home price and monthly payment.",
+  "meta": "Free house affordability calculator: rent how much can i afford \u2014 See the most house your income can carry, using the 28/36 affordability rules. No sign-up.",
+  "primary": "house affordability calculator",
+  "variants": [
+   "rent how much can i afford",
+   "affordability for rent",
+   "home affordability",
+   "home loan affordability"
+  ]
+ },
+ "mortgage-payoff-calculator": {
+  "faq": [
+   {
+    "a": "An extra payment goes straight to principal, so it shrinks the balance that all future interest is charged on. The calculator runs a month-by-month simulation and shows the months saved and total interest saved.",
+    "q": "How does a mortgage payoff calculator show extra payments saving interest?"
+   },
+   {
+    "a": "Enter your balance, rate, years left, and extra monthly payment. The calculator shows your new payoff time, the months saved, and your new monthly payment.",
+    "q": "How much faster will I pay off my mortgage?"
+   },
+   {
+    "a": "With no extra payment the payoff time is the same as the years left on the mortgage and the interest saved is zero. The calculator shows that so you can compare it with any extra payment amount.",
+    "q": "What if I make no extra payment?"
+   },
+   {
+    "q": "How do I calculate my early pay off mortgage?",
+    "a": "Enter the current mortgage balance, interest rate, years left on mortgage, and extra payment each month, then click Calculate. The calculator shows your new monthly payment, time to pay off, and months saved. The effect compounds month after month, which is why a modest extra payment can cut years off a loan: $200 extra a month on a $300,000 mortgage at 6.5% with 25 years left pays it off 57 months early and saves about $68,042 in interest."
+   },
+   {
+    "q": "How do I calculate my mortgage early payoff?",
+    "a": "Enter the current mortgage balance, interest rate, years left on mortgage, and extra payment each month, then click Calculate. The calculator shows your new monthly payment, time to pay off, and months saved. The effect compounds month after month, which is why a modest extra payment can cut years off a loan: $200 extra a month on a $300,000 mortgage at 6.5% with 25 years left pays it off 57 months early and saves about $68,042 in interest."
+   },
+   {
+    "q": "How do I calculate my loan payoff estimator?",
+    "a": "Enter the current mortgage balance, interest rate, years left on mortgage, and extra payment each month, then click Calculate. The calculator shows your new monthly payment, time to pay off, and months saved. The effect compounds month after month, which is why a modest extra payment can cut years off a loan: $200 extra a month on a $300,000 mortgage at 6.5% with 25 years left pays it off 57 months early and saves about $68,042 in interest."
+   },
+   {
+    "q": "How do I calculate my mortgage payment pay extra?",
+    "a": "Enter the current mortgage balance, interest rate, years left on mortgage, and extra payment each month, then click Calculate. The calculator shows your new monthly payment, time to pay off, and months saved. See how extra monthly payments shorten your mortgage, how many months you save, and how much interest you avoid paying."
+   },
+   {
+    "q": "How do I calculate my mortgage payoff faster?",
+    "a": "Enter the current mortgage balance, interest rate, years left on mortgage, and extra payment each month, then click Calculate. The calculator shows your new monthly payment, time to pay off, and months saved. Find out how much faster your mortgage disappears with extra monthly payments."
+   }
+  ],
+  "intro": "Use this free mortgage payoff calculator to see how extra monthly payments shorten your mortgage. Enter your balance, rate, and extra payment to find your new payoff date and total interest saved in seconds.",
+  "meta": "Free mortgage payoff calculator: early pay off mortgage \u2014 Find out how much faster your mortgage disappears with extra monthly payments. No sign-up.",
+  "primary": "mortgage payoff calculator",
+  "variants": [
+   "early pay off mortgage",
+   "pay down mortgage",
+   "mortgage pay off faster",
+   "mortgage extra payment"
+  ]
+ },
+ "rent-calculator": {
+  "faq": [
+   {
+    "a": "The 30% rule says rent should stay at or under 30% of your gross monthly income. Enter your monthly income and the calculator shows the maximum affordable rent.",
+    "q": "How does a rent calculator work out how much rent I can afford?"
+   },
+   {
+    "a": "Rent burden is your current rent divided by your monthly income, shown as a percentage. At 30% you are at the affordability line, and above it you are rent-burdened.",
+    "q": "What is rent burden?"
+   },
+   {
+    "a": "The calculator shows your annual rent cost, which is your monthly rent times 12. That makes it easy to compare a cheaper place against the cost of a longer commute.",
+    "q": "How much rent do I pay in a year?"
+   },
+   {
+    "q": "How do I calculate my income and rent?",
+    "a": "Enter the monthly gross income and current monthly rent, then click Calculate. The calculator shows your max affordable rent (30% rule), rent burden, and monthly leftover after rent. Check how much rent you can afford on your income, what share of your pay your current rent takes, and what is left over each month."
+   },
+   {
+    "q": "How do I calculate my rent budget?",
+    "a": "Enter the monthly gross income and current monthly rent, then click Calculate. The calculator shows your max affordable rent (30% rule), rent burden, and monthly leftover after rent. At 30% you are at the line; above it you are rent-burdened, and above 50% you are severely burdened, which is the point where most budgets start breaking."
+   }
+  ],
+  "intro": "Use this free rent calculator to work out how much rent you can afford on your income. Enter your monthly income and current rent to see your affordable rent, rent burden, and what is left over each month.",
+  "meta": "Free rent calculator: work out how much rent you can afford on your income. Try the how much rent can I afford calculator \u2014 no sign-up.",
+  "primary": "rent calculator",
+  "variants": [
+   "rent estimate",
+   "income and rent",
+   "rent budget",
+   "rent based on income"
+  ]
+ },
+ "rent-vs-buy-calculator": {
+  "faq": [
+   {
+    "a": "The monthly cost to buy is principal and interest plus property taxes, homeowners insurance, and HOA dues. This rent vs buy calculator shows it next to the monthly rent so you can compare the two directly.",
+    "q": "What is included in the monthly cost to buy?"
+   },
+   {
+    "a": "Every mortgage payment pays down a little principal, and the calculator shows the equity built over the years you plan to stay. Rent builds no equity, so the net cost of buying subtracts the equity built.",
+    "q": "Why does buying build equity while renting does not?"
+   },
+   {
+    "a": "Over a short stay, the down payment and higher monthly cost are not repaid by the small amount of equity built, so renting usually wins. Over a long stay the equity grows, so buying can come out ahead.",
+    "q": "How does how long I stay change the answer?"
+   },
+   {
+    "q": "Should I rent or buy?",
+    "a": "Enter the home purchase price, down payment, interest rate, loan term, annual property taxes, annual homeowners insurance, monthly HOA dues, monthly rent, and years you plan to stay, then click Calculate. The calculator shows your monthly cost to buy, monthly rent, and monthly difference (buy - rent)."
+   }
+  ],
+  "intro": "Use this free rent vs buy calculator to compare renting and buying over the years you plan to stay. Enter the home price, rate, and rent to see monthly costs, equity built, and the net cost of each choice.",
+  "meta": "Free rent vs buy calculator: compare renting and buying over the years you plan to stay. Try the should I rent or buy a house calculator \u2014 no sign-up.",
+  "primary": "rent vs buy calculator",
+  "variants": [
+   "rent or buy",
+   "rent versus buy",
+   "rent vs purchase",
+   "buying versus leasing a car"
+  ]
+ },
+ "va-mortgage-calculator": {
+  "faq": [
+   {
+    "a": "No. A VA loan needs no down payment, and this VA mortgage calculator defaults to 0%. You can still enter a down payment, and it shrinks the loan, the funding fee, and the monthly payment.",
+    "q": "Do I need a down payment for a VA loan?"
+   },
+   {
+    "a": "The VA funding fee is a one-time charge estimated here at 2.15% of the loan for first-time use and 3.3% for later use. It is usually financed into the loan, and the calculator shows it as a separate line.",
+    "q": "What is the VA funding fee?"
+   },
+   {
+    "a": "No. A VA loan never charges private mortgage insurance, even with no down payment. The calculator shows PMI as $0.00, and the monthly payment is principal and interest only.",
+    "q": "Does a VA loan have PMI?"
+   },
+   {
+    "q": "How do I calculate my VA mortgage payment?",
+    "a": "Enter the home purchase price, down payment, interest rate, loan term, and first time using VA loan?, then click Calculate. The calculator shows your down payment, VA funding fee (2.15%), and total loan amount. Calculate your VA loan funding fee, total loan amount, and monthly payment \u2014 with no down payment required and no PMI."
+   },
+   {
+    "q": "How do I calculate my VA home payment?",
+    "a": "Enter the home purchase price, down payment, interest rate, loan term, and first time using VA loan?, then click Calculate. The calculator shows your down payment, VA funding fee (2.15%), and total loan amount. Calculate your VA loan funding fee, total loan amount, and monthly payment \u2014 with no down payment required and no PMI."
+   }
+  ],
+  "intro": "Use this free VA mortgage calculator to work out your funding fee, total loan amount, and monthly payment. Enter the home price, rate, and term to see your VA loan payment with no PMI and no down payment required.",
+  "meta": "Free VA mortgage calculator: VA home loan payment \u2014 Work out your VA loan payment, funding fee, and total loan \u2014 no PMI, no down payment needed. No sign-up.",
+  "primary": "va mortgage calculator",
+  "variants": [
+   "va home loan payment",
+   "va mortgage payment",
+   "va home mortgage",
+   "veterans mortgage"
+  ]
+ },
+ "ira-calculator": {
+  "primary": "ira calculator",
+  "variants": [
+   "ira distribution",
+   "ira estimator",
+   "ira account",
+   "growth of ira"
+  ],
+  "intro": "Use this free IRA calculator to project your IRA balance at retirement from your current savings, yearly contributions, and expected return. See your total contributions, investment growth, and the after-tax value of your nest egg.",
+  "meta": "Free IRA calculator: IRA distribution \u2014 Project your IRA balance at retirement and see what it is worth after tax. No sign-up.",
+  "faq": [
+   {
+    "q": "How does this IRA calculator work out my balance at retirement?",
+    "a": "Enter your current age, retirement age, current balance, annual contribution, and expected return, then click Calculate. The calculator shows your projected balance, total contributions, and investment growth."
+   },
+   {
+    "q": "What is the after-tax value of an IRA?",
+    "a": "The after-tax value is your projected balance minus the estimated tax at withdrawal, using the tax rate you enter. The calculator shows both figures so you can see what your IRA is really worth for retirement spending."
+   },
+   {
+    "q": "Does starting an IRA earlier make a big difference?",
+    "a": "Yes. The same yearly contribution started ten years earlier can be worth hundreds of thousands more at retirement, because the extra years compound every contribution several times over."
+   },
+   {
+    "q": "How do I calculate the growth of IRA?",
+    "a": "Enter the current age, target retirement age, current IRA balance, annual contribution, expected annual return, and tax rate at withdrawal, then click Calculate. The calculator shows your IRA balance at age 65, total contributions, and investment growth. A lower withdrawal tax rate, or years of tax-free growth in a Roth IRA, can change that final figure by tens of thousands of dollars."
+   },
+   {
+    "q": "How do I calculate my withdrawal IRA?",
+    "a": "Enter the current age, target retirement age, current IRA balance, annual contribution, expected annual return, and tax rate at withdrawal, then click Calculate. The calculator shows your IRA balance at age 65, total contributions, and investment growth. A lower withdrawal tax rate, or years of tax-free growth in a Roth IRA, can change that final figure by tens of thousands of dollars."
+   }
+  ]
+ },
+ "pension-calculator": {
+  "primary": "pension calculator",
+  "variants": [
+   "pension estimator",
+   "monthly pension plan",
+   "current value of pension",
+   "pension value"
+  ],
+  "intro": "Use this free pension calculator to work out your yearly and monthly pension from your years of service, final salary, and benefit multiplier. See your pension replacement rate and your estimated lifetime pension payout.",
+  "meta": "Free pension calculator: work out your yearly and monthly pension from years of service, salary, and multiplier. Try the monthly pension calculator.",
+  "faq": [
+   {
+    "q": "How does a pension calculator work out my pension?",
+    "a": "Most pensions use one formula: years of service times the benefit multiplier times your final average salary. Enter those three numbers and the calculator shows your annual and monthly pension."
+   },
+   {
+    "q": "What is a pension replacement rate?",
+    "a": "The replacement rate is your annual pension divided by your final salary. It tells you how much of your working income the pension replaces \u2014 for example, a 60% rate covers about three-fifths of your final pay."
+   },
+   {
+    "q": "What is the lifetime pension payout?",
+    "a": "The lifetime payout is your annual pension multiplied by the years from your retirement age to your life expectancy. It shows the total amount you can expect to collect over your retirement."
+   },
+   {
+    "q": "How do I calculate my pension benefits?",
+    "a": "Enter the years of service, final average salary, benefit multiplier, retirement age, and life expectancy, then click Calculate. The calculator shows your annual pension, monthly pension, and pension replacement rate. Work out your yearly and monthly pension from your years of service, final salary, and benefit multiplier \u2014 plus the lifetime payout."
+   },
+   {
+    "q": "How do I calculate my pension savings?",
+    "a": "Enter the years of service, final average salary, benefit multiplier, retirement age, and life expectancy, then click Calculate. The calculator shows your annual pension, monthly pension, and pension replacement rate. A 60% replacement rate means the pension covers about three-fifths of your final pay, so most retirees still need savings, Social Security, or part-time income to cover the rest."
+   }
+  ]
+ },
+ "rmd-calculator": {
+  "primary": "rmd calculator",
+  "variants": [
+   "ira required minimum distribution",
+   "required minimum distribution",
+   "ira minimum distribution",
+   "ira rmd"
+  ],
+  "intro": "Use this free RMD calculator to work out your required minimum distribution for the year. Enter your prior year-end account balance and your life expectancy factor to see your yearly and monthly RMD and the balance left after.",
+  "meta": "Free required minimum distribution (RMD) calculator: IRA required minimum distribution \u2014 Work out your required minimum distribution from your. No sign-up.",
+  "faq": [
+   {
+    "q": "How does the RMD calculator work?",
+    "a": "Divide your account balance at the end of the previous year by your life expectancy factor. Enter those two numbers and the calculator shows your RMD for the year, the monthly amount, and the balance left after."
+   },
+   {
+    "q": "What is the life expectancy factor?",
+    "a": "The life expectancy factor is the divisor paired with your age in the IRS Uniform Lifetime Table. The factor gets smaller as you get older, so the required withdrawal grows as a share of the balance each year."
+   },
+   {
+    "q": "Can I take my RMD monthly instead of all at once?",
+    "a": "Yes. The calculator shows the monthly RMD, which is simply the yearly distribution divided by twelve, so you can see what the same withdrawal looks like as a monthly amount."
+   },
+   {
+    "q": "How do I calculate my beneficiary RMD?",
+    "a": "Enter the account balance on dec 31 last year, age this year, and life expectancy factor, then click Calculate. The calculator shows your required minimum distribution, monthly RMD, and balance after RMD. Enter the factor that matches your age this year; if your spouse is your sole beneficiary and is more than ten years younger, a different table applies, so check which table fits your situation."
+   },
+   {
+    "q": "How do I calculate my RMD IRS?",
+    "a": "Enter the account balance on dec 31 last year, age this year, and life expectancy factor, then click Calculate. The calculator shows your required minimum distribution, monthly RMD, and balance after RMD. The life expectancy factor comes from the IRS Uniform Lifetime Table, which pairs each age with a divisor \u2014 the factor gets smaller as you get older, so the required withdrawal grows as a share of the balance each year."
+   },
+   {
+    "q": "How do I calculate my RMD by age?",
+    "a": "Enter the account balance on dec 31 last year, age this year, and life expectancy factor, then click Calculate. The calculator shows your required minimum distribution, monthly RMD, and balance after RMD. The life expectancy factor comes from the IRS Uniform Lifetime Table, which pairs each age with a divisor \u2014 the factor gets smaller as you get older, so the required withdrawal grows as a share of the balance each year."
+   },
+   {
+    "q": "How do I calculate my RMD amount?",
+    "a": "Enter the account balance on dec 31 last year, age this year, and life expectancy factor, then click Calculate. The calculator shows your required minimum distribution, monthly RMD, and balance after RMD. A required minimum distribution is the smallest amount you must withdraw from a retirement account each year once distributions begin."
+   },
+   {
+    "q": "How do I calculate my required minimum distribution IRS?",
+    "a": "Enter the account balance on dec 31 last year, age this year, and life expectancy factor, then click Calculate. The calculator shows your required minimum distribution, monthly RMD, and balance after RMD. The life expectancy factor comes from the IRS Uniform Lifetime Table, which pairs each age with a divisor \u2014 the factor gets smaller as you get older, so the required withdrawal grows as a share of the balance each year."
+   }
+  ]
+ },
+ "roth-ira-calculator": {
+  "primary": "roth ira calculator",
+  "variants": [
+   "roth ira estimate",
+   "roth account",
+   "phase out of roth ira",
+   "roth ira contribution"
+  ],
+  "intro": "Use this free Roth IRA calculator to project your Roth IRA balance at retirement from your current savings, yearly contributions, and expected return. See your total contributions and the tax-free investment growth your account builds.",
+  "meta": "Free Roth IRA: Project your Roth IRA balance at retirement \u2014 contributions and growth come out tax-free. Try the Roth IRA estimate \u2014 no sign-up.",
+  "faq": [
+   {
+    "q": "How does this Roth IRA calculator work out my balance at retirement?",
+    "a": "Enter your current age, retirement age, current balance, annual contribution, and expected return, then click Calculate. The calculator shows your projected balance, total contributions, and tax-free growth."
+   },
+   {
+    "q": "What is the difference between a Roth IRA and a traditional IRA?",
+    "a": "Roth IRA contributions are made with after-tax dollars, so the money \u2014 contributions and all the growth \u2014 comes out tax-free in retirement. A traditional IRA is funded pre-tax, so the balance is taxed when you withdraw it."
+   },
+   {
+    "q": "Does starting a Roth IRA earlier make a big difference?",
+    "a": "Yes. The same yearly contribution started ten years earlier can be worth hundreds of thousands more at retirement, because the extra years compound every contribution several times over."
+   },
+   {
+    "q": "How do I calculate my Roth account?",
+    "a": "Enter the current age, target retirement age, current Roth IRA balance, annual contribution, and expected annual return, then click Calculate. The calculator shows your Roth IRA balance at age 65, total contributions, and tax-free investment growth. A Roth IRA grows the same way as any investment account: your current balance compounds and each yearly contribution compounds after it is deposited."
+   },
+   {
+    "q": "How do I calculate my Roth IRA contribution?",
+    "a": "Enter the current age, target retirement age, current Roth IRA balance, annual contribution, and expected annual return, then click Calculate. The calculator shows your Roth IRA balance at age 65, total contributions, and tax-free investment growth. Project your Roth IRA balance at retirement from your current savings, yearly contributions, and expected return \u2014 growth comes out tax-free."
+   },
+   {
+    "q": "How do I calculate my Roth IRA returns?",
+    "a": "Enter the current age, target retirement age, current Roth IRA balance, annual contribution, and expected annual return, then click Calculate. The calculator shows your Roth IRA balance at age 65, total contributions, and tax-free investment growth. Project your Roth IRA balance at retirement from your current savings, yearly contributions, and expected return \u2014 growth comes out tax-free."
+   },
+   {
+    "q": "How do I calculate my Roth IRA growth?",
+    "a": "Enter the current age, target retirement age, current Roth IRA balance, annual contribution, and expected annual return, then click Calculate. The calculator shows your Roth IRA balance at age 65, total contributions, and tax-free investment growth. Project your Roth IRA balance at retirement from your current savings, yearly contributions, and expected return \u2014 growth comes out tax-free."
+   },
+   {
+    "q": "How do I calculate my Roth IRA investment?",
+    "a": "Enter the current age, target retirement age, current Roth IRA balance, annual contribution, and expected annual return, then click Calculate. The calculator shows your Roth IRA balance at age 65, total contributions, and tax-free investment growth. A Roth IRA grows the same way as any investment account: your current balance compounds and each yearly contribution compounds after it is deposited."
+   }
+  ]
+ },
+ "social-security-calculator": {
+  "primary": "social security calculator",
+  "variants": [
+   "quick for social security",
+   "social security benefits how much will i get",
+   "social security payments",
+   "retirement social security"
+  ],
+  "intro": "Use this free Social Security calculator to estimate your monthly benefit at any claiming age, starting from your benefit at full retirement age. Compare claiming early with waiting, and see your annual and lifetime benefit totals.",
+  "meta": "Free Social Security calculator: estimate your monthly benefit at any claiming age. Try the Social Security benefit calculator.",
+  "faq": [
+   {
+    "q": "How does a Social Security calculator estimate my benefit?",
+    "a": "Enter your monthly benefit at full retirement age, your full retirement age, and the age you plan to claim. The calculator adjusts the benefit for your claiming age and shows the monthly, annual, and lifetime totals."
+   },
+   {
+    "q": "What happens if I claim Social Security early?",
+    "a": "Claiming early reduces your monthly benefit. The calculator applies the reduction month by month \u2014 for example, claiming at 62 instead of 67 cuts the benefit by about 30% \u2014 and shows the smaller monthly and lifetime totals."
+   },
+   {
+    "q": "What happens if I wait to claim Social Security?",
+    "a": "Waiting past full retirement age raises your monthly benefit, up to age 70. The calculator applies the increase month by month and shows how much larger your monthly, annual, and lifetime benefits become."
+   },
+   {
+    "q": "How do I calculate my social security age?",
+    "a": "Enter the monthly benefit at full retirement age, full retirement age, age you claim benefits, and life expectancy, then click Calculate. The calculator shows your monthly benefit at age 62, annual benefit, and estimated lifetime benefits. Estimate your monthly Social Security benefit at any claiming age, from your benefit at full retirement age \u2014 plus your annual and lifetime totals."
+   },
+   {
+    "q": "How do I calculate my SSA retirement age?",
+    "a": "Enter the monthly benefit at full retirement age, full retirement age, age you claim benefits, and life expectancy, then click Calculate. The calculator shows your monthly benefit at age 62, annual benefit, and estimated lifetime benefits. Estimate your monthly Social Security benefit at any claiming age, from your benefit at full retirement age \u2014 plus your annual and lifetime totals."
+   },
+   {
+    "q": "How much social security will I get at 67?",
+    "a": "Enter the monthly benefit at full retirement age, full retirement age, age you claim benefits, and life expectancy, then click Calculate. The calculator shows your monthly benefit at age 62, annual benefit, and estimated lifetime benefits. Claiming early costs roughly 5/9 of 1% per month for the first 36 months early, then 5/12 of 1% per month after that \u2014 claiming at 62 instead of 67 cuts the benefit by about 30%."
+   }
+  ]
+ },
+ "paycheck-calculator": {
+  "primary": "paycheck calculator",
+  "variants": [
+   "calculate my paycheck",
+   "texas paycheck calculator",
+   "net paycheck calculator",
+   "hourly paycheck calculator"
+  ],
+  "intro": "Work out your net pay per paycheck with this free paycheck calculator. Enter your gross salary, filing status, and pay frequency to see what lands in your bank account each payday after 2026 federal tax, FICA, and state tax.",
+  "meta": "Paycheck calculator (2026): work out your net pay per paycheck after 2026 federal tax brackets, FICA, and state tax. Free, no sign-up.",
+  "faq": [
+   {
+    "q": "How do I calculate my paycheck?",
+    "a": "Enter your gross annual salary, filing status, and pay frequency. The calculator applies the real 2026 federal brackets, the standard deduction, and FICA to work out your net pay per paycheck."
+   },
+   {
+    "q": "Is a paycheck calculator the same as a take-home pay calculator?",
+    "a": "Yes \u2014 a paycheck calculator and a take-home pay calculator do the same job. This one shows your net pay per paycheck, while the take-home pay calculator shows the same figure annually and monthly."
+   },
+   {
+    "q": "How much is my paycheck after taxes?",
+    "a": "It depends on your salary, filing status, and pay frequency. A single filer earning $75,000 with no state income tax takes home $2,368.94 every two weeks after $7,670 of federal tax and $5,737.50 of FICA."
+   }
+  ]
+ },
+ "va-disability-calculator": {
+  "faq": [
+   {
+    "q": "How does the VA combine multiple disability ratings?",
+    "a": "The VA does not add ratings. Under 38 CFR 4.25 it sorts them highest to lowest and combines them two at a time: each new rating applies only to the efficiency left after the earlier ones. A 50% and a 30% combine to 65%, which rounds to 70%. Every step rounds to a whole percent; only the final value rounds to the nearest 10%."
+   },
+   {
+    "q": "What is the bilateral factor?",
+    "a": "Under 38 CFR 4.26, if you have rated disabilities on both arms, both legs, or paired muscles, the VA combines those ratings first and adds 10% of the combined value before combining with your other ratings. Two 10% knee ratings combine to 19%, plus 10% (1.9%) gives 21%."
+   },
+   {
+    "q": "How much does the VA pay at 70% disability in 2026?",
+    "a": "$1,808.45 a month for a veteran with no dependents \u2014 $21,701.40 a year, tax-free. With a spouse it is $1,961.45 a month; with a spouse and one child under 18 it is $2,074.45 a month."
+   },
+   {
+    "q": "Is VA disability compensation taxable?",
+    "a": "No. VA disability compensation is tax-free at the federal level and in most states."
+   },
+   {
+    "q": "Do VA disability rates go up with dependents?",
+    "a": "At 10% and 20%, no \u2014 the rate is the same with or without dependents. At 30% and above, the rate rises with a spouse, children, or dependent parents; the full tables are on VA.gov."
+   },
+   {
+    "q": "When do the 2026 VA disability rates take effect?",
+    "a": "December 1, 2025, through November 30, 2026. They reflect the 2.8% cost-of-living adjustment. New rates take effect each December 1."
+   },
+   {
+    "q": "How much does the VA pay with dependents?",
+    "a": "At 10% and 20%, nothing extra \u2014 the rate is the same with or without dependents. At 30% and above, the rate rises: a veteran rated 70% gets $1,808.45 a month alone, $1,961.45 with a spouse, and $2,074.45 with a spouse and one child under 18. Each additional child under 18 adds $76.00 at 70%, and a spouse who needs aid and attendance adds $141.00. Dependent parents raise the rate too."
+   },
+   {
+    "q": "What is SMC-K?",
+    "a": "Special Monthly Compensation (SMC-K) pays $139.87 a month for the loss of use of a creative organ or an anatomical loss, on top of the standard compensation. Higher SMC levels pay more for more severe cases. This calculator does not compute SMC \u2014 it covers the standard combined rating and monthly compensation only."
+   },
+   {
+    "q": "When will the 2027 VA disability rates come out?",
+    "a": "The Social Security Administration announced a 3.6% cost-of-living adjustment for 2027 on October 14, 2026. The VA has not published official 2027 disability rates yet, and this page publishes no 2027 estimates. The 2026 rates run through November 30, 2026, and new rates take effect each December 1."
+   }
+  ],
+  "intro": "Use this free VA disability calculator to combine your ratings the way the VA does \u2014 highest first, each new rating applied to the efficiency that is left \u2014 and see your 2026 monthly compensation. Enter up to six rated conditions; if any affect both arms or both legs, mark the side and the calculator adds the bilateral factor.",
+  "meta": "Free VA disability calculator: combine your ratings the official way (38 CFR 4.25 + bilateral factor) and see your 2026 monthly pay, tax-free. No sign-up.",
+  "primary": "va disability calculator",
+  "variants": [
+   "va disability rating calculator",
+   "va combined rating calculator",
+   "va disability pay calculator",
+   "va compensation calculator"
+  ]
+ }
+}

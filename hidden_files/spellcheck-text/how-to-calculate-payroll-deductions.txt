@@ -1,0 +1,32 @@
+How to Calculate Payroll Deductions — FigureQuick
+Home All Calculators About Media Kit Disclosure
+← Small Business Finance Calculators
+How to Calculate Payroll Deductions
+Payroll deductions turn gross pay into net pay: federal income tax withholding, FICA at 7.65%, state tax where it applies, and pre-tax items like a 401(k). On $1,150 of weekly gross pay, FICA alone is $87.98.
+By Jacob Levy, Founder of FigureQuick.com · Last reviewed 2026-11-19
+Gross pay vs net pay
+Gross pay is what an employee earns before anything comes out. Net pay — take-home pay — is what is left after payroll deductions. The deductions fall into two groups: taxes the employer must withhold, and voluntary deductions the employee chose. The list is the same for most employees, but the amounts depend on the pay, the employee's W-4 form, and the state. The calculation is done per pay period, so a weekly gross pay gives weekly deductions and a monthly gross pay gives monthly ones.
+The tax deductions
+Federal income tax withholding is the largest deduction for most employees. The amount depends on the employee's W-4 form — filing status, dependents, and any extra withholding requested — and on the pay frequency, so there is no single rate to quote. The employer works it out from the IRS withholding tables, and the employee can change it by filing a new W-4.
+FICA is the second deduction, and it has a fixed rate. The employee share is 7.65% of wages: Social Security tax of 6.2% of wages up to the annual wage limit set by the Social Security Administration, plus Medicare tax of 1.45% of all wages, with no cap. The employer pays the same 7.65% on top, so the total FICA on a wage is 15.3% — the same rate a self-employed person pays as self-employment tax. State income tax applies where the state levies one, and the rate and rules depend on the state; some states have no income tax at all.
+Pre-tax and post-tax deductions
+Some deductions come out before tax is calculated, and some after. Contributions to a traditional 401(k) and premiums for employer health insurance are usually pre-tax: they reduce the wages that federal income tax is calculated on, which lowers the tax withheld. Roth 401(k) contributions, by contrast, are post-tax: they come out after the tax is calculated. Other post-tax deductions include wage garnishments and some union dues. The distinction matters because a pre-tax deduction of $100 lowers the tax bill as well as the take-home pay, while a post-tax deduction of $100 lowers only the take-home pay.
+Worked example: $1,150 of weekly gross pay
+Take an employee who worked 44 hours in the week at $25 an hour — 40 hours of regular time plus 4 hours of overtime at $37.50 — for a gross pay of $1,150.00. FICA at 7.65% is $87.98. Suppose, for example, that $120.00 is withheld for federal income tax and $40.00 for state income tax — those two figures are illustrative, because the actual withholding depends on the employee's W-4 and state. With a pre-tax 401(k) contribution of $50.00, the deductions total $297.98 and the net pay is $852.02. The Commission Calculator is the place to start when pay includes commission: $25,000 of sales at a 10% rate earns $2,500.00 in commission, and with a $2,000 base salary the total pay is $4,500.00 — deductions are then calculated on that total. Payroll is also part of the fixed overhead in the break-even calculation: the Business Break-Even Calculator shows the sales volume that covers overhead, including wages. See also the pillar guide The Complete Guide to Small Business Finance: Loans, Fees, and Profit .
+Use this calculator with clients → White-label.
+Common mistakes
+The most common mistakes are confusing gross pay with take-home pay when budgeting, forgetting that Social Security tax stops at the annual wage limit while Medicare tax does not, and treating a pre-tax deduction as if it cost the full amount. Another is forgetting that commission and bonuses are wages too: they are added to gross pay first, and deductions are calculated on the total. A payslip that is checked once — gross pay, each deduction, net pay — catches most errors before they repeat for a year.
+Frequently asked questions
+What is FICA? FICA is the Federal Insurance Contributions Act tax that funds Social Security and Medicare. The employee share is 7.65% of wages: 6.2% for Social Security up to the annual wage limit, plus 1.45% for Medicare on all wages. The employer pays the same 7.65% on top.
+How much is Social Security tax? Social Security tax is 6.2% of wages, up to the annual wage limit set by the Social Security Administration. Above that limit, no more Social Security tax is withheld for the year. Medicare tax is 1.45% of all wages and has no cap.
+What is the difference between gross pay and net pay? Gross pay is what is earned before deductions; net pay is what is left after them. On $1,150.00 of weekly gross pay, FICA of $87.98 plus example federal and state withholding and a $50.00 pre-tax 401(k) contribution leave net pay of $852.02. The payslip shows each deduction separately.
+Are 401(k) contributions deducted before tax? Traditional 401(k) contributions are pre-tax: they reduce the wages that federal income tax is calculated on, which lowers the tax withheld. Roth 401(k) contributions are post-tax: they come out after the tax is calculated. Either way, the contribution reduces take-home pay.
+More Small Business Finance Calculators Business Break-Even Calculator Business Loan Calculator Business Valuation Calculator Commission Calculator Depreciation Calculator NPS Calculator SBA Loan Calculator
+← Back to all calculators
+Home About Contact FTC Affiliate Disclosure Privacy Policy Terms White-Label Calculators
+Financial Calculators Fitness & Health Calculators Math Calculators Other Calculators
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

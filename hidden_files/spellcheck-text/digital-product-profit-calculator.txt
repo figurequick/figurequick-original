@@ -1,0 +1,63 @@
+Digital Product Profit Calculator (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Digital Product Fee & Revenue Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/digital-product-profit-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← E-Commerce & Seller Tools Calculators
+Digital Product Fee & Revenue Calculator
+Use this free digital product profit calculator to price your ebook, template, or course after the platform takes its cut. Compare Lemon Squeezy, Gumroad, Shopify, and Stripe on the same sale to see your net revenue. Enter your numbers below and the calculator shows your platform fee instantly.
+Sale / Invoice Price ($) Shipping Charged ($) Product Cost (COGS) ($) Shipping Cost to You ($) Estimated Monthly Orders Fee % Override (%) Fixed Fee Override ($) International card? No Yes Currency conversion required? No Yes
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/digital-product-profit-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. E-Commerce ROAS Calculator Shopify Fee Calculator Etsy Fee Calculator Amazon FBA Fee Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in E-Commerce & Seller Tools Calculators The Complete Guide to E-Commerce Fees: eBay, Amazon, Etsy, and Shopify Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Amazon FBA Fee Calculator See what Amazon takes from every sale before you launch or reprice a product. Open Related Calculator → eBay Fee Calculator See eBay’s Final Value Fee on every sale — and what you actually pocket. Open Related Calculator → Etsy Fee Calculator See your true Etsy take-home after listing, transaction, and payment fees. Open Related Calculator → Gumroad Fee Calculator See exactly how much Gumroad takes from every digital sale. Open Related Calculator → Lemon Squeezy Fee Calculator See Lemon Squeezy’s Merchant of Record fee and your net on every sale. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Digital products have almost no cost of goods and no shipping, so the platform fee is usually the whole story. The fee on any sale is Fee = Gross × Fee% + Fixed Fee, where Gross is the sale price plus any shipping charged. Net Payout = Gross − Fee, and Net Profit = Net Payout − Product Cost − Shipping Cost — with digital goods those last two are often zero, so your margin is simply 100% minus the effective fee rate. On a $49 course sold through Lemon Squeezy at 5% + $0.50, the fee is $2.95 and you keep $46.05, a 94.0% margin.
+The platforms differ more than their headline rates suggest. Lemon Squeezy charges 5% + $0.50 all-inclusive and acts as the merchant of record, which means it handles global VAT and sales tax for you. Gumroad charges a 10% flat fee on top of card processing (2.9% + $0.50) plus a $0.30 card fee, for a combined 12.9% + $0.80 — on that same $49 course the fee is $7.12, or $4.17 more per sale than Lemon Squeezy. Stripe is cheapest per transaction at 2.9% + $0.30, but you build and host the checkout yourself, while Shopify adds a $39 monthly subscription to the same 2.9% + $0.30 rate.
+Watch the fixed fee on low prices: it is a much bigger share of a $9 template than of a $199 course. At $9, Lemon Squeezy’s $0.50 fixed fee alone is 5.6% of the price, so the effective rate is 10.6% before any other cost. If you sell mostly cheap items, a lower fixed fee matters more than a lower percentage — and if you want to net an exact amount per sale, bill the reverse invoice amount, (Desired Net + Fixed Fee) ÷ (1 − Fee%): $52.11 on a $49 course through Lemon Squeezy. Example: Sell a $100 digital product with $25 of product cost and 100 orders a month at a 5% fee plus $0.50 per order: the fee is $5.50, leaving a $94.50 payout and $69.50 profit per order — $6,950.00 a month.
+Worked example: With the sale / invoice price of $100, the shipping charged of $0, the product cost (COGS) of $25, the shipping cost to you of $0, the estimated monthly orders of 100, the fee % override of 5% and the fixed fee override of $0.5, the platform fee is $5.50.
+Frequently asked questions
+Which platform keeps the most on a digital sale? The digital product profit calculator shows that on a $49 course, Lemon Squeezy at 5% plus $0.50 takes $2.95 and you keep $46.05, a 94.0% margin. Gumroad at 12.9% plus $0.80 takes $7.12 on the same sale, or $4.17 more per sale.
+Why is the platform fee the whole story for digital products? Digital products have almost no cost of goods and no shipping, so the platform fee is usually the whole story. With those costs at zero, your margin is simply 100% minus the effective fee rate.
+Does Shopify cost more than Stripe for digital sales? Stripe is cheapest per transaction at 2.9% plus $0.30, but you build and host the checkout yourself. Shopify adds a $39 monthly subscription to the same 2.9% plus $0.30 rate.
+Methodology: uses each platform’s published fee schedule as described in “How it works” above. Platforms change their fees — confirm the current schedule on the platform’s own site.
+Last reviewed 2026-11-21 · Built by Jacob Levy, Founder of FigureQuick.com
+More E-Commerce & Seller Tools Calculators E-Commerce ROAS Calculator Shopify Fee Calculator Etsy Fee Calculator Amazon FBA Fee Calculator eBay Fee Calculator TikTok Shop Fee Calculator Gumroad Fee Calculator Lemon Squeezy Fee Calculator Shopify vs Etsy Fee & Profit Comparison Shopify vs Amazon Profit Margin Calculator Shopify vs TikTok Shop Margin Comparison Etsy vs eBay Fee & Profit Calculator Amazon vs eBay Seller Fee Calculator Gumroad vs Lemon Squeezy Fee Calculator Gumroad vs Shopify Profit Calculator E-Commerce Net Profit Margin Calculator All-in-One Marketplace Fee Comparison
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

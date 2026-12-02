@@ -1,0 +1,67 @@
+401(k) Retirement Calculator (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+401(k) Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/401k-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Personal Finance & Retirement Calculators
+401(k) Calculator
+Use this free 401k calculator to project your 401k balance at retirement and see how much free wealth your employer match compounds into. Enter your age, salary, contribution, and match to see how much your 401k will be worth. Enter your numbers below and the calculator shows your 401(k) balance at age 65 instantly.
+Current Age (yrs) Target Retirement Age (yrs) Current 401(k) Balance ($) Current Annual Salary ($) Your Contribution (% of Salary) Employer Match (% of Salary) Expected Annual Return (%)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/401k-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. FIRE Retirement Calculator Debt Payoff Calculator IRA Calculator Pension Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Personal Finance & Retirement Calculators The Complete Guide to Retirement Savings: 401(k)s, IRAs, and Social Security Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Roth IRA Calculator Project your Roth IRA balance at retirement — contributions and growth come out tax-free. Open Related Calculator → IRA Calculator Project your IRA balance at retirement and see what it is worth after tax. Open Related Calculator → Social Security Calculator Estimate your monthly Social Security benefit at any claiming age, from your full retirement age benefit. Open Related Calculator → Required Minimum Distribution (RMD) Calculator Work out your required minimum distribution from your account balance and life expectancy factor. Open Related Calculator → Pension Calculator Work out your yearly and monthly pension from your years of service and final salary. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+A 401(k) grows from three sources at once: your current balance compounding, your own contributions, and your employer's match. The future value is FV = Balance × (1 + r)^n + (Your Monthly + Employer Match) × [((1 + r)^n − 1) / r], where r is the monthly return and n is the number of months until retirement. Both contributions are monthly amounts taken as a percentage of your salary.
+The employer match is the highest-return money in the whole plan — a 4% match on a $95,000 salary is $3,800 a year of free money, and over 33 years at 8.5% it compounds into roughly $687,000. That is why the standard advice is to contribute at least enough to capture the full match before saving anywhere else.
+The 4% retirement paycheck divides the final balance by 25 and spreads it monthly: a $3.47 million nest egg supports about $11,559 a month before taxes. The result is sensitive to the return assumption and to starting early — the same contributions started at 28 instead of 32 are worth roughly $640,000 more at 65, because the extra years compound every dollar several times over. Your contribution is a percentage of salary, so it grows automatically as your pay rises, which quietly raises your savings every year. One detail to check is vesting: some employers only let you keep the full match after you have worked there a set number of years, so a job change can cost you part of it. Contributions also come out before tax, which lowers your taxable income in the year you make them. Worked example: at age 30 with a $20,000 balance, an $80,000 salary, an 8% contribution and a 3% employer match at a 7% return, you put in $533.33 a month and your employer adds $200.00, for $733.33 a month total. By age 65 the balance is $1,550,896.41 , the match alone has grown to $360,210.92 , and the 4% paycheck is $5,169.65 a month. Learn more in our guide: 401(k) Contribution Limits 2026 .
+Frequently asked questions
+How does the 401k calculator project my balance? It grows your current balance, your monthly contributions, and your employer match together at your expected annual return until your target retirement age. Both contributions are monthly amounts taken as a percentage of your salary.
+Why does the employer match matter so much? A 4% match on a $95,000 salary is $3,800 a year of free money, and over 33 years at 8.5% it compounds into roughly $687,000. That is why the standard advice is to contribute at least enough to capture the full match before saving anywhere else.
+What is the safe 4% retirement paycheck? The calculator divides the final balance by 25 and spreads it monthly: a $3.47 million nest egg supports about $11,559 a month before taxes. The result is sensitive to the return assumption and to starting early.
+How do I calculate my annual contribution limit 401(k)? Enter the current age, target retirement age, current 401 balance, current annual salary, contribution, employer match, and expected annual return, then click Calculate. The calculator shows your 401(k) balance at age 65, value of free employer match, and safe 4% retirement paycheck. Learn more in our guide: 401(k) Contribution Limits 2026.
+How do I calculate my 401(k) balance by age? Enter the current age, target retirement age, current 401 balance, current annual salary, contribution, employer match, and expected annual return, then click Calculate. The calculator shows your 401(k) balance at age 65, value of free employer match, and safe 4% retirement paycheck. A 401(k) grows from three sources at once: your current balance compounding, your own contributions, and your employer's match.
+How do I calculate my 401(k) with match? Enter the current age, target retirement age, current 401 balance, current annual salary, contribution, employer match, and expected annual return, then click Calculate. The calculator shows your 401(k) balance at age 65, value of free employer match, and safe 4% retirement paycheck. Project your 401(k) nest egg at retirement and see how much free wealth your employer match compounds into.
+How do I calculate my 401(k) compound? Enter the current age, target retirement age, current 401 balance, current annual salary, contribution, employer match, and expected annual return, then click Calculate. The calculator shows your 401(k) balance at age 65, value of free employer match, and safe 4% retirement paycheck. Project your 401(k) nest egg at retirement and see how much free wealth your employer's matching contribution compounds into.
+How do I calculate my future 401(k)? Enter the current age, target retirement age, current 401 balance, current annual salary, contribution, employer match, and expected annual return, then click Calculate. The calculator shows your 401(k) balance at age 65, value of free employer match, and safe 4% retirement paycheck. The future value is FV = Balance × (1 + r)^n + (Your Monthly + Employer Match) × [((1 + r)^n − 1) / r], where r is the monthly return and n is the number of months until retirement.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Personal Finance & Retirement Calculators FIRE Retirement Calculator Debt Payoff Calculator IRA Calculator Pension Calculator Required Minimum Distribution (RMD) Calculator Roth IRA Calculator Social Security Calculator Gratuity Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

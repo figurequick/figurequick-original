@@ -1,0 +1,67 @@
+House Affordability Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+House Affordability Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/house-affordability-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Real Estate & Mortgages Calculators
+House Affordability Calculator
+Use this free house affordability calculator to work out how much house you can afford from your income and debts. Enter your income, down payment, and rate to see your maximum home price and monthly payment. Enter your numbers below and the calculator shows your max monthly housing payment (28% rule) instantly.
+Annual Gross Income ($) Other Monthly Debt Payments ($) Down Payment Saved ($) Interest Rate (APR) (%) Loan Term (years) 30-Year Fixed 20-Year Fixed 15-Year Fixed Annual Property Taxes ($) Annual Homeowners Insurance ($) Monthly HOA Dues ($)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/house-affordability-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Mortgage Calculator Down Payment Calculator Rent vs Buy Calculator Mortgage Refinance Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Real Estate & Mortgages Calculators The Complete Guide to Mortgage Costs and Home Buying Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Rent Calculator See how much rent fits your income and what your current rent really costs you. Open Related Calculator → HELOC Calculator See how much you can borrow with a HELOC and what each phase of the loan costs. Open Related Calculator → Down Payment Calculator See what your down payment buys you: loan size, LTV, and PMI, at any percentage. Open Related Calculator → FHA Loan Calculator Work out your FHA loan payment, including the upfront MIP and monthly MIP. Open Related Calculator → Mortgage Payoff Calculator Find out how much faster your mortgage disappears with extra monthly payments. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+The 28/36 rules are the classic affordability screen lenders use. The 28% rule says housing costs — principal, interest, taxes, insurance, and HOA — should stay under 28% of your gross monthly income. The 36% rule says all debts together, housing plus car loans, student loans, and cards, should stay under 36%. This calculator takes the smaller of the two limits, so a heavy debt load lowers the house you can afford.
+Taxes, insurance, and HOA come out of the housing budget first, because they are fixed monthly costs on top of the loan. What is left is the principal-and-interest payment you can carry, and the maximum loan is that payment run backwards through the amortization formula: Loan = Payment × (1 − (1 + r) −n ) / r. Add your down payment and you get the maximum home price.
+These are ceilings, not targets. A $120,000 income supports about a $416,000 home at 6.5% with $60,000 down, but buying at the ceiling leaves no slack for repairs, rate changes, or a smaller paycheck. Most buyers are more comfortable a step below the maximum, especially if the home needs work or the income is variable.
+Example: On $85,000 of annual income with $650 of other monthly debts, $40,000 saved for a down payment, a 7% rate over 30 years, $3,600 of annual taxes, $1,500 of insurance, and $100 of monthly HOA dues, the maximum monthly housing payment is $1,900.00 and the maximum home price is $246,672.91.
+Learn more in our guide: How Much House Can I Afford? .
+Worked example: With the annual gross income of $120,000, the other monthly debt payments of $400, the down payment saved of $60,000, the interest rate (APR) of 6.5%, the loan term (years) of 30-Year Fixed, the annual property taxes of $4,800, the annual homeowners insurance of $1,800 and the monthly HOA dues of $0, the max monthly housing payment (28% rule) is $2,800.00.
+Frequently asked questions
+How does a house affordability calculator work out how much house I can afford? Enter your annual gross income, monthly debts, down payment, rate, and term. The calculator applies the 28% and 36% rules and shows your maximum monthly housing payment and maximum home price.
+What are the 28% and 36% rules? The 28% rule says housing costs should stay under 28% of gross monthly income, and the 36% rule says all debts together should stay under 36%. The calculator uses the smaller of the two limits.
+Do property taxes and insurance count toward affordability? Yes. Taxes, insurance, and HOA dues come out of the housing budget first, and only what is left can go toward principal and interest. The calculator subtracts them before working out the maximum loan.
+How do I calculate my home loan affordability? Enter the annual gross income, other monthly debt payments, down payment saved, interest rate, loan term, annual property taxes, annual homeowners insurance, and monthly HOA dues, then click Calculate. The calculator shows your max monthly housing payment (28% rule), max home price, and max loan amount. The 36% rule says all debts together, housing plus car loans, student loans, and cards, should stay under 36%.
+How do I calculate my housing loan affordability? Enter the annual gross income, other monthly debt payments, down payment saved, interest rate, loan term, annual property taxes, annual homeowners insurance, and monthly HOA dues, then click Calculate. The calculator shows your max monthly housing payment (28% rule), max home price, and max loan amount. The 28% rule says housing costs — principal, interest, taxes, insurance, and HOA — should stay under 28% of your gross monthly income.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Real Estate & Mortgages Calculators Rental Property ROI Calculator Mortgage Refinance Calculator House Flipping Calculator Down Payment Calculator FHA Loan Calculator HELOC Calculator Home Equity Loan Calculator Mortgage Payoff Calculator Rent Calculator Rent vs Buy Calculator VA Mortgage Calculator Stamp Duty Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

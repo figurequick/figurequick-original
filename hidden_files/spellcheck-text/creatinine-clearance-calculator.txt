@@ -1,0 +1,64 @@
+Creatinine Clearance Calculator (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Creatinine Clearance Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/creatinine-clearance-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Fitness & Health Calculators
+Creatinine Clearance Calculator
+Use this free creatinine clearance calculator to estimate kidney function with the Cockcroft-Gault equation, from your age, weight, sex, and serum creatinine. The result is read in mL/min against the usual bands, from 90 to 120 for normal down to below 15 for kidney failure. Enter your numbers below and the calculator shows your creatinine clearance instantly.
+Age (Years) Body Weight (kg) Serum Creatinine (mg/dL) Sex Male Female
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/creatinine-clearance-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. BMI Calculator Calorie Calculator Body Fat Calculator BMR Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Fitness & Health Calculators The Complete Guide to Fitness and Health: BMI, Calories, and Training Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → GFR Calculator Compare CKD-EPI 2021 and MDRD kidney function estimates side by side. Open Related Calculator → eGFR Calculator Estimate kidney function with the CKD-EPI 2021 equation. Open Related Calculator → BMI Calculator Calculate your Body Mass Index and see your weight category. Open Related Calculator → Body Fat Calculator Estimate body fat percentage with the U.S. Navy tape-measure method. Open Related Calculator → Calorie Calculator Your maintenance calories, resting BMR, daily macro targets, and 12-week weight projection from the Mifflin-St Jeor equation. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Creatinine clearance is an estimate of how much blood the kidneys filter each minute, worked out from the creatinine in a blood test. The Cockcroft-Gault equation is CrCl = (140 − age) × weight in kg / (72 × serum creatinine in mg/dL), multiplied by 0.85 for women, because women on average have less muscle mass and so produce less creatinine.
+The result is read against the usual bands: 90 to 120 mL/min is normal, 60 to 89 is mildly reduced, 30 to 59 is moderately reduced, 15 to 29 is severely reduced, and below 15 is kidney failure. A single low value is not a diagnosis — kidney disease is only diagnosed when the value stays below 60 for at least three months, or when there are other signs of kidney damage.
+Creatinine clearance assumes stable kidney function and a steady creatinine level, so it is less reliable during acute illness, in pregnancy, and in people with very high or low muscle mass. To convert pounds to kilograms, divide by 2.2; to convert creatinine from micromoles per liter, divide by 88.4. Worked example: a 65-year-old man weighing 70 kg with a serum creatinine of 1.2 mg/dL has a creatinine clearance of (140 − 65) × 70 / (72 × 1.2) = 60.8 mL/min , which is mildly reduced (60–89) .
+Frequently asked questions
+What is creatinine clearance? Creatinine clearance is an estimate of how much blood the kidneys filter each minute, worked out from the creatinine in a blood test. The Cockcroft-Gault equation is (140 − age) × weight in kg / (72 × serum creatinine in mg/dL), multiplied by 0.85 for women.
+What is a normal creatinine clearance? The creatinine clearance calculator shows a normal result as roughly 90 to 120 mL/min. Values of 60 to 89 are mildly reduced, 30 to 59 moderately reduced, 15 to 29 severely reduced, and below 15 is kidney failure.
+How is creatinine clearance different from eGFR? Creatinine clearance from Cockcroft-Gault is an older estimate that uses body weight, while eGFR from the CKD-EPI 2021 equation uses only creatinine, age, and sex and is normalized to a body surface area of 1.73 m². Both estimate kidney filtration, and both need a stable creatinine level to be meaningful.
+How do I calculate my crcl? Enter the age, body weight, serum creatinine, and sex, then click Calculate. The calculator shows your creatinine clearance, and interpretation. The Cockcroft-Gault equation is CrCl = (140 − age) × weight in kg / (72 × serum creatinine in mg/dL), multiplied by 0.85 for women, because women on average have less muscle mass and so produce less creatinine.
+How do I calculate my cockcroft gault creatinine clearance? Enter the age, body weight, serum creatinine, and sex, then click Calculate. The calculator shows your creatinine clearance, and interpretation. Free creatinine clearance calculator: estimate kidney function with the Cockcroft-Gault equation from age, weight, sex, and serum creatinine.
+Methodology: uses the standard published formula shown in “How it works” above. The result is an estimate for information only — it is not medical advice.
+Last reviewed 2026-11-21 · Built by Jacob Levy, Founder of FigureQuick.com
+More Fitness & Health Calculators BMI Calculator Calorie Calculator Body Fat Calculator BMR Calculator Ideal Weight Calculator Bodybuilding & Fitness Macro Split Calculator (Per Day & Per Meal) One-Rep Max (1RM) Bench, Squat & Deadlift Percentage Calculator Pace Calculator Pregnancy Calculator Pregnancy Conception Calculator Due Date Calculator BAC Calculator Body Surface Area Calculator Calories Burned Calculator Carbohydrate Calculator Fat Intake Calculator Lean Body Mass Calculator Ovulation Calculator Period Calculator Pregnancy Weight Gain Calculator Protein Calculator Sleep Calculator Target Heart Rate Calculator ASCVD Risk Calculator eGFR Calculator GFR Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

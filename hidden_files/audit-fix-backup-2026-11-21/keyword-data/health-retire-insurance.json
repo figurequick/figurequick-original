@@ -1,0 +1,727 @@
+{
+  "macro-calculator": {
+    "faq": [
+      {
+        "a": "Protein is set first from your body weight, fat is set as a share of total calories, and carbs get whatever calories are left over. Protein and carbs carry 4 calories per gram and fat carries 9 calories per gram.",
+        "q": "How does the macro calculator split my calories?"
+      },
+      {
+        "a": "The calculator offers 0.8 grams per pound for active recreational training, 1.0 gram as the standard for strength and muscle building, and 1.2 grams when cutting. In a calorie deficit, protein protects muscle and keeps hunger down.",
+        "q": "What protein target should I choose?"
+      },
+      {
+        "a": "Carbs are the flexible filler: they get the calories left after protein and fat are set. Raise calories or lower your fat share and the carb target goes up. Results are estimates, so recalculate whenever your weight or calorie target changes.",
+        "q": "Why does my carb target change when I change calories or fat?"
+      },
+      {
+        "q": "How do I calculate my calorie and macro?",
+        "a": "Enter the daily target calories, body weight, protein target, dietary fat share, and meals per day, then click Calculate. The calculator shows your daily protein target, daily carbohydrate target, and daily dietary fat target. A calorie target only becomes a diet once it is split into macros, and the split runs on fixed energy densities: protein and carbohydrates each carry 4 calories per gram, while dietary fat carries 9."
+      },
+      {
+        "q": "How do I calculate my macros for building muscle?",
+        "a": "Enter the daily target calories, body weight, protein target, dietary fat share, and meals per day, then click Calculate. The calculator shows your daily protein target, daily carbohydrate target, and daily dietary fat target. Protein is set first, from body weight — 0.8 grams per pound for active recreational training, 1.0 gram as the standard for strength and muscle building, and 1.2 grams when cutting, because extra protein protects muscle and keeps hunger down in a deficit."
+      },
+      {
+        "q": "How do I calculate my macro kcal?",
+        "a": "Enter the daily target calories, body weight, protein target, dietary fat share, and meals per day, then click Calculate. The calculator shows your daily protein target, daily carbohydrate target, and daily dietary fat target. Example: At 2,100 calories a day, 180 lbs body weight, 1.0 g of protein per lb, and 25% of calories from fat across 4 meals, the targets are 180g of protein, 214g of carbs, and 58g of fat a day — 525 kcal per meal."
+      }
+    ],
+    "intro": "Use this free macro calculator to split your daily calories into exact grams of protein, carbs, and fat for cutting, recomposition, or lean bulking. Enter your calories, body weight, and protein target to see your macro split per day and per meal.",
+    "meta": "Free bodybuilding & fitness macro split (per day & per meal) calculator: macro for weight loss — Exact grams of protein, carbs, and healthy fats. No sign-up.",
+    "primary": "macro calculator",
+    "variants": [
+      "macro for weight loss",
+      "macro for fat loss",
+      "macronutrient for fat loss",
+      "macronutrient for weight loss"
+    ]
+  },
+  "one-rep-max-calculator": {
+    "faq": [
+      {
+        "a": "The calculator averages the Epley and Brzycki equations: Epley says 1RM equals weight times (1 plus reps divided by 30), and Brzycki says 1RM equals weight times 36 divided by (37 minus reps). For example, 225 lbs for 5 reps averages to roughly 258 lbs.",
+        "q": "How does the one rep max calculator estimate my max?"
+      },
+      {
+        "a": "The chart shows weights from 70% to 100% of your estimated max, rounded to your chosen increment. 90% is heavy strength work for 3 to 4 reps, 80% is the hypertrophy sweet spot for around 8 reps, and 70% is volume and endurance work for 12 reps.",
+        "q": "What working weights does the chart show?"
+      },
+      {
+        "a": "Estimates are most accurate between 2 and 10 reps; beyond 10 reps the formulas drift, and a single rep is exact by definition. The set must be a true failure set, or the estimate will be low. Results are estimates, and a tested max is still the gold standard.",
+        "q": "How accurate is the estimate?"
+      },
+      {
+        "q": "How do I calculate my 1 rep?",
+        "a": "Enter the weight lifted, repetitions completed to failure, and rounding increment for working sets, then click Calculate. The calculator shows your estimated one-rep max (1rm), exact average 1rm, and heavy strength load (90% / 3–4 reps). Estimate your true 1-Rep Max and full 70%–95% working weight chart using the combined Epley and Brzycki strength equations."
+      },
+      {
+        "q": "How do I calculate my 1 rep max bench?",
+        "a": "Enter the weight lifted, repetitions completed to failure, and rounding increment for working sets, then click Calculate. The calculator shows your estimated one-rep max (1rm), exact average 1rm, and heavy strength load (90% / 3–4 reps). Estimate your true 1-Rep Max and full 70%–95% working weight chart using the combined Epley and Brzycki strength equations."
+      }
+    ],
+    "intro": "Use this free one rep max calculator to estimate your true 1RM from any set taken to failure, plus your full 70% to 95% working weight chart. Enter the weight lifted and reps completed and the 1RM calculator averages the Epley and Brzycki equations for you.",
+    "meta": "Free one-rep max (1rm) bench, squat & deadlift percentage calculator: 1 rep max — Estimate your true one-rep max and your full 70%–95%. No sign-up.",
+    "primary": "one rep max calculator",
+    "variants": [
+      "1 rep max",
+      "1rm estimator",
+      "single rep max",
+      "1 rep"
+    ]
+  },
+  "tdee-calories-for-140-lb-weight-loss": {
+    "faq": [
+      {
+        "a": "With the default settings (male, 5 foot 10, age 32, moderately active), the standard cut of 500 calories below maintenance gives a daily target of 1,966 calories. A 500-calorie daily deficit burns roughly a pound of fat a week, since a pound of body fat stores about 3,500 calories.",
+        "q": "How many calories should a 140 lb person eat to lose weight?"
+      },
+      {
+        "a": "TDEE is your total daily energy expenditure: your resting metabolic rate (BMR), estimated by the Mifflin-St Jeor equation, multiplied by an activity factor from 1.2 for a desk-bound lifestyle up to 1.9 for athletes and heavy physical labor. Eat at TDEE and your weight holds steady.",
+        "q": "What is TDEE?"
+      },
+      {
+        "a": "The TDEE calculator for 140 lb weight loss sets protein at 1 gram per pound of body weight, so 140 grams a day at 140 lbs, with fats at 26% of calories and the rest as carbohydrates. Results are estimates, and the 12-week projection is a direction of travel, not a promise.",
+        "q": "How much protein do I need at 140 lbs?"
+      }
+    ],
+    "intro": "Use this free TDEE calculator for 140 lb weight loss to find your daily maintenance calories, your fat-loss calorie deficit target, and your daily protein grams. Enter your height, age, and activity level to see how many calories to lose weight at 140 lbs.",
+    "meta": "Free TDEE calculator for 140 lb weight loss: maintenance calories, deficit target, and protein grams. See how many calories to lose weight at 140 lbs.",
+    "primary": "tdee calculator for 140 lb weight loss",
+    "variants": [
+      "how many calories to lose weight at 140 lbs",
+      "140 lb calorie deficit calculator",
+      "tdee for 140 lbs"
+    ]
+  },
+  "tdee-calories-for-160-lb-weight-loss": {
+    "faq": [
+      {
+        "a": "With the default settings (male, 5 foot 10, age 32, moderately active), the standard cut of 500 calories below maintenance gives a daily target of 2,107 calories. A 500-calorie daily deficit burns roughly a pound of fat a week, since a pound of body fat stores about 3,500 calories.",
+        "q": "How many calories should a 160 lb person eat to lose weight?"
+      },
+      {
+        "a": "TDEE is your total daily energy expenditure: your resting metabolic rate (BMR), estimated by the Mifflin-St Jeor equation, multiplied by an activity factor from 1.2 for a desk-bound lifestyle up to 1.9 for athletes and heavy physical labor. Eat at TDEE and your weight holds steady.",
+        "q": "What is TDEE?"
+      },
+      {
+        "a": "With the default settings and the standard cut, the TDEE calculator for 160 lb weight loss projects 148.0 lbs after 12 weeks from 160 lbs. The projection assumes the same daily deficit every week, which is a simplification, since real fat loss slows as BMR falls, so re-run the numbers every few weeks with your new weight.",
+        "q": "What does the 12-week projection show for 160 lbs?"
+      }
+    ],
+    "intro": "Use this free TDEE calculator for 160 lb weight loss to find your daily maintenance calories, your fat-loss calorie deficit target, and your daily protein grams. Enter your height, age, and activity level to see how many calories to lose weight at 160 lbs.",
+    "meta": "Free TDEE calculator for 160 lb weight loss: maintenance calories, deficit target, and protein grams. See how many calories to lose weight at 160 lbs.",
+    "primary": "tdee calculator for 160 lb weight loss",
+    "variants": [
+      "how many calories to lose weight at 160 lbs",
+      "160 lb calorie deficit calculator",
+      "tdee for 160 lbs"
+    ]
+  },
+  "tdee-calories-for-180-lb-weight-loss": {
+    "faq": [
+      {
+        "a": "With the default settings (male, 5 foot 10, age 32, moderately active), the standard cut of 500 calories below maintenance gives a daily target of 2,248 calories. A 500-calorie daily deficit burns roughly a pound of fat a week, since a pound of body fat stores about 3,500 calories.",
+        "q": "How many calories should a 180 lb person eat to lose weight?"
+      },
+      {
+        "a": "TDEE is your total daily energy expenditure: your resting metabolic rate (BMR), estimated by the Mifflin-St Jeor equation, multiplied by an activity factor from 1.2 for a desk-bound lifestyle up to 1.9 for athletes and heavy physical labor. Eat at TDEE and your weight holds steady.",
+        "q": "What is TDEE?"
+      },
+      {
+        "a": "The TDEE calculator for 180 lb weight loss sets protein at 1 gram per pound of body weight, so 180 grams a day at 180 lbs, with fats at 26% of calories and the rest as carbohydrates. Protein is set first because it protects muscle and keeps you full while cutting.",
+        "q": "How much protein do I need at 180 lbs?"
+      }
+    ],
+    "intro": "Use this free TDEE calculator for 180 lb weight loss to find your daily maintenance calories, your fat-loss calorie deficit target, and your daily protein grams. Enter your height, age, and activity level to see how many calories to lose weight at 180 lbs.",
+    "meta": "Free TDEE calculator for 180 lb weight loss: maintenance calories, deficit target, and protein grams. See how many calories to lose weight at 180 lbs.",
+    "primary": "tdee calculator for 180 lb weight loss",
+    "variants": [
+      "how many calories to lose weight at 180 lbs",
+      "180 lb calorie deficit calculator",
+      "tdee for 180 lbs"
+    ]
+  },
+  "tdee-calories-for-200-lb-weight-loss": {
+    "faq": [
+      {
+        "a": "With the default settings (male, 5 foot 10, age 32, moderately active), the standard cut of 500 calories below maintenance gives a daily target of 2,388 calories. A 500-calorie daily deficit burns roughly a pound of fat a week, since a pound of body fat stores about 3,500 calories.",
+        "q": "How many calories should a 200 lb person eat to lose weight?"
+      },
+      {
+        "a": "BMR is the calories your body burns at complete rest, estimated by the Mifflin-St Jeor equation. TDEE is BMR multiplied by an activity factor, from 1.2 for a desk-bound lifestyle up to 1.9 for athletes and heavy physical labor.",
+        "q": "What is the difference between BMR and TDEE?"
+      },
+      {
+        "a": "Besides the standard cut, the TDEE calculator for 200 lb weight loss offers an aggressive fat loss of 750 calories a day (about 1.5 lb a week), a mild recomp cut of 250 calories a day (about 0.5 lb a week), maintenance with no change, and a lean muscle bulk of 300 extra calories a day. The daily target never drops below 1,200 calories a day.",
+        "q": "What other calorie goals can I pick at 200 lbs?"
+      }
+    ],
+    "intro": "Use this free TDEE calculator for 200 lb weight loss to find your daily maintenance calories, your fat-loss calorie deficit target, and your daily protein grams. Enter your height, age, and activity level to see how many calories to lose weight at 200 lbs.",
+    "meta": "Free TDEE calculator for 200 lb weight loss: maintenance calories, deficit target, and protein grams. See how many calories to lose weight at 200 lbs.",
+    "primary": "tdee calculator for 200 lb weight loss",
+    "variants": [
+      "how many calories to lose weight at 200 lbs",
+      "200 lb calorie deficit calculator",
+      "tdee for 200 lbs"
+    ]
+  },
+  "tdee-calories-for-220-lb-weight-loss": {
+    "faq": [
+      {
+        "a": "With the default settings (male, 5 foot 10, age 32, moderately active), the standard cut of 500 calories below maintenance gives a daily target of 2,529 calories. A 500-calorie daily deficit burns roughly a pound of fat a week, since a pound of body fat stores about 3,500 calories.",
+        "q": "How many calories should a 220 lb person eat to lose weight?"
+      },
+      {
+        "a": "TDEE is your total daily energy expenditure: your resting metabolic rate (BMR), estimated by the Mifflin-St Jeor equation, multiplied by an activity factor from 1.2 for a desk-bound lifestyle up to 1.9 for athletes and heavy physical labor. Eat at TDEE and your weight holds steady.",
+        "q": "What is TDEE?"
+      },
+      {
+        "a": "With the default settings and the standard cut, the TDEE calculator for 220 lb weight loss projects 208.0 lbs after 12 weeks from 220 lbs. The projection assumes the same daily deficit every week, which is a simplification, since real fat loss slows as BMR falls, so re-run the numbers every few weeks with your new weight.",
+        "q": "What does the 12-week projection show for 220 lbs?"
+      }
+    ],
+    "intro": "Use this free TDEE calculator for 220 lb weight loss to find your daily maintenance calories, your fat-loss calorie deficit target, and your daily protein grams. Enter your height, age, and activity level to see how many calories to lose weight at 220 lbs.",
+    "meta": "Free TDEE calculator for 220 lb weight loss: maintenance calories, deficit target, and protein grams. See how many calories to lose weight at 220 lbs.",
+    "primary": "tdee calculator for 220 lb weight loss",
+    "variants": [
+      "how many calories to lose weight at 220 lbs",
+      "220 lb calorie deficit calculator",
+      "tdee for 220 lbs"
+    ]
+  },
+  "tdee-calories-for-240-lb-weight-loss": {
+    "faq": [
+      {
+        "a": "With the default settings (male, 5 foot 10, age 32, moderately active), the standard cut of 500 calories below maintenance gives a daily target of 2,670 calories. A 500-calorie daily deficit burns roughly a pound of fat a week, since a pound of body fat stores about 3,500 calories.",
+        "q": "How many calories should a 240 lb person eat to lose weight?"
+      },
+      {
+        "a": "TDEE is your total daily energy expenditure: your resting metabolic rate (BMR), estimated by the Mifflin-St Jeor equation, multiplied by an activity factor from 1.2 for a desk-bound lifestyle up to 1.9 for athletes and heavy physical labor. Eat at TDEE and your weight holds steady.",
+        "q": "What is TDEE?"
+      },
+      {
+        "a": "The TDEE calculator for 240 lb weight loss sets protein at 1 gram per pound of body weight, so 240 grams a day at 240 lbs, with fats at 26% of calories and the rest as carbohydrates. If the target ever feels unsustainable, a smaller deficit you can hold for 12 weeks beats an aggressive one you quit in two.",
+        "q": "How much protein do I need at 240 lbs?"
+      }
+    ],
+    "intro": "Use this free TDEE calculator for 240 lb weight loss to find your daily maintenance calories, your fat-loss calorie deficit target, and your daily protein grams. Enter your height, age, and activity level to see how many calories to lose weight at 240 lbs.",
+    "meta": "Free TDEE calculator for 240 lb weight loss: maintenance calories, deficit target, and protein grams. See how many calories to lose weight at 240 lbs.",
+    "primary": "tdee calculator for 240 lb weight loss",
+    "variants": [
+      "how many calories to lose weight at 240 lbs",
+      "240 lb calorie deficit calculator",
+      "tdee for 240 lbs"
+    ]
+  },
+  "401k-calculator": {
+    "faq": [
+      {
+        "a": "It grows your current balance, your monthly contributions, and your employer match together at your expected annual return until your target retirement age. Both contributions are monthly amounts taken as a percentage of your salary.",
+        "q": "How does the 401k calculator project my balance?"
+      },
+      {
+        "a": "A 4% match on a $95,000 salary is $3,800 a year of free money, and over 33 years at 8.5% it compounds into roughly $687,000. That is why the standard advice is to contribute at least enough to capture the full match before saving anywhere else.",
+        "q": "Why does the employer match matter so much?"
+      },
+      {
+        "a": "The calculator divides the final balance by 25 and spreads it monthly: a $3.47 million nest egg supports about $11,559 a month before taxes. The result is sensitive to the return assumption and to starting early.",
+        "q": "What is the safe 4% retirement paycheck?"
+      },
+      {
+        "q": "How do I calculate my annual contribution limit 401(k)?",
+        "a": "Enter the current age, target retirement age, current 401 balance, current annual salary, contribution, employer match, and expected annual return, then click Calculate. The calculator shows your 401(k) balance at age 65, value of free employer match, and safe 4% retirement paycheck. Learn more in our guide: 401(k) Contribution Limits 2026."
+      },
+      {
+        "q": "How do I calculate my 401(k) balance by age?",
+        "a": "Enter the current age, target retirement age, current 401 balance, current annual salary, contribution, employer match, and expected annual return, then click Calculate. The calculator shows your 401(k) balance at age 65, value of free employer match, and safe 4% retirement paycheck. A 401(k) grows from three sources at once: your current balance compounding, your own contributions, and your employer's match."
+      },
+      {
+        "q": "How do I calculate my 401(k) with match?",
+        "a": "Enter the current age, target retirement age, current 401 balance, current annual salary, contribution, employer match, and expected annual return, then click Calculate. The calculator shows your 401(k) balance at age 65, value of free employer match, and safe 4% retirement paycheck. Project your 401(k) nest egg at retirement and see how much free wealth your employer match compounds into."
+      },
+      {
+        "q": "How do I calculate my 401(k) compound?",
+        "a": "Enter the current age, target retirement age, current 401 balance, current annual salary, contribution, employer match, and expected annual return, then click Calculate. The calculator shows your 401(k) balance at age 65, value of free employer match, and safe 4% retirement paycheck. Project your 401(k) nest egg at retirement and see how much free wealth your employer's matching contribution compounds into."
+      },
+      {
+        "q": "How do I calculate my future 401(k)?",
+        "a": "Enter the current age, target retirement age, current 401 balance, current annual salary, contribution, employer match, and expected annual return, then click Calculate. The calculator shows your 401(k) balance at age 65, value of free employer match, and safe 4% retirement paycheck. The future value is FV = Balance × (1 + r)^n + (Your Monthly + Employer Match) × [((1 + r)^n − 1) / r], where r is the monthly return and n is the number of months until retirement."
+      }
+    ],
+    "intro": "Use this free 401k calculator to project your 401k balance at retirement and see how much free wealth your employer match compounds into. Enter your age, salary, contribution, and match to see how much your 401k will be worth.",
+    "meta": "Free 401(k): Project your 401(k) nest egg at retirement and see how much free wealth your employer match compounds into. Try the 401(k) estimator — no sign-up.",
+    "primary": "401k calculator",
+    "variants": [
+      "401k estimator",
+      "401k planner",
+      "401k retirement planner",
+      "401k growth"
+    ]
+  },
+  "cagr-investment-calculator": {
+    "faq": [
+      {
+        "a": "The CAGR calculator finds it with CAGR equals (Ending Value divided by Beginning Value) raised to (1 divided by Years), minus 1. Unlike a simple average return it accounts for compounding, so $25,000 growing to $65,000 in 10 years is a 10.03% CAGR.",
+        "q": "How is CAGR calculated?"
+      },
+      {
+        "a": "Doubling time is estimated as 72 divided by the CAGR, about 7.2 years at 10.03%. CAGR hides volatility by design, so it is a comparison tool, not a promise of steady gains.",
+        "q": "What is the Rule of 72 doubling time?"
+      },
+      {
+        "a": "If you add $5,000 while the asset is down 20%, the new money buys at a discount and your blended cost basis drops, about 3.3% on a $25,000 position in the example. The bigger the dip buy and the deeper the drawdown, the larger the reduction, but only if the asset recovers.",
+        "q": "How does buying a dip lower my cost basis?"
+      },
+      {
+        "q": "How do I calculate my CAGR investment?",
+        "a": "Enter the beginning investment value, ending / target portfolio value, number of years held, dca buy-the-dip amount, and asset drawdown % for dca buy, then click Calculate. The calculator shows your compound annual growth (CAGR), total return multiple, and net capital gain."
+      }
+    ],
+    "intro": "Use this free CAGR calculator to measure the true annualized return of an investment, its total return multiple, and its doubling time. Enter your starting and ending values and years held to see your compound annual growth rate.",
+    "meta": "Free CAGR calculator: work out your compound annual growth rate, return multiple, and doubling time. Try the investment CAGR calculator now.",
+    "primary": "cagr calculator",
+    "variants": [
+      "cagr calculation",
+      "compound annual growth",
+      "compound growth rate",
+      "cagr annual growth rate"
+    ]
+  },
+  "dividend-drip-calculator": {
+    "faq": [
+      {
+        "a": "A dividend reinvestment plan automatically reinvests 100% of dividends to buy more shares, instead of paying them out as cash. Every reinvested dividend buys shares that pay dividends of their own.",
+        "q": "What is a DRIP?"
+      },
+      {
+        "a": "Yield on cost equals annual dividends divided by total capital contributed. A portfolio bought at a 3.8% yield can be paying 15% a year on the money you actually put in after 20 years of reinvested dividends and price growth.",
+        "q": "What is yield on cost?"
+      },
+      {
+        "a": "The dividend drip calculator shows reinvesting versus withdrawing changes the ending balance a lot, but the income is real either way. On $50,000 plus $800 a month at a 3.8% yield and 6.5% price growth, 20 years of DRIP ends near $983,000 paying about $3,112 a month, while taking the cash still pays out roughly $388,000 in dividends over the same period on a $400,000 starting portfolio.",
+        "q": "What happens if I take the dividends as cash instead?"
+      },
+      {
+        "q": "How do I calculate my dividend drip?",
+        "a": "Enter the starting dividend portfolio, monthly new contribution, current annual dividend yield, annual share price appreciation, holding period, and dividend reinvestment plan, then click Calculate. The calculator shows your ending dividend portfolio, annual dividend income (yr 20), and yield on original cost."
+      }
+    ],
+    "intro": "Use this free dividend DRIP calculator to project your future monthly dividend income, yield on cost, and portfolio value with dividends reinvested. Enter your starting portfolio, yield, and growth to see your dividend income grow.",
+    "meta": "Free dividend DRIP calculator: project monthly dividend income, yield on cost, and portfolio value. Try the dividend reinvestment calculator now.",
+    "primary": "dividend drip calculator",
+    "variants": [
+      "drip reinvestment",
+      "schd drip",
+      "dividend with drip",
+      "drip returns"
+    ]
+  },
+  "fire-retirement-calculator": {
+    "faq": [
+      {
+        "a": "Your FIRE number is annual retirement spending divided by the safe withdrawal rate. At the classic 4% rate that is 25 times your annual spending, so spending $72,000 a year needs $1,800,000.",
+        "q": "How is my FIRE number calculated?"
+      },
+      {
+        "a": "The Coast FIRE target is the amount that would grow to your full FIRE number on its own in 20 years with no further contributions. If your portfolio is already above it, you could stop saving today and still retire on schedule.",
+        "q": "What is Coast FIRE?"
+      },
+      {
+        "a": "The FIRE retirement calculator shows the two things that move your FIRE date most are how much you save each month and how much you plan to spend in retirement. Cutting planned spending by $500 a month lowers the target by $150,000 at a 4% withdrawal rate, which can shave years off the wait. The 4% rule assumes a diversified portfolio held for a 30-year retirement.",
+        "q": "What moves my FIRE date the most?"
+      },
+      {
+        "q": "How do I calculate my fire retirement?",
+        "a": "Enter the target annual retirement spending, current invested portfolio balance, monthly investment savings, expected real annual return, and safe withdrawal rate, then click Calculate. The calculator shows your exact fire number, time to financial freedom, and safe monthly retirement income."
+      }
+    ],
+    "intro": "Use this free FIRE retirement calculator to work out the exact portfolio that makes work optional, how many years of saving it takes, and your safe monthly withdrawal income. Enter your spending, portfolio, and monthly savings to find your FIRE number.",
+    "meta": "Free FIRE retirement calculator: find your FIRE number, years to financial freedom, and safe monthly income. Try the fire number calculator now.",
+    "primary": "fire retirement calculator",
+    "variants": [
+      "retirement fire",
+      "fire number",
+      "fire pension",
+      "financial independence early retirement"
+    ]
+  },
+  "fire-retirement-number-for-40k-yr": {
+    "faq": [
+      {
+        "a": "At a 4% safe withdrawal rate, the FIRE number is 25 times annual spending, so $40,000 a year needs a $1,000,000 portfolio. That supports $3,333 a month in safe retirement income.",
+        "q": "What is the FIRE number to retire on $40,000 a year?"
+      },
+      {
+        "a": "With the default settings of a $120,000 portfolio, $2,500 a month in savings, and a 7.5% real return after inflation, it takes about 13.3 years. The time is a month-by-month simulation of your portfolio growing at the real return with each month's savings added on top.",
+        "q": "How long does it take to reach $1,000,000?"
+      },
+      {
+        "a": "The 20-year Coast FIRE target is $235,413: the amount that would grow to the full $1,000,000 on its own in 20 years with no further contributions. If your portfolio is already above it, you could stop saving today and still retire on schedule.",
+        "q": "What is Coast FIRE for $40,000 a year?"
+      }
+    ],
+    "intro": "Use this free calculator to find your fire number to retire on $40,000 a year: the exact portfolio you need at a 4% safe withdrawal rate, your safe monthly income, and how long saving takes. Enter your portfolio and monthly savings to see it.",
+    "meta": "How much do I need to retire on $40,000 a year? $1,000,000 at a 4% withdrawal rate. Free fire number to retire on $40,000 a year calculator.",
+    "primary": "fire number to retire on $40,000 a year",
+    "variants": [
+      "how much do i need to retire on $40,000 a year",
+      "fire number 40000 a year",
+      "retire on 40000 a year calculator"
+    ]
+  },
+  "fire-retirement-number-for-50k-yr": {
+    "faq": [
+      {
+        "a": "At a 4% safe withdrawal rate, the FIRE number is 25 times annual spending, so $50,000 a year needs a $1,250,000 portfolio. That supports $4,167 a month in safe retirement income.",
+        "q": "What is the FIRE number to retire on $50,000 a year?"
+      },
+      {
+        "a": "With the default settings of a $120,000 portfolio, $2,500 a month in savings, and a 7.5% real return after inflation, it takes about 15.5 years. The time is a month-by-month simulation of your portfolio growing at the real return with each month's savings added on top.",
+        "q": "How long does it take to reach $1,250,000?"
+      },
+      {
+        "a": "A more cautious 3.5% rate means 28.6 times spending, while a 5% rate needs only 20 times. At 4%, $50,000 a year needs $1,250,000, and a lower withdrawal rate would raise the target.",
+        "q": "What if I use a more cautious withdrawal rate than 4%?"
+      }
+    ],
+    "intro": "Use this free calculator to find your fire number to retire on $50,000 a year: the exact portfolio you need at a 4% safe withdrawal rate, your safe monthly income, and how long saving takes. Enter your portfolio and monthly savings to see it.",
+    "meta": "How much do I need to retire on $50,000 a year? $1,250,000 at a 4% withdrawal rate. Free fire number to retire on $50,000 a year calculator.",
+    "primary": "fire number to retire on $50,000 a year",
+    "variants": [
+      "how much do i need to retire on $50,000 a year",
+      "fire number 50000 a year",
+      "retire on 50000 a year calculator"
+    ]
+  },
+  "fire-retirement-number-for-60k-yr": {
+    "faq": [
+      {
+        "a": "At a 4% safe withdrawal rate, the FIRE number is 25 times annual spending, so $60,000 a year needs a $1,500,000 portfolio. That supports $5,000 a month in safe retirement income.",
+        "q": "What is the FIRE number to retire on $60,000 a year?"
+      },
+      {
+        "a": "With the default settings of a $120,000 portfolio, $2,500 a month in savings, and a 7.5% real return after inflation, it takes about 17.3 years. The time is a month-by-month simulation of your portfolio growing at the real return with each month's savings added on top.",
+        "q": "How long does it take to reach $1,500,000?"
+      },
+      {
+        "a": "The 20-year Coast FIRE target is $353,120: the amount that would grow to the full $1,500,000 on its own in 20 years with no further contributions. If your portfolio is already above it, you could stop saving today and still retire on schedule.",
+        "q": "What is Coast FIRE for $60,000 a year?"
+      }
+    ],
+    "intro": "Use this free calculator to find your fire number to retire on $60,000 a year: the exact portfolio you need at a 4% safe withdrawal rate, your safe monthly income, and how long saving takes. Enter your portfolio and monthly savings to see it.",
+    "meta": "How much do I need to retire on $60,000 a year? $1,500,000 at a 4% withdrawal rate. Free fire number to retire on $60,000 a year calculator.",
+    "primary": "fire number to retire on $60,000 a year",
+    "variants": [
+      "how much do i need to retire on $60,000 a year",
+      "fire number 60000 a year",
+      "retire on 60000 a year calculator"
+    ]
+  },
+  "fire-retirement-number-for-80k-yr": {
+    "faq": [
+      {
+        "a": "At a 4% safe withdrawal rate, the FIRE number is 25 times annual spending, so $80,000 a year needs a $2,000,000 portfolio. That supports $6,667 a month in safe retirement income.",
+        "q": "What is the FIRE number to retire on $80,000 a year?"
+      },
+      {
+        "a": "With the default settings of a $120,000 portfolio, $2,500 a month in savings, and a 7.5% real return after inflation, it takes about 20.5 years. The time is a month-by-month simulation of your portfolio growing at the real return with each month's savings added on top.",
+        "q": "How long does it take to reach $2,000,000?"
+      },
+      {
+        "a": "How much you save each month and how much you plan to spend in retirement. Cutting planned spending by $500 a month lowers the target by $150,000 at a 4% withdrawal rate, which can shave years off the wait.",
+        "q": "What moves my FIRE date the most for $80,000 a year?"
+      }
+    ],
+    "intro": "Use this free calculator to find your fire number to retire on $80,000 a year: the exact portfolio you need at a 4% safe withdrawal rate, your safe monthly income, and how long saving takes. Enter your portfolio and monthly savings to see it.",
+    "meta": "How much do I need to retire on $80,000 a year? $2,000,000 at a 4% withdrawal rate. Free fire number to retire on $80,000 a year calculator.",
+    "primary": "fire number to retire on $80,000 a year",
+    "variants": [
+      "how much do i need to retire on $80,000 a year",
+      "fire number 80000 a year",
+      "retire on 80000 a year calculator"
+    ]
+  },
+  "fire-retirement-number-for-100k-yr": {
+    "faq": [
+      {
+        "a": "At a 4% safe withdrawal rate, the FIRE number is 25 times annual spending, so $100,000 a year needs a $2,500,000 portfolio. That supports $8,333 a month in safe retirement income.",
+        "q": "What is the FIRE number to retire on $100,000 a year?"
+      },
+      {
+        "a": "With the default settings of a $120,000 portfolio, $2,500 a month in savings, and a 7.5% real return after inflation, it takes about 23.0 years. The time is a month-by-month simulation of your portfolio growing at the real return with each month's savings added on top.",
+        "q": "How long does it take to reach $2,500,000?"
+      },
+      {
+        "a": "The 20-year Coast FIRE target is $588,533: the amount that would grow to the full $2,500,000 on its own in 20 years with no further contributions. If your portfolio is already above it, you could stop saving today and still retire on schedule.",
+        "q": "What is Coast FIRE for $100,000 a year?"
+      }
+    ],
+    "intro": "Use this free calculator to find your fire number to retire on $100,000 a year: the exact portfolio you need at a 4% safe withdrawal rate, your safe monthly income, and how long saving takes. Enter your portfolio and monthly savings to see it.",
+    "meta": "How much do I need to retire on $100,000 a year? $2,500,000 at a 4% withdrawal rate. Free fire number to retire on $100,000 a year calculator.",
+    "primary": "fire number to retire on $100,000 a year",
+    "variants": [
+      "how much do i need to retire on $100,000 a year",
+      "fire number 100000 a year",
+      "retire on 100000 a year calculator"
+    ]
+  },
+  "fire-retirement-number-for-150k-yr": {
+    "faq": [
+      {
+        "a": "At a 4% safe withdrawal rate, the FIRE number is 25 times annual spending, so $150,000 a year needs a $3,750,000 portfolio. That supports $12,500 a month in safe retirement income.",
+        "q": "What is the FIRE number to retire on $150,000 a year?"
+      },
+      {
+        "a": "With the default settings of a $120,000 portfolio, $2,500 a month in savings, and a 7.5% real return after inflation, it takes about 27.8 years. The time is a month-by-month simulation of your portfolio growing at the real return with each month's savings added on top.",
+        "q": "How long does it take to reach $3,750,000?"
+      },
+      {
+        "a": "The 4% rule assumes a diversified portfolio held for a 30-year retirement, and the return assumption should be a real (after-inflation) rate of 7 to 8% for a stock-heavy portfolio. The return assumption matters too: use a real rate, not a nominal one.",
+        "q": "What does the 4% rule assume?"
+      }
+    ],
+    "intro": "Use this free calculator to find your fire number to retire on $150,000 a year: the exact portfolio you need at a 4% safe withdrawal rate, your safe monthly income, and how long saving takes. Enter your portfolio and monthly savings to see it.",
+    "meta": "How much do I need to retire on $150,000 a year? $3,750,000 at a 4% withdrawal rate. Free fire number to retire on $150,000 a year calculator.",
+    "primary": "fire number to retire on $150,000 a year",
+    "variants": [
+      "how much do i need to retire on $150,000 a year",
+      "fire number 150000 a year",
+      "retire on 150000 a year calculator"
+    ]
+  },
+  "business-breakeven-calculator": {
+    "faq": [
+      {
+        "a": "The business break-even calculator finds break-even units as fixed monthly overhead divided by (unit selling price minus unit variable cost). The difference between price and variable cost is the contribution margin, the cash each sale contributes toward overhead.",
+        "q": "How is the break-even point calculated?"
+      },
+      {
+        "a": "Use the same idea with the goal added on top: units for target profit equal (fixed overhead plus target profit) divided by contribution margin. Every unit sold past break-even adds its full contribution margin straight to profit.",
+        "q": "How do I find the units needed for a target profit?"
+      },
+      {
+        "a": "There are only three levers: raise the price, cut the variable cost per unit, or cut fixed overhead. A higher price usually moves break-even fastest, because it raises the contribution margin on every unit without touching costs, but only if volume holds.",
+        "q": "What moves break-even the most?"
+      },
+      {
+        "q": "How do I calculate my business breakeven?",
+        "a": "Enter the fixed monthly overhead & payroll, average selling price per unit/sale, variable cost per unit, target monthly net profit goal, and current monthly unit sales, then click Calculate. The calculator shows your break-even units / mo, unit contribution margin, and units for $10,000.00 profit."
+      }
+    ],
+    "intro": "Use this free business break-even calculator to find the exact monthly unit sales and gross revenue needed to cover fixed overhead and hit your target monthly net profit. Enter your overhead, price, and variable cost to see your break-even point.",
+    "meta": "Free business break-even calculator: find the unit sales and revenue needed to cover overhead and profit. Try the break-even point calculator now.",
+    "primary": "business break-even calculator",
+    "variants": [
+      "break-even point calculator",
+      "how many units to break even",
+      "business break-even sales calculator"
+    ]
+  },
+  "business-valuation-calculator": {
+    "faq": [
+      {
+        "a": "Seller's Discretionary Earnings is the cash the business truly throws off in a year: reported profit plus the owner's pay and any personal or one-time expenses run through the business, since a buyer would not have to keep paying those.",
+        "q": "What is SDE?"
+      },
+      {
+        "a": "The multiple depends on the industry, and the business valuation calculator adjusts it for growth: 20% or faster growth earns a 15% premium on the multiple, 10% or faster earns 5%, and shrinking revenue takes a 15% discount.",
+        "q": "How does the industry multiple work?"
+      },
+      {
+        "a": "SDE itself: every extra dollar of annual SDE is worth the full multiple at sale, so $20,000 more SDE a year is worth roughly $70,000 to $95,000 more at closing. Keep clean books and document every add-back, since undocumented add-backs are the first thing a buyer discounts.",
+        "q": "What is the biggest lever on my exit price?"
+      },
+      {
+        "q": "How to value a business?",
+        "a": "Enter the annual gross revenue, annual net profit, owner salary & discretionary add-backs, industry multiple, and year-over-year revenue growth, then click Calculate. The calculator shows your estimated market valuation, seller's discretionary earnings, and valuation range (low–high)."
+      },
+      {
+        "q": "How is a business valuation?",
+        "a": "Enter the annual gross revenue, annual net profit, owner salary & discretionary add-backs, industry multiple, and year-over-year revenue growth, then click Calculate. The calculator shows your estimated market valuation, seller's discretionary earnings, and valuation range (low–high)."
+      },
+      {
+        "q": "How to value a company for sale?",
+        "a": "Enter the annual gross revenue, annual net profit, owner salary & discretionary add-backs, industry multiple, and year-over-year revenue growth, then click Calculate. The calculator shows your estimated market valuation, seller's discretionary earnings, and valuation range (low–high). Estimate your company's fair market sale price using Seller's Discretionary Earnings (SDE), owner add-backs, and industry multiples."
+      }
+    ],
+    "intro": "Use this free business valuation calculator to estimate your company's fair market sale price using Seller's Discretionary Earnings (SDE), owner add-backs, and industry multiples. Enter your revenue, profit, and add-backs to see what your business could sell for.",
+    "meta": "Free business valuation calculator: estimate what your business could sell for with SDE and multiples. See how much your business is worth.",
+    "primary": "business valuation calculator",
+    "variants": [
+      "business value",
+      "valuation business",
+      "company valuation",
+      "company value"
+    ]
+  },
+  "ecommerce-roas-calculator": {
+    "faq": [
+      {
+        "a": "The ROAS calculator finds break-even ROAS as average order value divided by (AOV minus COGS minus shipping minus processing fee), where the processing fee is the entered percentage of the order plus a $0.30 per-order fixed fee. The denominator is the unit margin before ads.",
+        "q": "How is break-even ROAS calculated?"
+      },
+      {
+        "a": "The break-even CPA is the same as the unit margin before ads: the most you can spend to acquire one order without losing money on day one.",
+        "q": "What is the break-even CPA?"
+      },
+      {
+        "a": "Scale only above break-even and kill or fix anything below it: a campaign at 2.8x ROAS against a 1.37x break-even is profitable. Raising AOV or cutting COGS moves break-even down and makes every campaign more profitable at once.",
+        "q": "When should I scale a campaign?"
+      }
+    ],
+    "intro": "Use this free ROAS calculator to find your exact break-even return on ad spend, maximum cost per acquisition, day-1 net profit, and 90-day LTV profit. Enter your average order value, costs, and ad spend to see if your ads pay.",
+    "meta": "Free ROAS calculator: find your break-even ROAS, max CPA, and day-1 and 90-day ad profit. Try the ecommerce ROAS calculator now.",
+    "primary": "roas calculator",
+    "variants": [
+      "ecommerce roas calculator",
+      "break even roas calculator",
+      "return on ad spend calculator"
+    ]
+  },
+  "freelance-hourly-rate-calculator": {
+    "faq": [
+      {
+        "a": "The freelance hourly rate calculator finds your minimum hourly rate as [(target net income divided by (1 minus tax rate)) plus annual business overhead] divided by (working weeks times billable hours per week). Dividing by (1 minus tax rate) grosses the take-home target up to the pre-tax earnings needed.",
+        "q": "How is my minimum hourly rate calculated?"
+      },
+      {
+        "a": "Only the hours a client pays for count: admin, sales calls, invoicing, and learning do not. 28 billable hours a week across 48 working weeks is 1,344 hours a year, not 2,080, so charging a salary-equivalent rate against that smaller base guarantees a shortfall.",
+        "q": "Why are billable hours lower than a full work week?"
+      },
+      {
+        "a": "Use the day rate for project quotes: it is simply the hourly rate times 8, and it keeps small scope creep from quietly eating the margin. Treat the rate as a floor, not the price for premium work.",
+        "q": "What is the day rate for?"
+      },
+      {
+        "q": "How do I calculate my freelance hourly rate?",
+        "a": "Enter the target annual take-home pay, working weeks per year, true billable hours per week, monthly business overhead & health insurance, and combined self-employment + income tax, then click Calculate. The calculator shows your minimum billable hourly rate, full day rate (8 hrs), and gross annual billings needed."
+      },
+      {
+        "q": "How do I calculate my self employment hourly rate?",
+        "a": "Enter the target annual take-home pay, working weeks per year, true billable hours per week, monthly business overhead & health insurance, and combined self-employment + income tax, then click Calculate. The calculator shows your minimum billable hourly rate, full day rate (8 hrs), and gross annual billings needed."
+      }
+    ],
+    "intro": "Use this free freelance hourly rate calculator to find the exact hourly rate and 8-hour day rate you need to hit your target take-home income after taxes, overhead, and unpaid time off. Enter your income goal and billable hours to see your minimum rate.",
+    "meta": "Free freelance hourly rate calculator: find the hourly and day rate that covers taxes and overhead. Try the freelance rate calculator now.",
+    "primary": "freelance hourly rate calculator",
+    "variants": [
+      "freelance fee",
+      "freelance wage",
+      "hourly rate freelance",
+      "self employed hourly rate"
+    ]
+  },
+  "gig-driver-profit-calculator": {
+    "faq": [
+      {
+        "a": "The gig driver profit calculator finds true net hourly as [weekly gross payout minus ((miles divided by MPG) times gas price) minus (miles times wear per mile)] divided by hours online. Gas is miles divided by fuel economy times the pump price, and wear covers tires, oil, and depreciation.",
+        "q": "How is my true net hourly wage calculated?"
+      },
+      {
+        "a": "The IRS standard mileage deduction of $0.67 per mile shields a large share of the gross from income tax. The mileage write-off is a tax deduction, not cash back, but it means only the gross minus the write-off is taxable income. At 850 miles a week that is a $28,475 annual write-off.",
+        "q": "What is the IRS mileage tax shield?"
+      },
+      {
+        "a": "Monthly figures use 4.33 weeks and annual figures use 50 weeks, leaving two weeks for time off and maintenance downtime.",
+        "q": "Why do monthly figures use 4.33 weeks and annual figures use 50 weeks?"
+      }
+    ],
+    "intro": "Use this free gig driver profit calculator to find your real hourly wage after gas, vehicle maintenance and depreciation, and the IRS mileage deduction. Enter your weekly payout, hours online, and miles driven to see your true net pay.",
+    "meta": "Free gig driver profit calculator: find your true net hourly wage after gas, wear, and mileage. Try the Uber driver profit calculator now.",
+    "primary": "gig driver profit calculator",
+    "variants": [
+      "uber driver profit calculator",
+      "doordash earnings calculator",
+      "rideshare net hourly pay calculator"
+    ]
+  },
+  "homeowners-insurance-calculator": {
+    "faq": [
+      {
+        "a": "The homeowners insurance calculator sizes coverage on what it costs to rebuild, not what the house would sell for: land is not insurable, but construction is. Dwelling Coverage A equals total heated square feet times the local per-square-foot reconstruction cost.",
+        "q": "Should I insure for market value or rebuild cost?"
+      },
+      {
+        "a": "The minimum safe coverage is 80% of Coverage A. If your Coverage A limit falls below 80% of replacement cost, the insurer can penalize even a partial claim, paying only a fraction of the damage. Insuring the full rebuild cost avoids the penalty entirely.",
+        "q": "What is the 80% co-insurance rule?"
+      },
+      {
+        "a": "The premium estimate starts at $4.15 per $1,000 of Coverage A and is adjusted for the deductible: a $2,500 deductible saves about 14% and a $5,000 deductible about 22% versus the $1,000 baseline, while a $500 deductible costs about 12% more.",
+        "q": "How does my deductible change the premium?"
+      },
+      {
+        "q": "How do I calculate my homeowners insurance?",
+        "a": "Enter the total heated living area, local construction rebuild cost / sq ft, detached structures coverage, personal property coverage, personal liability limit, and policy deductible, then click Calculate. The calculator shows your dwelling rebuild (coverage a), personal property (cov c), and 80% rule co-insurance min."
+      },
+      {
+        "q": "How do I calculate my home property insurance?",
+        "a": "Enter the total heated living area, local construction rebuild cost / sq ft, detached structures coverage, personal property coverage, personal liability limit, and policy deductible, then click Calculate. The calculator shows your dwelling rebuild (coverage a), personal property (cov c), and 80% rule co-insurance min. Estimate Dwelling Coverage A rebuild cost, Personal Property Coverage C, Loss of Use, and the 80% co-insurance threshold."
+      }
+    ],
+    "intro": "Use this free homeowners insurance calculator to estimate your dwelling Coverage A rebuild cost, personal property Coverage C, loss of use, and the 80% co-insurance threshold. Enter your square footage and local rebuild cost to size your coverage.",
+    "meta": "Free homeowners insurance calculator: approximate home insurance cost — Estimate rebuild cost, coverage limits, and the 80% co-insurance threshold. No sign-up.",
+    "primary": "homeowners insurance calculator",
+    "variants": [
+      "approximate home insurance cost",
+      "home insurance how much",
+      "house insurance",
+      "home property insurance"
+    ]
+  },
+  "insurance-deductible-calculator": {
+    "faq": [
+      {
+        "a": "The insurance deductible calculator finds claim-free break-even in years as (new higher deductible minus current deductible) divided by annual premium savings. If the premium saving covers the extra out-of-pocket risk in 18 months, then every claim-free month after that is pure savings.",
+        "q": "How is the claim-free break-even calculated?"
+      },
+      {
+        "a": "The average driver or homeowner files a claim only once every 8 to 10 years, so a short break-even strongly favors the higher deductible.",
+        "q": "How often do people file claims?"
+      },
+      {
+        "a": "The math only works if you can actually pay the higher deductible when a claim happens: this calculator checks that your liquid emergency savings cover at least twice the new deductible before calling the switch safe. Bank the saving in your emergency fund instead of spending it.",
+        "q": "When is raising my deductible NOT safe?"
+      }
+    ],
+    "intro": "Use this free insurance deductible calculator to compare low vs high deductibles and see how many claim-free months it takes for premium savings to cover the added risk. Enter both deductibles and premiums to find your break-even.",
+    "meta": "Free insurance deductible calculator: compare deductibles and find your claim-free break-even. Try the high deductible vs low deductible calculator now.",
+    "primary": "insurance deductible calculator",
+    "variants": [
+      "deductible health insurance",
+      "medical insurance deductible"
+    ]
+  },
+  "life-insurance-calculator": {
+    "faq": [
+      {
+        "a": "The life insurance calculator finds coverage needed as (annual income times years) plus mortgage balance plus debts plus college fund minus existing liquid assets. D clears debts, I replaces the paycheck, M pays off the house, and E funds education, while assets you already have reduce the gap.",
+        "q": "What is the DIME method?"
+      },
+      {
+        "a": "The recommended policy is the exact DIME need rounded up to the nearest $50,000, because term policies are sold in round face amounts.",
+        "q": "Why is the recommended policy rounded up?"
+      },
+      {
+        "a": "The estimated monthly cost uses a preferred non-smoker rate per $1,000 of coverage that rises steeply with age: about $0.052 at 34 and under, $0.085 at 35 to 44, $0.19 at 45 to 54, and $0.42 at 55 and over. That is why locking in a 20-year level term policy early is so much cheaper than waiting.",
+        "q": "Why does the monthly cost rise with age?"
+      },
+      {
+        "q": "How do I calculate my life insurance?",
+        "a": "Enter the annual income to replace, years of income needed for family, remaining mortgage balance, other debts, children's college + final expenses, existing savings & life insurance, and current age, then click Calculate. The calculator shows your recommended term policy, est. 20-yr term cost, and income replacement pool."
+      },
+      {
+        "q": "How do I calculate my life policy?",
+        "a": "Enter the annual income to replace, years of income needed for family, remaining mortgage balance, other debts, children's college + final expenses, existing savings & life insurance, and current age, then click Calculate. The calculator shows your recommended term policy, est. 20-yr term cost, and income replacement pool."
+      }
+    ],
+    "intro": "Use this free life insurance calculator to find your exact life insurance protection gap using the financial-planner DIME formula: debt, income, mortgage, and education minus assets. Enter your income, debts, and savings to size your term policy.",
+    "meta": "Free life insurance calculator: find your protection gap with the DIME method. How much life insurance do I need? Answer it here.",
+    "primary": "life insurance calculator",
+    "variants": [
+      "term insurance",
+      "whole life insurance",
+      "life policy",
+      "life insurance premium"
+    ]
+  }
+}

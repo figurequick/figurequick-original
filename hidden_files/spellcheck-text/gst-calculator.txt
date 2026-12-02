@@ -1,0 +1,64 @@
+GST Calculator India — Add or Remove GST — FigureQuick
+Home All Calculators About Media Kit Disclosure
+GST Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/gst-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Tax & S-Corp Strategy Calculators
+GST Calculator
+Use this free GST calculator for India to add GST to a price or pull GST out of a GST-inclusive price, at 0%, 5%, 12%, 18%, or 28%. Enter the price, pick the rate and price type, and see the GST amount, net price, and gross price — for example, ₹180 of GST on a ₹1,000 price at 18%. Enter your numbers below and the calculator shows your GST amount instantly.
+Price (₹) GST Rate 0% (Exempt) 5% 12% 18% 28% Price Type Price excludes GST (add GST) Price includes GST (remove GST)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/gst-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. LLC vs S-Corp Tax Calculator 1099 Self-Employment Tax Calculator Capital Gains Tax Calculator Estate Tax Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Tax & S-Corp Strategy Calculators The Complete Guide to Taxes: Income Tax, Capital Gains, and Self-Employment Tax Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → VAT Calculator Work out the VAT on a price, or pull it out of a VAT-inclusive price. Open Related Calculator → 1099 Self-Employment Tax Calculator Work out your Schedule C profit, 15.3% self-employment tax, QBI deduction, and exact quarterly 1040-ES payments. Open Related Calculator → Capital Gains Tax Calculator Compare short-term vs long-term capital gains tax on a sale — and see what holding over a year saves you. Open Related Calculator → PAYE Calculator Work out UK take-home pay — income tax and National Insurance for 2026-27. Open Related Calculator → Estate Tax Calculator Estimate the tax on an estate from its value, exemption, and rate. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+GST (Goods and Services Tax) is India's tax on the supply of goods and services, charged in slabs of 0%, 5%, 12%, 18%, and 28% depending on what is being sold. When a price excludes GST, the tax is simply price × rate / 100, and the gross price is the price plus that tax.
+When a price already includes GST, the tax is not price × rate / 100 — that would overstate it, because the price itself contains the tax. Instead the GST inside an inclusive price is price × rate / (100 + rate), and the net price is the price minus that GST. At 18%, the GST in a ₹1,000 inclusive price is ₹152.54, not ₹180.
+Businesses registered for GST usually quote prices exclusive of tax and add GST at the till, while consumer prices on a shelf are usually inclusive. Pick the price type that matches your number before you calculate, because the two give very different answers. Worked example: a ₹1,000 price excluding GST at 18% carries ₹180.00 of GST, for a gross price of ₹1,180.00 . The same ₹1,000 as a GST-inclusive price contains only ₹152.54 of GST, leaving a net price of ₹847.46 .
+Frequently asked questions
+What is GST? GST (Goods and Services Tax) is India's tax on the supply of goods and services, charged in slabs of 0%, 5%, 12%, 18%, and 28% depending on what is being sold.
+How does the GST calculator remove GST from a price? The GST inside an inclusive price is price × rate / (100 + rate), and the net price is the price minus that GST. At 18%, a ₹1,000 inclusive price contains ₹152.54 of GST, leaving a net price of ₹847.46.
+What are the GST rate slabs in India? India's GST slabs are 0% (exempt), 5%, 12%, 18%, and 28%. Most everyday goods and services fall in the 5%, 12%, or 18% slabs, while luxury and sin goods are at 28%.
+How do I calculate my amount before GST? Enter the price, GST rate, and price type, then click Calculate. The calculator shows your GST amount, net price, and gross price.
+How do I calculate my excluding GST? Enter the price, GST rate, and price type, then click Calculate. The calculator shows your GST amount, net price, and gross price. Worked example: a ₹1,000 price excluding GST at 18% carries ₹180.00 of GST, for a gross price of ₹1,180.00.
+Methodology: uses India’s GST slabs of 0%, 5%, 12%, 18% and 28% as described in “How it works” above.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Tax & S-Corp Strategy Calculators LLC vs S-Corp Tax Calculator 1099 Self-Employment Tax Calculator Capital Gains Tax Calculator Estate Tax Calculator VAT Calculator PAYE Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

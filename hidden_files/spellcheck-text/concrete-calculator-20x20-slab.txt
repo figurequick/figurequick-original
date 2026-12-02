@@ -1,0 +1,64 @@
+How Much Concrete for a 20x20 Slab? (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+How Many Yards & Bags of Concrete for a 20' × 20' Slab?
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/concrete-calculator-20x20-slab.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Other Calculators
+How Many Yards & Bags of Concrete for a 20' × 20' Slab?
+Use this concrete calculator 20x20 slab to work out how much concrete for a 20x20 slab you need: cubic yards, 80-lb bags, and ready-mix truck cost for a 400 sq ft slab. Enter the thickness and waste allowance to see the full turnkey cost. Enter your numbers below and the calculator shows your concrete needed (w/ waste) instantly.
+Slab Length (ft) Slab Width (ft) Slab Thickness / Depth (in) Waste & Spillage Allowance (%) Ready-Mix Truck Cost Per Cubic Yard ($) 80-lb Premix Bag Price ($) Finishing Labor + Rebar Cost Per Sq Ft ($)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/concrete-calculator-20x20-slab.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Concrete Calculator How Many Yards & Bags of Concrete for a 10' × 10' Slab? How Many Yards & Bags of Concrete for a 12' × 12' Slab? How Many Yards & Bags of Concrete for a 16' × 20' Slab? Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Other Calculators The Complete Guide to Everyday Numbers: Age, Dates, Time, Grades, and Conversions Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Height Calculator Predict a child's adult height and convert heights between feet/inches and centimeters. Open Related Calculator → Age Calculator Calculate your exact age in years, months, and days. Open Related Calculator → Date Calculator Add days to a date or find the days between two dates. Open Related Calculator → Time Calculator Add or subtract hours and minutes from a time. Open Related Calculator → Hours Calculator Calculate hours worked from start and end times, minus breaks. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+A concrete slab is a rectangular box, so its volume is length × width × depth — but the depth is usually given in inches while the volume is sold in cubic yards. The formula is Cubic Yards = [Length (ft) × Width (ft) × (Depth (in) ÷ 12)] ÷ 27 × (1 + Waste %), because there are 27 cubic feet in one cubic yard and the depth must be converted from inches to feet first. A 10% waste allowance covers spillage, an uneven subgrade, and over-excavation.
+For a do-it-yourself pour, each 80-lb premix bag yields about 0.60 cubic feet of concrete and each 60-lb bag about 0.45 cubic feet, so the bag count is the total cubic feet (including waste) divided by the yield per bag, always rounded up — you cannot buy part of a bag. The ready-mix truck price is the cubic yards times the cost per yard, and the turnkey total adds forming, rebar, and finishing labor per square foot.
+Use a 4-inch slab for patios and walkways and a 5- to 6-inch slab for driveways or anything carrying heavy vehicles. Once a pour passes about 1.5 cubic yards, a ready-mix truck is almost always cheaper than bags — and far faster — because mixing dozens of 80-lb bags by hand costs a full day of labor.
+Example: A 24 ft by 24 ft slab, 4 in thick, with a 10% waste allowance needs 7.82 cubic yards of concrete — 353 80-lb bags — at a ready-mix material cost of $1,290.67 and a total installed cost of $3,882.67.
+Worked example: With the slab length (ft) of 20, the slab width (ft) of 20, the slab thickness / depth (in) of 4, the waste & spillage allowance of 10%, the ready-mix truck cost per cubic yard of $165, the 80-lb premix bag price of $6.5 and the finishing labor + rebar cost per sq ft of $4.5, the concrete needed (w/ waste) is 5.43 Cubic Yds.
+Frequently asked questions
+How much concrete for a 20x20 slab? With the calculator starting values of a 4-inch slab and a 10 percent waste allowance, a 20 x 20 slab (400 sq ft) needs 5.43 cubic yards of concrete. That is 245 80-lb premix bags, and the ready-mix truck material cost comes to $896.30.
+Why does the calculator add a waste allowance to a 20x20 slab? A 10 percent waste allowance covers spillage, an uneven subgrade, and over-excavation. The 5.43 cubic yards for a 20x20 slab already includes that allowance, so you order enough the first time.
+What does the turnkey cost cover for a 20x20 slab? The turnkey total adds forming, rebar, and finishing labor per square foot to the ready-mix material cost. For a 20x20 slab at the starting values, the total installed turnkey cost is $2,696.30.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Other Calculators Concrete Calculator How Many Yards & Bags of Concrete for a 10' × 10' Slab? How Many Yards & Bags of Concrete for a 12' × 12' Slab? How Many Yards & Bags of Concrete for a 16' × 20' Slab? How Many Yards & Bags of Concrete for a 24' × 24' Slab? How Many Yards & Bags of Concrete for a 24' × 30' Slab? How Many Yards & Bags of Concrete for a 30' × 40' Slab? How Many Yards & Bags of Concrete for a 40' × 60' Slab?
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

@@ -1,0 +1,63 @@
+Debt Payoff Calculator (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Debt Payoff Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/debt-payoff-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Personal Finance & Retirement Calculators
+Debt Payoff Calculator
+Use this free debt payoff calculator to see how much faster you can be debt-free, and how much interest you save, by adding an extra monthly payment. Enter your balance, rate, and minimum payment to compare minimum-only payoff with the snowball and avalanche methods. Enter your numbers below and the calculator shows your interest saved w/ extra payment instantly.
+Total Debt Balance ($) Weighted Average Interest Rate (APR) (%) Current Minimum Monthly Payment ($) Extra Monthly Payment Toward Principal ($)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/debt-payoff-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. FIRE Retirement Calculator 401(k) Calculator IRA Calculator Pension Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Personal Finance & Retirement Calculators The Complete Guide to Retirement Savings: 401(k)s, IRAs, and Social Security Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → 401(k) Calculator Project your 401(k) nest egg at retirement and see how much free wealth your employer match compounds into. Open Related Calculator → Social Security Calculator Estimate your monthly Social Security benefit at any claiming age, from your full retirement age benefit. Open Related Calculator → IRA Calculator Project your IRA balance at retirement and see what it is worth after tax. Open Related Calculator → Roth IRA Calculator Project your Roth IRA balance at retirement — contributions and growth come out tax-free. Open Related Calculator → Pension Calculator Work out your yearly and monthly pension from your years of service and final salary. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Paying off a loan or credit card takes longer than the balance suggests, because every month the lender charges interest on what you still owe before any of your payment touches the principal. The number of months to pay off a balance is Months = −ln(1 − (r × Balance ÷ Payment)) ÷ ln(1 + r), where r is the monthly interest rate. If the monthly payment is smaller than one month's interest, the balance never shrinks at all.
+An extra payment each month goes straight to principal, and that cuts the interest charged in every month after it. On an $18,000 balance at 21.9% APR, adding $350 a month to a $450 minimum payment finishes the debt in 30 months instead of 73 and saves about $9,192 in interest. The higher the rate, the more each extra dollar is worth.
+Two popular payoff orders are the avalanche and the snowball. The avalanche attacks the highest interest rate first, which saves the most money. The snowball attacks the smallest balance first, which gives quick wins that keep people motivated. Either one works — the important part is paying more than the minimum every month. Minimum payments are set low enough to keep a balance alive for years, so treat the minimum as a floor, not a plan. When you send extra money, confirm with the lender that it is applied to principal: some lenders hold extra payments toward the next bill instead, which does not cut your interest. If you carry several debts, keep paying the minimums on all of them and throw every spare dollar at one target balance at a time. Worked example: a $10,000 balance at 18% APR with a $250 minimum payment takes 62 months and costs $5,386.23 in interest. Adding $150 a month, for a $400 payment, finishes it in 32 months with $2,627.93 of interest, saving $2,758.30 and 30 months .
+Frequently asked questions
+How does an extra payment save me interest? Every extra dollar goes straight to principal, so the lender charges interest on a smaller balance in every month after it. On an $18,000 balance at 21.9% APR, adding $350 a month to a $450 minimum payment finishes the debt in 30 months instead of 73 and saves about $9,192 in interest.
+What is the difference between the snowball and avalanche methods? The avalanche attacks the highest interest rate first, which saves the most money. The snowball attacks the smallest balance first, which gives quick wins that keep people motivated. The calculator shows the same payoff comparison for either order, and the important part is paying more than the minimum every month.
+Can a debt be impossible to pay off with minimum payments? Yes. If the monthly payment is smaller than one month's interest, the balance never shrinks. The debt payoff calculator flags this as Never (Min
+How do I calculate my debt payoff? Enter the total debt balance, weighted average interest rate, current minimum monthly payment, and extra monthly payment toward principal, then click Calculate. The calculator shows your interest saved w/ extra payment, debt-free payoff time, and time shaved off debt.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Personal Finance & Retirement Calculators FIRE Retirement Calculator 401(k) Calculator IRA Calculator Pension Calculator Required Minimum Distribution (RMD) Calculator Roth IRA Calculator Social Security Calculator Gratuity Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

@@ -1,0 +1,65 @@
+Sample Size Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Sample Size Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/sample-size-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Math Calculators
+Sample Size Calculator
+Use this free sample size calculator to find how many people to survey. Pick a confidence level of 90, 95, or 99 percent, enter your margin of error and expected proportion, and get the required sample size. Enter your numbers below and the calculator shows your required sample size instantly.
+Confidence level 90% 95% 99% Margin of error (%) Population proportion (%)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/sample-size-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Scientific Calculator Fraction Calculator Percentage Calculator Random Number Generator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Math Calculators The Complete Guide to Everyday Math: Percentages, Algebra, Geometry, and Statistics Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Confidence Interval Calculator Turn a sample mean into a range for the true population mean. Open Related Calculator → Standard Deviation Calculator Find the mean, population and sample standard deviation of any list. Open Related Calculator → P-Value Calculator Turn a z-score into its one-tailed and two-tailed p-value. Open Related Calculator → Statistics Calculator Summarize a list of numbers: mean, median, mode, range, standard deviation. Open Related Calculator → Slope Calculator Find the slope and equation of the line through two points. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Sample size answers a simple question: how many people do you need to survey before you can trust the result? The formula is n = Z² x p(1 - p) / E², where Z is the score for your confidence level (1.645 for 90%, 1.96 for 95%, 2.576 for 99%), p is the expected proportion, and E is the margin of error as a decimal.
+Two things drive the size up. A smaller margin of error needs far more people — halving the margin quadruples the sample, because E is squared in the formula. A higher confidence level also needs more people, since a wider safety net costs extra responses. The default proportion of 50% gives the largest, safest sample size, because it assumes the most uncertain split.
+A practical use is planning a poll. If you want 95% confidence with a 5-point margin of error, you need about 385 responses — and knowing that number before you start keeps you from running a survey of 50 people and treating the result as settled fact.
+Example: For 90% confidence with a 5% margin of error and a 50% proportion, you need a sample of 271 people.
+Worked example: With the confidence level of 95%, the margin of error of 5% and the population proportion of 50%, the required sample size is 385.
+Frequently asked questions
+How is sample size calculated? The sample size calculator uses the formula n equals Z squared times p times 1 minus p, over E squared, where Z is the score for your confidence level (1.645 for 90%, 1.96 for 95%, 2.576 for 99%), p is the expected proportion, and E is the margin of error as a decimal.
+Why does a smaller margin of error need a bigger sample? Halving the margin of error quadruples the sample size, because the margin of error is squared in the formula. A higher confidence level also needs more people, since a wider safety net costs extra responses.
+How do I calculate my sample size for survey? Enter the confidence level, margin of error, and population proportion, then click Calculate. The calculator shows your required sample size. Work out how many people to survey for a chosen confidence level and margin of error.
+How do I calculate my population size? Enter the confidence level, margin of error, and population proportion, then click Calculate. The calculator shows your required sample size.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Math Calculators Scientific Calculator Fraction Calculator Percentage Calculator Random Number Generator Triangle Calculator Standard Deviation Calculator Area Calculator Average Calculator Binary Calculator Circle Calculator Common Factor Calculator Confidence Interval Calculator Exponent Calculator Factor Calculator GCF Calculator Half-Life Calculator Hex Calculator LCM Calculator Log Calculator Long Division Calculator Matrix Calculator Mean, Median, Mode & Range Calculator Number Sequence Calculator P-Value Calculator Percent Error Calculator Percent Off Calculator Permutation & Combination Calculator Prime Factorization Calculator Probability Calculator Pythagorean Theorem Calculator Quadratic Formula Calculator Ratio Calculator Right Triangle Calculator Root Calculator Rounding Calculator Scientific Notation Calculator Slope Calculator Statistics Calculator Surface Area Calculator Volume Calculator Z-Score Calculator Big Number Calculator Graphing Calculator Integral Calculator Derivative Calculator Algebra Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

@@ -1,0 +1,64 @@
+Cash-Back or Low-Interest Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Cash-Back or Low-Interest Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/cash-back-or-low-interest-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Auto Loan & Lease Calculators
+Cash-Back or Low-Interest Calculator
+Use this free cash back or low interest calculator to compare a cash-back rebate at a higher rate against a low-interest offer on the same car before you sign. See which deal costs less in total and by how much. Enter your numbers below and the calculator shows your monthly payment (with rebate) instantly.
+Vehicle Price ($) Cash-Back Rebate ($) Higher Rate with Rebate (%) Low Interest Rate (%) Loan Term (years)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/cash-back-or-low-interest-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Car Lease vs Buy Calculator Auto Refinance Calculator Auto Lease Payment Calculator Boat Loan Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Auto Loan & Lease Calculators The Complete Guide to Auto Loans, Leases, and Car Costs Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Car Lease vs Buy Calculator Compare the true 3-year cost of leasing a car against buying it. Open Related Calculator → Auto Refinance Calculator See how much refinancing your car loan saves each month and in total interest. Open Related Calculator → Auto Lease Payment Calculator Work out your monthly lease payment and see the depreciation and finance fees behind it. Open Related Calculator → Boat Loan Calculator Work out the monthly payment and total cost of a boat loan. Open Related Calculator → Fuel Cost Calculator Work out how much fuel a trip needs and what it will cost. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Dealers often offer a choice: take a cash-back rebate and finance at the regular rate, or skip the rebate and finance at a low promotional rate. This calculator prices both offers on the same car with the amortizing-loan formula — payment = P × r / (1 − (1 + r)^−n) — so you can compare them on total paid, not just the monthly figure.
+With the rebate, you borrow the price minus the rebate at the higher rate. With the low rate, you borrow the full price at the low rate. Whichever total paid is smaller is the better deal, and the savings is the difference between the two totals. On a $30,000 car with a $2,000 rebate at 6% versus 0% over 5 years, the low rate wins by about $2,479 — the interest saved beats the rebate.
+The winner flips with the numbers. A bigger rebate, a smaller gap between the two rates, or a shorter term all favor the cash-back offer, because there is less time for the higher rate to eat away the rebate. Enter the exact figures from your two quotes — the rates and the rebate printed on the offer sheets — and let the totals decide.
+Example: On a $30,000 car over 5 years, a $2,000 rebate at 6% costs $541.32 per month ($32,479.11 in total), while 0% financing with no rebate costs $500.00 per month ($30,000.00 in total) — so the low rate wins by $2,479.11.
+Worked example: With the vehicle price of $30,000, the cash-back rebate of $2,000, the higher rate with rebate of 6%, the low interest rate of 0% and the loan term (years) of 5, the monthly payment (with rebate) is $541.32/mo.
+Frequently asked questions
+How do I compare a cash-back rebate with a low interest rate? Enter the vehicle price, the cash-back rebate, the higher rate, the low rate, and the loan term, then click Calculate. The cash back or low interest calculator shows the monthly payment and total paid for each offer and names the better deal.
+When is the cash-back rebate the better deal? A bigger rebate, a smaller gap between the two rates, or a shorter loan term all favor the cash-back offer, because there is less time for the higher rate to eat away the rebate.
+Why compare total paid instead of monthly payments? The offer with the lower monthly payment is not always the cheaper one overall. Total paid adds up every payment, so it shows the true cost of each deal side by side.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-21 · Built by Jacob Levy, Founder of FigureQuick.com
+More Auto Loan & Lease Calculators Car Lease vs Buy Calculator Auto Refinance Calculator Auto Lease Payment Calculator Boat Loan Calculator Fuel Cost Calculator Gas Mileage Calculator Horsepower Calculator Mileage Calculator Tire Size Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

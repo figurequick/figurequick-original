@@ -1,0 +1,65 @@
+Business Break-Even Calculator (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Business Break-Even Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/business-breakeven-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Small Business Finance Calculators
+Business Break-Even Calculator
+Use this free business break-even calculator to find the exact monthly unit sales and gross revenue needed to cover fixed overhead and hit your target monthly net profit. Enter your overhead, price, and variable cost to see your break-even point. Enter your numbers below and the calculator shows your break-even units / mo instantly.
+Fixed Monthly Overhead & Payroll ($) Average Selling Price Per Unit/Sale ($) Variable Cost Per Unit (COGS + Fees) ($) Target Monthly Net Profit Goal ($) Current Monthly Unit Sales
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/business-breakeven-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. SBA Loan Calculator Business Valuation Calculator Stripe Fee Calculator Square Fee Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Small Business Finance Calculators The Complete Guide to Small Business Finance: Loans, Fees, and Profit Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → SBA Loan Calculator Calculate monthly payments on an SBA or small business loan, including fees and extra payments. Open Related Calculator → Business Valuation Calculator Estimate what your business could sell for using SDE, add-backs, and industry multiples. Open Related Calculator → Business Loan Calculator Find the monthly payment and total cost of a business loan. Open Related Calculator → Depreciation Calculator Compare straight-line and double-declining depreciation for an asset. Open Related Calculator → Square Fee Calculator See what Square takes on online, in-person, and invoice payments — and what you keep. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Break-even is the sales volume where a business stops losing money and starts making it. The formula is Break-Even Units = Fixed Monthly Overhead / (Unit Selling Price − Unit Variable Cost). The difference between price and variable cost is the contribution margin — the cash each sale contributes toward overhead — so dividing overhead by that margin gives the number of units that exactly covers costs.
+Every unit sold past break-even adds its full contribution margin straight to profit, which is why the table shows the milestones from half of break-even up to the target-profit volume. The target-profit line uses the same idea with the goal added on top: Units for Target Profit = (Fixed Overhead + Target Profit) / Contribution Margin.
+There are only three levers: raise the price, cut the variable cost per unit, or cut fixed overhead. Of the three, a higher price usually moves break-even fastest, because it raises the contribution margin on every unit without touching costs — but only if volume holds.
+Example: With $12,000 in monthly fixed overhead, an $85 selling price, and $32 in variable cost per unit, each unit contributes $53.00, so break-even is 227 units a month and 416 units a month earns the $10,000 profit target — while the current 350 units a month earns $6,550.00.
+Worked example: With the fixed monthly overhead & payroll of $12,000, the average selling price per unit/sale of $85, the variable cost per unit (COGS + fees) of $32, the target monthly net profit goal of $10,000 and the current monthly unit sales of 350, the break-even units / mo is 227 units.
+Frequently asked questions
+How is the break-even point calculated? The business break-even calculator finds break-even units as fixed monthly overhead divided by (unit selling price minus unit variable cost). The difference between price and variable cost is the contribution margin, the cash each sale contributes toward overhead.
+How do I find the units needed for a target profit? Use the same idea with the goal added on top: units for target profit equal (fixed overhead plus target profit) divided by contribution margin. Every unit sold past break-even adds its full contribution margin straight to profit.
+What moves break-even the most? There are only three levers: raise the price, cut the variable cost per unit, or cut fixed overhead. A higher price usually moves break-even fastest, because it raises the contribution margin on every unit without touching costs, but only if volume holds.
+How do I calculate my business breakeven? Enter the fixed monthly overhead & payroll, average selling price per unit/sale, variable cost per unit, target monthly net profit goal, and current monthly unit sales, then click Calculate. The calculator shows your break-even units / mo, unit contribution margin, and units for $10,000.00 profit.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Small Business Finance Calculators SBA Loan Calculator Business Valuation Calculator Stripe Fee Calculator Square Fee Calculator Stripe vs PayPal Business Fee Calculator Stripe vs Square Fee Comparison Calculator International Card & FX Fee Calculator Business Loan Calculator Commission Calculator Depreciation Calculator NPS Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

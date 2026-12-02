@@ -1,0 +1,467 @@
+[
+ {
+  "t": "Mortgage Calculator",
+  "u": "./mortgage-payment-calculator.html",
+  "n": "Financial Calculators"
+ },
+ {
+  "t": "Loan Calculator",
+  "u": "./loan-calculator.html",
+  "n": "Financial Calculators"
+ },
+ {
+  "t": "Auto Loan Calculator",
+  "u": "./auto-loan-calculator.html",
+  "n": "Financial Calculators"
+ },
+ {
+  "t": "Interest Calculator",
+  "u": "./interest-calculator.html",
+  "n": "Financial Calculators"
+ },
+ {
+  "t": "Payment Calculator",
+  "u": "./payment-calculator.html",
+  "n": "Financial Calculators"
+ },
+ {
+  "t": "Retirement Calculator",
+  "u": "./retirement-calculator.html",
+  "n": "Financial Calculators"
+ },
+ {
+  "t": "Amortization Calculator",
+  "u": "./amortization-calculator.html",
+  "n": "Financial Calculators"
+ },
+ {
+  "t": "Investment Calculator",
+  "u": "./investment-calculator.html",
+  "n": "Financial Calculators"
+ },
+ {
+  "t": "Inflation Calculator",
+  "u": "./inflation-calculator.html",
+  "n": "Financial Calculators"
+ },
+ {
+  "t": "Finance Calculator",
+  "u": "./finance-calculator.html",
+  "n": "Financial Calculators"
+ },
+ {
+  "t": "Income Tax Calculator",
+  "u": "./income-tax-calculator.html",
+  "n": "Financial Calculators"
+ },
+ {
+  "t": "Compound Interest Calculator",
+  "u": "./compound-interest-calculator.html",
+  "n": "Financial Calculators"
+ },
+ {
+  "t": "Salary Calculator",
+  "u": "./salary-calculator.html",
+  "n": "Financial Calculators"
+ },
+ {
+  "t": "Interest Rate Calculator",
+  "u": "./interest-rate-calculator.html",
+  "n": "Financial Calculators"
+ },
+ {
+  "t": "Sales Tax Calculator",
+  "u": "./sales-tax-calculator.html",
+  "n": "Financial Calculators"
+ },
+ {
+  "t": "BMI Calculator",
+  "u": "./bmi-calculator.html",
+  "n": "Fitness & Health Calculators"
+ },
+ {
+  "t": "Calorie Calculator",
+  "u": "./tdee-calorie-calculator.html",
+  "n": "Fitness & Health Calculators"
+ },
+ {
+  "t": "Body Fat Calculator",
+  "u": "./body-fat-calculator.html",
+  "n": "Fitness & Health Calculators"
+ },
+ {
+  "t": "BMR Calculator",
+  "u": "./bmr-calculator.html",
+  "n": "Fitness & Health Calculators"
+ },
+ {
+  "t": "Ideal Weight Calculator",
+  "u": "./ideal-weight-calculator.html",
+  "n": "Fitness & Health Calculators"
+ },
+ {
+  "t": "Pace Calculator",
+  "u": "./pace-calculator.html",
+  "n": "Fitness & Health Calculators"
+ },
+ {
+  "t": "Pregnancy Calculator",
+  "u": "./pregnancy-calculator.html",
+  "n": "Fitness & Health Calculators"
+ },
+ {
+  "t": "Pregnancy Conception Calculator",
+  "u": "./pregnancy-conception-calculator.html",
+  "n": "Fitness & Health Calculators"
+ },
+ {
+  "t": "Due Date Calculator",
+  "u": "./due-date-calculator.html",
+  "n": "Fitness & Health Calculators"
+ },
+ {
+  "t": "Scientific Calculator",
+  "u": "./scientific-calculator.html",
+  "n": "Math Calculators"
+ },
+ {
+  "t": "Fraction Calculator",
+  "u": "./fraction-calculator.html",
+  "n": "Math Calculators"
+ },
+ {
+  "t": "Percentage Calculator",
+  "u": "./percentage-calculator.html",
+  "n": "Math Calculators"
+ },
+ {
+  "t": "Random Number Generator",
+  "u": "./random-number-generator.html",
+  "n": "Math Calculators"
+ },
+ {
+  "t": "Triangle Calculator",
+  "u": "./triangle-calculator.html",
+  "n": "Math Calculators"
+ },
+ {
+  "t": "Standard Deviation Calculator",
+  "u": "./standard-deviation-calculator.html",
+  "n": "Math Calculators"
+ },
+ {
+  "t": "Age Calculator",
+  "u": "./age-calculator.html",
+  "n": "Other Calculators"
+ },
+ {
+  "t": "Date Calculator",
+  "u": "./date-calculator.html",
+  "n": "Other Calculators"
+ },
+ {
+  "t": "Time Calculator",
+  "u": "./time-calculator.html",
+  "n": "Other Calculators"
+ },
+ {
+  "t": "Hours Calculator",
+  "u": "./hours-calculator.html",
+  "n": "Other Calculators"
+ },
+ {
+  "t": "GPA Calculator",
+  "u": "./gpa-calculator.html",
+  "n": "Other Calculators"
+ },
+ {
+  "t": "Grade Calculator",
+  "u": "./grade-calculator.html",
+  "n": "Other Calculators"
+ },
+ {
+  "t": "Height Calculator",
+  "u": "./height-calculator.html",
+  "n": "Other Calculators"
+ },
+ {
+  "t": "Concrete Calculator",
+  "u": "./concrete-calculator.html",
+  "n": "Other Calculators"
+ },
+ {
+  "t": "IP Subnet Calculator",
+  "u": "./subnet-calculator.html",
+  "n": "Other Calculators"
+ },
+ {
+  "t": "Password Generator",
+  "u": "./password-generator.html",
+  "n": "Other Calculators"
+ },
+ {
+  "t": "Conversion Calculator",
+  "u": "./conversion-calculator.html",
+  "n": "Other Calculators"
+ },
+ {
+  "t": "Rental Property Cash Flow, Cap Rate & Cash-on-Cash ROI Calculator",
+  "u": "./rental-property-roi-calculator.html",
+  "n": "Real Estate & Mortgages"
+ },
+ {
+  "t": "Mortgage Refinance Break-Even & Interest Savings Calculator",
+  "u": "./mortgage-refinance-calculator.html",
+  "n": "Real Estate & Mortgages"
+ },
+ {
+  "t": "House Flipping ARV, 70% Rule & Rehab Profit Calculator",
+  "u": "./house-flipping-calculator.html",
+  "n": "Real Estate & Mortgages"
+ },
+ {
+  "t": "SBA 7(a) & Small Business Loan Payment Calculator",
+  "u": "./sba-business-loan-calculator.html",
+  "n": "Small Business Finance"
+ },
+ {
+  "t": "Business Break-Even Point & Target Profit Calculator",
+  "u": "./business-breakeven-calculator.html",
+  "n": "Small Business Finance"
+ },
+ {
+  "t": "Small Business Valuation Calculator (SDE & EBITDA Multiples)",
+  "u": "./business-valuation-calculator.html",
+  "n": "Small Business Finance"
+ },
+ {
+  "t": "Stripe Card & Invoice Fee Calculator",
+  "u": "./stripe-fee-calculator.html",
+  "n": "Small Business Finance"
+ },
+ {
+  "t": "Square POS & Online Processing Fee Calculator",
+  "u": "./square-fee-calculator.html",
+  "n": "Small Business Finance"
+ },
+ {
+  "t": "Stripe vs PayPal Business Fee Calculator",
+  "u": "./stripe-vs-paypal-calculator.html",
+  "n": "Small Business Finance"
+ },
+ {
+  "t": "Stripe vs Square Fee Comparison Calculator",
+  "u": "./stripe-vs-square-calculator.html",
+  "n": "Small Business Finance"
+ },
+ {
+  "t": "International Card & FX Fee Calculator",
+  "u": "./international-payment-fee-calculator.html",
+  "n": "Small Business Finance"
+ },
+ {
+  "t": "Term Life Insurance Coverage Calculator (DIME Method)",
+  "u": "./life-insurance-calculator.html",
+  "n": "Insurance"
+ },
+ {
+  "t": "Homeowners Insurance Rebuild Cost & 80% Rule Calculator",
+  "u": "./homeowners-insurance-calculator.html",
+  "n": "Insurance"
+ },
+ {
+  "t": "Auto & Home Insurance Deductible Break-Even Calculator",
+  "u": "./insurance-deductible-calculator.html",
+  "n": "Insurance"
+ },
+ {
+  "t": "E-Commerce Break-Even ROAS, CPA & LTV Ad Profit Calculator",
+  "u": "./ecommerce-roas-calculator.html",
+  "n": "E-Commerce & Seller Tools"
+ },
+ {
+  "t": "Shopify Fee & Profit Margin Calculator",
+  "u": "./shopify-fee-calculator.html",
+  "n": "E-Commerce & Seller Tools"
+ },
+ {
+  "t": "Etsy Fee & Profit Margin Calculator",
+  "u": "./etsy-fee-calculator.html",
+  "n": "E-Commerce & Seller Tools"
+ },
+ {
+  "t": "Amazon Referral & Fulfillment Fee Calculator",
+  "u": "./amazon-fba-fee-calculator.html",
+  "n": "E-Commerce & Seller Tools"
+ },
+ {
+  "t": "eBay Final Value Fee & Profit Calculator",
+  "u": "./ebay-fee-calculator.html",
+  "n": "E-Commerce & Seller Tools"
+ },
+ {
+  "t": "TikTok Shop Seller Fee Calculator",
+  "u": "./tiktok-shop-fee-calculator.html",
+  "n": "E-Commerce & Seller Tools"
+ },
+ {
+  "t": "Gumroad Fee & Take-Home Calculator",
+  "u": "./gumroad-fee-calculator.html",
+  "n": "E-Commerce & Seller Tools"
+ },
+ {
+  "t": "Lemon Squeezy Fee & Margin Calculator",
+  "u": "./lemonsqueezy-fee-calculator.html",
+  "n": "E-Commerce & Seller Tools"
+ },
+ {
+  "t": "Shopify vs Etsy Fee & Profit Comparison",
+  "u": "./shopify-vs-etsy-calculator.html",
+  "n": "E-Commerce & Seller Tools"
+ },
+ {
+  "t": "Shopify vs Amazon Profit Margin Calculator",
+  "u": "./shopify-vs-amazon-calculator.html",
+  "n": "E-Commerce & Seller Tools"
+ },
+ {
+  "t": "Shopify vs TikTok Shop Margin Comparison",
+  "u": "./shopify-vs-tiktok-shop-calculator.html",
+  "n": "E-Commerce & Seller Tools"
+ },
+ {
+  "t": "Etsy vs eBay Fee & Profit Calculator",
+  "u": "./etsy-vs-ebay-calculator.html",
+  "n": "E-Commerce & Seller Tools"
+ },
+ {
+  "t": "Amazon vs eBay Seller Fee Calculator",
+  "u": "./amazon-vs-ebay-calculator.html",
+  "n": "E-Commerce & Seller Tools"
+ },
+ {
+  "t": "Gumroad vs Lemon Squeezy Fee Calculator",
+  "u": "./gumroad-vs-lemonsqueezy-calculator.html",
+  "n": "E-Commerce & Seller Tools"
+ },
+ {
+  "t": "Gumroad vs Shopify Profit Calculator",
+  "u": "./gumroad-vs-shopify-calculator.html",
+  "n": "E-Commerce & Seller Tools"
+ },
+ {
+  "t": "E-Commerce Net Profit Margin Calculator",
+  "u": "./ecommerce-profit-margin-calculator.html",
+  "n": "E-Commerce & Seller Tools"
+ },
+ {
+  "t": "All-in-One Marketplace Fee Comparison",
+  "u": "./marketplace-fee-comparison-chart.html",
+  "n": "E-Commerce & Seller Tools"
+ },
+ {
+  "t": "Digital Product Fee & Revenue Calculator",
+  "u": "./digital-product-profit-calculator.html",
+  "n": "E-Commerce & Seller Tools"
+ },
+ {
+  "t": "Freelance Minimum Billable Hourly & Day Rate Calculator",
+  "u": "./freelance-hourly-rate-calculator.html",
+  "n": "Freelance & Gig Work"
+ },
+ {
+  "t": "1099 Independent Contractor vs W-2 Salary Calculator",
+  "u": "./1099-vs-w2-calculator.html",
+  "n": "Freelance & Gig Work"
+ },
+ {
+  "t": "Uber, Lyft & DoorDash True Net Hourly Profit & Mileage Calculator",
+  "u": "./gig-driver-profit-calculator.html",
+  "n": "Freelance & Gig Work"
+ },
+ {
+  "t": "Reverse Client Invoice Fee Calculator",
+  "u": "./reverse-invoice-fee-calculator.html",
+  "n": "Freelance & Gig Work"
+ },
+ {
+  "t": "PayPal Goods & Services / Invoice Fee Calculator",
+  "u": "./paypal-fee-calculator.html",
+  "n": "Freelance & Gig Work"
+ },
+ {
+  "t": "PayPal vs Square Invoice Fee Calculator",
+  "u": "./paypal-vs-square-calculator.html",
+  "n": "Freelance & Gig Work"
+ },
+ {
+  "t": "Roofing Squares, Pitch Multiplier & Shingle Bundle Calculator",
+  "u": "./roofing-calculator.html",
+  "n": "Construction & Home Improvement"
+ },
+ {
+  "t": "Flooring, LVP & Tile Square Footage + Box Waste Calculator",
+  "u": "./flooring-tile-calculator.html",
+  "n": "Construction & Home Improvement"
+ },
+ {
+  "t": "LLC vs S-Corp Self-Employment Tax Savings Calculator (2026)",
+  "u": "./llc-vs-scorp-tax-calculator.html",
+  "n": "Tax & S-Corp Strategy"
+ },
+ {
+  "t": "1099 Self-Employment & Quarterly Estimated Tax Calculator (2026)",
+  "u": "./self-employment-tax-calculator.html",
+  "n": "Tax & S-Corp Strategy"
+ },
+ {
+  "t": "Short-Term vs Long-Term Capital Gains Tax Calculator (2026)",
+  "u": "./capital-gains-tax-calculator.html",
+  "n": "Tax & S-Corp Strategy"
+ },
+ {
+  "t": "FIRE Retirement Number, Coast FIRE & 4% Rule Calculator",
+  "u": "./fire-retirement-calculator.html",
+  "n": "Personal Finance & Retirement"
+ },
+ {
+  "t": "401(k) Retirement Growth & Employer Match Calculator",
+  "u": "./401k-calculator.html",
+  "n": "Personal Finance & Retirement"
+ },
+ {
+  "t": "Debt Snowball & Avalanche Payoff + Interest Savings Calculator",
+  "u": "./debt-payoff-calculator.html",
+  "n": "Personal Finance & Retirement"
+ },
+ {
+  "t": "Dividend Reinvestment (DRIP) & Passive Income Calculator",
+  "u": "./dividend-drip-calculator.html",
+  "n": "Investing & Wealth"
+ },
+ {
+  "t": "Investment CAGR, Rule of 72 & DCA Average-Down Calculator",
+  "u": "./cagr-investment-calculator.html",
+  "n": "Investing & Wealth"
+ },
+ {
+  "t": "Bodybuilding & Fitness Macro Split Calculator (Per Day & Per Meal)",
+  "u": "./macro-calculator.html",
+  "n": "Health & Fitness"
+ },
+ {
+  "t": "One-Rep Max (1RM) Bench, Squat & Deadlift Percentage Calculator",
+  "u": "./one-rep-max-calculator.html",
+  "n": "Health & Fitness"
+ },
+ {
+  "t": "Car Lease vs Buy Total 3-Year Net Cost Calculator",
+  "u": "./auto-lease-vs-buy-calculator.html",
+  "n": "Auto Loan & Lease"
+ },
+ {
+  "t": "Auto Loan Refinance & Interest Savings Calculator",
+  "u": "./auto-refinance-calculator.html",
+  "n": "Auto Loan & Lease"
+ }
+]

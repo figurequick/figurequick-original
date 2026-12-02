@@ -1,0 +1,31 @@
+Investing & Wealth Calculators — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Advisor? Embed all 11 calculators on your site → $29/mo.
+← All calculators
+Investing & Wealth Calculators
+12 free calculators. Click any one to open it.
+Our investing and wealth calculators make investing decisions easier by comparing options side by side instead of guessing. Our investing calculators cover returns, income, and risk — from the return on a single investment to the growth of reinvested dividends, the yield on a bond, or the payback period on a project. They are built for new investors learning the basics, savers comparing a CD with a mutual fund, and experienced investors checking the internal rate of return on a deal. Every calculator is free, runs entirely in your browser, and needs no account or sign-up, so you can test different amounts, rates, and time periods before you put money in. Start with the comparison you need to make. The ROI calculator measures the return on an investment, the CAGR calculator shows the annual growth rate, and the average return calculator smooths out year-by-year results. Dividend investors can use the DRIP calculator to see how reinvested dividends build passive income, while the CD calculator shows what a fixed deposit could earn and the bond calculator prices a bond. If you want the quickest check on any investment, the ROI calculator is the place to start.
+For the full picture, read The Complete Guide to Investing: Returns, Risk, and Growing Your Money — definitions, formulas, worked examples, and every calculator in this cluster.
+Compound Interest, Monthly DCA & Inflation Calculator Calculate future portfolio value with monthly contributions, daily/monthly compounding, and inflation-adjusted real purchasing power.
+Dividend Reinvestment (DRIP) & Passive Income Calculator Project your future monthly dividend income stream, Yield on Cost, and portfolio value with automatic dividend reinvestment.
+Investment CAGR, Rule of 72 & DCA Average-Down Calculator Calculate Compound Annual Growth Rate (CAGR), total return multiple, doubling time, and cost-basis reduction from buying dips.
+Average Return Calculator Work out the total return, simple average annual return, and compound annual growth rate (CAGR) from a starting value, an ending value, and the years held.
+Bond Calculator Price a bond from its face value, coupon rate, years to maturity, and yield to maturity, and see the annual coupon payment and current yield.
+CD Calculator Work out what a certificate of deposit will be worth at maturity, how much interest it earns, and its effective annual yield.
+IRR Calculator Find the internal rate of return (IRR) for an investment from the initial outlay and the cash flow in each of the next five years.
+Margin Calculator Work out gross profit, gross margin, and markup from a selling price and a cost, and see how margin and markup differ.
+Mutual Fund Calculator Project how a mutual fund investment grows from an initial investment and monthly contributions, with the annual return reduced by the expense ratio.
+Payback Period Calculator Work out how long it takes an investment to pay for itself from the initial investment and the annual cash flow it produces.
+ROI Calculator Work out the return on investment (ROI), net profit, and annualized ROI from the amount invested, the amount returned, and the years held.
+SIP Calculator Estimate what a monthly SIP grows to over time.
+Frequently asked questions
+What is the difference between the ROI calculator and the CAGR calculator? The ROI calculator measures the total return on an investment. The CAGR calculator shows the annual growth rate, which makes it easier to compare investments held for different lengths of time.
+Which calculator shows income from dividends? Use the dividend DRIP calculator. It shows how reinvested dividends grow over time and estimates the passive income they could produce.
+Can these calculators compare a CD with other investments? Yes. The CD calculator shows what a certificate of deposit could earn, and the mutual fund, bond, and average return calculators let you compare it with other options.
+← Back to all calculators
+Home About Contact FTC Affiliate Disclosure Privacy Policy Terms White-Label Calculators
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

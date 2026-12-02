@@ -1,0 +1,65 @@
+House Flipping Calculator (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+House Flipping Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/house-flipping-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Real Estate & Mortgages Calculators
+House Flipping Calculator
+Use this free house flipping calculator to check whether a flip pencils out, from the 70% rule to the final profit. Enter the purchase price, rehab budget, after-repair value, and holding time to see net profit and ROI. Enter your numbers below and the calculator shows your estimated net flip profit instantly.
+Purchase Price ($) Rehab / Renovation Budget ($) After-Repair Value (ARV) ($) Project Holding Time (Months) Hard Money / Financing APR (%) Monthly Taxes, Insurance & Utilities ($) Selling Agent + Closing Costs (%)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/house-flipping-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Rental Property ROI Calculator Mortgage Refinance Calculator Down Payment Calculator FHA Loan Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Real Estate & Mortgages Calculators The Complete Guide to Mortgage Costs and Home Buying Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Rent Calculator See how much rent fits your income and what your current rent really costs you. Open Related Calculator → Mortgage Refinance Calculator See how much refinancing saves each month and when the closing costs pay for themselves. Open Related Calculator → House Affordability Calculator See the most house your income can carry, using the 28/36 affordability rules. Open Related Calculator → Mortgage Payoff Calculator Find out how much faster your mortgage disappears with extra monthly payments. Open Related Calculator → VA Mortgage Calculator Work out your VA loan payment, funding fee, and total loan — no PMI, no down payment needed. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+A flip makes money only if the resale price covers everything: the purchase price, the rehab budget, the financing and holding costs while you own the house, and the selling costs at the end. Holding costs are the interest on the money borrowed — here estimated on 80% of the purchase price plus rehab, at the hard-money APR — plus monthly taxes, insurance, and utilities for every month the project runs.
+The 70% rule is the quick screen flippers use: the most you should pay is 70% of the after-repair value (ARV) minus the rehab budget. Pay more than that and the deal has no cushion for the inevitable surprise — a repair that runs over, a month of extra holding time, or a sale price that comes in under the ARV.
+Time is the silent cost in a flip. Every extra month adds another month of interest and carrying costs, and it pushes the sale into a different season. A project that looks profitable at five months can go underwater at nine, so budget the holding time honestly and keep a reserve for overruns.
+Example: Buying for $240,000, spending $45,000 on rehab, and selling at a $365,000 after-repair value after 5 months at 10.5% APR with $950 a month in carrying costs and 7% selling costs leaves an estimated net profit of $39,725.00, and the 70% rule caps the offer at $210,500.00.
+Worked example: With the purchase price of $240,000, the rehab / renovation budget of $45,000, the after-repair value (arv) of $365,000, the project holding time (months) of 5, the hard money / financing APR of 10.5%, the monthly taxes, insurance & utilities of $950 and the selling agent + closing costs of 7%, the estimated net flip profit is $39,725.00.
+Frequently asked questions
+What is the 70% rule in house flipping? The 70% rule is the quick screen flippers use: the most you should pay is 70% of the after-repair value (ARV) minus the rehab budget. Pay more than that and the deal has no cushion for surprises.
+What costs does the house flipping calculator count? It counts the purchase price, the rehab budget, financing and holding costs while you own the house, and the selling costs at the end, including agent and closing costs. Holding costs are interest on the money borrowed plus monthly taxes, insurance, and utilities.
+Why does holding time matter so much in a flip? Every extra month adds another month of interest and carrying costs, and pushes the sale into a different season. A project that looks profitable at five months can go underwater at nine.
+How do I calculate my house flipping renovation budget? Enter the purchase price, rehab / renovation budget, after-repair value, project holding time, hard money / financing APR, monthly taxes, insurance & utilities, and selling agent + closing costs, then click Calculate. The calculator shows your estimated net flip profit, 70% rule max offer (mao), and total holding & financing. Calculate Maximum Allowable Offer (70% Rule), hard-money financing costs, rehab budget, agent selling fees, and net house flip ROI.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Real Estate & Mortgages Calculators Rental Property ROI Calculator Mortgage Refinance Calculator Down Payment Calculator FHA Loan Calculator HELOC Calculator Home Equity Loan Calculator House Affordability Calculator Mortgage Payoff Calculator Rent Calculator Rent vs Buy Calculator VA Mortgage Calculator Stamp Duty Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

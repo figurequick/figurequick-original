@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Height Calculator — FigureQuick</title>
+<meta name="description" content="Predict a child's adult height from the parents' heights, estimate adult height from a young child's height, and convert heights between feet/inches and centimeters." />
+<link rel="canonical" href="https://figurequick.com/height-calculator.html" />
+<link rel="stylesheet" href="./home.css" />
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<script type="text/javascript">(function(i,m,p,a,c,t){c.ire_o=p;c[p]=c[p]||function(){(c[p].a=c[p].a||[]).push(arguments)};t=a.createElement(m);var z=a.getElementsByTagName(m)[0];t.async=1;t.src=i;z.parentNode.insertBefore(t,z)})('https://utt.impactcdn.com/P-A8221146-2dc5-46b4-b42e-a333a88e89c01.js','script','impactStat',document,window);impactStat('transformLinks');impactStat('trackImpression');</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a href="./index.html"><img src="./figurequick-header-light.png" alt="FigureQuick.com - Solving all Your Problems"></a>
+<nav><a href="./index.html">Home</a><a href="./all-calculators.html">All Calculators</a><a href="./about.html">About</a><a href="./affiliate-disclosure.html">Disclosure</a></nav>
+</div></header>
+<div class="wrap">
+<a class="back-link" href="./other-calculators.html">&larr; Other Calculators</a>
+<h1>Height Calculator</h1>
+<p class="calc-intro">Predict a child's adult height and convert heights between feet/inches and centimeters.</p>
+<h2>Predict Adult Height from Parents' Heights</h2>
+<form id="formParents" onsubmit="return false;">
+<table class="calc-form">
+<tr><td><label>Child's gender</label></td><td><select id="pGender" data-f="str"><option value="boy">Boy</option><option value="girl">Girl</option></select></td></tr>
+<tr><td><label>Mother's height (feet)</label></td><td><input type="number" id="pMomFt" value="5" step="any"></td></tr>
+<tr><td><label>Mother's height (inches)</label></td><td><input type="number" id="pMomIn" value="5" step="any"></td></tr>
+<tr><td><label>Father's height (feet)</label></td><td><input type="number" id="pDadFt" value="5" step="any"></td></tr>
+<tr><td><label>Father's height (inches)</label></td><td><input type="number" id="pDadIn" value="10" step="any"></td></tr>
+</table>
+<button type="button" class="calc-btn" id="btnParents">Calculate</button>
+</form>
+<div class="calc-results" id="resParents"></div>
+<h2>Predict from a Young Child's Height</h2>
+<p class="calc-intro">For a boy, double the height he reaches at age 2. For a girl, double the height she reaches at 18 months. Enter the height at that age.</p>
+<form id="formDouble" onsubmit="return false;">
+<table class="calc-form">
+<tr><td><label>Child's gender</label></td><td><select id="dGender" data-f="str"><option value="boy">Boy</option><option value="girl">Girl</option></select></td></tr>
+<tr><td><label>Height at age 2 (boy) or 18 months (girl), in inches</label></td><td><input type="number" id="dHeight" value="34" step="any"></td></tr>
+</table>
+<button type="button" class="calc-btn" id="btnDouble">Calculate</button>
+</form>
+<div class="calc-results" id="resDouble"></div>
+<h2>Height Converter</h2>
+<form id="formConv" onsubmit="return false;">
+<table class="calc-form">
+<tr><td><label>Feet</label></td><td><input type="number" id="cFt" value="5" step="any"></td></tr>
+<tr><td><label>Inches</label></td><td><input type="number" id="cIn" value="5" step="any"></td></tr>
+<tr><td><label>Centimeters</label></td><td><input type="number" id="cCm" value="178" step="any"></td></tr>
+</table>
+<button type="button" class="calc-btn" id="btnConv">Convert</button>
+</form>
+<div class="calc-results" id="resConv"></div>
+
+<div class="aff-slot" data-aff-card="health"></div>
+<div class="aff-slot" data-aff-zip="health"></div>
+<div class="explainer"><h2>How it works</h2>
+<p>Height is determined by a combination of genetics and environment. Studies suggest genetics contributes roughly 60 to 80 percent of adult height. A child's height is based on parental heights subject to regression toward the mean: very tall or short parents tend to have a child who is taller or shorter than average, but closer to the average than the parents are.</p>
+<p>The simplest prediction method is the mid-parental height: add 2.5 inches (7.6 cm) to the average of the parents' heights for a boy, and subtract 2.5 inches for a girl. Most children end up within about 2 inches of that prediction. Another simple rule is to double the height a boy reaches at age 2, or a girl reaches at 18 months.</p>
+<p>More accurate methods exist. The Khamis-Roche method uses the child's current height and weight plus the average of the parents' heights, and is considered one of the most accurate methods that does not need a bone-age X-ray. The Greulich-Pyle bone-age method compares a hand and wrist X-ray against a standard atlas. CDC growth charts can also be used: children tend to follow the same growth curve over time, so a child tracking along a percentile curve can be projected forward.</p>
+<p>After the growth spurt of puberty, girls typically stop growing around age 15 and boys around 18. Nutrition, exercise, posture, and sleep all support healthy growth, but no method predicts height exactly — any prediction is an estimate with a range of a few inches either way.</p>
+</div>
+<div class="aff-slot" data-aff-top3="health"></div>
+<div class="explainer"><h2>More Other Calculators</h2><ul class="niche-list"><li><a href="./age-calculator.html">Age Calculator</a></li><li><a href="./date-calculator.html">Date Calculator</a></li><li><a href="./time-calculator.html">Time Calculator</a></li><li><a href="./hours-calculator.html">Hours Calculator</a></li><li><a href="./gpa-calculator.html">GPA Calculator</a></li><li><a href="./grade-calculator.html">Grade Calculator</a></li><li><a href="./concrete-calculator.html">Concrete Calculator</a></li><li><a href="./subnet-calculator.html">IP Subnet Calculator</a></li><li><a href="./password-generator.html">Password Generator</a></li><li><a href="./conversion-calculator.html">Conversion Calculator</a></li></ul></div>
+<a class="back-link" href="./index.html">&larr; Back to all calculators</a>
+</div>
+<footer class="site-footer"><div class="wrap">
+<a href="./index.html">Home</a><a href="./about.html">About</a><a href="./affiliate-disclosure.html">FTC Affiliate Disclosure</a><a href="./privacy-policy.html">Privacy Policy</a><a href="./terms-of-service.html">Terms</a>
+<p class="cat-links"><a href="./financial-calculators.html">Financial Calculators</a><a href="./fitness-health-calculators.html">Fitness &amp; Health Calculators</a><a href="./math-calculators.html">Math Calculators</a><a href="./other-calculators.html">Other Calculators</a></p>
+<p>FigureQuick is an independent financial education publisher, not a bank, lender, adviser, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.</p>
+<p>&copy; 2026 FigureQuick. Free to use. No account needed. Just answers.</p>
+</div></footer>
+<script>
+
+function fmtHeight(inches){
+  var ft = Math.floor(inches / 12);
+  var inch = Math.round((inches - ft * 12) * 10) / 10;
+  if (inch === 12) { ft += 1; inch = 0; }
+  return ft + ' feet ' + inch + ' inches';
+}
+function calcParents(inp){
+  var mom = inp.momFt * 12 + inp.momIn;
+  var dad = inp.dadFt * 12 + inp.dadIn;
+  var pred = inp.gender === 'boy' ? (mom + dad + 5) / 2 : (mom + dad - 5) / 2;
+  return [['Predicted adult height', fmtHeight(pred)],
+          ['Likely range', fmtHeight(pred - 2) + ' – ' + fmtHeight(pred + 2)]];
+}
+function calcDouble(inp){
+  return [['Predicted adult height', fmtHeight(inp.height * 2)]];
+}
+function calcConvert(inp){
+  var cm = inp.ft * 30.48 + inp.inch * 2.54;
+  var totalIn = inp.cm / 2.54;
+  return [['Feet and inches in centimeters', num(cm, 1) + ' cm'],
+          ['Centimeters in feet and inches', fmtHeight(totalIn)]];
+}
+if (typeof document !== 'undefined') {
+  document.addEventListener('DOMContentLoaded', function(){
+    function readNum(id){ return parseFloat(document.getElementById(id).value); }
+    document.getElementById('btnParents').addEventListener('click', function(){
+      var out = calcParents({ gender: document.getElementById('pGender').value, momFt: readNum('pMomFt'), momIn: readNum('pMomIn'), dadFt: readNum('pDadFt'), dadIn: readNum('pDadIn') });
+      document.getElementById('resParents').innerHTML = renderOut(out);
+    });
+    document.getElementById('btnDouble').addEventListener('click', function(){
+      var out = calcDouble({ gender: document.getElementById('dGender').value, height: readNum('dHeight') });
+      document.getElementById('resDouble').innerHTML = renderOut(out);
+    });
+    document.getElementById('btnConv').addEventListener('click', function(){
+      var out = calcConvert({ ft: readNum('cFt'), inch: readNum('cIn'), cm: readNum('cCm') });
+      document.getElementById('resConv').innerHTML = renderOut(out);
+    });
+  });
+}
+if (typeof module !== 'undefined') { module.exports = { calcParents: calcParents, calcDouble: calcDouble, calcConvert: calcConvert }; }
+
+function money(v){ return '$' + Number(v).toLocaleString('en-US',{minimumFractionDigits:2, maximumFractionDigits:2}); }
+function num(v, d){ if(d===undefined) d=2; return Number(v).toLocaleString('en-US',{minimumFractionDigits:d, maximumFractionDigits:d}); }
+function num0(v){ return Number(v).toLocaleString('en-US',{maximumFractionDigits:0}); }
+function pct(v, d){ if(d===undefined) d=2; return num(v, d) + '%'; }
+function parseDate(s){ var p = String(s).split('-'); return new Date(+p[0], +p[1]-1, +p[2]); }
+function fmtDate(d){ return d.toLocaleDateString('en-US',{year:'numeric', month:'long', day:'numeric'}); }
+function addDays(d, n){ var r = new Date(d); r.setDate(r.getDate()+n); return r; }
+function daysBetween(a, b){ return Math.round((b - a) / 86400000); }
+function renderOut(out){
+  var html = '';
+  out.forEach(function(pair){
+    var label = pair[0], v = pair[1];
+    if (v && typeof v === 'object' && v.table){
+      html += '<div class="res-line"><b>' + label + '</b></div><table><tr>' +
+        v.table.headers.map(function(h){ return '<th>'+h+'</th>'; }).join('') + '</tr>' +
+        v.table.rows.map(function(r){ return '<tr>' + r.map(function(c){ return '<td>'+c+'</td>'; }).join('') + '</tr>'; }).join('') + '</table>';
+    } else {
+      html += '<div class="res-line">' + label + ': <b>' + v + '</b></div>';
+    }
+  });
+  return html;
+}
+if (typeof document !== 'undefined') {
+  document.addEventListener('DOMContentLoaded', function(){
+    var btn = document.getElementById('calcBtn');
+    function run(){
+      var inp = {};
+      document.querySelectorAll('#calcForm [data-f]').forEach(function(el){
+        var t = el.getAttribute('data-f');
+        if (t === 'str') inp[el.id] = el.value;
+        else inp[el.id] = parseFloat(el.value);
+      });
+      try {
+        var out = calc(inp);
+        document.getElementById('results').innerHTML = renderOut(out);
+      } catch(e){
+        document.getElementById('results').innerHTML = '<div class="res-line">Please check your inputs.</div>';
+      }
+    }
+    var unitSel = document.getElementById('unitSel');
+    function applyUnits(){
+      if(!unitSel) return;
+      var u = unitSel.value;
+      document.querySelectorAll('#calcForm tr[data-grp]').forEach(function(tr){
+        tr.style.display = (tr.getAttribute('data-grp') === u) ? '' : 'none';
+      });
+    }
+    if (unitSel) { unitSel.addEventListener('change', function(){ applyUnits(); run(); }); applyUnits(); }
+    if (btn) btn.addEventListener('click', run);
+    var clr = document.getElementById('clearBtn');
+    if (clr) clr.addEventListener('click', function(){ document.getElementById('results').innerHTML = ''; });
+    run();
+  });
+}
+if (typeof module !== 'undefined' && typeof calc !== 'undefined') { module.exports = { calc: calc }; }
+
+</script>
+<script src="./config.js" defer></script>
+<script src="./affiliate-cards.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>FigureQuick — 224 Free Calculators</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="ext-header">
+    <div class="ext-brand">
+      <img class="ext-logo" src="icons/icon48.png" alt="FigureQuick logo" />
+      <div>
+        <div class="ext-title">FigureQuick</div>
+        <div class="ext-sub">224 Free Calculators • 14 Categories</div>
+      </div>
+    </div>
+    <a id="openWebLink" href="#" target="_blank" class="ext-full-btn">Open Full Web Hub ↗</a>
+  </header>
+
+  <main class="ext-body">
+    <div class="field">
+      <label for="extMode">Select Calculator</label>
+      <select id="extMode">
+        <option value="ecom">🛒 4. E-Commerce &amp; Payment Fees (10 Platforms)</option>
+        <option value="mortgage">🏠 1. Real Estate: Mortgage Payment &amp; PITI</option>
+        <option value="sba">💼 2. Small Business: SBA Loan &amp; Margin</option>
+        <option value="insurance">🛡️ 3. Insurance: Term Life DIME Coverage</option>
+        <option value="freelance">💻 5. Freelance: Billable Hourly &amp; Day Rate</option>
+        <option value="concrete">🏗️ 6. Construction: Concrete Yards &amp; Cost</option>
+        <option value="scorp">🧾 7. Tax: LLC vs S-Corp Tax Savings</option>
+        <option value="fire">🏖️ 8. Retirement: FIRE Number &amp; 4% Rule</option>
+        <option value="invest">📈 9. Investing: Compound Interest &amp; DRIP</option>
+        <option value="tdee">💪 10. Health: TDEE Calorie &amp; Macro Split</option>
+        <option value="auto">🚗 11. Auto: Car Loan Payment &amp; Interest</option>
+      </select>
+    </div>
+
+    <div class="field" id="platWrap">
+      <label for="extPlatform">Platform / Processor</label>
+      <select id="extPlatform"></select>
+    </div>
+
+    <div class="grid-3">
+      <div class="field">
+        <label id="lbl1" for="inp1">Sale Price ($)</label>
+        <input type="number" id="inp1" value="100" step="1" />
+      </div>
+      <div class="field">
+        <label id="lbl2" for="inp2">Product Cost ($)</label>
+        <input type="number" id="inp2" value="25" step="1" />
+      </div>
+      <div class="field">
+        <label id="lbl3" for="inp3">Ship Cost ($)</label>
+        <input type="number" id="inp3" value="0" step="1" />
+      </div>
+    </div>
+
+    <div class="kpi-row">
+      <div class="kpi">
+        <span id="k1Title">Platform Fee</span>
+        <strong id="k1Val" class="danger">$3.20</strong>
+        <small id="k1Sub">3.2% rate</small>
+      </div>
+      <div class="kpi">
+        <span id="k2Title">Net Payout</span>
+        <strong id="k2Val">$96.80</strong>
+        <small id="k2Sub">After fees</small>
+      </div>
+      <div class="kpi">
+        <span id="k3Title">Net Profit</span>
+        <strong id="k3Val" class="emerald">$71.80</strong>
+        <small id="k3Sub">71.8% margin</small>
+      </div>
+    </div>
+
+    <div class="reverse-box">
+      <span id="revLabel">Reverse Invoice (charge to net 100%):</span>
+      <strong id="revVal">$103.30</strong>
+    </div>
+
+    <div class="ext-aff">
+      <div>
+        <span class="ext-aff-badge" id="extAffBadge">Fee Saver Tip</span>
+        <div class="ext-aff-title" id="extAffTitle">Cut Marketplace Fees to 0%</div>
+      </div>
+      <a id="extAffLink" href="#" target="_blank" class="ext-aff-cta">Compare →</a>
+    </div>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

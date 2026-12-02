@@ -1,0 +1,65 @@
+APR Calculator — Annual Percentage Rate — FigureQuick
+Home All Calculators About Media Kit Disclosure
+APR Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/apr-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Financial Calculators
+APR Calculator
+Use this free APR calculator to find the true annual percentage rate of a loan from the numbers you already know. Enter the loan amount, monthly payment, and term in this loan apr calculator to see the APR, total paid, and total interest. Enter your numbers below and the calculator shows your annual percentage rate (APR) instantly.
+Loan Amount ($) Monthly Payment ($) Loan Term (months)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/apr-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Mortgage Calculator Loan Calculator Auto Loan Calculator Interest Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Financial Calculators The Complete Guide to Personal Finance: Loans, Interest, Debt, and Savings Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Loan Calculator Calculate monthly payments, total paid, and total interest on any loan. Open Related Calculator → Interest Rate Calculator Find the interest rate on a loan from the amount, payment, and term. Open Related Calculator → Mortgage Calculator Calculate your monthly mortgage payment with taxes, PMI, and amortization. Open Related Calculator → Interest Calculator Calculate simple interest or compound interest on savings or loans. Open Related Calculator → Compound Interest Calculator See what your money grows to with regular monthly contributions, compounding, and inflation taken into account. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+APR is the single yearly rate that explains a loan: it is the monthly rate r that makes the level payment formula PMT = P × r / (1 − (1 + r)^−n) equal your actual monthly payment, multiplied by 12. Because the rate cannot be rearranged out of that formula, the calculator finds it by narrowing in on it — trying rates until the payment matches.
+Total Paid is the monthly payment times the number of months, and Total Interest is that total minus the amount borrowed. Two loans with the same monthly payment can have very different APRs if their terms differ, which is why APR is the fair way to compare them.
+A practical tip: compare APR, not just the advertised rate, when shopping for a loan. Fees rolled into the loan raise the payment without raising the amount you actually receive, and the APR captures that — a loan with a low rate but heavy fees can cost more than a loan with a slightly higher rate and no fees.
+Example: Borrowing $20,000 and paying $400 a month for 60 months works out to a 7.42% APR, with $24,000.00 paid in total and $4,000.00 of interest.
+Worked example: With the loan amount of $20,000, the monthly payment of $400 and the loan term (months) of 60, the annual percentage rate (APR) is 7.42%.
+Frequently asked questions
+How do I use an APR calculator to find APR from a monthly payment? Enter the loan amount, the monthly payment, and the term in months. The calculator finds the yearly rate that makes the standard loan payment formula match your monthly payment.
+What is the difference between APR and interest rate? The interest rate is the cost of borrowing the money itself. APR is the yearly rate that explains the whole loan, including the effect of fees rolled into the payment, so it is the fair way to compare loans.
+Why does a longer term change the APR? With the same monthly payment, a longer term means more total interest on the same amount borrowed. The APR rises to reflect that extra cost, even though the payment stays the same.
+How do I calculate my annual percentage rate and interest rate? Enter the loan amount, monthly payment, and loan term, then click Calculate. The calculator shows your annual percentage rate (APR), total paid, and total interest. Total Paid is the monthly payment times the number of months, and Total Interest is that total minus the amount borrowed.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Financial Calculators Mortgage Calculator Loan Calculator Auto Loan Calculator Interest Calculator Payment Calculator Retirement Calculator Amortization Calculator Investment Calculator Inflation Calculator Finance Calculator Income Tax Calculator Compound Interest Calculator Salary Calculator Interest Rate Calculator Sales Tax Calculator Annuity Calculator Annuity Payout Calculator Budget Calculator College Cost Calculator Credit Card Calculator Credit Card Payoff Calculator Debt Consolidation Calculator Debt-to-Income Ratio Calculator Discount Calculator Future Value Calculator Personal Loan Calculator Present Value Calculator Loan Repayment Calculator Savings Calculator Simple Interest Calculator Student Loan Calculator Take-Home Pay Calculator EMI Calculator IBAN Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

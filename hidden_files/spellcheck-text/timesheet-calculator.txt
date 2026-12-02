@@ -1,0 +1,64 @@
+Timesheet Calculator — Hours & Pay (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Timesheet Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/timesheet-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Freelance & Gig Work Calculators
+Timesheet Calculator
+Use this free timesheet calculator to add up a week of hours, apply time-and-a-half overtime over 40 hours, and work out gross pay. Enter each day's hours and your hourly rate — use decimals for part hours, like 7.5 — and the calculator splits regular pay from overtime pay. Enter your numbers below and the calculator shows your total hours instantly.
+Monday Hours Tuesday Hours Wednesday Hours Thursday Hours Friday Hours Saturday Hours Sunday Hours Hourly Rate ($) Overtime at Time-and-a-Half Over 40 Hours? Yes — pay 1.5× over 40 hours No — flat rate for all hours
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/timesheet-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Freelance Hourly Rate Calculator 1099 vs W-2 Calculator Gig Driver Profit Calculator Reverse Client Invoice Fee Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Freelance & Gig Work Calculators The Complete Guide to Freelance Income: Fees, Invoicing, and Getting Paid Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → PayPal Fee Calculator Work out PayPal’s cut on every Goods & Services payment or invoice before you send it. Open Related Calculator → 1099 vs W-2 Calculator Compare a W-2 salary package against a 1099 hourly rate, after taxes, benefits, and time off. Open Related Calculator → Freelance Hourly Rate Calculator Find the hourly and day rate you need to hit your take-home income after taxes and overhead. Open Related Calculator → Reverse Client Invoice Fee Calculator Enter the amount you want to keep — this works out the gross invoice to charge so the processing fee comes out of your client, not your pocket. Open Related Calculator → PayPal vs Square Invoice Fee Calculator Compare PayPal invoicing fees against Square on the same invoice, including international and currency-conversion costs. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+A timesheet adds up the hours worked each day of the week, then turns them into pay. The first 40 hours are regular time at the hourly rate; any hours over 40 are overtime at time-and-a-half — 1.5 times the hourly rate — under the standard US weekly overtime rule. Gross pay is regular pay plus overtime pay.
+The 40-hour threshold is weekly, not daily: someone who works 10 hours on Monday and 6 on Tuesday has still only worked 16 hours toward the threshold, and overtime only starts once the week passes 40. Some states and contracts pay daily overtime too, but this calculator follows the federal weekly rule.
+Enter zero for days not worked, and use decimals for part hours — 7.5 for seven and a half hours. If your job pays a flat rate with no overtime, switch the overtime option off and every hour is paid at the same rate. Worked example: 8 hours Monday to Friday plus 4 on Saturday is 44 hours at $25 an hour. With overtime on, regular pay is 40 × $25 = $1,000.00 and overtime is 4 × $37.50 = $150.00, for a gross pay of $1,150.00 .
+Frequently asked questions
+How is overtime calculated? Under the standard US weekly overtime rule, the first 40 hours are regular time at the hourly rate, and any hours over 40 are overtime at time-and-a-half — 1.5 times the hourly rate. Gross pay is regular pay plus overtime pay.
+What counts as overtime? The 40-hour threshold is weekly, not daily: overtime only starts once the whole week passes 40 hours. Some states and contracts pay daily overtime too, but this timesheet calculator follows the federal weekly rule.
+Does this timesheet calculator work for a two-week pay period? Yes — run each week separately and add the two gross pay figures together. Overtime is worked out per week, so a 44-hour week followed by a 36-hour week is 4 overtime hours in the first week and none in the second.
+How do I calculate my decimal timesheet? Enter the monday hours, tuesday hours, wednesday hours, thursday hours, friday hours, saturday hours, sunday hours, hourly rate, and overtime at time-and-a-half over 40 hours?, then click Calculate. The calculator shows your total hours, regular pay, and overtime pay. Enter zero for days not worked, and use decimals for part hours — 7.5 for seven and a half hours.
+How do I calculate my add up my time sheet? Enter the monday hours, tuesday hours, wednesday hours, thursday hours, friday hours, saturday hours, sunday hours, hourly rate, and overtime at time-and-a-half over 40 hours?, then click Calculate. The calculator shows your total hours, regular pay, and overtime pay. Free timesheet calculator: add up a week of hours, apply time-and-a-half overtime over 40 hours, and work out gross pay.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Freelance & Gig Work Calculators Freelance Hourly Rate Calculator 1099 vs W-2 Calculator Gig Driver Profit Calculator Reverse Client Invoice Fee Calculator PayPal Fee Calculator PayPal vs Square Invoice Fee Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

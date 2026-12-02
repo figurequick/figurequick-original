@@ -1,0 +1,86 @@
+# FigureQuick — 19 Free Calculators
+> Free, client-side interactive financial, real estate, small business, and health calculators with verified 2026 formulas, instant URL scenario sharing, and full FTC/CCPA/GDPR compliance.
+
+## Trust, Methodology & Legal Compliance
+- [About & 2026 Formula Methodology](https://figurequick.com/about.html)
+- [FTC 16 CFR Part 255 Affiliate Disclosure](https://figurequick.com/affiliate-disclosure.html)
+- [Privacy Policy (CCPA/CPRA & GDPR)](https://figurequick.com/privacy-policy.html)
+- [Terms of Service & Statutory Disclaimers (TILA/SEC/IRS/FDA)](https://figurequick.com/terms-of-service.html)
+- [2026 Financial Calculator Formulas & Methodology](https://figurequick.com/methodology.html): Inspect every formula behind FigureQuick's 19 calculators, including FY2026–FY2027 SBA 7(a) guaranty fees, PITI amortization, DSCR, and Mifflin-St Jeor.
+
+## Live Calculators
+### Real Estate & Mortgages
+- [Mortgage Calculator](https://figurequick.com/mortgage-calculator.html): Calculate exact monthly mortgage principal & interest (P&I), property taxes, home insurance, HOA dues, PMI cutoff, and lifetime interest.
+- [Mortgage Payoff & Extra Payment Calculator](https://figurequick.com/mortgage-payoff-calculator.html): See how much interest extra payments save — and how many years they cut off your mortgage.
+- [Rental Property Cash Flow & Cap Rate Calculator](https://figurequick.com/rental-cash-flow-calculator.html): See what a rental really earns each month — cash flow, cap rate, and cash-on-cash return.
+- [DSCR Calculator](https://figurequick.com/dscr-calculator.html): Check whether a rental property covers its mortgage — the ratio every investment lender looks at first.
+- [BRRRR Method Calculator](https://figurequick.com/brrrr-calculator.html): See how much cash a buy-rehab-rent-refinance deal returns — and what stays in the deal.
+- [HELOC Calculator](https://figurequick.com/heloc-calculator.html): Free HELOC calculator: HELOC payment — See how much you can borrow with a HELOC and what each phase of the loan costs. No sign-up.
+
+### Investing & Retirement
+- [SIP Calculator](https://figurequick.com/sip-calculator.html): Estimate your future portfolio growth and compound returns in seconds.
+- [Compound Interest Calculator](https://figurequick.com/compound-interest-calculator.html): Calculate future portfolio value with monthly contributions, daily/monthly compounding, and inflation-adjusted real purchasing power.
+- [Retirement Calculator](https://figurequick.com/retirement-calculator.html): Estimate how much your retirement savings will grow from your current savings, monthly contributions, and expected return.
+- [Coast FIRE Calculator](https://figurequick.com/coast-fire-calculator.html): Find the amount you need invested today so compounding alone carries you to retirement.
+- [SWP (Systematic Withdrawal Plan) Calculator](https://figurequick.com/swp-calculator.html): See how long your portfolio lasts — and how much it grows — withdrawing a fixed amount monthly.
+- [401(k) & Employer Match Calculator](https://figurequick.com/401k-calculator.html): Project your 401(k) balance — contributions, free employer match, and compound growth.
+
+### Business & E-Commerce
+- [SBA 7(a) Business Loan Calculator](https://figurequick.com/sba-loan-calculator.html): monthly payment, total interest, and the separate FY2026–FY2027 SBA guaranty fee (not financed into the monthly payment)
+- [Profit Margin & Break-Even Calculator](https://figurequick.com/profit-margin-calculator.html): Price with confidence — gross margin, markup, net profit, and break-even units in seconds.
+
+### Health & Fitness
+- [BMI Calculator](https://figurequick.com/bmi-calculator.html): Calculate your Body Mass Index (BMI) from your weight and height and see which weight category you fall into.
+- [TDEE & Macro Split Calculator](https://figurequick.com/tdee-macro-calculator.html): Find your daily calories and your protein, carb, and fat targets for your goal.
+
+### Personal Finance
+- [Personal Loan Calculator](https://figurequick.com/personal-loan-calculator.html): Free personal loan rate calculator: work out your monthly payment, total interest, and total cost of a personal loan. No sign-up.
+
+### Math & Other
+- [LCM Calculator — Least Common Multiple](https://figurequick.com/lcm-calculator.html): Free lcm calculator: find the least common multiple of two numbers. Try the least common multiple calculator — no sign-up.
+- [Height Calculator](https://figurequick.com/height-calculator.html): Free height calculator: height in cm — Predict a child's adult height and convert heights between feet/inches and centimeters. No sign-up.
+
+### Popular Scenarios
+- [DSCR Calculator for Airbnb & Short-Term Rentals](https://figurequick.com/dscr-calculator-airbnb-str.html): Check whether a short-term rental covers its mortgage — DSCR 1.33 on $4,500 of Airbnb rent with 15% vacancy.
+- [DSCR Calculator for a Duplex & Multifamily](https://figurequick.com/dscr-calculator-duplex-multifamily.html): Check whether a duplex covers its mortgage — DSCR 1.32 on $4,800 of rent with 5% vacancy.
+- [DSCR 1.25 Ratio Example](https://figurequick.com/dscr-calculator-1-25-ratio-example.html): See exactly what a 1.25 DSCR looks like in dollars — $4,000 of rent, $800 of expenses, $2,400 of debt service.
+- [DSCR Calculator for a $300K Rental](https://figurequick.com/dscr-calculator-300k-rental.html): Check whether a $300,000 rental covers its mortgage — DSCR 1.11 on $2,600 of rent, below the 1.25 lenders want.
+- [BRRRR Calculator on a $200K Deal](https://figurequick.com/brrrr-calculator-200k-deal.html): See how much cash a $200,000 buy-rehab-rent-refinance deal leaves in — $15,000 left on a $300,000 after-repair value.
+- [BRRRR Calculator at 75% LTV Refinance](https://figurequick.com/brrrr-calculator-75-ltv-refinance.html): The canonical 75% LTV refinance — the $225,000 refinance exactly returns the all-in cost.
+- [BRRRR Calculator 100% Cash-Out](https://figurequick.com/brrrr-calculator-100-cash-out.html): A refinance that returns more than the all-in cost — $7,500 out beyond full recovery on a $250,000 after-repair value.
+- [SBA 7(a) Loan Payment on $250K](https://figurequick.com/sba-7a-loan-payment-250k.html): Price a $250,000 SBA 7(a) loan — $3,373 a month over 10 years at 10.5%, plus the $5,625 FY2027 guaranty fee.
+- [SBA 7(a) Loan Payment on $500K](https://figurequick.com/sba-7a-loan-payment-500k.html): Price a $500,000 SBA 7(a) loan — $6,747 a month over 10 years at 10.5%, plus the $11,250 FY2027 guaranty fee.
+- [SBA 7(a) Loan Payment on $1M](https://figurequick.com/sba-7a-loan-payment-1m.html): Price a $1,000,000 SBA 7(a) loan — $9,442 a month over 25 years at 10.5%, plus the $26,250 FY2027 guaranty fee.
+- [SBA 7(a) 2026 Guaranty Fee Schedule](https://figurequick.com/sba-7a-2026-guaranty-fee-schedule.html): The full FY2027 SBA 7(a) guaranty fee schedule by loan size and maturity, with a worked $500,000 example.
+- [Coast FIRE at Age 30](https://figurequick.com/coast-fire-at-age-30.html): Find the amount a 30-year-old needs invested today so compounding alone carries them to retirement — $161,488 to coast to a $1,625,000 target.
+- [Coast FIRE at Age 35](https://figurequick.com/coast-fire-at-age-35.html): Find the amount a 35-year-old needs invested today to coast to retirement — $237,279 to coast to a $1,625,000 target.
+- [Coast FIRE at Age 40](https://figurequick.com/coast-fire-at-age-40.html): Find the amount a 40-year-old needs invested today to coast to retirement — $348,641 to coast to a $1,625,000 target.
+- [Coast FIRE: $1 Million Target](https://figurequick.com/coast-fire-1-million-target.html): Coast to a $1,000,000 target on $40,000 of annual spending — $99,377 needed at age 30, already coasting with $120,000 invested.
+- [SWP Calculator on a $500K Portfolio](https://figurequick.com/swp-calculator-500k-portfolio.html): See how a $500,000 portfolio grows withdrawing $2,500 a month for 25 years at 7% — ending balance $837,530.
+- [SWP Calculator on a $1M Portfolio](https://figurequick.com/swp-calculator-1-million-portfolio.html): See how a $1,000,000 portfolio grows withdrawing $3,333 a month for 30 years at 7% — ending balance $4,050,334.
+- [SWP Calculator on a $2M Portfolio](https://figurequick.com/swp-calculator-2-million-portfolio.html): See how a $2,000,000 portfolio grows withdrawing $5,000 a month for 30 years at 7% — ending balance $10,133,140.
+
+## 2026 Data Studies
+- [The 2026 SBA 7(a) Loan Cost & Guaranty Fee Study](https://figurequick.com/guides/sba-7a-loan-costs-2026.html): A $250,000 SBA 7(a) loan over 10 years at 10.5% costs $3,373 a month, plus the $5,625 FY2027 guaranty fee — full tables for $100K–$5M over 7, 10, and 25 years.
+- [The 2026 U.S. DSCR & Rental Cash Flow Benchmark Study](https://figurequick.com/guides/dscr-rental-benchmarks-2026.html): A $300,000 rental at 7.5% with 25% down needs $3,228 a month in rent to clear a 1.25x DSCR — full tables for $200K–$750K properties at 6.5%–8.5%.
+- [Cost of Waiting to Invest — 2026 Data Study](https://figurequick.com/guides/cost-of-waiting-2026.html): 2026 data study showing the exact dollar cost of delaying a $500/month investment by 5 years across ages 25–40 and 8%–12% return rates.
+
+## Topic Guides
+- [Guides & Learning Hub — Finance & Health Math](https://figurequick.com/guides.html): Plain-English guides to investing, mortgages, retirement, and health — each one paired with a free FigureQuick calculator so you can run the numbers yourself.
+- [Investing Guide — SIP, Compounding & Margin](https://figurequick.com/investing-guide.html): How compound growth, regular investing, and profit margin are worked out — with worked examples and the formulas behind them.
+- [Mortgage Costs Guide — PITI, PMI, FHA & Closing](https://figurequick.com/mortgage-costs-guide.html): Understand PITI mortgage payments, PMI removal rules, FHA 1.75% upfront MIP (HUD ML 2023-05), and closing costs with worked home-buying examples.
+- [Retirement Savings Guide — 2026–2027 401(k)](https://figurequick.com/retirement-savings-guide.html): Compare 2026 and 2027 401(k) limits, IRA catch-up rules, employer match math, and 4% withdrawal targets to plan your retirement savings accurately.
+- [Small Business Finance Guide — SBA 7(a) & Margin](https://figurequick.com/small-business-finance-guide.html): Small business finance comes down to break-even, borrowing cost, and value. A $50,000 loan at 7.5% over 5 years costs $1,001.90 a month.
+- [Gross Margin, Markup & Break-Even Guide](https://figurequick.com/ecommerce-fees-guide.html): Calculate gross margin, markup percentage, and break-even units for online sellers. Worked pricing examples to protect net profit on every order.
+- [BMI, TDEE Calories & Macros Complete Guide](https://figurequick.com/fitness-health-guide.html): BMI, BMR, and TDEE explained: work out each one from weight, height, age, and activity, with worked examples from the BMI and TDEE & macro calculators.
+- [Rental Property Guide — Cap Rate, DSCR & BRRRR](https://figurequick.com/rental-property-guide.html): Learn rental property math with worked examples for cap rate, monthly cash flow, 1.25x DSCR ratios, and 75% LTV BRRRR refinances. Free 2026 guide.
+- [Personal Finance Guide — Loans, HELOC & Payoff](https://figurequick.com/personal-finance-guide.html): Master personal loan APR, HELOC draw payments, and extra-payment mortgage payoff math with worked examples and transparent formulas.
+
+
+## Directory
+- [All Calculators — Free, Instant & Private](https://figurequick.com/calculators.html): Browse all FigureQuick calculators for investing, real estate, business, and health. Free, instant results — no signup required.
+
+## Pricing
+- [Pricing — Simple Pricing, Free & Pro](https://figurequick.com/pricing.html): FigureQuick pricing: Free forever, Pro free for 30 days, then $39/yr (Save 35%) or $4.99/mo. No hidden fees, cancel anytime.
+- [White-Label Embeds](https://figurequick.com/white-label.html): Put FigureQuick calculators on your own website without FigureQuick branding — Professional $29/mo and Agency $79/mo.
+- [Sponsorships & Advertising](https://figurequick.com/advertise.html): Sponsor a calculator ($99/mo) or claim sitewide placement ($299/mo).

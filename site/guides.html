@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Consent Mode default v2 (2026-11-26): region-aware. EEA + UK + Switzerland default to denied until the visitor opts in via the CookieYes banner; all other regions (including the US) default analytics_storage to granted so Clarity/GA4 fire without a banner click. Must run BEFORE the CookieYes script and before GTM loads. CookieYes (Support GCM ON) pushes consent updates when the visitor saves a choice. -->
+<script>
+/* __fqNonEeaConsent (2026-11-26): fail-closed default, false (EEA/denied). fq-track.js derives the region-based default from google_tag_data.ics.entries.analytics_storage.default and sets this to true only when analytics_storage defaults to granted (non-EEA/US). */
+window.__fqNonEeaConsent = false;
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  'ad_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied',
+  'analytics_storage': 'denied',
+  'functionality_storage': 'denied',
+  'personalization_storage': 'denied',
+  'security_storage': 'granted',
+  'region': ['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IS', 'IE', 'IT', 'LV', 'LI', 'LT', 'LU', 'MT', 'NL', 'NO', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'GB', 'CH'],
+  'wait_for_update': 500
+});
+gtag('consent', 'default', {
+  'ad_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied',
+  'analytics_storage': 'granted',
+  'functionality_storage': 'denied',
+  'personalization_storage': 'denied',
+  'security_storage': 'granted',
+  'wait_for_update': 500
+});
+</script>
+<!-- CookieYes + GTM + fq-track.js load via the deferred __fq3p loader below (first interaction, idle-after-load, or 2.5s fallback — whichever is first). Do NOT re-add a blocking CookieYes tag here; the consent-mode default above must stay first. -->
+<script>
+gtag('js', new Date());
+/* Deferred third-party loader (2026-11-26, CLS/PSI fix): GTM, AdSense, Impact, fq-track.js and CookieYes load on WHICHEVER happens first — (1) first user interaction (pointerdown, keydown, scroll, touchstart), (2) requestIdleCallback (timeout 2000) or window load + 300ms, or (3) a hard setTimeout(..., 2500) fallback, so analytics + consent still fire on a zero-interaction bounce visit. __fq3pDone guards against double-fire. Early events are not lost: before fq-track.js loads, the wiring pushes them straight to window.dataLayer (see __fqCalcPush / fqPush fallbacks), which GTM reads when it loads. */
+var __fq3pDone=false;
+function __fq3p(){if(__fq3pDone)return;__fq3pDone=true;var d=document;function l(u,c,i){var e=d.createElement('script');e.async=true;if(c){e.crossOrigin='anonymous';}if(i){e.id=i;}e.src=u;d.head.appendChild(e);}l('https://www.googletagmanager.com/gtm.js?id=GTM-57RTCVQ8');(function(i,m,p,a,c,t){c.ire_o=p;c[p]=c[p]||function(){(c[p].a=c[p].a||[]).push(arguments)};t=a.createElement(m);var z=a.getElementsByTagName(m)[0];t.async=1;t.src=i;z.parentNode.insertBefore(t,z)})('https://utt.impactcdn.com/P-A8221146-2dc5-46b4-b42e-a333a88e89c01.js','script','impactStat',document,window);impactStat('transformLinks');impactStat('trackImpression');l('/fq-track.js');l('https://cdn-cookieyes.com/client_data/1d42639e3e13cef549bd6cfd43e3048a/script.js',0,'cookieyes');}
+if(window.addEventListener){['pointerdown','keydown','scroll','touchstart'].forEach(function(ev){window.addEventListener(ev,function(){__fq3p();},{once:true,passive:true});});}
+if('requestIdleCallback' in window){requestIdleCallback(__fq3p,{timeout:2000});}else if(window.addEventListener){window.addEventListener('load',function(){setTimeout(__fq3p,300);});}else{__fq3p();}
+setTimeout(__fq3p,2500);
+</script>
+<!-- FigureQuick funnel tracking (Part 1, 2026-11-26): shared tracker lives at the site root — do NOT create a second copy under js/. -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guides &amp; Learning Hub — Finance &amp; Health Math | FigureQuick</title>
+<meta name="description" content="Plain-English guides to investing, mortgages, retirement, and health — each one paired with a free FigureQuick calculator so you can run the numbers yourself.">
+<link rel="canonical" href="https://figurequick.com/guides.html" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Guides &amp; Learning Hub — Finance &amp; Health Math | FigureQuick" />
+<meta property="og:description" content="Plain-English guides to investing, mortgages, retirement, and health — each one paired with a free FigureQuick calculator so you can run the numbers yourself." />
+<meta property="og:url" content="https://figurequick.com/guides.html" />
+<meta property="og:image" content="https://figurequick.com/og-image.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/styles.min.css?v=20261128">
+<style>
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif; }
+  /* 44px touch-target floor (gate fix 2026-11-26): the Tailwind CDN does
+     not load in the offline verifier, so unstyled controls must still meet
+     Jacob's 44px rule. When Tailwind loads live its classes win (higher
+     specificity), so this is only a floor -- it also lifts designed-small
+     controls (hamburger, star buttons) to 44px, which is correct per the rule. */
+  /* CookieYes revisit-consent widget hardening (2026-11-26, global fix).
+     CookieYes injects this widget as the FIRST child of <body> (before the
+     header) and styles it ONLY via its own injected <style id="cky-style">.
+     If that stylesheet fails to apply, the widget renders as an in-flow block
+     at the top of the page and its <img> falls back to the unstyled alt text
+     "Revisit consent button" above the sticky header (reproduced in a render
+     test 2026-11-26). These first-party rules pin the widget to a subtle
+     bottom-left floating button whatever happens to the third-party CSS or
+     its revisit.svg, and keep it hidden until the visitor has given consent
+     (when CookieYes removes .cky-revisit-hide). The icon is painted from
+     first-party CSS (inline SVG data URI), so a blocked revisit.svg can
+     never leak alt text onto the page. */
+  .cky-btn-revisit-wrapper{position:fixed !important;bottom:12px !important;left:12px !important;top:auto !important;right:auto !important;width:44px !important;height:44px !important;border-radius:50% !important;background:#0056a7 !important;display:flex !important;align-items:center !important;justify-content:center !important;z-index:999999 !important;cursor:pointer !important;box-shadow:0 2px 10px rgba(0,0,0,.25) !important;overflow:hidden !important}
+  .cky-btn-revisit-wrapper.cky-revisit-hide{display:none !important}
+  .cky-btn-revisit-wrapper .cky-btn-revisit{display:flex !important;align-items:center !important;justify-content:center !important;width:100% !important;height:100% !important;min-width:0 !important;min-height:0 !important;margin:0 !important;padding:0 !important;background:transparent !important;border:0 !important;cursor:pointer !important}
+  .cky-btn-revisit-wrapper .cky-btn-revisit img{display:none !important}
+  .cky-btn-revisit-wrapper .cky-btn-revisit::before{content:"";display:block;width:26px;height:26px;background:url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2036%2036%22%3E%3Ccircle%20cx=%2217%22%20cy=%2219%22%20r=%2215%22%20fill=%22#fff%22/%3E%3Ccircle%20cx=%2230%22%20cy=%226%22%20r=%227%22%20fill=%22#0056a7%22/%3E%3Ccircle%20cx=%2212%22%20cy=%2214%22%20r=%222.4%22%20fill=%22#0056a7%22/%3E%3Ccircle%20cx=%2222%22%20cy=%2212%22%20r=%221.9%22%20fill=%22#0056a7%22/%3E%3Ccircle%20cx=%2223%22%20cy=%2223%22%20r=%222.4%22%20fill=%22#0056a7%22/%3E%3Ccircle%20cx=%2212%22%20cy=%2223%22%20r=%221.9%22%20fill=%22#0056a7%22/%3E%3C/svg%3E") center/contain no-repeat}
+  /* If CookieYes's own stylesheet ever fails, keep its hidden parts hidden
+     and its notice bar pinned to the viewport bottom (its own design), so no
+     unstyled banner text can sit above the header either. These mirror
+     CookieYes's own .cky-hide and .cky-box-bottom-left rules and change
+     nothing while its stylesheet loads. */
+  .cky-hide{display:none !important}
+  .cky-consent-container{position:fixed !important;bottom:0 !important;left:0 !important}
+  .cky-modal{position:fixed !important;top:50% !important;left:50% !important;transform:translate(-50%,100%) !important;visibility:hidden !important;z-index:999999999 !important;max-width:calc(100% - 16px) !important}
+  .cky-modal.cky-modal-open{transform:translate(-50%,-50%) !important;visibility:visible !important}
+  button, input:not([type="range"]), select, textarea, [role="button"] { min-height: 44px; min-width: 44px; }
+  button, a.btn { text-align: center; justify-content: center; }
+  .tabular-nums, .tnum { font-variant-numeric: tabular-nums; }
+  @keyframes fade-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+  .fade-in { animation: fade-in .35s ease-out; }
+  .modal-hidden { display: none; }
+  /* Hiding guarantee independent of the Tailwind CDN: these states must
+     stay hidden on initial load even if the CDN utility fails to apply. */
+  #mobileMenu.hidden, #noGuides.hidden, .guide-card.hidden { display: none; }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Guides & Learning Hub",
+  "description": "Plain-English guides to investing, mortgages, retirement, and health \u2014 each one paired with a free FigureQuick calculator so you can run the numbers yourself.",
+  "url": "https://figurequick.com/guides.html",
+  "mainEntity": {
+    "@type": "ItemList",
+    "numberOfItems": 26,
+    "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "The 2026 Cost of Waiting Study: How Delaying a $500/Month Investment by 5 Years Costs Over $340,000", "url": "https://figurequick.com/guides/cost-of-waiting-2026.html"},
+    {"@type": "ListItem", "position": 2, "name": "The 2026 SBA 7(a) Loan Cost & Guaranty Fee Study", "url": "https://figurequick.com/guides/sba-7a-loan-costs-2026.html"},
+    {"@type": "ListItem", "position": 3, "name": "The 2026 U.S. DSCR & Rental Cash Flow Benchmark Study", "url": "https://figurequick.com/guides/dscr-rental-benchmarks-2026.html"},
+    {"@type": "ListItem", "position": 4, "name": "The Complete Guide to SIP Investing", "url": "https://figurequick.com/sip-calculator.html"},
+    {"@type": "ListItem", "position": 5, "name": "The Complete Guide to Coast FIRE", "url": "https://figurequick.com/coast-fire-calculator.html"},
+    {"@type": "ListItem", "position": 6, "name": "The Complete Guide to Systematic Withdrawal Plans", "url": "https://figurequick.com/swp-calculator.html"},
+    {"@type": "ListItem", "position": 7, "name": "The Complete Guide to Your 401(k)", "url": "https://figurequick.com/401k-calculator.html"},
+    {"@type": "ListItem", "position": 8, "name": "The Complete Guide to Compound Interest", "url": "https://figurequick.com/compound-interest-calculator.html"},
+    {"@type": "ListItem", "position": 9, "name": "The Complete Guide to Retirement Saving", "url": "https://figurequick.com/retirement-calculator.html"},
+    {"@type": "ListItem", "position": 10, "name": "The Complete Guide to DSCR", "url": "https://figurequick.com/dscr-calculator.html"},
+    {"@type": "ListItem", "position": 11, "name": "The Complete Guide to the BRRRR Strategy", "url": "https://figurequick.com/brrrr-calculator.html"},
+    {"@type": "ListItem", "position": 12, "name": "The Complete Guide to Rental Cash Flow", "url": "https://figurequick.com/rental-cash-flow-calculator.html"},
+    {"@type": "ListItem", "position": 13, "name": "The Complete Guide to Paying Off Your Mortgage Early", "url": "https://figurequick.com/mortgage-payoff-calculator.html"},
+    {"@type": "ListItem", "position": 14, "name": "The Complete Guide to Mortgage Payments", "url": "https://figurequick.com/mortgage-calculator.html"},
+    {"@type": "ListItem", "position": 15, "name": "The Complete Guide to SBA Loans", "url": "https://figurequick.com/sba-loan-calculator.html"},
+    {"@type": "ListItem", "position": 16, "name": "The Complete Guide to Profit Margin", "url": "https://figurequick.com/profit-margin-calculator.html"},
+    {"@type": "ListItem", "position": 17, "name": "The Complete Guide to TDEE and Macros", "url": "https://figurequick.com/tdee-macro-calculator.html"},
+    {"@type": "ListItem", "position": 18, "name": "The Complete Guide to BMI", "url": "https://figurequick.com/bmi-calculator.html"},
+    {"@type": "ListItem", "position": 19, "name": "The Complete Guide to Investing: Returns, Risk, and Growing Your Money", "url": "https://figurequick.com/investing-guide.html"},
+    {"@type": "ListItem", "position": 20, "name": "The Complete Guide to Mortgage Costs and Home Buying", "url": "https://figurequick.com/mortgage-costs-guide.html"},
+    {"@type": "ListItem", "position": 21, "name": "The Complete Guide to Retirement Savings: 401(k)s, IRAs, and Social Security", "url": "https://figurequick.com/retirement-savings-guide.html"},
+    {"@type": "ListItem", "position": 22, "name": "The Complete Guide to Small Business Finance: Loans, Fees, and Profit", "url": "https://figurequick.com/small-business-finance-guide.html"},
+    {"@type": "ListItem", "position": 23, "name": "Pricing for Profit: Gross Margin, Markup & Break-Even for Online Sellers", "url": "https://figurequick.com/ecommerce-fees-guide.html"},
+    {"@type": "ListItem", "position": 24, "name": "The Complete Guide to Fitness and Health: BMI, Calories, and Training", "url": "https://figurequick.com/fitness-health-guide.html"},
+    {"@type": "ListItem", "position": 25, "name": "The Complete Guide to Rental Property Investing: DSCR, BRRRR, Cash Flow, and Cap Rate", "url": "https://figurequick.com/rental-property-guide.html"},
+    {"@type": "ListItem", "position": 26, "name": "The Complete Guide to Personal Finance: Loans, Interest, Debt, and Savings", "url": "https://figurequick.com/personal-finance-guide.html"}
+    ]
+  }
+}
+</script>
+</head>
+<body class="bg-white text-slate-900 antialiased">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-57RTCVQ8"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<!-- ============ HEADER ============ -->
+<header id="siteHeader" class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+    <a href="/index.html" class="flex items-center gap-2 shrink-0" aria-label="FigureQuick home">
+      <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg text-white font-extrabold text-lg leading-none" style="background:#059669">F</span>
+      <span class="font-extrabold text-xl tracking-tight text-slate-900">FigureQuick</span>
+    </a>
+    <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600" aria-label="Primary">
+      <a href="/investing-calculators.html" class="hover:text-slate-900">Investing &amp; FIRE</a>
+      <a href="/real-estate-calculators.html" class="hover:text-slate-900">Mortgage &amp; Debt</a>
+      <a href="/small-business-calculators.html" class="hover:text-slate-900">Business &amp; Real Estate</a>
+      <a href="/fitness-health-calculators.html" class="hover:text-slate-900">Health &amp; Macros</a>
+      <a href="/pricing.html" class="hover:text-slate-900">Pricing</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="/pricing.html" class="fq-header-pro hidden sm:inline-flex items-center justify-center rounded-full px-5 py-3 text-sm font-semibold text-white" style="background:#059669">Start 30-Day Pro Trial</a>
+      <button id="mobileMenuBtn" type="button" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg border border-slate-200 text-slate-700" aria-label="Open menu" aria-expanded="false">
+        <svg width="20" height="20" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 bg-white px-4 py-3" aria-hidden="true">
+    <nav class="flex flex-col gap-1 text-sm font-medium text-slate-700" aria-label="Mobile">
+      <a href="/investing-calculators.html" class="py-2">Investing &amp; FIRE</a>
+      <a href="/real-estate-calculators.html" class="py-2">Mortgage &amp; Debt</a>
+      <a href="/small-business-calculators.html" class="py-2">Business &amp; Real Estate</a>
+      <a href="/fitness-health-calculators.html" class="py-2">Health &amp; Macros</a>
+      <a href="/pricing.html" class="py-2">Pricing</a>
+      <a href="/pricing.html" class="py-2 font-semibold text-slate-900">Start 30-Day Pro Trial</a>
+    </nav>
+  </div>
+<script>(function(){var b=document.getElementById('mobileMenuBtn');if(!b){return;}b.addEventListener('click',function(){var m=document.getElementById('mobileMenu');if(!m){return;}var open=m.classList.toggle('hidden')===false;m.setAttribute('aria-hidden',String(!open));b.setAttribute('aria-expanded',String(open));});})();</script>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="pt-10 pb-8 px-4 sm:px-6 lg:px-8">
+  <div class="max-w-3xl mx-auto text-center">
+    <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-slate-900">Guides &amp; Learning Hub</h1>
+    <p class="mt-3 text-base sm:text-lg text-slate-600">Plain-English guides to investing, mortgages, retirement, and health — every formula shown, every number explained, each one paired with a free calculator so you can run your own numbers right after you read.</p>
+    <div class="mt-6 flex flex-wrap items-center justify-center gap-2" role="group" aria-label="Filter guides by category">
+      <button type="button" class="guide-filter rounded-full border border-slate-900 bg-slate-900 text-white px-4 py-2 text-sm font-semibold" data-filter="all" aria-pressed="true">All Guides</button>
+      <button type="button" class="guide-filter rounded-full border border-slate-300 bg-white text-slate-700 px-4 py-2 text-sm font-semibold hover:border-slate-900" data-filter="investing" aria-pressed="false">Investing</button>
+      <button type="button" class="guide-filter rounded-full border border-slate-300 bg-white text-slate-700 px-4 py-2 text-sm font-semibold hover:border-slate-900" data-filter="real-estate" aria-pressed="false">Real Estate</button>
+      <button type="button" class="guide-filter rounded-full border border-slate-300 bg-white text-slate-700 px-4 py-2 text-sm font-semibold hover:border-slate-900" data-filter="business" aria-pressed="false">Business</button>
+      <button type="button" class="guide-filter rounded-full border border-slate-300 bg-white text-slate-700 px-4 py-2 text-sm font-semibold hover:border-slate-900" data-filter="health" aria-pressed="false">Health</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COMPLETE TOPIC GUIDES ============ -->
+<section class="px-4 sm:px-6 lg:px-8 pb-8">
+  <div class="max-w-7xl mx-auto">
+    <h2 class="text-2xl font-extrabold tracking-tight text-slate-900">Complete Topic Guides (8 In-Depth Guides)</h2>
+    <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <a href="./investing-guide.html" class="topic-guide-card rounded-2xl border border-slate-200 bg-white p-5 hover:shadow-md transition-all block">
+        <span class="text-base font-bold text-slate-900 leading-snug">The Complete Guide to Investing: Returns, Risk, and Growing Your Money</span>
+      </a>
+      <a href="./mortgage-costs-guide.html" class="topic-guide-card rounded-2xl border border-slate-200 bg-white p-5 hover:shadow-md transition-all block">
+        <span class="text-base font-bold text-slate-900 leading-snug">The Complete Guide to Mortgage Costs and Home Buying</span>
+      </a>
+      <a href="./retirement-savings-guide.html" class="topic-guide-card rounded-2xl border border-slate-200 bg-white p-5 hover:shadow-md transition-all block">
+        <span class="text-base font-bold text-slate-900 leading-snug">The Complete Guide to Retirement Savings: 401(k)s, IRAs, and Social Security</span>
+      </a>
+      <a href="./small-business-finance-guide.html" class="topic-guide-card rounded-2xl border border-slate-200 bg-white p-5 hover:shadow-md transition-all block">
+        <span class="text-base font-bold text-slate-900 leading-snug">The Complete Guide to Small Business Finance: Loans, Fees, and Profit</span>
+      </a>
+      <a href="./ecommerce-fees-guide.html" class="topic-guide-card rounded-2xl border border-slate-200 bg-white p-5 hover:shadow-md transition-all block">
+        <span class="text-base font-bold text-slate-900 leading-snug">Pricing for Profit: Gross Margin, Markup &amp; Break-Even for Online Sellers</span>
+      </a>
+      <a href="./fitness-health-guide.html" class="topic-guide-card rounded-2xl border border-slate-200 bg-white p-5 hover:shadow-md transition-all block">
+        <span class="text-base font-bold text-slate-900 leading-snug">The Complete Guide to Fitness and Health: BMI, Calories, and Training</span>
+      </a>
+      <a href="./rental-property-guide.html" class="topic-guide-card rounded-2xl border border-slate-200 bg-white p-5 hover:shadow-md transition-all block">
+        <span class="text-base font-bold text-slate-900 leading-snug">The Complete Guide to Rental Property Investing: DSCR, BRRRR, Cash Flow, and Cap Rate</span>
+      </a>
+      <a href="./personal-finance-guide.html" class="topic-guide-card rounded-2xl border border-slate-200 bg-white p-5 hover:shadow-md transition-all block">
+        <span class="text-base font-bold text-slate-900 leading-snug">The Complete Guide to Personal Finance: Loans, Interest, Debt, and Savings</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MAIN: GUIDES GRID + STICKY SIDEBAR ============ -->
+<main class="px-4 sm:px-6 lg:px-8 pb-16">
+  <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-3 gap-8 items-start">
+
+    <!-- Guide article cards -->
+    <div id="guideFeed" class="lg:col-span-2 space-y-5">
+      <p id="guideCount" class="text-sm font-medium text-slate-500 tabular-nums">18 guides</p>
+      <article class="guide-card rounded-2xl border-2 border-blue-600 bg-white p-6 hover:shadow-md transition-all flex flex-col" data-category="investing">
+        <div class="flex items-start justify-between gap-3">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-blue-600 text-white font-extrabold">$</span>
+          <span class="inline-flex items-center rounded-full bg-blue-600 text-white text-xs font-semibold px-2.5 py-1">Featured Study</span>
+        </div>
+        <h2 class="mt-4 text-lg font-bold text-slate-900">The 2026 Cost of Waiting Study: How Delaying a $500/Month Investment by 5 Years Costs Over $340,000</h2>
+        <p class="mt-2 text-sm text-slate-600 leading-relaxed flex-1">Waiting feels free — it is not. We computed what a 5-year delay costs a $500-a-month investor: a 30-year-old at an 8% return loses $404,440 by age 65, and 9 of 12 scenarios cost over $340,000. See the full table for ages 25, 30, 35, and 40 at 8%, 10%, and 12%, with a citation box for journalists.</p>
+        <p class="mt-4 text-xs font-semibold text-slate-500 tabular-nums">6 min read</p>
+        <a href="guides/cost-of-waiting-2026.html" class="mt-3 inline-flex items-center justify-center rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm px-6 py-3 shadow-md transition-colors">Read the 2026 Cost of Waiting Study</a>
+      </article>
+
+      <article class="guide-card rounded-2xl border-2 border-blue-600 bg-white p-6 hover:shadow-md transition-all flex flex-col" data-category="business">
+        <div class="flex items-start justify-between gap-3">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-blue-600 text-white font-extrabold">$</span>
+          <span class="inline-flex items-center rounded-full bg-blue-600 text-white text-xs font-semibold px-2.5 py-1">Featured Study</span>
+        </div>
+        <h2 class="mt-4 text-lg font-bold text-slate-900">The 2026 SBA 7(a) Loan Cost &amp; Guaranty Fee Study</h2>
+        <p class="mt-2 text-sm text-slate-600 leading-relaxed flex-1">A $250,000 SBA 7(a) loan over 10 years at 10.5% costs $3,373 a month, plus a $5,625 FY2027 guaranty fee. Full tables for $100K–$5M over 7, 10, and 25 years, with a citation box and an embeddable benchmark table for journalists.</p>
+        <p class="mt-4 text-xs font-semibold text-slate-500 tabular-nums">8 min read</p>
+        <a href="guides/sba-7a-loan-costs-2026.html" class="mt-3 inline-flex items-center justify-center rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm px-6 py-3 shadow-md transition-colors">Read the 2026 SBA 7(a) Loan Cost Study</a>
+      </article>
+
+      <article class="guide-card rounded-2xl border-2 border-blue-600 bg-white p-6 hover:shadow-md transition-all flex flex-col" data-category="real-estate">
+        <div class="flex items-start justify-between gap-3">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-blue-600 text-white font-extrabold">D</span>
+          <span class="inline-flex items-center rounded-full bg-blue-600 text-white text-xs font-semibold px-2.5 py-1">Featured Study</span>
+        </div>
+        <h2 class="mt-4 text-lg font-bold text-slate-900">The 2026 U.S. DSCR &amp; Rental Cash Flow Benchmark Study</h2>
+        <p class="mt-2 text-sm text-slate-600 leading-relaxed flex-1">A $300,000 rental at 7.5% with 25% down needs $3,228 a month in rent to clear a 1.25x DSCR. Full tables for $200K–$750K properties at 6.5%–8.5% with 20% and 25% down, with a citation box and an embeddable benchmark table for journalists.</p>
+        <p class="mt-4 text-xs font-semibold text-slate-500 tabular-nums">8 min read</p>
+        <a href="guides/dscr-rental-benchmarks-2026.html" class="mt-3 inline-flex items-center justify-center rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm px-6 py-3 shadow-md transition-colors">Read the 2026 DSCR Benchmark Study</a>
+      </article>
+
+      <article class="guide-card rounded-2xl border border-slate-200 bg-white p-6 hover:border-blue-300 hover:shadow-md transition-all flex flex-col" data-category="investing">
+        <div class="flex items-start justify-between gap-3">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-blue-50 text-blue-600 font-extrabold">S</span>
+          <span class="inline-flex items-center rounded-full bg-slate-50 border border-slate-200 text-slate-600 text-xs font-semibold px-2.5 py-1">Investing</span>
+        </div>
+        <h2 class="mt-4 text-lg font-bold text-slate-900">The Complete Guide to SIP Investing</h2>
+        <p class="mt-2 text-sm text-slate-600 leading-relaxed flex-1">A Systematic Investment Plan turns investing into a habit: the same amount every month, buying more units when markets are low and fewer when they are high. Learn how dollar-cost averaging and compounding work together, what return rate is realistic, and why starting early beats investing more later.</p>
+        <p class="mt-4 text-xs font-semibold text-slate-500 tabular-nums">8 min read</p>
+        <a href="sip-calculator.html" class="mt-3 inline-flex items-center justify-center rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm px-6 py-3 shadow-md transition-colors">Launch the SIP Calculator</a>
+      </article>
+
+      <article class="guide-card rounded-2xl border border-slate-200 bg-white p-6 hover:border-blue-300 hover:shadow-md transition-all flex flex-col" data-category="investing">
+        <div class="flex items-start justify-between gap-3">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 font-extrabold">C</span>
+          <span class="inline-flex items-center rounded-full bg-slate-50 border border-slate-200 text-slate-600 text-xs font-semibold px-2.5 py-1">Investing</span>
+        </div>
+        <h2 class="mt-4 text-lg font-bold text-slate-900">The Complete Guide to Coast FIRE</h2>
+        <p class="mt-2 text-sm text-slate-600 leading-relaxed flex-1">Coast FIRE means saving enough, early enough, that compounding alone carries you to retirement — no more contributions needed. Learn how to find your Coast FIRE number, how your current savings and expected return set the date, and when coasting beats continuing to save aggressively.</p>
+        <p class="mt-4 text-xs font-semibold text-slate-500 tabular-nums">9 min read</p>
+        <a href="coast-fire-calculator.html" class="mt-3 inline-flex items-center justify-center rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm px-6 py-3 shadow-md transition-colors">Launch the Coast FIRE Calculator</a>
+      </article>
+
+      <article class="guide-card rounded-2xl border border-slate-200 bg-white p-6 hover:border-blue-300 hover:shadow-md transition-all flex flex-col" data-category="investing">
+        <div class="flex items-start justify-between gap-3">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-violet-50 text-violet-600 font-extrabold">W</span>
+          <span class="inline-flex items-center rounded-full bg-slate-50 border border-slate-200 text-slate-600 text-xs font-semibold px-2.5 py-1">Investing</span>
+        </div>
+        <h2 class="mt-4 text-lg font-bold text-slate-900">The Complete Guide to Systematic Withdrawal Plans</h2>
+        <p class="mt-2 text-sm text-slate-600 leading-relaxed flex-1">A systematic withdrawal plan turns a retirement balance into a steady paycheck. Learn how withdrawal rate, return, and time horizon interact, why the 4 percent rule is a starting point and not a promise, and how to test whether your savings will last as long as you need them to.</p>
+        <p class="mt-4 text-xs font-semibold text-slate-500 tabular-nums">7 min read</p>
+        <a href="swp-calculator.html" class="mt-3 inline-flex items-center justify-center rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm px-6 py-3 shadow-md transition-colors">Launch the SWP Calculator</a>
+      </article>
+
+      <article class="guide-card rounded-2xl border border-slate-200 bg-white p-6 hover:border-blue-300 hover:shadow-md transition-all flex flex-col" data-category="investing">
+        <div class="flex items-start justify-between gap-3">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-amber-50 text-amber-600 font-extrabold">4</span>
+          <span class="inline-flex items-center rounded-full bg-slate-50 border border-slate-200 text-slate-600 text-xs font-semibold px-2.5 py-1">Investing</span>
+        </div>
+        <h2 class="mt-4 text-lg font-bold text-slate-900">The Complete Guide to Your 401(k)</h2>
+        <p class="mt-2 text-sm text-slate-600 leading-relaxed flex-1">Your 401(k) is the largest retirement account most people will ever own — and the easiest to set and forget. Learn how contributions, employer match, and investment growth combine, what the match is really worth, and how a small increase in your contribution rate changes your balance at retirement.</p>
+        <p class="mt-4 text-xs font-semibold text-slate-500 tabular-nums">8 min read</p>
+        <a href="401k-calculator.html" class="mt-3 inline-flex items-center justify-center rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm px-6 py-3 shadow-md transition-colors">Launch the 401(k) Calculator</a>
+      </article>
+
+      <article class="guide-card rounded-2xl border border-slate-200 bg-white p-6 hover:border-blue-300 hover:shadow-md transition-all flex flex-col" data-category="investing">
+        <div class="flex items-start justify-between gap-3">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-indigo-50 text-indigo-600 font-extrabold">C</span>
+          <span class="inline-flex items-center rounded-full bg-slate-50 border border-slate-200 text-slate-600 text-xs font-semibold px-2.5 py-1">Investing</span>
+        </div>
+        <h2 class="mt-4 text-lg font-bold text-slate-900">The Complete Guide to Compound Interest</h2>
+        <p class="mt-2 text-sm text-slate-600 leading-relaxed flex-1">Compound interest means your returns earn returns of their own — and most of the growth lands late, when the balance is large. Learn the future-value formula, how compounding frequency changes the result, and why starting five years earlier usually beats doubling your contribution later.</p>
+        <p class="mt-4 text-xs font-semibold text-slate-500 tabular-nums">7 min read</p>
+        <a href="compound-interest-calculator.html" class="mt-3 inline-flex items-center justify-center rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm px-6 py-3 shadow-md transition-colors">Launch the Compound Interest Calculator</a>
+      </article>
+
+      <article class="guide-card rounded-2xl border border-slate-200 bg-white p-6 hover:border-blue-300 hover:shadow-md transition-all flex flex-col" data-category="investing">
+        <div class="flex items-start justify-between gap-3">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-rose-50 text-rose-600 font-extrabold">R</span>
+          <span class="inline-flex items-center rounded-full bg-slate-50 border border-slate-200 text-slate-600 text-xs font-semibold px-2.5 py-1">Investing</span>
+        </div>
+        <h2 class="mt-4 text-lg font-bold text-slate-900">The Complete Guide to Retirement Saving</h2>
+        <p class="mt-2 text-sm text-slate-600 leading-relaxed flex-1">Retirement savings grow in two ways: the money you put in, and the returns on everything already saved. Learn how current savings, monthly contributions, and expected return combine into a balance at retirement — and what the 4% rule says that balance is worth as a monthly income.</p>
+        <p class="mt-4 text-xs font-semibold text-slate-500 tabular-nums">8 min read</p>
+        <a href="retirement-calculator.html" class="mt-3 inline-flex items-center justify-center rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm px-6 py-3 shadow-md transition-colors">Launch the Retirement Calculator</a>
+      </article>
+
+      <article class="guide-card rounded-2xl border border-slate-200 bg-white p-6 hover:border-blue-300 hover:shadow-md transition-all flex flex-col" data-category="real-estate">
+        <div class="flex items-start justify-between gap-3">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-blue-50 text-blue-600 font-extrabold">D</span>
+          <span class="inline-flex items-center rounded-full bg-slate-50 border border-slate-200 text-slate-600 text-xs font-semibold px-2.5 py-1">Real Estate</span>
+        </div>
+        <h2 class="mt-4 text-lg font-bold text-slate-900">The Complete Guide to DSCR</h2>
+        <p class="mt-2 text-sm text-slate-600 leading-relaxed flex-1">The debt service coverage ratio is the number lenders look at first when sizing a rental property loan. Learn what counts as income and debt service, why most lenders want a ratio of 1.25 or higher, and how a few hundred dollars of rent changes the loan you can qualify for.</p>
+        <p class="mt-4 text-xs font-semibold text-slate-500 tabular-nums">6 min read</p>
+        <a href="dscr-calculator.html" class="mt-3 inline-flex items-center justify-center rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm px-6 py-3 shadow-md transition-colors">Launch the DSCR Calculator</a>
+      </article>
+
+      <article class="guide-card rounded-2xl border border-slate-200 bg-white p-6 hover:border-blue-300 hover:shadow-md transition-all flex flex-col" data-category="real-estate">
+        <div class="flex items-start justify-between gap-3">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 font-extrabold">B</span>
+          <span class="inline-flex items-center rounded-full bg-slate-50 border border-slate-200 text-slate-600 text-xs font-semibold px-2.5 py-1">Real Estate</span>
+        </div>
+        <h2 class="mt-4 text-lg font-bold text-slate-900">The Complete Guide to the BRRRR Strategy</h2>
+        <p class="mt-2 text-sm text-slate-600 leading-relaxed flex-1">Buy, Rehab, Rent, Refinance, Repeat — BRRRR is how investors recycle the same capital into property after property. Learn how the refinance step works, what loan-to-value means for your cash-out, and how to tell whether a deal actually leaves you with money to repeat the cycle.</p>
+        <p class="mt-4 text-xs font-semibold text-slate-500 tabular-nums">9 min read</p>
+        <a href="brrrr-calculator.html" class="mt-3 inline-flex items-center justify-center rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm px-6 py-3 shadow-md transition-colors">Launch the BRRRR Calculator</a>
+      </article>
+
+      <article class="guide-card rounded-2xl border border-slate-200 bg-white p-6 hover:border-blue-300 hover:shadow-md transition-all flex flex-col" data-category="real-estate">
+        <div class="flex items-start justify-between gap-3">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-violet-50 text-violet-600 font-extrabold">R</span>
+          <span class="inline-flex items-center rounded-full bg-slate-50 border border-slate-200 text-slate-600 text-xs font-semibold px-2.5 py-1">Real Estate</span>
+        </div>
+        <h2 class="mt-4 text-lg font-bold text-slate-900">The Complete Guide to Rental Cash Flow</h2>
+        <p class="mt-2 text-sm text-slate-600 leading-relaxed flex-1">Positive cash flow is the difference between a rental that pays you and one that costs you every month. Learn how to add up rent, mortgage, taxes, insurance, vacancies, and maintenance honestly — and how to spot a deal that looks profitable only because a cost was left out.</p>
+        <p class="mt-4 text-xs font-semibold text-slate-500 tabular-nums">7 min read</p>
+        <a href="rental-cash-flow-calculator.html" class="mt-3 inline-flex items-center justify-center rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm px-6 py-3 shadow-md transition-colors">Launch the Rental Cash Flow Calculator</a>
+      </article>
+
+      <article class="guide-card rounded-2xl border border-slate-200 bg-white p-6 hover:border-blue-300 hover:shadow-md transition-all flex flex-col" data-category="real-estate">
+        <div class="flex items-start justify-between gap-3">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-amber-50 text-amber-600 font-extrabold">M</span>
+          <span class="inline-flex items-center rounded-full bg-slate-50 border border-slate-200 text-slate-600 text-xs font-semibold px-2.5 py-1">Real Estate</span>
+        </div>
+        <h2 class="mt-4 text-lg font-bold text-slate-900">The Complete Guide to Paying Off Your Mortgage Early</h2>
+        <p class="mt-2 text-sm text-slate-600 leading-relaxed flex-1">Extra payments cut years off a mortgage and thousands off the total interest — but only if you understand how the extra money is applied. Learn how principal, interest, and amortization interact, how much one extra payment a year really saves, and when paying off early beats investing the difference.</p>
+        <p class="mt-4 text-xs font-semibold text-slate-500 tabular-nums">8 min read</p>
+        <a href="mortgage-payoff-calculator.html" class="mt-3 inline-flex items-center justify-center rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm px-6 py-3 shadow-md transition-colors">Launch the Mortgage Payoff Calculator</a>
+      </article>
+
+      <article class="guide-card rounded-2xl border border-slate-200 bg-white p-6 hover:border-blue-300 hover:shadow-md transition-all flex flex-col" data-category="real-estate">
+        <div class="flex items-start justify-between gap-3">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-green-50 text-green-600 font-extrabold">M</span>
+          <span class="inline-flex items-center rounded-full bg-slate-50 border border-slate-200 text-slate-600 text-xs font-semibold px-2.5 py-1">Real Estate</span>
+        </div>
+        <h2 class="mt-4 text-lg font-bold text-slate-900">The Complete Guide to Mortgage Payments</h2>
+        <p class="mt-2 text-sm text-slate-600 leading-relaxed flex-1">Your monthly mortgage payment is more than principal and interest — taxes, insurance, PMI, and HOA all ride along. Learn the payment formula, what PITI really covers, and why a 15-year term nearly halves the lifetime interest of a 30-year loan.</p>
+        <p class="mt-4 text-xs font-semibold text-slate-500 tabular-nums">7 min read</p>
+        <a href="mortgage-calculator.html" class="mt-3 inline-flex items-center justify-center rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm px-6 py-3 shadow-md transition-colors">Launch the Mortgage Calculator</a>
+      </article>
+
+      <article class="guide-card rounded-2xl border border-slate-200 bg-white p-6 hover:border-blue-300 hover:shadow-md transition-all flex flex-col" data-category="business">
+        <div class="flex items-start justify-between gap-3">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-blue-50 text-blue-600 font-extrabold">S</span>
+          <span class="inline-flex items-center rounded-full bg-slate-50 border border-slate-200 text-slate-600 text-xs font-semibold px-2.5 py-1">Business</span>
+        </div>
+        <h2 class="mt-4 text-lg font-bold text-slate-900">The Complete Guide to SBA Loans</h2>
+        <p class="mt-2 text-sm text-slate-600 leading-relaxed flex-1">An SBA loan can fund a business purchase or expansion on terms a conventional loan will not match — but the application asks for real numbers. Learn how loan amount, rate, and term set your monthly payment, what lenders check first, and how to compare offers on an equal footing before you apply.</p>
+        <p class="mt-4 text-xs font-semibold text-slate-500 tabular-nums">7 min read</p>
+        <a href="sba-loan-calculator.html" class="mt-3 inline-flex items-center justify-center rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm px-6 py-3 shadow-md transition-colors">Launch the SBA Loan Calculator</a>
+      </article>
+
+      <article class="guide-card rounded-2xl border border-slate-200 bg-white p-6 hover:border-blue-300 hover:shadow-md transition-all flex flex-col" data-category="business">
+        <div class="flex items-start justify-between gap-3">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 font-extrabold">P</span>
+          <span class="inline-flex items-center rounded-full bg-slate-50 border border-slate-200 text-slate-600 text-xs font-semibold px-2.5 py-1">Business</span>
+        </div>
+        <h2 class="mt-4 text-lg font-bold text-slate-900">The Complete Guide to Profit Margin</h2>
+        <p class="mt-2 text-sm text-slate-600 leading-relaxed flex-1">Profit margin is the simplest health check a business has: what is left from each dollar of revenue after costs. Learn the difference between gross and net margin, how a small price or cost change moves the bottom line, and what a healthy margin looks like for your kind of business.</p>
+        <p class="mt-4 text-xs font-semibold text-slate-500 tabular-nums">6 min read</p>
+        <a href="profit-margin-calculator.html" class="mt-3 inline-flex items-center justify-center rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm px-6 py-3 shadow-md transition-colors">Launch the Profit Margin Calculator</a>
+      </article>
+
+      <article class="guide-card rounded-2xl border border-slate-200 bg-white p-6 hover:border-blue-300 hover:shadow-md transition-all flex flex-col" data-category="health">
+        <div class="flex items-start justify-between gap-3">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-teal-50 text-teal-600 font-extrabold">T</span>
+          <span class="inline-flex items-center rounded-full bg-slate-50 border border-slate-200 text-slate-600 text-xs font-semibold px-2.5 py-1">Health</span>
+        </div>
+        <h2 class="mt-4 text-lg font-bold text-slate-900">The Complete Guide to TDEE and Macros</h2>
+        <p class="mt-2 text-sm text-slate-600 leading-relaxed flex-1">Your TDEE is how many calories you burn in a day, and your macros are how those calories split between protein, carbs, and fat. Learn how activity level changes the number, how to set a target for losing, maintaining, or gaining weight, and how to turn a daily calorie goal into a meal plan you can follow.</p>
+        <p class="mt-4 text-xs font-semibold text-slate-500 tabular-nums">6 min read</p>
+        <a href="tdee-macro-calculator.html" class="mt-3 inline-flex items-center justify-center rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm px-6 py-3 shadow-md transition-colors">Launch the TDEE &amp; Macro Calculator</a>
+      </article>
+
+      <article class="guide-card rounded-2xl border border-slate-200 bg-white p-6 hover:border-blue-300 hover:shadow-md transition-all flex flex-col" data-category="health">
+        <div class="flex items-start justify-between gap-3">
+          <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-pink-50 text-pink-600 font-extrabold">B</span>
+          <span class="inline-flex items-center rounded-full bg-slate-50 border border-slate-200 text-slate-600 text-xs font-semibold px-2.5 py-1">Health</span>
+        </div>
+        <h2 class="mt-4 text-lg font-bold text-slate-900">The Complete Guide to BMI</h2>
+        <p class="mt-2 text-sm text-slate-600 leading-relaxed flex-1">Body Mass Index is weight divided by height squared — a quick screening tool, not a diagnosis. Learn what the ranges mean, where the line sits between healthy, overweight, and obese, and why BMI is a starting point rather than a verdict.</p>
+        <p class="mt-4 text-xs font-semibold text-slate-500 tabular-nums">5 min read</p>
+        <a href="bmi-calculator.html" class="mt-3 inline-flex items-center justify-center rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm px-6 py-3 shadow-md transition-colors">Launch the BMI Calculator</a>
+      </article>
+      <p id="noGuides" class="hidden text-sm text-slate-600 text-center py-8" aria-hidden="true">No guides in this category yet.</p>
+    </div>
+
+    <!-- Sticky sidebar -->
+    <aside class="lg:sticky lg:top-24 space-y-5">
+      <div class="rounded-2xl border border-slate-200 bg-slate-50 p-6">
+        <h2 class="text-lg font-bold text-slate-900">All Calculators</h2>
+        <p class="mt-1 text-sm text-slate-600">Jump straight to the numbers behind each guide.</p>
+        <div class="mt-4 flex flex-col gap-2">
+          <a href="sip-calculator.html" class="inline-flex items-center justify-between rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-slate-900 hover:border-blue-300 hover:text-blue-700 transition-colors">SIP Calculator <span aria-hidden="true">→</span></a>
+          <a href="dscr-calculator.html" class="inline-flex items-center justify-between rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-slate-900 hover:border-blue-300 hover:text-blue-700 transition-colors">DSCR Calculator <span aria-hidden="true">→</span></a>
+          <a href="brrrr-calculator.html" class="inline-flex items-center justify-between rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-slate-900 hover:border-blue-300 hover:text-blue-700 transition-colors">BRRRR Calculator <span aria-hidden="true">→</span></a>
+          <a href="rental-cash-flow-calculator.html" class="inline-flex items-center justify-between rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-slate-900 hover:border-blue-300 hover:text-blue-700 transition-colors">Rental Cash Flow Calculator <span aria-hidden="true">→</span></a>
+          <a href="sba-loan-calculator.html" class="inline-flex items-center justify-between rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-slate-900 hover:border-blue-300 hover:text-blue-700 transition-colors">SBA Loan Calculator <span aria-hidden="true">→</span></a>
+          <a href="coast-fire-calculator.html" class="inline-flex items-center justify-between rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-slate-900 hover:border-blue-300 hover:text-blue-700 transition-colors">Coast FIRE Calculator <span aria-hidden="true">→</span></a>
+          <a href="swp-calculator.html" class="inline-flex items-center justify-between rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-slate-900 hover:border-blue-300 hover:text-blue-700 transition-colors">SWP Calculator <span aria-hidden="true">→</span></a>
+          <a href="401k-calculator.html" class="inline-flex items-center justify-between rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-slate-900 hover:border-blue-300 hover:text-blue-700 transition-colors">401(k) Calculator <span aria-hidden="true">→</span></a>
+          <a href="mortgage-payoff-calculator.html" class="inline-flex items-center justify-between rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-slate-900 hover:border-blue-300 hover:text-blue-700 transition-colors">Mortgage Payoff Calculator <span aria-hidden="true">→</span></a>
+          <a href="profit-margin-calculator.html" class="inline-flex items-center justify-between rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-slate-900 hover:border-blue-300 hover:text-blue-700 transition-colors">Profit Margin Calculator <span aria-hidden="true">→</span></a>
+          <a href="tdee-macro-calculator.html" class="inline-flex items-center justify-between rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-slate-900 hover:border-blue-300 hover:text-blue-700 transition-colors">TDEE &amp; Macro Calculator <span aria-hidden="true">→</span></a>
+          <a href="mortgage-calculator.html" class="inline-flex items-center justify-between rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-slate-900 hover:border-blue-300 hover:text-blue-700 transition-colors">Mortgage Calculator <span aria-hidden="true">→</span></a>
+          <a href="compound-interest-calculator.html" class="inline-flex items-center justify-between rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-slate-900 hover:border-blue-300 hover:text-blue-700 transition-colors">Compound Interest Calculator <span aria-hidden="true">→</span></a>
+          <a href="retirement-calculator.html" class="inline-flex items-center justify-between rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-slate-900 hover:border-blue-300 hover:text-blue-700 transition-colors">Retirement Calculator <span aria-hidden="true">→</span></a>
+          <a href="bmi-calculator.html" class="inline-flex items-center justify-between rounded-xl border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-slate-900 hover:border-blue-300 hover:text-blue-700 transition-colors">BMI Calculator <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+
+      <div class="rounded-2xl border border-slate-200 bg-white p-6">
+        <h2 class="text-lg font-bold text-slate-900">Own a Website?</h2>
+        <p class="mt-1 text-sm text-slate-600 leading-relaxed">Embed any FigureQuick calculator free with FigureQuick branding, or white-label all 19 calculators on up to 5 sites with zero FigureQuick branding on our Agency Plan ($790/yr — save $158/yr).</p>
+        <button id="embedDemoBtn" type="button" class="mt-4 w-full inline-flex items-center justify-center rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm py-3 px-6 shadow-md transition-colors">See Embed Demo</button>
+        <p class="mt-3 text-center text-sm"><a href="/white-label.html" class="inline-block font-semibold text-blue-700 hover:text-blue-800 py-3 px-2">Learn more about embeds →</a></p>
+      </div>
+    </aside>
+
+  </div>
+<section class="fq-pro-band">
+<p>Unlock FigureQuick Pro — ad-free workspace, unlimited saved scenarios, and instant PDF/CSV exports. 30 days free, then $39/yr (Save 35%) or $4.99/mo.</p>
+<a href="https://buy.stripe.com/8x2cN45Lud0mdzuahefYY0b" target="_blank" rel="noopener">Start 30-Day Pro Trial</a>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer id="siteFooter" class="border-t border-slate-200 py-8 px-4 sm:px-6 lg:px-8">
+  <div class="max-w-7xl mx-auto flex flex-col items-center gap-4">
+    <nav class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm font-medium text-slate-600" aria-label="Footer">
+      <a href="/guides.html" class="hover:text-slate-900">Guides</a>
+      <a href="/pricing.html" class="hover:text-slate-900">Pricing</a>
+      <a href="/white-label.html" class="hover:text-slate-900">For Business</a>
+      <a href="/advertise.html" class="hover:text-slate-900">Advertise</a>
+      <a href="/contact.html" class="hover:text-slate-900">Contact</a>      <a href="/about.html" class="hover:text-slate-900">About</a>      <a href="/affiliate-disclosure.html" class="hover:text-slate-900">Affiliate Disclosure</a>
+      <a href="/privacy-policy.html" class="hover:text-slate-900">Privacy</a>
+      <a href="/terms-of-service.html" class="hover:text-slate-900">Terms</a>
+      <a href="/cookie-policy.html" class="hover:text-slate-900">Cookie Policy</a>
+      <a href="#cookie-settings" class="cky-banner-element" onclick="if(window.revisitCkyConsent){window.revisitCkyConsent();}return false;">Cookie Settings</a>
+    </nav>
+    <p class="max-w-3xl text-center text-xs leading-relaxed text-slate-400">FigureQuick calculators are educational tools. Results are estimates for planning purposes only and are not financial, tax, or legal advice. Consult a qualified professional before making financial decisions. <a href="/methodology.html" class="underline hover:text-slate-600">Methodology →</a></p>
+    <p class="text-xs text-slate-400">© 2026 FigureQuick. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="js/modals.min.js" defer></script>
+<script>
+(function () {
+  'use strict';
+  /* ---- Guide category filter ---- */
+  var filters = Array.prototype.slice.call(document.querySelectorAll('.guide-filter'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.guide-card'));
+  var guideCount = document.getElementById('guideCount');
+  var noGuides = document.getElementById('noGuides');
+  function applyFilter(filter) {
+    var shown = 0;
+    cards.forEach(function (card) {
+      var show = filter === 'all' || card.getAttribute('data-category') === filter;
+      card.classList.toggle('hidden', !show);
+      card.setAttribute('aria-hidden', String(!show));
+      if (show) { shown += 1; }
+    });
+    if (guideCount) { guideCount.textContent = shown + (shown === 1 ? ' guide' : ' guides'); }
+    if (noGuides) { noGuides.classList.toggle('hidden', shown !== 0); noGuides.setAttribute('aria-hidden', String(shown !== 0)); }
+    filters.forEach(function (btn) {
+      var active = btn.getAttribute('data-filter') === filter;
+      btn.setAttribute('aria-pressed', String(active));
+      btn.classList.toggle('bg-slate-900', active);
+      btn.classList.toggle('text-white', active);
+      btn.classList.toggle('border-slate-900', active);
+      btn.classList.toggle('bg-white', !active);
+      btn.classList.toggle('text-slate-700', !active);
+      btn.classList.toggle('border-slate-300', !active);
+    });
+  }
+  filters.forEach(function (btn) {
+    btn.addEventListener('click', function () { applyFilter(btn.getAttribute('data-filter')); });
+  });
+  /* ---- Embed demo (site-wide modal from js/modals.js) ---- */
+  document.getElementById('embedDemoBtn').addEventListener('click', function () {
+    if (window.FQModals && typeof window.FQModals.openEmbed === 'function') {
+      window.FQModals.openEmbed('SIP Calculator');
+    }
+  });
+})();
+</script>
+<script>if (new URLSearchParams(location.search).get('embed') === '1') { document.querySelectorAll('.fq-pro-band').forEach(el => el.style.display = 'none'); }</script>
+</body>
+</html>

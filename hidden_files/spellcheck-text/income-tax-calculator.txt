@@ -1,0 +1,66 @@
+Income Tax Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Income Tax Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/income-tax-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Financial Calculators
+Income Tax Calculator
+Use this free income tax calculator to estimate your 2026 federal income tax from your income and filing status, using the 2026 federal tax brackets and standard deduction. Enter your annual income and filing status to see your tax, effective rate, and after-tax income. Enter your numbers below and the calculator shows your taxable income instantly.
+Annual income ($) Filing status Single Married filing jointly
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/income-tax-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Mortgage Calculator Loan Calculator Auto Loan Calculator Interest Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Financial Calculators The Complete Guide to Personal Finance: Loans, Interest, Debt, and Savings Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Take-Home Pay Calculator Work out take-home pay — gross salary minus taxes and deductions. Open Related Calculator → Loan Calculator Calculate monthly payments, total paid, and total interest on any loan. Open Related Calculator → Mortgage Calculator Calculate your monthly mortgage payment with taxes, PMI, and amortization. Open Related Calculator → Interest Rate Calculator Find the interest rate on a loan from the amount, payment, and term. Open Related Calculator → Sales Tax Calculator Calculate sales tax on a price, or work backward from a tax-included price. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Federal income tax uses marginal brackets: only the income inside each bracket is taxed at that bracket's rate. For 2026, a single filer pays 10% on taxable income up to $12,400, then 12% up to $50,400, then 22% up to $105,700, then 24% up to $201,775, and so on. The standard deduction ($16,100 for single filers in 2026, $32,200 for married couples filing jointly) is subtracted from income before any of it is taxed.
+Your marginal rate is the rate on your last dollar of income; your effective rate is total tax divided by total income, and it is always lower than your marginal rate. This calculator covers federal income tax only — it does not include state tax, Social Security, Medicare, or credits and deductions beyond the standard deduction. A raise that pushes you into a higher bracket only taxes the dollars above the bracket line at the higher rate, so a raise never leaves you with less after-tax pay. What actually decides whether you owe money or get a refund in April is your withholding: this calculator shows the tax bill itself, not what your employer already sent to the IRS. Use the after-tax income figure when you budget, since that is the money you truly have to spend. Worked example: a single filer earning $60,000 has taxable income of $43,900.00 after the $16,100 standard deduction. The federal tax is $5,020.00 , an effective rate of 8.37% , leaving after-tax income of $54,980.00 .
+Frequently asked questions
+How does the federal income tax calculator work? Federal income tax uses marginal brackets: only the income inside each bracket is taxed at that bracket's rate. The standard deduction, $16,100 for single filers in 2026 and $32,200 for married couples filing jointly, is subtracted from income before any of it is taxed.
+What is the difference between marginal and effective tax rate? Your marginal rate is the rate on your last dollar of income, and your effective rate is total tax divided by total income. Your effective rate is always lower than your marginal rate. The calculator shows Taxable Income, Federal Income Tax, Effective Tax Rate, and After-Tax Income.
+Does this calculator include state tax? No. This calculator covers federal income tax only. It does not include state tax, Social Security, Medicare, or credits and deductions beyond the standard deduction.
+How do I calculate my tax bracket? Enter the annual income and filing status, then click Calculate. The calculator shows your taxable income, federal income tax, and effective tax rate. Estimate your 2026 federal income tax from your income and filing status, using the 2026 federal tax brackets and standard deduction.
+How do I calculate my pay and tax? Enter the annual income and filing status, then click Calculate. The calculator shows your taxable income, federal income tax, and effective tax rate. For 2026, a single filer pays 10% on taxable income up to $12,400, then 12% up to $50,400, then 22% up to $105,700, then 24% up to $201,775, and so on.
+How do I calculate my income tax refund? Enter the annual income and filing status, then click Calculate. The calculator shows your taxable income, federal income tax, and effective tax rate. What actually decides whether you owe money or get a refund in April is your withholding: this calculator shows the tax bill itself, not what your employer already sent to the IRS.
+How do I calculate my taxable income? Enter the annual income and filing status, then click Calculate. The calculator shows your taxable income, federal income tax, and effective tax rate. For 2026, a single filer pays 10% on taxable income up to $12,400, then 12% up to $50,400, then 22% up to $105,700, then 24% up to $201,775, and so on.
+How do I calculate my federal tax withholding? Enter the annual income and filing status, then click Calculate. The calculator shows your taxable income, federal income tax, and effective tax rate. What actually decides whether you owe money or get a refund in April is your withholding: this calculator shows the tax bill itself, not what your employer already sent to the IRS.
+Methodology: uses the 2026 federal income-tax brackets and standard deduction described in “How it works” above ( IRS Revenue Procedure 2025-32 ).
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Financial Calculators Mortgage Calculator Loan Calculator Auto Loan Calculator Interest Calculator Payment Calculator Retirement Calculator Amortization Calculator Investment Calculator Inflation Calculator Finance Calculator Compound Interest Calculator Salary Calculator Interest Rate Calculator Sales Tax Calculator Annuity Calculator Annuity Payout Calculator APR Calculator Budget Calculator College Cost Calculator Credit Card Calculator Credit Card Payoff Calculator Debt Consolidation Calculator Debt-to-Income Ratio Calculator Discount Calculator Future Value Calculator Personal Loan Calculator Present Value Calculator Loan Repayment Calculator Savings Calculator Simple Interest Calculator Student Loan Calculator Take-Home Pay Calculator EMI Calculator IBAN Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

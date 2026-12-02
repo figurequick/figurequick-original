@@ -1,0 +1,50 @@
+{
+  "A": {
+    "subject": "Mortgage calculator for {{BRAND}}",
+    "body": "Hi {{NAME}},\n\nI put together a live preview of a PITI + PMI & HOA mortgage calculator matched to {{BRAND}}'s colors so you can see how it looks on your site:\n\n{{PREVIEW_URL}}\n\nIt runs 100% in the browser (no popups or lead-stealing ads) and drops into {{CMS}} with one line of code.\n\nWant me to send over the unbranded embed snippet so you can test it on a page?\n\n— Jacob Levy\nFounder, FigureQuick\nhttps://figurequick.com"
+  },
+  "B": {
+    "subject": "DSCR calculator for {{BRAND}}",
+    "body": "Hi {{NAME}},\n\nI mocked up a live preview of a DSCR calculator matched to {{BRAND}}'s colors so you can see how it feels embedded on your site:\n\n{{PREVIEW_URL}}\n\nBorrowers can plug in rent, expenses, vacancy, and debt service to check monthly NOI, cash flow, and 1.25x lender thresholds instantly—100% in the browser with no popups or competitor ads.\n\nWant me to send over the unbranded embed snippet so you can test it on {{CMS}}?\n\n— Jacob Levy\nFounder, FigureQuick\nhttps://figurequick.com"
+  },
+  "C": {
+    "subject": "SBA 7(a) calculator for {{BRAND}}",
+    "body": "Hi {{NAME}},\n\nI put together a live preview of an FY2026–FY2027 SBA 7(a) loan calculator matched to {{BRAND}}'s colors:\n\n{{PREVIEW_URL}}\n\nUnlike generic calculators, it applies the current guaranty fee schedule strictly to the guaranteed portion (85% up to $150k, 75% above $150k) and separates the upfront fee from the monthly payment so borrowers get accurate numbers before they call you.\n\nWant me to send over the unbranded embed snippet to test on {{CMS}}?\n\n— Jacob Levy\nFounder, FigureQuick\nhttps://figurequick.com"
+  },
+  "D": {
+    "subject": "{{CALC_NAME}} for {{BRAND}}",
+    "body": "Hi {{NAME}},\n\nI put together a live preview of a {{CALC_NAME}} matched to {{BRAND}}'s colors so you can see how it looks inside a post or resource page:\n\n{{PREVIEW_URL}}\n\nReaders get instant numbers 100% in the browser—zero sign-up walls, plus a one-click shareable scenario link and downloadable PNG chart.\n\nWant me to send over the embed snippet so you can test it on {{CMS}}?\n\n— Jacob Levy\nFounder, FigureQuick\nhttps://figurequick.com"
+  },
+  "E": {
+    "subject": "Free Coast FIRE calculator for {{BRAND}} readers",
+    "body": "Hi {{NAME}},\n\nI know you don't reply to cold pitches, so nothing is for sale here.\n\nI built a fast, privacy-first Coast FIRE calculator that runs 100% in the browser (no logins, no popups, no input tracking) with shareable scenario links and chart exports. Here's a quick preview with {{BRAND}} on it in case it's ever useful as a free reader resource:\n\n{{PREVIEW_URL}}\n\nAnyone can grab the free iframe embed straight from the calculator page in 30 seconds. No reply needed.\n\n— Jacob Levy\nFounder, FigureQuick\nhttps://figurequick.com"
+  },
+  "F": {
+    "subject": "TDEE & macro calculator for {{BRAND}}",
+    "body": "Hi {{NAME}},\n\nI put together a live preview of a TDEE & Macro calculator matched to {{BRAND}}'s colors so you can see how it looks on your site:\n\n{{PREVIEW_URL}}\n\nClients pick Male or Female (Mifflin-St Jeor), enter their stats and goal, and get their BMR, TDEE, and daily protein/carb/fat targets instantly in the browser—no popups or forced email walls.\n\nWant me to send over the unbranded embed snippet to test on {{CMS}}?\n\n— Jacob Levy\nFounder, FigureQuick\nhttps://figurequick.com"
+  },
+  "G": {
+    "subject": "Re: {{ORIGINAL_SUBJECT}}",
+    "body": "Hi {{NAME}},\n\nQuick bump in case this got buried—did you get a chance to click the {{BRAND}} calculator preview?\n\n{{PREVIEW_URL}}\n\nHappy to send over either the free embed code or an unbranded version matched to your site colors if you'd like to test it.\n\n— Jacob Levy"
+  },
+  "H": {
+    "subject": "Re: {{ORIGINAL_SUBJECT}}",
+    "body": "Hi {{NAME}},\n\nLast note from me so I don't clutter your inbox.\n\nIf an unbranded calculator isn't on your radar right now, you're still welcome to embed the free version on {{BRAND}} anytime (no account needed—it just keeps a small \"Powered by FigureQuick\" link underneath):\n\n{{PREVIEW_URL}}\n\nWishing you a great rest of the month, and feel free to reply anytime if you ever want it unbranded.\n\n— Jacob Levy\nFounder, FigureQuick"
+  },
+  "I": {
+    "subject": "Re: {{ORIGINAL_SUBJECT}}",
+    "body": "Hi {{NAME}},\n\nGlad you liked it—here's how it works:\n\n- **White-Label Professional ($29/mo with a 14-day free trial, or $290/yr — save 2 months):** Completely unbranded embed matched to {{BRAND}}'s exact colors (`{{BRAND_HEX}}`), custom CTA button linking straight to your booking/application page, URL pre-fill, and access to all 19 FigureQuick calculators.\n- **White-Label Agency ($79/mo or $790/yr — save $158/yr):** Same unbranded access across up to 5 websites.\n\n**Zero risk:** Cancel anytime in 1 click—nothing on your site ever breaks (it simply reverts to the free attribution version). And as one of our first founding clients, I'll match your colors and help drop it into {{CMS}} in 5 minutes free.\n\nYou can start your 14-day trial here (your license key emails automatically right after checkout):\n[https://figurequick.com/white-label.html](https://figurequick.com/white-label.html)\n\nAnd if you'd rather test the free version first, you can grab the free embed code straight from any calculator page anytime.\n\n— Jacob Levy\nFounder, FigureQuick"
+  },
+  "J": {
+    "subject": "Re: {{ORIGINAL_SUBJECT}}",
+    "body": "Hi {{NAME}},\n\nTotally fair—you're welcome to use the free version on {{BRAND}} for as long as you want. Here is your ready-to-paste embed snippet (works right inside a {{CMS}} HTML/Code block):\n\n{{FREE_EMBED_SNIPPET}}\n\nIt runs 100% in the browser with no popups or competitor ads—it just keeps the small \"Powered by FigureQuick\" credit underneath. Let me know once it's live if you'd like me to double-check how it looks on mobile.\n\n— Jacob Levy\nFounder, FigureQuick"
+  },
+  "K": {
+    "subject": "Your unbranded {{BRAND}} calculator embed kit + receipt details",
+    "body": "Hi {{NAME}},\n\nWelcome to FigureQuick—thank you for signing up for **{{PLAN_TIER}}**!\n\nYour Stripe payment receipt and license key email have already been sent to {{EMAIL}}. To save you time, here is your ready-to-paste unbranded embed snippet pre-matched to {{BRAND}}'s brand color (`{{BRAND_HEX}}`)—just replace `YOUR-LICENSE-KEY` with the key from your license email:\n\n{{EMBED_SNIPPET}}\n\n**Quick 60-Second Install ({{CMS}}):**\n1. Open the page where you want the calculator to appear.\n2. Add a **Custom HTML** / **Embed Code** block.\n3. Paste the snippet above and publish—it auto-sizes cleanly on desktop and mobile with zero FigureQuick branding.\n\n**Your Account & All 19 Calculators:**\n- Swap the calculator slug in the URL anytime to embed any of our 19 calculators (`mortgage-calculator`, `dscr-calculator`, `sba-loan-calculator`, `brrrr-calculator`, `tdee-macro-calculator`, `coast-fire-calculator`, and more).\n- Manage billing, invoices, or download past receipts anytime via your Stripe Customer Portal:\n  https://pay.figurequick.com/p/login/6oU7sK1ve5xUfHC4WUfYY00\n\nReply directly to this email with the URL once it's live (or if you want me to generate snippets for any of the other 18 calculators)—I'm happy to inspect it on mobile for you.\n\nBest,\nJacob Levy\nFounder, FigureQuick\nhttps://figurequick.com"
+  },
+  "L": {
+    "subject": "Re: Your unbranded {{BRAND}} calculator embed kit + receipt details",
+    "body": "Hi {{NAME}},\n\nChecking in—did the calculator drop into {{BRAND}} cleanly?\n\nIf you want to adjust the accent color, resize the embed, or add a second calculator from the 19 included in your plan, just reply with the page link and I'll format the exact snippet for you.\n\n— Jacob Levy"
+  }
+}

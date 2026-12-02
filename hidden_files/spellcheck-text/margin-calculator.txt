@@ -1,0 +1,67 @@
+Margin Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Margin Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/margin-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Investing & Wealth Calculators
+Margin Calculator
+Use this free margin calculator to work out gross profit, gross margin, and markup from a selling price and a cost. As a profit margin calculator it shows the same profit three ways, so you can see how margin and markup differ and price with confidence. Enter your numbers below and the calculator shows your gross profit instantly.
+Selling Price ($) Cost ($)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/margin-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Dividend DRIP Calculator Investment CAGR Calculator Average Return Calculator Bond Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Investing & Wealth Calculators The Complete Guide to Investing: Returns, Risk, and Growing Your Money Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Mutual Fund Calculator Project how a mutual fund grows from an initial investment and monthly contributions, after the expense ratio. Open Related Calculator → Average Return Calculator Turn a starting value, an ending value, and the years held into a total return, a simple average, and a CAGR. Open Related Calculator → SIP Calculator Estimate what a monthly SIP grows to over time. Open Related Calculator → ROI Calculator Work out return on investment, net profit, and annualized ROI from the amount invested and the amount returned. Open Related Calculator → CD Calculator Work out what a certificate of deposit will be worth at maturity and how much interest it earns. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Gross profit is the simplest figure on the page: Selling Price minus Cost. Everything else is that same profit expressed as a percentage, and the only difference between margin and markup is what the percentage is taken against.
+Gross margin divides the profit by the selling price: Margin = (Price − Cost) / Price × 100. A $100 sale with a $60 cost leaves $40 of profit, which is a 40% margin — 40 cents of every sales dollar is profit. Margin can never exceed 100%.
+Markup divides the same $40 profit by the cost instead: Markup = (Price − Cost) / Cost × 100. The same sale is a 66.67% markup, because the price is two thirds higher than the cost. Markup can exceed 100%, which is why the two numbers must not be swapped when pricing: marking up by 40% gives a smaller price than earning a 40% margin.
+Example: Sell an item for $100 that cost $60 and the gross profit is $40.00, a 40.00% gross margin and a 66.67% markup.
+Worked example: With the selling price of $100 and the cost of $60, the gross profit is $40.00.
+Frequently asked questions
+How does the margin calculator work out gross margin? Enter the selling price and the cost, then click Calculate. Gross margin is the profit divided by the selling price, times 100. A $100 sale with a $60 cost leaves $40 of profit, which is a 40% margin.
+What is the difference between margin and markup? Margin divides the profit by the selling price, while markup divides the same profit by the cost. The same $100 sale with a $60 cost is a 40% margin but a 66.67% markup, so the two numbers must not be swapped when pricing.
+Can markup be over 100%? Yes. Markup divides the profit by the cost, so it can exceed 100% when the selling price is more than double the cost. Gross margin can never exceed 100%, because the profit can never be larger than the selling price.
+How do I calculate my cost margin? Enter the selling price and cost, then click Calculate. The calculator shows your gross profit, gross margin, and markup. Work out gross profit, gross margin, and markup from a selling price and a cost, and see how margin and markup differ.
+How do I calculate my profit percentage? Enter the selling price and cost, then click Calculate. The calculator shows your gross profit, gross margin, and markup. Everything else is that same profit expressed as a percentage, and the only difference between margin and markup is what the percentage is taken against.
+How do I calculate my margin percentage? Enter the selling price and cost, then click Calculate. The calculator shows your gross profit, gross margin, and markup. Everything else is that same profit expressed as a percentage, and the only difference between margin and markup is what the percentage is taken against.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Investing & Wealth Calculators Dividend DRIP Calculator Investment CAGR Calculator Average Return Calculator Bond Calculator CD Calculator IRR Calculator Mutual Fund Calculator Payback Period Calculator ROI Calculator SIP Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

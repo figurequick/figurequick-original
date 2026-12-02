@@ -1,0 +1,68 @@
+BMR Calculator — Basal Metabolic Rate — FigureQuick
+Home All Calculators About Media Kit Disclosure
+BMR Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/bmr-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Fitness & Health Calculators
+BMR Calculator
+Use this free BMR calculator to find your basal metabolic rate, the calories your body burns at rest each day, with the Mifflin-St Jeor equation. This basal metabolic rate calculator also shows your daily calorie needs at five activity levels. Enter your numbers below and the calculator shows your basal metabolic rate (BMR) instantly.
+Units US Units Metric Units Gender Male Female Age (years) Weight (pounds) Height (feet) Height (inches) Weight (kilograms) Height (centimeters)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/bmr-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. BMI Calculator Calorie Calculator Body Fat Calculator Ideal Weight Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Fitness & Health Calculators The Complete Guide to Fitness and Health: BMI, Calories, and Training Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Calorie Calculator Your maintenance calories, resting BMR, daily macro targets, and 12-week weight projection from the Mifflin-St Jeor equation. Open Related Calculator → Body Fat Calculator Estimate body fat percentage with the U.S. Navy tape-measure method. Open Related Calculator → BMI Calculator Calculate your Body Mass Index and see your weight category. Open Related Calculator → Bodybuilding & Fitness Macro Split Calculator (Per Day & Per Meal) Exact grams of protein, carbs, and healthy fats per day and per meal for cutting, recomposition, or lean bulking. Open Related Calculator → Ideal Weight Calculator Find your ideal weight and healthy weight range for your height. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Your Basal Metabolic Rate (BMR) is the number of calories your body burns just to stay alive — breathing, keeping warm, running your organs — before any movement. The Mifflin-St Jeor equation is the most widely used estimate: for men, BMR = 10 × weight in kg + 6.25 × height in cm − 5 × age + 5; for women, the same formula ends with −161 instead of +5.
+To find your total daily calorie needs, multiply BMR by an activity factor: 1.2 for a sedentary lifestyle, 1.375 for light exercise, 1.55 for moderate exercise, and 1.725 for very active. To lose weight, eat about 500 calories below that total per day; to gain, eat about 500 above it.
+Example: a 30-year-old man who weighs 70 kg (154 lb) and is 175 cm (5 feet 9 inches) tall has a BMR of about 1,649 calories per day — and at a moderately active level, that rises to about 2,556 calories per day.
+Worked example: Using metric units, the gender of Male, the age (years) of 30, the weight (pounds) of 154, the height (feet) of 5, the height (inches) of 9, the weight (kilograms) of 70 and the height (centimeters) of 175, the basal metabolic rate (BMR) is 1,649 calories/day.
+Frequently asked questions
+What is BMR? Your Basal Metabolic Rate is the number of calories your body burns just to stay alive, breathing, keeping warm, and running your organs, before any movement. The calculator estimates it with the Mifflin-St Jeor equation from your gender, age, weight, and height.
+How does the BMR calculator find my total daily calorie needs? Multiply your BMR by an activity factor: 1.2 for a sedentary lifestyle, 1.375 for light exercise, 1.55 for moderate exercise, and 1.725 for very active. The calculator shows all of these totals for you.
+How many calories should I eat to lose weight? The guide on this page says to eat about 500 calories below your total daily needs per day to lose weight, and about 500 above it to gain. The result is an estimate, so treat it as a starting point.
+How do I calculate my basal metabolic weight? Enter the gender, age, weight, and height, then click Calculate. The calculator shows your basal metabolic rate (BMR). The Mifflin-St Jeor equation is the most widely used estimate: for men, BMR = 10 × weight in kg + 6.25 × height in cm − 5 × age + 5; for women, the same formula ends with −161 instead of +5.
+How do I calculate my BMR female? Enter the gender, age, weight, and height, then click Calculate. The calculator shows your basal metabolic rate (BMR).
+How do I calculate my BMR male? Enter the gender, age, weight, and height, then click Calculate. The calculator shows your basal metabolic rate (BMR).
+How do I calculate my BMR to lose weight? Enter the gender, age, weight, and height, then click Calculate. The calculator shows your basal metabolic rate (BMR). The Mifflin-St Jeor equation is the most widely used estimate: for men, BMR = 10 × weight in kg + 6.25 × height in cm − 5 × age + 5; for women, the same formula ends with −161 instead of +5.
+How do I calculate my metabolic age? Enter the gender, age, weight, and height, then click Calculate. The calculator shows your basal metabolic rate (BMR). The Mifflin-St Jeor equation is the most widely used estimate: for men, BMR = 10 × weight in kg + 6.25 × height in cm − 5 × age + 5; for women, the same formula ends with −161 instead of +5.
+Methodology: uses the standard published formula shown in “How it works” above. The result is an estimate for information only — it is not medical advice.
+Last reviewed 2026-11-21 · Built by Jacob Levy, Founder of FigureQuick.com
+More Fitness & Health Calculators BMI Calculator Calorie Calculator Body Fat Calculator Ideal Weight Calculator Bodybuilding & Fitness Macro Split Calculator (Per Day & Per Meal) One-Rep Max (1RM) Bench, Squat & Deadlift Percentage Calculator Pace Calculator Pregnancy Calculator Pregnancy Conception Calculator Due Date Calculator BAC Calculator Body Surface Area Calculator Calories Burned Calculator Carbohydrate Calculator Fat Intake Calculator Lean Body Mass Calculator Ovulation Calculator Period Calculator Pregnancy Weight Gain Calculator Protein Calculator Sleep Calculator Target Heart Rate Calculator Creatinine Clearance Calculator ASCVD Risk Calculator eGFR Calculator GFR Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

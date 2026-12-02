@@ -1,0 +1,63 @@
+eGFR Calculator — Kidney Function (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+eGFR Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/egfr-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Fitness & Health Calculators
+eGFR Calculator
+Use this free eGFR calculator to estimate kidney function with the race-free CKD-EPI 2021 equation, from your serum creatinine, age, and sex — with the matching CKD stage. Results run from stage G1 at 90 or above down to G5 below 15, and a low reading needs repeating before it means anything. Enter your numbers below and the calculator shows your estimated gfr instantly.
+Serum Creatinine (mg/dL) Age (Years) Sex Male Female
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/egfr-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. BMI Calculator Calorie Calculator Body Fat Calculator BMR Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Fitness & Health Calculators The Complete Guide to Fitness and Health: BMI, Calories, and Training Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → GFR Calculator Compare CKD-EPI 2021 and MDRD kidney function estimates side by side. Open Related Calculator → Creatinine Clearance Calculator Estimate creatinine clearance with the Cockcroft-Gault equation. Open Related Calculator → BMI Calculator Calculate your Body Mass Index and see your weight category. Open Related Calculator → Body Fat Calculator Estimate body fat percentage with the U.S. Navy tape-measure method. Open Related Calculator → BMR Calculator Calculate the calories your body burns at rest each day. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+eGFR (estimated glomerular filtration rate) is the standard way to judge how well the kidneys are filtering blood, worked out from a routine serum creatinine test plus age and sex. The current standard is the CKD-EPI 2021 creatinine equation, refitted without a race term: eGFR = 142 × min(Scr/κ, 1) α × max(Scr/κ, 1) −1.200 × 0.9938 age × 1.012 if female, where κ is 0.7 for women and 0.9 for men, and α is −0.241 for women and −0.302 for men.
+The result is read in CKD stages: G1 is 90 or above (normal or high), G2 is 60 to 89 (mildly decreased), G3a is 45 to 59, G3b is 30 to 44, G4 is 15 to 29, and G5 is below 15 (kidney failure). Chronic kidney disease is only diagnosed when eGFR stays below 60 for at least three months, or when there are other signs of kidney damage, so a single low reading needs repeating before it means anything.
+The equation assumes stable creatinine, so it is less reliable during acute illness, in pregnancy, and in people with very high or low muscle mass. If your lab reports creatinine in micromoles per liter, divide by 88.4 to get mg/dL first — for example, 88.4 µmol/L is 1.0 mg/dL. Worked example: a 60-year-old woman with serum creatinine 1.0 mg/dL has Scr/κ = 1.0 / 0.7 = 1.43, so the eGFR is 142 × 1.43 −1.200 × 0.9938 60 × 1.012 = 64 mL/min/1.73 m² , which is G2 — mildly decreased (60–89) .
+Frequently asked questions
+What is eGFR? eGFR (estimated glomerular filtration rate) is the standard way to judge how well the kidneys filter blood, worked out from a routine serum creatinine test plus age and sex. It is measured in mL/min/1.73 m².
+What is a normal eGFR? The eGFR calculator shows 90 or above as normal or high (stage G1). Values of 60 to 89 are mildly decreased (G2), 45 to 59 are G3a, 30 to 44 are G3b, 15 to 29 are G4, and below 15 is kidney failure (G5). A single low reading needs repeating before it means anything.
+What is the difference between eGFR and creatinine clearance? eGFR from the CKD-EPI 2021 equation uses only creatinine, age, and sex and is normalized to a body surface area of 1.73 m². Creatinine clearance from Cockcroft-Gault is an older estimate that also uses body weight. Both estimate kidney filtration from the same blood test.
+How do I calculate my EGFR estimated glomerular filtration rate? Enter the serum creatinine, age, and sex, then click Calculate. The calculator shows your estimated GFR, and CKD stage. eGFR (estimated glomerular filtration rate) is the standard way to judge how well the kidneys are filtering blood, worked out from a routine serum creatinine test plus age and sex.
+Methodology: uses the standard published formula shown in “How it works” above. The result is an estimate for information only — it is not medical advice.
+Last reviewed 2026-11-21 · Built by Jacob Levy, Founder of FigureQuick.com
+More Fitness & Health Calculators BMI Calculator Calorie Calculator Body Fat Calculator BMR Calculator Ideal Weight Calculator Bodybuilding & Fitness Macro Split Calculator (Per Day & Per Meal) One-Rep Max (1RM) Bench, Squat & Deadlift Percentage Calculator Pace Calculator Pregnancy Calculator Pregnancy Conception Calculator Due Date Calculator BAC Calculator Body Surface Area Calculator Calories Burned Calculator Carbohydrate Calculator Fat Intake Calculator Lean Body Mass Calculator Ovulation Calculator Period Calculator Pregnancy Weight Gain Calculator Protein Calculator Sleep Calculator Target Heart Rate Calculator Creatinine Clearance Calculator ASCVD Risk Calculator GFR Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

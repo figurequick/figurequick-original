@@ -1,0 +1,1786 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Consent Mode default v2 (2026-11-26): region-aware. EEA + UK + Switzerland default to denied until the visitor opts in via the CookieYes banner; all other regions (including the US) default analytics_storage to granted so Clarity/GA4 fire without a banner click. Must run BEFORE the CookieYes script and before GTM loads. CookieYes (Support GCM ON) pushes consent updates when the visitor saves a choice. -->
+<script>
+/* __fqNonEeaConsent (2026-11-26): fail-closed default, false (EEA/denied). fq-track.js derives the region-based default from google_tag_data.ics.entries.analytics_storage.default and sets this to true only when analytics_storage defaults to granted (non-EEA/US). */
+window.__fqNonEeaConsent = false;
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  'ad_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied',
+  'analytics_storage': 'denied',
+  'functionality_storage': 'denied',
+  'personalization_storage': 'denied',
+  'security_storage': 'granted',
+  'region': ['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IS', 'IE', 'IT', 'LV', 'LI', 'LT', 'LU', 'MT', 'NL', 'NO', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'GB', 'CH'],
+  'wait_for_update': 500
+});
+gtag('consent', 'default', {
+  'ad_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied',
+  'analytics_storage': 'granted',
+  'functionality_storage': 'denied',
+  'personalization_storage': 'denied',
+  'security_storage': 'granted',
+  'wait_for_update': 500
+});
+</script>
+<!-- CookieYes + GTM + fq-track.js load via the deferred __fq3p loader below (first interaction, idle-after-load, or 2.5s fallback — whichever is first). Do NOT re-add a blocking CookieYes tag here; the consent-mode default above must stay first. -->
+<script>
+/* Pre-load tracking fallback (2026-11-26, analytics fix): fq-track.js loads
+ * deferred via __fq3p below, so window.fqTrack does not exist during the
+ * page-load auto-run or the first user interaction. __fqCalcPush routes to
+ * window.fqTrack when it exists, else pushes the event straight to
+ * window.dataLayer (which GTM drains when it loads), with calculator_slug
+ * + calculator_name + test_traffic attached. Slug comes from ?slug=, else
+ * the page filename (per-slug files), else the engine default
+ * 'sip-calculator'. Do NOT remove: the engine's trackCalculationCompleted
+ * depends on this before fq-track.js arrives. */
+window.__fqSlug = (function () {
+  try {
+    var q = null;
+    try { q = new URLSearchParams(window.location.search).get('slug'); } catch (_) {}
+    if (q) return q;
+    var p = window.location.pathname || '';
+    var seg = p.split('/').filter(function (s) { return !!s; }).pop() || '';
+    seg = seg.replace(/\.html$/, '');
+    if (seg && seg !== 'calculator' && seg !== 'calculators' && seg !== 'index') return seg;
+    return 'sip-calculator';
+  } catch (_) { return 'sip-calculator'; }
+})();
+window.__fqTestTraffic = (function () {
+  try {
+    var q = window.location.search || '';
+    return q.indexOf('cb=') > -1 || q.indexOf('v=paytest') > -1 || q.indexOf('gtm_debug') > -1;
+  } catch (_) { return false; }
+})();
+window.__fqCalcPush = function (eventName, extra) {
+  try {
+    if (typeof window.fqTrack === 'function') { window.fqTrack(eventName, extra); return; }
+    window.dataLayer = window.dataLayer || [];
+    var o = { event: eventName, calculator_slug: window.__fqSlug, calculator_name: window.__fqSlug, test_traffic: !!window.__fqTestTraffic };
+    if (extra) for (var k in extra) o[k] = extra[k];
+    window.dataLayer.push(o);
+  } catch (_) {}
+};
+window.fqPush = window.fqPush || window.__fqCalcPush;
+</script>
+<script>
+gtag('js', new Date());
+/* Deferred third-party loader (2026-11-26, CLS/PSI fix): GTM, AdSense, Impact, fq-track.js and CookieYes load on WHICHEVER happens first — (1) first user interaction (pointerdown, keydown, scroll, touchstart), (2) requestIdleCallback (timeout 2000) or window load + 300ms, or (3) a hard setTimeout(..., 2500) fallback, so analytics + consent still fire on a zero-interaction bounce visit. __fq3pDone guards against double-fire. Early events are not lost: before fq-track.js loads, the __fqCalcPush fallback defined in the head script just above pushes them straight to window.dataLayer, which GTM reads when it loads. */
+var __fq3pDone=false;
+function __fq3p(){if(__fq3pDone)return;__fq3pDone=true;var d=document;function l(u,c,i){var e=d.createElement('script');e.async=true;if(c){e.crossOrigin='anonymous';}if(i){e.id=i;}e.src=u;d.head.appendChild(e);}l('https://www.googletagmanager.com/gtm.js?id=GTM-57RTCVQ8');(function(i,m,p,a,c,t){c.ire_o=p;c[p]=c[p]||function(){(c[p].a=c[p].a||[]).push(arguments)};t=a.createElement(m);var z=a.getElementsByTagName(m)[0];t.async=1;t.src=i;z.parentNode.insertBefore(t,z)})('https://utt.impactcdn.com/P-A8221146-2dc5-46b4-b42e-a333a88e89c01.js','script','impactStat',document,window);impactStat('transformLinks');impactStat('trackImpression');l('/fq-track.js');l('https://cdn-cookieyes.com/client_data/1d42639e3e13cef549bd6cfd43e3048a/script.js',0,'cookieyes');}
+if(window.addEventListener){['pointerdown','keydown','scroll','touchstart'].forEach(function(ev){window.addEventListener(ev,function(){__fq3p();},{once:true,passive:true});});}
+if('requestIdleCallback' in window){requestIdleCallback(__fq3p,{timeout:2000});}else if(window.addEventListener){window.addEventListener('load',function(){setTimeout(__fq3p,300);});}else{__fq3p();}
+setTimeout(__fq3p,2500);
+</script>
+<!-- FigureQuick funnel tracking (Part 1, 2026-11-26): shared tracker lives at the site root — do NOT create a second copy under js/. -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SWP Calculator — Systematic Withdrawal Plan | FigureQuick</title>
+<meta id="metaDescription" name="description" content="Plan monthly retirement withdrawals with our SWP calculator. See how long your portfolio lasts, remaining balance over time, and 4% rule sustainable income.">
+<link id="canonicalLink" rel="canonical" href="https://figurequick.com/swp-calculator.html">
+<meta property="og:title" content="SWP Calculator — Systematic Withdrawal Plan | FigureQuick">
+<meta property="og:description" content="Plan monthly retirement withdrawals with our SWP calculator. See how long your portfolio lasts, remaining balance over time, and 4% rule sustainable income.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://figurequick.com/swp-calculator.html">
+<meta property="og:image" content="https://figurequick.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="FigureQuick.com logo — free online calculators">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="index, follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/styles.min.css?v=20261128">
+<style>
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif; }
+  /* 44px touch-target floor (gate fix 2026-11-26): the Tailwind CDN does
+     not load in the offline verifier, so unstyled controls must still meet
+     Jacob's 44px rule. When Tailwind loads live its classes win (higher
+     specificity), so this is only a floor -- it also lifts designed-small
+     controls (hamburger, star buttons) to 44px, which is correct per the rule. */
+  /* CookieYes revisit-consent widget hardening (2026-11-26, global fix).
+     CookieYes injects this widget as the FIRST child of <body> (before the
+     header) and styles it ONLY via its own injected <style id="cky-style">.
+     If that stylesheet fails to apply, the widget renders as an in-flow block
+     at the top of the page and its <img> falls back to the unstyled alt text
+     "Revisit consent button" above the sticky header (reproduced in a render
+     test 2026-11-26). These first-party rules pin the widget to a subtle
+     bottom-left floating button whatever happens to the third-party CSS or
+     its revisit.svg, and keep it hidden until the visitor has given consent
+     (when CookieYes removes .cky-revisit-hide). The icon is painted from
+     first-party CSS (inline SVG data URI), so a blocked revisit.svg can
+     never leak alt text onto the page. */
+  .cky-btn-revisit-wrapper{position:fixed !important;bottom:12px !important;left:12px !important;top:auto !important;right:auto !important;width:44px !important;height:44px !important;border-radius:50% !important;background:#0056a7 !important;display:flex !important;align-items:center !important;justify-content:center !important;z-index:999999 !important;cursor:pointer !important;box-shadow:0 2px 10px rgba(0,0,0,.25) !important;overflow:hidden !important}
+  .cky-btn-revisit-wrapper.cky-revisit-hide{display:none !important}
+  .cky-btn-revisit-wrapper .cky-btn-revisit{display:flex !important;align-items:center !important;justify-content:center !important;width:100% !important;height:100% !important;min-width:0 !important;min-height:0 !important;margin:0 !important;padding:0 !important;background:transparent !important;border:0 !important;cursor:pointer !important}
+  .cky-btn-revisit-wrapper .cky-btn-revisit img{display:none !important}
+  .cky-btn-revisit-wrapper .cky-btn-revisit::before{content:"";display:block;width:26px;height:26px;background:url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2036%2036%22%3E%3Ccircle%20cx=%2217%22%20cy=%2219%22%20r=%2215%22%20fill=%22#fff%22/%3E%3Ccircle%20cx=%2230%22%20cy=%226%22%20r=%227%22%20fill=%22#0056a7%22/%3E%3Ccircle%20cx=%2212%22%20cy=%2214%22%20r=%222.4%22%20fill=%22#0056a7%22/%3E%3Ccircle%20cx=%2222%22%20cy=%2212%22%20r=%221.9%22%20fill=%22#0056a7%22/%3E%3Ccircle%20cx=%2223%22%20cy=%2223%22%20r=%222.4%22%20fill=%22#0056a7%22/%3E%3Ccircle%20cx=%2212%22%20cy=%2223%22%20r=%221.9%22%20fill=%22#0056a7%22/%3E%3C/svg%3E") center/contain no-repeat}
+  /* If CookieYes's own stylesheet ever fails, keep its hidden parts hidden
+     and its notice bar pinned to the viewport bottom (its own design), so no
+     unstyled banner text can sit above the header either. These mirror
+     CookieYes's own .cky-hide and .cky-box-bottom-left rules and change
+     nothing while its stylesheet loads. */
+  .cky-hide{display:none !important}
+  .cky-consent-container{position:fixed !important;bottom:0 !important;left:0 !important;z-index:50 !important}
+  .cky-modal{position:fixed !important;top:50% !important;left:50% !important;transform:translate(-50%,100%) !important;visibility:hidden !important;z-index:999999999 !important;max-width:calc(100% - 16px) !important}
+  .cky-modal.cky-modal-open{transform:translate(-50%,-50%) !important;visibility:visible !important}
+  button, input:not([type="range"]), select, textarea, [role="button"] { min-height: 44px; min-width: 44px; }
+  button, a.btn { text-align: center; justify-content: center; }
+  /* Range sliders keep a 6px visible track but occupy a 44px touch box
+     (gate fix 2026-11-26): the gate measures the input element itself. */
+  input[type="range"] { -webkit-appearance: none; appearance: none; height: 44px; min-width: 44px; background: transparent; outline: none; cursor: pointer; }
+  input[type="range"]::-webkit-slider-runnable-track { height: 6px; border-radius: 9999px; background: #e2e8f0; }
+  input[type="range"]::-moz-range-track { height: 6px; border-radius: 9999px; background: #e2e8f0; }
+  input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; appearance: none; width: 22px; height: 22px; border-radius: 50%; background: #2563eb; border: 3px solid #ffffff; box-shadow: 0 1px 4px rgba(15,23,42,.25); cursor: grab; }
+  input[type="range"]::-moz-range-thumb { width: 22px; height: 22px; border-radius: 50%; background: #2563eb; border: 3px solid #ffffff; box-shadow: 0 1px 4px rgba(15,23,42,.25); cursor: grab; }
+  input[type="range"]:focus-visible { outline: 2px solid #2563eb; outline-offset: 2px; }
+  @keyframes pulse-once { 0% { box-shadow: 0 0 0 0 rgba(37,99,235,.45); } 100% { box-shadow: 0 0 0 12px rgba(37,99,235,0); } }
+  .pulse-once { animation: pulse-once .6s ease-out; }
+  @keyframes fade-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+  .fade-in { animation: fade-in .35s ease-out; }
+  /* Guide body typography: config-provided section HTML uses bare <p>,
+     <h3>, <ul> and <table> tags, so style them to match the template's
+     guide copy (the Tailwind CDN ships no typography plugin). */
+  #guideSections p, #guideFaqs p { color: #475569; line-height: 1.75; margin-top: 0.75rem; }
+  #guideSections h3 { font-size: 1.125rem; font-weight: 700; color: #0f172a; margin-top: 1.5rem; }
+  #guideSections ul { color: #475569; line-height: 1.75; margin-top: 0.75rem; padding-left: 1.25rem; list-style: disc; }
+  #guideSections li { margin-top: 0.25rem; }
+  /* Checkmark-list marker guarantee, independent of the Tailwind CDN
+     (item-3 fix 2026-11-26): the Section 5/6/7 checkmark lists relied on
+     Tailwind preflight (menu, ol, ul { list-style: none }) to hide the
+     disc marker. When the CDN script does not run (preview sandbox,
+     blocker, outage) the UA default renders a bullet before every ✓.
+     list-none on the <ul>s + these rules keep the markers off under all
+     conditions. The #guideSections disc rule below is untouched: the
+     Section 10 guide lists keep their bullets by design. */
+  #plusSection ul, #emailSection ul, #proSection ul { list-style: none; margin: 0; padding-left: 0; }
+  #plusSection li, #emailSection li, #proSection li { display: flex; align-items: flex-start; gap: 0.5rem; }
+  #guideSections table { width: 100%; font-size: 0.875rem; border-collapse: collapse; margin: 1.5rem 0; }
+  /* Gate fix 2026-11-26: 5-column guide tables are 444px min-content and
+     overflow the viewport at 360/390px. Let the guide section scroll
+     them internally instead of widening the document. */
+  #guideSections { overflow-x: auto; }
+  #guideSections th { background: #0f172a; color: #fff; font-weight: 600; text-align: left; padding: 0.75rem 1rem; }
+  #guideSections td { padding: 0.75rem 1rem; border-bottom: 1px solid #e2e8f0; color: #334155; }
+  #guideSections .formula { text-align: center; font-weight: 700; color: #0f172a; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 0.75rem; padding: 1rem; }
+  .modal-hidden { display: none; }
+  .preset-pill[aria-pressed="true"] { border-color: #2563eb; background: #eff6ff; color: #1d4ed8; }
+  body.embed-mode #calcBtn { background-color: var(--fq-accent, #2563eb); }
+  body.embed-mode #calcBtn:hover { background-color: var(--fq-accent, #2563eb); filter: brightness(.92); }
+  body.embed-mode #heroValue { color: var(--fq-accent, #0f172a); }
+  /* Hiding guarantee independent of the Tailwind CDN: these states must
+     stay hidden on initial load even if the CDN utility fails to apply. */
+  #mobileMenu.hidden, #emailError.hidden, #emailSuccess.hidden, #feedbackBox.hidden, #feedbackThanks.hidden, #embedError.hidden, #embedSuccess.hidden, #notFound.hidden, #updatedBadge.hidden, #presetRow.hidden, #benchmarkWrap.hidden, #growthChartWrap.hidden, #donutWrap.hidden, #emailForm.hidden, #embedForm.hidden { display: none; }
+  /* ---- CLS reservations (2026-11-26) ----
+     Inputs, stat cards, chart, donut and benchmark are injected by JS
+     after first paint. These min-heights reserve the space the hydrated
+     content occupies so nothing below shifts. min-height (never height),
+     so taller content is never clipped. #inputsContainer's value is
+     per-slug: number field ~140px desktop / ~156px mobile (44px label
+     row + 44px slider + range labels + hint, +16px mobile for a wrapped
+     hint line), select field ~76px / ~92px, 28px space-y-7 gaps, +20px
+     headroom. The engine value covers the tallest slug (mortgage,
+     7 fields). #growthChart's aspect-ratio (640/260, the JS chart's
+     viewBox) reserves its exact height at every width; the 140px floor
+     covers the narrowest phones. #statCards: 3 cards x 80px desktop
+     (1 row), 264px mobile (3 stacked rows + gaps). #donutChart is the
+     fixed 160x160 SVG. #donutWrap: 160px donut + text block (176px
+     desktop row, 340px mobile column). #benchmarkWrap: the benchmark
+     grid, 110px desktop (1 row) / 204px mobile (2x2 grid). */
+  #proSection{display:none}
+  #inputsContainer{min-height:740px}
+  @media (min-width:640px){#inputsContainer{min-height:680px}}
+  #statCards{min-height:264px}
+  @media (min-width:640px){#statCards{min-height:80px}}
+  #growthChart{min-height:140px;aspect-ratio:640/260}
+  #donutChart{min-height:160px}
+  #donutWrap{min-height:340px}
+  @media (min-width:640px){#donutWrap{min-height:176px}}
+  #benchmarkWrap{min-height:204px}
+  @media (min-width:640px){#benchmarkWrap{min-height:110px}}
+  /* TDEE-scoped (body[data-calculator-slug="tdee-macro-calculator"]):
+     exact heights for the activity/goal select controls and the macro
+     calorie-breakdown bar, so they never shift on hydration. The engine
+     has no separate macro-bar element: the macro split renders as the
+     Protein/Carbs/Fats stat cards plus the Daily Calorie Breakdown
+     benchmark grid (#benchmarkWrap) below. */
+  body[data-calculator-slug="tdee-macro-calculator"] #inputsContainer [data-input-id="activityLevel"]{min-height:92px}
+  body[data-calculator-slug="tdee-macro-calculator"] #inputsContainer [data-input-id="goal"]{min-height:92px}
+  body[data-calculator-slug="tdee-macro-calculator"] #benchmarkWrap{min-height:204px}
+  @media (min-width:640px){body[data-calculator-slug="tdee-macro-calculator"] #inputsContainer [data-input-id="activityLevel"]{min-height:76px}body[data-calculator-slug="tdee-macro-calculator"] #inputsContainer [data-input-id="goal"]{min-height:76px}body[data-calculator-slug="tdee-macro-calculator"] #benchmarkWrap{min-height:110px}}
+</style>
+<script type="application/ld+json" data-fq-static-schema="1">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://figurequick.com/swp-calculator.html#webpage",
+      "url": "https://figurequick.com/swp-calculator.html",
+      "name": "SWP Calculator — Systematic Withdrawal Plan | FigureQuick",
+      "description": "Plan monthly retirement withdrawals with our SWP calculator. See how long your portfolio lasts, remaining balance over time, and 4% rule sustainable income.",
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": "https://figurequick.com/#website",
+        "name": "FigureQuick",
+        "url": "https://figurequick.com/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a systematic withdrawal plan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A Systematic Withdrawal Plan (SWP) is a method of taking regular, planned withdrawals — usually monthly — from an investment portfolio, most often in retirement. Instead of selling investments whenever cash is needed, you set a fixed withdrawal amount and the portfolio funds it on a schedule. The plan's job is to make the money last as long as you need it. This systematic withdrawal plan calculator shows the ending balance for the withdrawal, return, and horizon you enter."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much can I safely withdraw each month?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The classic guideline is 4% of the starting portfolio per year, adjusted for inflation — $2,500 a month on a $750,000 portfolio. Higher rates can work when returns are strong, as the calculator's defaults show at 5.6%, but they carry more risk. Test your withdrawal at a return one or two points below your assumption before deciding it is safe."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will my portfolio run out?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the withdrawal rate versus the return. If the withdrawal rate exceeds the return, the balance falls every year and eventually reaches zero. If the return exceeds the withdrawal rate, the balance grows. This calculator shows the ending balance for your inputs — if it is zero or negative, the withdrawal is too high for the horizon you entered. In other words, it answers the question every retiree asks — how long will my money last — for your withdrawal rate and return."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is sequence-of-returns risk?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is the risk that poor returns arrive early in retirement, when withdrawals are already coming out. A crash in the first few years damages the portfolio far more than the same crash later, because the money sold at low prices never recovers. A conservative withdrawal rate and a cash buffer are the main defenses."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should withdrawals increase with inflation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, in real planning. A fixed $3,500 a month loses about half its purchasing power in 23 years at 3% inflation. This calculator uses a fixed withdrawal so the math stays clear — when you plan, increase the withdrawal by your inflation assumption each year, or equivalently, use a real (after-inflation) return rate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is SWP better than an annuity?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Neither is universally better. An annuity guarantees income for life but gives up control of the principal and usually leaves nothing to heirs. An SWP keeps control and flexibility, and the balance can grow, but the income is not guaranteed and the money can run out. Many retirees use both: an annuity for essential expenses and an SWP for the rest."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://figurequick.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Investing Calculators",
+          "item": "https://figurequick.com/investing-calculators.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "SWP Calculator (Systematic Withdrawal Plan)",
+          "item": "https://figurequick.com/swp-calculator.html"
+        }
+      ]
+    }
+  ]
+}</script>
+</head>
+<body class="bg-white text-slate-900 antialiased" data-calculator-slug="swp-calculator">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-57RTCVQ8"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<!-- ============ SECTION 1: HEADER ============ -->
+<header id="siteHeader" class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+    <a href="/index.html" class="flex items-center gap-2 shrink-0" aria-label="FigureQuick home">
+      <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg text-white font-extrabold text-lg leading-none" style="background:#059669">F</span>
+      <span class="font-extrabold text-xl tracking-tight text-slate-900">FigureQuick</span>
+    </a>
+    <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600" aria-label="Primary">
+      <a href="/investing-calculators.html" class="hover:text-slate-900">Investing &amp; FIRE</a>
+      <a href="/real-estate-calculators.html" class="hover:text-slate-900">Mortgage &amp; Debt</a>
+      <a href="/small-business-calculators.html" class="hover:text-slate-900">Business &amp; Real Estate</a>
+      <a href="/fitness-health-calculators.html" class="hover:text-slate-900">Health &amp; Macros</a>
+      <a href="/pricing.html" class="hover:text-slate-900">Pricing</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="/pricing.html" class="fq-header-pro hidden sm:inline-flex items-center justify-center rounded-full px-5 py-3 text-sm font-semibold text-white" style="background:#059669">Start 30-Day Pro Trial</a>
+      <button id="mobileMenuBtn" type="button" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg border border-slate-200 text-slate-700" aria-label="Open menu" aria-expanded="false">
+        <svg width="20" height="20" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 bg-white px-4 py-3" aria-hidden="true">
+    <nav class="flex flex-col gap-1 text-sm font-medium text-slate-700" aria-label="Mobile">
+      <a href="/investing-calculators.html" class="py-2">Investing &amp; FIRE</a>
+      <a href="/real-estate-calculators.html" class="py-2">Mortgage &amp; Debt</a>
+      <a href="/small-business-calculators.html" class="py-2">Business &amp; Real Estate</a>
+      <a href="/fitness-health-calculators.html" class="py-2">Health &amp; Macros</a>
+      <a href="/pricing.html" class="py-2">Pricing</a>
+      <a href="/pricing.html" class="py-2 font-semibold text-slate-900">Start 30-Day Pro Trial</a>
+    </nav>
+  </div>
+<script>(function(){var b=document.getElementById('mobileMenuBtn');if(!b){return;}b.addEventListener('click',function(){var m=document.getElementById('mobileMenu');if(!m){return;}var open=m.classList.toggle('hidden')===false;m.setAttribute('aria-hidden',String(!open));b.setAttribute('aria-expanded',String(open));});})();</script>
+</header>
+
+<!-- ============ NOT FOUND STATE (unknown ?slug=) ============ -->
+<section id="notFound" class="hidden px-4 sm:px-6 lg:px-8 py-16">
+  <div class="max-w-3xl mx-auto text-center">
+    <h2 class="nf-heading">Calculator Not Found</h2>
+    <p class="mt-3 text-base text-slate-600">We could not find that calculator. Try one of our most popular calculators below.</p>
+    <div id="notFoundLinks" class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-3 text-left"></div>
+    <p class="mt-8"><a href="/calculators.html" class="text-sm font-semibold text-blue-700 hover:text-blue-800">Browse all calculators &rarr;</a></p>
+  </div>
+</section>
+
+<main id="calculatorMain">
+<!-- ============ SECTION 2: HERO ============ -->
+<section id="heroSection" class="pt-8 pb-6 px-4 sm:px-6 lg:px-8">
+  <div class="max-w-3xl mx-auto text-center">
+    <h1 id="pageTitle" class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-slate-900">SWP Calculator (Systematic Withdrawal Plan)</h1>
+    <p id="pageSubtitle" class="mt-3 text-base sm:text-lg text-slate-600">See how long your portfolio lasts — and how much it grows — withdrawing a fixed amount monthly.</p>
+    <div class="mt-5 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm font-medium text-slate-700">
+      <span class="inline-flex items-center gap-1.5"><span class="text-emerald-600 font-bold">✓</span> Free to Use</span>
+      <span class="inline-flex items-center gap-1.5"><span class="text-emerald-600 font-bold">✓</span> Instant Results</span>
+      <span class="inline-flex items-center gap-1.5"><span class="text-emerald-600 font-bold">✓</span> No Signup Required</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SECTION 3: CALCULATOR (THE HERO WORKSPACE) ============ -->
+<section id="calculatorSection" class="px-4 sm:px-6 lg:px-8 pb-4">
+  <div class="max-w-3xl mx-auto bg-white rounded-2xl shadow-xl border border-slate-200 p-6 md:p-8">
+    <h2 id="workspaceHeading" class="text-lg font-bold text-slate-900">Your SWP Calculator (Systematic Withdrawal Plan) Details</h2>
+    <p class="mt-1 text-sm text-slate-500">Move a slider or type an exact number — results update as you go.</p>
+
+    <div id="inputsContainer" class="mt-6 space-y-7"></div>
+
+    <div id="presetRow" class="mt-7 hidden">
+      <p class="text-xs font-semibold uppercase tracking-wide text-slate-400">Quick Scenarios:</p>
+      <div id="presetPills" class="mt-2 flex flex-wrap gap-2" role="group" aria-label="Quick scenarios"></div>
+    </div>
+
+    <button id="calcBtn" type="button"
+      class="mt-8 w-full rounded-xl bg-blue-600 hover:bg-blue-700 active:bg-blue-800 text-white font-bold text-base sm:text-lg py-3.5 px-6 shadow-md transition-colors">
+      Calculate
+    </button>
+    <p class="mt-3 text-center text-xs text-slate-400">Free forever. Your numbers never leave your device.</p>
+  </div>
+</section>
+
+<!-- ============ SECTION 4: RESULTS (DELIVER IMMEDIATE VALUE) ============ -->
+<section id="resultsSection" class="px-4 sm:px-6 lg:px-8 py-8">
+  <div class="max-w-3xl mx-auto">
+    <div class="flex items-center justify-between gap-3">
+      <h2 class="text-xl font-bold text-slate-900">Your Results</h2>
+      <span id="updatedBadge" class="hidden items-center gap-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-semibold px-3 py-1">● Updated</span>
+    </div>
+
+    <div class="mt-4 bg-white rounded-2xl border border-slate-200 shadow-sm p-6 md:p-8 text-center">
+      <p id="heroLabel" class="text-sm font-semibold uppercase tracking-wide text-slate-500">Ending Portfolio Balance</p>
+      <p id="heroValue" class="mt-2 text-4xl md:text-5xl font-extrabold tracking-tight text-slate-900 tabular-nums">$1,458,813</p>
+      <p id="heroSub" class="mt-2 text-sm text-slate-500">ending portfolio balance after 25 years of $3,500 monthly withdrawals at 7% return</p>
+
+      <div id="statCards" class="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-3 text-left"><div class="rounded-xl bg-slate-50 border border-slate-200 p-4"><p class="text-xs font-semibold uppercase tracking-wide text-slate-500">Total Withdrawn</p><p class="mt-1 text-xl font-extrabold text-slate-900 tabular-nums">$1,050,000</p></div><div class="rounded-xl bg-slate-50 border border-slate-200 p-4"><p class="text-xs font-semibold uppercase tracking-wide text-slate-500">Withdrawal Rate</p><p class="mt-1 text-xl font-extrabold text-slate-900 tabular-nums">5.6% / yr</p></div><div class="rounded-xl bg-slate-50 border border-slate-200 p-4"><p class="text-xs font-semibold uppercase tracking-wide text-slate-500">Monthly Withdrawal</p><p class="mt-1 text-xl font-extrabold text-slate-900 tabular-nums">$3,500</p></div></div>
+
+      <!-- Stacked growth chart -->
+      <div id="growthChartWrap" class="mt-8 text-left">
+        <div class="flex items-center justify-between">
+          <h3 id="growthChartTitle" class="text-sm font-bold text-slate-900">Growth Over Time</h3>
+          <div class="flex items-center gap-4 text-xs text-slate-500">
+            <span id="chartLegendBlueWrap" class="inline-flex items-center gap-1.5"><span class="inline-block w-3 h-3 rounded-sm bg-blue-600"></span> <span id="chartLegendBlue">Invested</span></span>
+            <span class="inline-flex items-center gap-1.5"><span class="inline-block w-3 h-3 rounded-sm bg-emerald-500"></span> <span id="chartLegendGreen">Compound Gains</span></span>
+          </div>
+        </div>
+        <div id="growthChart" class="mt-3 w-full overflow-hidden rounded-xl border border-slate-200 bg-slate-50/50"></div>
+        <p id="chartCaption" class="mt-2 text-xs text-slate-400 tabular-nums"></p>
+      </div>
+
+      <!-- Donut breakdown -->
+      <div id="donutWrap" class="mt-8 flex flex-col sm:flex-row items-center gap-6 text-left">
+        <div id="donutChart" class="shrink-0"></div>
+        <div class="flex-1">
+          <h3 class="text-sm font-bold text-slate-900">Where Your Final Balance Comes From</h3>
+          <p id="donutLegend" class="mt-2 text-sm text-slate-600 leading-relaxed"></p>
+          <p id="insight" class="mt-3 text-sm font-medium text-slate-800 bg-blue-50 border border-blue-100 rounded-xl px-4 py-3"></p>
+        </div>
+      </div>
+      <!-- Benchmark gauge (Section 4): rendered from the compute
+           result's benchmark field; hidden when benchmark is null. -->
+      <div id="benchmarkWrap" class="mt-8 text-left hidden"></div>
+      <div id="exportPrompt" class="mt-8 rounded-xl border-2 border-emerald-600 bg-emerald-50 px-5 py-4 text-center">
+        <p class="text-sm font-semibold text-slate-900">Export this exact breakdown to Excel/CSV or branded PDF — <a href="/pricing.html" class="fq-export-prompt-cta font-bold text-emerald-700 underline hover:text-emerald-800">Unlock Pro (30 days free, then $39/yr — Save 35%)</a>.</p>
+      </div>
+      <script>(function(){var a=document.querySelector('.fq-export-prompt-cta');if(!a){return;}a.addEventListener('click',function(){try{if(window.fqTrack){window.fqTrack('pro_cta_click',{plan:'pro',section:'export_prompt'});}else{window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:'pro_cta_click',plan:'pro',section:'export_prompt'});}}catch(_){}});})();</script>
+      <p id="saveExportLink" class="mt-8 text-center"><a href="#plusSection" class="text-sm font-semibold text-blue-700 hover:text-blue-800">Save or export these results ↓</a></p>
+      <div id="popularScenarios" class="mt-8">
+        <h3 class="text-base font-bold text-slate-900">Popular Scenarios</h3>
+        <ul class="mt-2 space-y-1">
+          <li><a href="/swp-calculator-500k-portfolio.html" class="text-sm font-semibold text-emerald-700 hover:text-emerald-800">SWP on a $500K Portfolio</a></li>
+          <li><a href="/swp-calculator-1-million-portfolio.html" class="text-sm font-semibold text-emerald-700 hover:text-emerald-800">SWP on a $1M Portfolio</a></li>
+          <li><a href="/swp-calculator-2-million-portfolio.html" class="text-sm font-semibold text-emerald-700 hover:text-emerald-800">SWP on a $2M Portfolio</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Embed attribution (visible ONLY in ?embed=1 mode) -->
+<div id="embedAttribution" class="hidden px-4 py-6 text-center">
+  <a id="embedAttributionLink" href="https://figurequick.com/swp-calculator" target="_blank" rel="noopener" class="text-sm font-medium text-slate-500 hover:text-slate-700">Powered by FigureQuick</a>
+</div>
+
+<!-- ============ SECTION 5: PREMIUM VALUE WALL (FIGUREQUICK PRO SUBSCRIPTION) ============ -->
+<section id="plusSection" class="px-4 sm:px-6 lg:px-8 py-4">
+  <div class="max-w-3xl mx-auto border-2 border-blue-600/20 bg-gradient-to-b from-blue-50/50 to-white rounded-2xl p-6 md:p-8">
+    <h2 class="text-xl md:text-2xl font-extrabold tracking-tight text-slate-900 text-center">Get More From Your Results with FigureQuick Pro</h2>
+    <p class="mt-2 text-sm text-slate-600 text-center">One plan — FigureQuick Pro ($39/yr — Save 35%, or $4.99/mo) — unlocks the full toolkit built around your results.</p>
+    <ul class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-3 text-sm font-medium text-slate-700 list-none">
+      <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">✓</span> Download Unbranded PDF Report</li>
+      <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">✓</span> Download Editable Excel/CSV Model</li>
+      <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">✓</span> Unlimited Saved Scenarios (Browser-Local)</li>
+      <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">✓</span> Compare Multiple Scenarios Side-by-Side</li>
+    </ul>
+    <div class="mt-7 text-center">
+      <button id="plusCta" type="button" class="inline-flex items-center justify-center w-full sm:w-auto rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-base px-8 py-3.5 shadow-md transition-colors">Start 30-Day Pro Trial</button>
+      <p class="mt-3 text-xs text-slate-500">30 days free, then $39/yr (Save 35%) or $4.99/mo • Cancel anytime in 1 click</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SECTION 6: EMAIL CAPTURE (VALUE-FIRST LEAD MAGNET) ============ -->
+<section id="emailSection" class="px-4 sm:px-6 lg:px-8 py-4">
+  <div class="max-w-3xl mx-auto bg-slate-50 border border-slate-200 rounded-2xl p-6 md:p-8">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
+      <div>
+        <h2 id="emailHeadline" class="text-xl font-extrabold tracking-tight text-slate-900">Send Your Report To Your Email</h2>
+        <ul class="mt-4 space-y-2 text-sm font-medium text-slate-700 list-none">
+          <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">✓</span> Summary PDF Included</li>
+          <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">✓</span> Data Spreadsheet Included</li>
+          <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">✓</span> Access Anywhere</li>
+        </ul>
+      </div>
+      <div id="emailFormWrap">
+        <form id="emailForm" novalidate>
+          <label for="firstName" class="sr-only">First Name</label>
+          <input id="firstName" type="text" placeholder="First Name" autocomplete="given-name"
+            class="w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 outline-none focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20 placeholder:text-slate-400">
+          <label for="emailAddr" class="sr-only">Email Address</label>
+          <input id="emailAddr" type="email" placeholder="Email Address" autocomplete="email" required
+            class="mt-3 w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 outline-none focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20 placeholder:text-slate-400">
+          <p id="emailError" class="hidden mt-2 text-xs font-medium text-red-600">Please enter a valid email address.</p>
+          <button type="submit" class="mt-3 w-full rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm py-3 px-6 transition-colors">Send My Report</button>
+        </form>
+        <div id="emailSuccess" class="hidden text-center py-6 fade-in">
+          <p class="text-2xl text-emerald-600 font-bold">✓</p>
+          <p class="mt-2 text-base font-bold text-slate-900">Report sent! Check your inbox for your custom calculation breakdown.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SECTION 7: PRO UPGRADE (CONDITIONAL B2B/ADVISOR TIER) ============ -->
+<section id="proSection" class="px-4 sm:px-6 lg:px-8 py-4">
+  <div class="max-w-3xl mx-auto bg-slate-900 text-white rounded-2xl p-6 md:p-8">
+    <p class="inline-block text-[11px] font-bold tracking-widest uppercase bg-white/10 border border-white/15 text-blue-200 rounded-full px-3 py-1">For Advisors, Brokers &amp; Consultants</p>
+    <h2 class="mt-4 text-xl md:text-2xl font-extrabold tracking-tight">Create Client-Ready Reports</h2>
+    <p class="mt-2 text-sm text-slate-300">Included in FigureQuick Pro ($39/yr — Save 35%, or $4.99/mo) — the same unified plan.</p>
+    <ul class="mt-5 grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-3 text-sm font-medium text-slate-200 list-none">
+      <li class="flex items-start gap-2"><span class="text-emerald-400 font-bold">✓</span> Export-Ready Client Presentations</li>
+    </ul>
+    <div class="mt-7">
+      <button id="proCta" type="button" class="inline-flex items-center justify-center w-full sm:w-auto rounded-xl bg-white hover:bg-slate-100 text-slate-900 font-bold text-base px-8 py-3.5 transition-colors">Start 30-Day Pro Trial</button>
+      <p class="mt-3 text-xs text-slate-400">30 days free, then $39/yr (Save 35%) or $4.99/mo • Cancel anytime in 1 click</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SECTION 8: BUSINESS EMBED CTA (HIGH-LTV B2B LEAD GEN) ============ -->
+<section id="embedCtaSection" class="px-4 sm:px-6 lg:px-8 py-4">
+  <div class="max-w-3xl mx-auto bg-white border border-slate-200 rounded-2xl p-6 md:p-8">
+    <h2 class="text-xl md:text-2xl font-extrabold tracking-tight text-slate-900 text-center">Own A Website? Add This Calculator To Your Site</h2>
+    <p class="mt-2 text-sm text-slate-600 text-center">Embed free with FigureQuick branding, or white-label all 19 calculators on up to 5 sites with zero FigureQuick branding on our Agency Plan ($790/yr — save $158/yr).</p>
+    <div class="mt-5 flex flex-wrap items-center justify-center gap-2">
+      <span class="inline-flex items-center gap-1.5 rounded-full bg-slate-50 border border-slate-200 px-3.5 py-1.5 text-sm font-medium text-slate-700"><span class="text-emerald-600 font-bold">✓</span> Increase Engagement</span>
+      <span class="inline-flex items-center gap-1.5 rounded-full bg-slate-50 border border-slate-200 px-3.5 py-1.5 text-sm font-medium text-slate-700"><span class="text-emerald-600 font-bold">✓</span> Generate Leads</span>
+      <span class="inline-flex items-center gap-1.5 rounded-full bg-slate-50 border border-slate-200 px-3.5 py-1.5 text-sm font-medium text-slate-700"><span class="text-emerald-600 font-bold">✓</span> Keep Visitors Longer</span>
+      <span class="inline-flex items-center gap-1.5 rounded-full bg-slate-50 border border-slate-200 px-3.5 py-1.5 text-sm font-medium text-slate-700"><span class="text-emerald-600 font-bold">✓</span> Fully White-Labeled</span>
+    </div>
+    <div class="mt-7 flex flex-wrap items-center justify-center gap-3">
+      <button id="embedDemoBtn" type="button" class="inline-flex items-center justify-center rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-base px-8 py-3.5 shadow-md transition-colors">See Embed Demo</button>
+      <a href="/white-label.html" class="inline-flex items-center justify-center rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-base px-8 py-3.5 shadow-md transition-colors">Get Agency — $790/yr</a>
+    </div>
+  </div>
+</section>
+
+<!-- Embed Preview Modal (fallback when window.FQModals.openEmbed is unavailable; no pricing shown) -->
+<div id="embedModal" class="modal-hidden fixed inset-0 z-50 items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="embedModalTitle">
+  <div id="embedModalBackdrop" class="absolute inset-0 bg-slate-900/60"></div>
+  <div class="relative bg-white rounded-2xl shadow-2xl max-w-lg w-full p-6 md:p-8 fade-in max-h-[90vh] overflow-y-auto">
+    <button id="embedModalClose" type="button" class="absolute top-4 right-4 inline-flex items-center justify-center w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold" aria-label="Close">✕</button>
+    <h3 id="embedModalTitle" class="text-xl font-extrabold tracking-tight text-slate-900 pr-10">See It Live On Your Site</h3>
+    <p id="embedModalSub" class="mt-1 text-sm text-slate-600">This is how this calculator looks embedded on a partner website — your branding, your colors, your visitors staying put.</p>
+    <div class="mt-5 rounded-xl border border-slate-200 overflow-hidden">
+      <div class="bg-slate-100 border-b border-slate-200 px-3 py-2 flex items-center gap-1.5">
+        <span class="w-2.5 h-2.5 rounded-full bg-red-400"></span><span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span><span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+        <span class="ml-2 text-xs text-slate-500 tabular-nums">yourwebsite.com/calculators</span>
+      </div>
+      <div class="p-5 bg-white">
+        <p id="embedPreviewTitle" class="text-sm font-bold text-slate-900">Calculator</p>
+        <p id="embedPreviewSub" class="text-xs text-slate-500 mt-0.5"></p>
+        <div class="mt-4 grid grid-cols-2 gap-3 text-center">
+          <div class="rounded-lg bg-slate-50 border border-slate-200 p-3"><p id="embedPreviewHeroLabel" class="text-[11px] font-semibold uppercase text-slate-500">Result</p><p id="embedPreviewHero" class="font-extrabold text-emerald-600 tabular-nums">$0</p></div>
+          <div class="rounded-lg bg-slate-50 border border-slate-200 p-3"><p class="text-[11px] font-semibold uppercase text-slate-500">Free To Use</p><p class="font-extrabold text-slate-900 tabular-nums">Instant</p></div>
+        </div>
+        <p class="mt-4 text-center text-xs text-slate-400">Powered by your brand — no FigureQuick logos.</p>
+      </div>
+    </div>
+    <form id="embedForm" class="mt-6" novalidate>
+      <h4 class="text-sm font-bold text-slate-900">Get Free Embed Code</h4>
+      <label for="workEmail" class="sr-only">Work Email</label>
+      <input id="workEmail" type="email" placeholder="Work Email" autocomplete="email" required
+        class="mt-3 w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 outline-none focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20 placeholder:text-slate-400">
+      <label for="websiteUrl" class="sr-only">Website URL</label>
+      <input id="websiteUrl" type="url" placeholder="Website URL" autocomplete="url" required
+        class="mt-3 w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 outline-none focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20 placeholder:text-slate-400">
+      <p id="embedError" class="hidden mt-2 text-xs font-medium text-red-600">Please enter a valid work email and website URL.</p>
+      <button type="submit" class="mt-3 w-full rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm py-3 px-6 transition-colors">Get Free Embed Code</button>
+    </form>
+    <div id="embedSuccess" class="hidden text-center py-6 fade-in">
+      <p class="text-2xl text-emerald-600 font-bold">✓</p>
+      <p class="mt-2 text-base font-bold text-slate-900">Your free embed code is ready below — copy and paste it into your site. We have logged your site URL for white-label support.</p>
+      <div id="embedSnippetWrap" class="hidden mt-5 text-left">
+        <p class="text-sm font-bold text-slate-900">Your embed snippet</p>
+        <pre class="mt-2 rounded-lg bg-slate-900 text-slate-100 text-xs p-3 overflow-x-auto whitespace-pre-wrap break-all"><code id="embedSnippetCode">&lt;iframe src="https://figurequick.com/swp-calculator.html?embed=1&amp;accent=2563EB" width="100%" height="600" style="border:0" title="SWP Calculator — FigureQuick" loading="lazy"&gt;&lt;/iframe&gt;
+&lt;p style="font-size:12px;margin-top:6px;text-align:center;color:#64748b;"&gt;Interactive &lt;a href="https://figurequick.com/swp-calculator.html" target="_blank" rel="noopener"&gt;SWP Calculator&lt;/a&gt; by FigureQuick&lt;/p&gt;</code></pre>
+        <button id="embedCopyBtn" type="button" class="mt-2 w-full rounded-xl bg-white border border-slate-300 hover:bg-slate-50 text-slate-900 font-bold text-sm py-3 px-6">Copy Embed Snippet</button>
+        <p id="embedCopyFeedback" class="hidden mt-2 text-xs font-medium text-center text-emerald-600">Copied to clipboard.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ SECTION 9: RELATED CALCULATORS ============ -->
+<section id="relatedSection" class="px-4 sm:px-6 lg:px-8 py-8">
+  <div class="max-w-5xl mx-auto">
+    <h2 class="text-xl md:text-2xl font-extrabold tracking-tight text-slate-900 text-center">Explore Related Calculators</h2>
+    <div id="relatedGrid" class="mt-6 grid grid-cols-2 lg:grid-cols-4 gap-3"></div>
+  </div>
+</section>
+
+<!-- ============ SECTION 10: EDUCATIONAL CONTENT (SEO & E-E-A-T ENGINE) ============ -->
+<article id="guideArticle" class="px-4 sm:px-6 lg:px-8 py-8">
+  <div class="max-w-4xl mx-auto prose prose-slate">
+    <p id="eeatTrustBar" class="not-prose rounded-xl border border-slate-200 bg-slate-50 px-5 py-3 text-sm text-slate-600">Formula verified by FigureQuick Financial &amp; Quantitative Research Team • Last reviewed: November 2026 • <a href="/methodology.html" class="font-semibold text-blue-700 hover:text-blue-800">Methodology →</a></p>
+    <h2 id="guideTitle" class="text-2xl md:text-3xl font-extrabold tracking-tight text-slate-900">The Complete Guide to Systematic Withdrawal Plans</h2>
+    <details class="not-prose rounded-xl border border-slate-200 bg-slate-50 px-5 py-4 my-6">
+      <summary class="cursor-pointer text-sm font-bold text-slate-900">Table of Contents</summary>
+      <ol id="guideToc" class="mt-3 space-y-1.5 text-sm text-slate-600 list-decimal pl-5"><li><a href="#swp-what" class="hover:text-blue-700">What It Is</a></li><li><a href="#swp-how" class="hover:text-blue-700">How It Works</a></li><li><a href="#swp-formula" class="hover:text-blue-700">The Mathematical Formula</a></li><li><a href="#swp-examples" class="hover:text-blue-700">Real-World Worked Examples</a></li><li><a href="#swp-uses" class="hover:text-blue-700">Practical Use Cases</a></li><li><a href="#swp-practices" class="hover:text-blue-700">Best Practices</a></li><li><a href="#swp-mistakes" class="hover:text-blue-700">Common Mistakes to Avoid</a></li><li><a href="#swp-faq" class="hover:text-blue-700">Frequently Asked Questions</a></li></ol>
+    </details>
+    <div id="guideSections"><div id="fqQuickAnswer" class="not-prose rounded-xl border border-emerald-200 bg-emerald-50 px-5 py-4 my-6"><p class="text-sm font-bold text-emerald-800">Quick Answer &amp; Formula</p><p class="mt-2 text-sm text-slate-700 leading-relaxed">A Systematic Withdrawal Plan, or SWP, is the mirror image of a SIP. Instead of investing a fixed amount every month, you withdraw a fixed amount every month from an accumulated portfolio — typically in retirement, when the portfolio replaces a salary.</p><p class="formula">Balance = Balance × (1 + r) − W</p><p class="formula">Withdrawal Rate = (Monthly Withdrawal × 12) / Starting Portfolio</p></div><h2 id="swp-what" class="text-xl md:text-2xl font-bold tracking-tight text-slate-900 mt-10">1. What It Is</h2><p>A Systematic Withdrawal Plan, or SWP, is the mirror image of a SIP. Instead of investing a fixed amount every month, you withdraw a fixed amount every month from an accumulated portfolio — typically in retirement, when the portfolio replaces a salary. The plan is systematic because the withdrawal is regular and planned, not taken whenever cash is needed.</p><p>The central question of any SWP is sustainability: can the portfolio fund the withdrawals for as long as you need it to? The answer depends on three numbers — the starting balance, the monthly withdrawal, and the return the remaining money earns. At this calculator's defaults — a $750,000 portfolio, $3,500 a month withdrawn, a 7% return, over 25 years — you withdraw $1,050,000 in total and still end with $1,458,813. Growth outpaces withdrawals, so the portfolio ends larger than it started.</p><p>That outcome surprises many people, and it is the point of the calculator. A portfolio that earns 7% while paying out 5.6% a year grows, slowly, even as it funds a full income. The danger is the reverse: withdraw faster than the portfolio earns, and the balance falls every year until it reaches zero. The SWP calculator shows which side of that line your plan sits on.</p><p>Used as a retirement withdrawal calculator, it answers the one question that matters in retirement: how much can I take out each month without running out?</p><h2 id="swp-how" class="text-xl md:text-2xl font-bold tracking-tight text-slate-900 mt-10">2. How It Works</h2><p><strong>Withdrawals come out monthly.</strong> Each month, $3,500 leaves the portfolio. Over 25 years, that is 300 withdrawals totaling $1,050,000 — far more than the $750,000 starting balance. The plan only works because the money that stays invested keeps earning.</p><p><strong>The remainder keeps growing.</strong> Each month, the balance that remains after the withdrawal earns the monthly return — 7% a year, or about 0.583% a month. In the early years, the monthly growth on $750,000 is about $4,375, which exceeds the $3,500 withdrawal, so the balance rises. As the balance grows, the monthly growth grows with it, and the gap widens. That is why the portfolio ends at $1,458,813 despite $1,050,000 of withdrawals.</p><p><strong>The withdrawal rate is the key ratio.</strong> The annual withdrawal divided by the starting portfolio is 5.6% at the defaults ($42,000 a year on $750,000). The classic 4% rule suggests withdrawing 4% in the first year and adjusting for inflation — a rate designed to last 30 years with high confidence. A 5.6% rate works here only because the assumed return is 7% and the horizon is 25 years; at a lower return, the same withdrawal would drain the portfolio.</p><p>That 4% figure is the monthly income from portfolio benchmark most retirees start from: $2,500 a month on a $750,000 portfolio, before adjusting for your own return and horizon.</p><h2 id="swp-formula" class="text-xl md:text-2xl font-bold tracking-tight text-slate-900 mt-10">3. The Mathematical Formula</h2><p>The SWP balance is calculated month by month. Each month, the remaining balance grows by the monthly return and then the withdrawal is taken out:</p><p class="formula">Balance = Balance × (1 + r) − W</p><ul><li><strong>r</strong> — Monthly return rate, the annual rate divided by 12 (7% per year becomes about 0.583% per month).</li><li><strong>W</strong> — Monthly withdrawal (for example, $3,500).</li></ul><p>Repeated for 300 months, this recursion produces the ending balance. With the defaults, the $750,000 portfolio ends at $1,458,813 after 25 years of $3,500 monthly withdrawals. Total withdrawn is $3,500 × 300 = $1,050,000, and the portfolio still grew by $708,813 — because the total return earned over 25 years exceeded the total withdrawn.</p><p>The withdrawal rate frames the result as a percentage:</p><p class="formula">Withdrawal Rate = (Monthly Withdrawal × 12) / Starting Portfolio</p><p>At the defaults, that is ($3,500 × 12) / $750,000 = 5.6% a year. Compare the withdrawal rate with the return: when the return exceeds the withdrawal rate, the portfolio grows; when it falls short, the portfolio shrinks. The margin between the two is the plan's safety — and at 7% versus 5.6%, the margin is 1.4 points.</p><h2 id="swp-examples" class="text-xl md:text-2xl font-bold tracking-tight text-slate-900 mt-10">4. Real-World Worked Examples</h2><p>Three scenarios show how the withdrawal rate decides whether a portfolio grows, holds steady, or runs out.</p><h3>Growth Outpaces Withdrawals at the Defaults</h3><p>A $750,000 portfolio, $3,500 a month withdrawn, 7% return, 25 years. Total withdrawn is $1,050,000 and the ending balance is $1,458,813. The withdrawal rate is 5.6% against a 7% return, so the balance climbs every year. This plan could run well beyond 25 years.</p><h3>The Balanced Case</h3><p>A $500,000 portfolio, $2,500 a month withdrawn, 6% return, 20 years. Total withdrawn is $600,000 and the ending balance is $500,000 — exactly where it started. The withdrawal rate is 6.0%, equal to the return, so growth and withdrawals cancel out perfectly. The portfolio funds $600,000 of income and never shrinks, but it never grows either — inflation slowly erodes what that $2,500 buys.</p><h3>A Larger Portfolio, Longer Horizon</h3><p>A $1,000,000 portfolio, $5,000 a month withdrawn, 7% return, 30 years. Total withdrawn is $1,800,000 and the ending balance is $2,016,642. The withdrawal rate is 6.0% against a 7% return, so the balance grows over three decades despite $1,800,000 of withdrawals. The extra decade is what makes the growth so large — compounding has 30 years to work.</p><table><caption>Comparison — withdrawals at the end of each month</caption><thead><tr><th>Scenario</th><th>Starting Portfolio</th><th>Withdrawal / Month</th><th>Return</th><th>Years</th><th>Total Withdrawn</th><th>Ending Balance</th></tr></thead><tbody><tr><td>Defaults</td><td>$750,000</td><td>$3,500</td><td>7%</td><td>25</td><td>$1,050,000</td><td>$1,458,813</td></tr><tr><td>Balanced Case</td><td>$500,000</td><td>$2,500</td><td>6%</td><td>20</td><td>$600,000</td><td>$500,000</td></tr><tr><td>Larger, Longer</td><td>$1,000,000</td><td>$5,000</td><td>7%</td><td>30</td><td>$1,800,000</td><td>$2,016,642</td></tr></tbody></table><h2 id="swp-uses" class="text-xl md:text-2xl font-bold tracking-tight text-slate-900 mt-10">5. Practical Use Cases</h2><p><strong>Planning retirement income.</strong> The primary use. Enter the portfolio you expect to have at retirement, the monthly income you need, and a realistic return, and check whether the money lasts. If the ending balance is healthy, the plan works; if it falls toward zero, the withdrawal must shrink or retirement must wait.</p><p><strong>Testing the 4% rule.</strong> The classic guideline says a 4% first-year withdrawal, adjusted for inflation, should last 30 years. Try 4% in this calculator — on $750,000, that is $2,500 a month — and watch the ending balance. Then try 5% and 6% and see how fast the safety margin disappears. The difference between 4% and 6% is the difference between a plan and a gamble.</p><p><strong>Comparing withdrawal strategies.</strong> A fixed monthly withdrawal is simple, but some retirees prefer a percentage-of-balance withdrawal, which automatically falls in bad years and rises in good ones. Run the fixed plan first to find the safe level, then consider whether a flexible approach fits better.</p><p><strong>Deciding when to retire.</strong> A larger starting portfolio supports a larger withdrawal, and a longer horizon needs a lower rate. The calculator lets you test retirement at 60, 62, and 65 with the portfolio each age implies, and see which combination keeps the ending balance positive with room to spare.</p><h2 id="swp-practices" class="text-xl md:text-2xl font-bold tracking-tight text-slate-900 mt-10">6. Best Practices</h2><p><strong>Keep the withdrawal rate near 4%.</strong> The 4% rule exists because it survived the worst 30-year periods in market history, including the Great Depression and the 1970s inflation. Higher rates can work in good markets — the defaults show 5.6% working at a steady 7% — but a steady return is not a guaranteed one, and a bad decade early in retirement is the scenario that breaks high withdrawal rates.</p><p><strong>Plan for inflation.</strong> This calculator uses a fixed monthly withdrawal, so the $3,500 buys less every year. At 3% inflation, its purchasing power falls by half in about 23 years. Either increase the withdrawal each year in your planning, or treat the fixed figure as a starting point and check the real purchasing power separately.</p><p><strong>Hold a cash buffer.</strong> Keep one to two years of withdrawals in cash or short-term bonds, separate from the invested portfolio. When markets fall, withdraw from the buffer instead of selling investments at depressed prices. The buffer is what keeps a market crash from becoming a permanent loss.</p><p><strong>Review the plan every year.</strong> The withdrawal that was safe at 65 may not be safe at 75 if returns disappointed. An annual check — actual balance against the original projection — lets you adjust the withdrawal by a few hundred dollars early, rather than by thousands later when the damage is done.</p><h2 id="swp-mistakes" class="text-xl md:text-2xl font-bold tracking-tight text-slate-900 mt-10">7. Common Mistakes to Avoid</h2><p><strong>Withdrawing faster than the return.</strong> The most common error. A 7% withdrawal rate on a portfolio earning 6% shrinks the balance every year, and the shrinkage accelerates as the balance falls — the same dollars are a larger share of a smaller portfolio. Test the plan at a return one or two points below your assumption before committing.</p><p><strong>Assuming a steady return.</strong> Real returns vary year to year, and the order matters: a market crash in the first years of retirement, while withdrawals continue, damages the portfolio far more than the same crash twenty years later. This is sequence-of-returns risk, and a calculator with a single average return cannot show it. Keep the withdrawal rate conservative to compensate.</p><p><strong>Forgetting taxes.</strong> Withdrawals from a traditional 401(k) or IRA are taxed as income. A $3,500 monthly withdrawal may be only $2,800 after tax, depending on your bracket. Plan the withdrawal on an after-tax basis, or the income will fall short of the budget it was meant to fund.</p><p><strong>Ignoring required minimum distributions.</strong> Traditional retirement accounts require minimum withdrawals starting at age 73, and those withdrawals are taxed. If the required distribution exceeds your planned withdrawal, the plan must absorb the extra income and the extra tax — factor it in before age 73 arrives.</p></div>
+    <p>Related Guide: <a href="/investing-guide.html">The Complete Guide to Investing: Returns, Risk, and Growing Your Money</a></p>
+    <h2 id="guideFaqHeading" class="text-xl md:text-2xl font-bold tracking-tight text-slate-900 mt-10">8. Frequently Asked Questions</h2>
+    <div id="guideFaqs" class="space-y-6 mt-4"><div><h3 class="text-base font-bold text-slate-900">What is a systematic withdrawal plan?</h3><p class="text-slate-600 leading-relaxed mt-1">A Systematic Withdrawal Plan (SWP) is a method of taking regular, planned withdrawals — usually monthly — from an investment portfolio, most often in retirement. Instead of selling investments whenever cash is needed, you set a fixed withdrawal amount and the portfolio funds it on a schedule. The plan&#39;s job is to make the money last as long as you need it. This systematic withdrawal plan calculator shows the ending balance for the withdrawal, return, and horizon you enter.</p></div><div><h3 class="text-base font-bold text-slate-900">How much can I safely withdraw each month?</h3><p class="text-slate-600 leading-relaxed mt-1">The classic guideline is 4% of the starting portfolio per year, adjusted for inflation — $2,500 a month on a $750,000 portfolio. Higher rates can work when returns are strong, as the calculator&#39;s defaults show at 5.6%, but they carry more risk. Test your withdrawal at a return one or two points below your assumption before deciding it is safe.</p></div><div><h3 class="text-base font-bold text-slate-900">Will my portfolio run out?</h3><p class="text-slate-600 leading-relaxed mt-1">It depends on the withdrawal rate versus the return. If the withdrawal rate exceeds the return, the balance falls every year and eventually reaches zero. If the return exceeds the withdrawal rate, the balance grows. This calculator shows the ending balance for your inputs — if it is zero or negative, the withdrawal is too high for the horizon you entered. In other words, it answers the question every retiree asks — how long will my money last — for your withdrawal rate and return.</p></div><div><h3 class="text-base font-bold text-slate-900">What is sequence-of-returns risk?</h3><p class="text-slate-600 leading-relaxed mt-1">It is the risk that poor returns arrive early in retirement, when withdrawals are already coming out. A crash in the first few years damages the portfolio far more than the same crash later, because the money sold at low prices never recovers. A conservative withdrawal rate and a cash buffer are the main defenses.</p></div><div><h3 class="text-base font-bold text-slate-900">Should withdrawals increase with inflation?</h3><p class="text-slate-600 leading-relaxed mt-1">Yes, in real planning. A fixed $3,500 a month loses about half its purchasing power in 23 years at 3% inflation. This calculator uses a fixed withdrawal so the math stays clear — when you plan, increase the withdrawal by your inflation assumption each year, or equivalently, use a real (after-inflation) return rate.</p></div><div><h3 class="text-base font-bold text-slate-900">Is SWP better than an annuity?</h3><p class="text-slate-600 leading-relaxed mt-1">Neither is universally better. An annuity guarantees income for life but gives up control of the principal and usually leaves nothing to heirs. An SWP keeps control and flexibility, and the balance can grow, but the income is not guaranteed and the money can run out. Many retirees use both: an annuity for essential expenses and an SWP for the rest.</p></div></div>
+    <h2 id="swp-sources" class="text-xl md:text-2xl font-bold tracking-tight text-slate-900 mt-10">Primary Sources</h2>
+    <p class="text-sm text-slate-600 leading-relaxed mt-2">Last reviewed November 29, 2026. The portfolio-balance and withdrawal-rate formulas on this page are the standard formulas shown in §3 above; no external rate table is used. Full formula list: <a href="/methodology.html">FigureQuick Methodology</a>.</p>
+  </div>
+</article>
+
+<!-- ============ SECTION 11: AFFILIATE OFFER (CONTEXTUAL & POST-CONTENT) ============ -->
+<section id="affiliateSection" class="px-4 sm:px-6 lg:px-8 py-6" style="display:none">
+  <div class="max-w-3xl mx-auto rounded-2xl border border-slate-200 bg-white p-6 md:p-8">
+    <p class="text-[11px] font-semibold uppercase tracking-wide text-slate-400">Partner Recommendation • Disclosure</p>
+    <h2 id="affiliateHeadline" class="mt-2 text-xl font-extrabold tracking-tight text-slate-900"></h2>
+    <p id="affiliateBody" class="mt-2 text-sm text-slate-600 leading-relaxed"></p>
+    <div class="mt-5">
+    </div>
+    <p class="mt-3 text-xs text-slate-400">FigureQuick may earn a commission if you open an account through this link, at no extra cost to you.</p>
+  </div>
+</section>
+
+<!-- ============ SECTION 12: PRE-LAUNCH TRUST & METHODOLOGY PROOF (NO FAKE REVIEWS) ============ -->
+<section id="trustSection" class="px-4 sm:px-6 lg:px-8 py-6">
+  <div class="max-w-5xl mx-auto bg-slate-50 rounded-2xl p-6 md:p-8 border border-slate-200">
+    <div class="text-center">
+      <h2 class="text-xl md:text-2xl font-extrabold tracking-tight text-slate-900">Built for Financial Accuracy</h2>
+      <div class="mt-3 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm font-medium text-slate-700">
+        <span class="inline-flex items-center gap-1.5"><span class="text-emerald-600 font-bold">✓</span> Institutional-Grade Formulas</span>
+        <span class="inline-flex items-center gap-1.5"><span class="text-emerald-600 font-bold">✓</span> 100% Private Browser-Side Math</span>
+      </div>
+    </div>
+    <div class="mt-7 grid grid-cols-1 md:grid-cols-3 gap-4">
+      <div class="rounded-xl border border-slate-200 bg-white p-5">
+        <p class="text-sm font-bold text-slate-900"><a href="/methodology.html" class="hover:text-blue-700">Open-Book Formulas</a></p>
+        <p class="mt-2 text-sm text-slate-600 leading-relaxed">Every calculation uses transparent, industry-standard financial math documented right on this page.</p>
+      </div>
+      <div class="rounded-xl border border-slate-200 bg-white p-5">
+        <p class="text-sm font-bold text-slate-900">Zero-Tracking Privacy</p>
+        <p class="mt-2 text-sm text-slate-600 leading-relaxed">Your numbers are computed locally in your browser—never stored or sold to third parties.</p>
+      </div>
+      <div class="rounded-xl border border-slate-200 bg-white p-5">
+        <p class="text-sm font-bold text-slate-900">Instant, Unbiased Output</p>
+        <p class="mt-2 text-sm text-slate-600 leading-relaxed">No hidden agendas or paywalled basic results. Get the numbers you need in seconds.</p>
+      </div>
+    </div>
+    <!-- Interactive Review Collector (client-side only; collects real feedback from early visitors) -->
+    <div class="mt-7 rounded-xl border border-slate-200 bg-white p-5 md:p-6 text-center">
+      <p class="text-sm font-bold text-slate-900">Rate this calculator</p>
+      <div id="starWidget" class="mt-2 flex items-center justify-center gap-1" role="radiogroup" aria-label="Rate this calculator from 1 to 5 stars">
+        <button type="button" class="star-btn text-3xl leading-none text-slate-300 hover:text-amber-400 transition-colors" data-value="1" role="radio" aria-checked="false" aria-label="1 star">★</button>
+        <button type="button" class="star-btn text-3xl leading-none text-slate-300 hover:text-amber-400 transition-colors" data-value="2" role="radio" aria-checked="false" aria-label="2 stars">★</button>
+        <button type="button" class="star-btn text-3xl leading-none text-slate-300 hover:text-amber-400 transition-colors" data-value="3" role="radio" aria-checked="false" aria-label="3 stars">★</button>
+        <button type="button" class="star-btn text-3xl leading-none text-slate-300 hover:text-amber-400 transition-colors" data-value="4" role="radio" aria-checked="false" aria-label="4 stars">★</button>
+        <button type="button" class="star-btn text-3xl leading-none text-slate-300 hover:text-amber-400 transition-colors" data-value="5" role="radio" aria-checked="false" aria-label="5 stars">★</button>
+      </div>
+      <p id="starHint" class="mt-1 text-xs text-slate-500">Tap a star to rate — your feedback helps us improve.</p>
+      <div id="feedbackBox" class="hidden mt-4 max-w-md mx-auto text-left fade-in">
+        <label for="feedbackInput" class="text-sm font-semibold text-slate-700">Tell us what helped you (optional)</label>
+        <textarea id="feedbackInput" rows="3" placeholder="Tell us what helped you (optional)"
+          class="mt-2 w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 outline-none focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20 placeholder:text-slate-400"></textarea>
+        <button id="feedbackSubmit" type="button" class="mt-3 w-full rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm py-3 px-6 transition-colors">Send Feedback</button>
+      </div>
+      <div id="feedbackThanks" class="hidden mt-4 fade-in">
+        <p class="text-base font-bold text-slate-900">Thanks for your feedback!</p>
+        <p class="mt-1 text-sm text-slate-600">Your feedback helps us improve this calculator.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="fq-pro-band">
+<p>Unlock FigureQuick Pro — ad-free workspace, unlimited saved scenarios, and instant PDF/CSV exports. 30 days free, then $39/yr (Save 35%) or $4.99/mo.</p>
+<a href="https://buy.stripe.com/8x2cN45Lud0mdzuahefYY0b" target="_blank" rel="noopener">Start 30-Day Pro Trial</a>
+</section>
+</main>
+
+<!-- ============ SECTION 13: FOOTER ============ -->
+<footer id="siteFooter" class="border-t border-slate-200 py-8 px-4 sm:px-6 lg:px-8">
+  <div class="max-w-7xl mx-auto flex flex-col items-center gap-4">
+    <nav class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm font-medium text-slate-600" aria-label="Footer">
+      <a href="/guides.html" class="hover:text-slate-900">Guides</a>
+      <a href="/pricing.html" class="hover:text-slate-900">Pricing</a>
+      <a href="/white-label.html" class="hover:text-slate-900">For Business</a>
+      <a href="/advertise.html" class="hover:text-slate-900">Advertise</a>
+      <a href="/contact.html" class="hover:text-slate-900">Contact</a>      <a href="/about.html" class="hover:text-slate-900">About</a>      <a href="/affiliate-disclosure.html" class="hover:text-slate-900">Affiliate Disclosure</a>
+      <a href="/privacy-policy.html" class="hover:text-slate-900">Privacy</a>
+      <a href="/terms-of-service.html" class="hover:text-slate-900">Terms</a>
+      <a href="/cookie-policy.html" class="hover:text-slate-900">Cookie Policy</a>
+      <a href="#cookie-settings" class="cky-banner-element" onclick="if(window.revisitCkyConsent){window.revisitCkyConsent();}return false;">Cookie Settings</a>
+    </nav>
+    <p class="max-w-3xl text-center text-xs leading-relaxed text-slate-400">FigureQuick calculators are educational tools. Results are estimates for planning purposes only and are not financial, tax, or legal advice. Consult a qualified professional before making financial decisions. <a href="/methodology.html" class="underline hover:text-slate-600">Methodology →</a></p>
+    <p class="text-xs text-slate-400">© 2026 FigureQuick. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="js/calculators-config.min.js"></script>
+<script src="js/calculators-guides.min.js" defer></script>
+<script src="js/modals.min.js" defer></script>
+<script src="js/viral-share.min.js" defer></script>
+<script>
+/* ============================================================
+   MASTER CALCULATOR ENGINE — driven by ?slug= and
+   window.FIGUREQUICK_CALCULATORS (js/calculators-config.js).
+   Default slug: sip-calculator. Unknown slug: not-found state.
+   Section 7 (Pro) renders ONLY when isProfessionalIntent is true.
+   Section 11 (Affiliate) renders only a category-matched offer.
+   ============================================================ */
+(function () {
+  'use strict';
+
+  var $ = function (id) { return document.getElementById(id); };
+
+  /* ---- Known calculators (fallback list for the not-found state,
+     used only when the config registry is unavailable). The calculators
+     in the master spec — titles/subtitles here mirror
+     the registry; the live listing always comes from the registry
+     (showNotFound -> registry.list()) when it loads. ---- */
+  var KNOWN_CALCULATORS = [
+    { slug: 'sip-calculator', title: 'SIP Calculator', subtitle: 'Estimate your future portfolio growth and compound returns in seconds.' },
+    { slug: 'dscr-calculator', title: 'DSCR Calculator', subtitle: 'Check whether a rental property covers its debt payments.' },
+    { slug: 'brrrr-calculator', title: 'BRRRR Calculator', subtitle: 'Analyze a buy, rehab, rent, refinance, repeat investment.' },
+    { slug: 'rental-cash-flow-calculator', title: 'Rental Cash Flow Calculator', subtitle: 'See the monthly cash flow of a rental property.' },
+    { slug: 'sba-loan-calculator', title: 'SBA Loan Calculator', subtitle: 'Estimate payments on an SBA-backed small business loan.' },
+    { slug: 'coast-fire-calculator', title: 'Coast FIRE Calculator', subtitle: 'Find out when you can stop saving and still retire on time.' },
+    { slug: 'swp-calculator', title: 'SWP Calculator', subtitle: 'Plan systematic withdrawals from your portfolio.' },
+    { slug: '401k-calculator', title: '401(k) Calculator', subtitle: 'Project your 401(k) balance and retirement savings.' },
+    { slug: 'mortgage-payoff-calculator', title: 'Mortgage Payoff Calculator', subtitle: 'See how extra payments shorten your mortgage.' },
+    { slug: 'profit-margin-calculator', title: 'Profit Margin Calculator', subtitle: 'Calculate gross, operating, and net profit margins.' },
+    { slug: 'tdee-macro-calculator', title: 'TDEE & Macro Calculator', subtitle: 'Find your daily calories and macro targets.' },
+    { slug: 'mortgage-calculator', title: 'Mortgage Calculator', subtitle: 'Calculate your exact monthly mortgage payment — P&I, taxes, insurance, PMI, and HOA.' },
+    { slug: 'compound-interest-calculator', title: 'Compound Interest Calculator', subtitle: 'See how compound interest grows your savings over time.' },
+    { slug: 'retirement-calculator', title: 'Retirement Calculator', subtitle: 'Estimate your retirement savings from current savings, contributions, and return.' },
+    { slug: 'bmi-calculator', title: 'BMI Calculator', subtitle: 'Calculate your Body Mass Index and see your weight category.' }
+  ];
+
+  /* ---- Local affiliate map (Section 11), keyed by the registry's
+     exact `affiliate` master names first, then by category
+     (investing / real-estate / business / fitness). Legacy keys
+     (investment / mortgage / fitness) are kept as fallbacks.
+     Every one of the 11 registry entries must resolve an offer. ---- */
+  var AFFILIATE_OFFERS = {};  /* Lockdown 2026-11-28 (Agent C §1C): no verified partner for this category — Section 11 gate removes #affiliateSection. */
+
+  /* ---- Section 9 cards come from the registry only (see
+     renderRelated below): the entry's relatedSlugs when the
+     registry provides them, otherwise the other registry
+     entries, up to 8 — never hardcoded sibling calculators. ---- */
+  var BADGE_STYLES = [
+    'bg-blue-50 text-blue-600', 'bg-emerald-50 text-emerald-600',
+    'bg-amber-50 text-amber-600', 'bg-violet-50 text-violet-600',
+    'bg-rose-50 text-rose-600', 'bg-cyan-50 text-cyan-600',
+    'bg-teal-50 text-teal-600', 'bg-orange-50 text-orange-600'
+  ];
+
+  function fmtUSD(n) {
+    n = Number(n);
+    if (!isFinite(n)) return '$0';
+    return '$' + Math.round(n).toLocaleString('en-US');
+  }
+  function clamp(v, lo, hi) {
+    v = parseFloat(v);
+    if (isNaN(v)) return lo;
+    return Math.min(hi, Math.max(lo, v));
+  }
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function formatRangeLabel(v, unit) {
+    if (unit === '$') return fmtUSD(v);
+    if (unit === '%') return v + '%';
+    if (unit === 'Years' || unit === 'years' || unit === 'Year' || unit === 'year') {
+      return Number(v) === 1 ? '1 Year' : v + ' Years';
+    }
+    return unit ? v + ' ' + unit : String(v);
+  }
+
+  /* ---- Not-found state ---- */
+  function showNotFound(registry) {
+    var main = $('calculatorMain');
+    if (main) main.classList.add('hidden');
+    var nf = $('notFound');
+    if (nf) nf.classList.remove('hidden');
+    document.title = 'Calculator Not Found | FigureQuick';
+    var list = [];
+    try {
+      if (registry && typeof registry.list === 'function') {
+        list = registry.list();
+      }
+    } catch (e) { /* fall through to the hardcoded list */ }
+    if (!list || !list.length) list = KNOWN_CALCULATORS;
+    var wrap = $('notFoundLinks');
+    if (wrap) {
+      wrap.innerHTML = list.map(function (c) {
+        return '<a href="/' + esc(c.slug) + '.html" class="group rounded-2xl border border-slate-200 bg-white p-4 hover:border-blue-300 hover:shadow-md transition-all">'
+          + '<span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-blue-50 text-blue-600 font-extrabold">' + esc(String(c.title || c.slug).charAt(0).toUpperCase()) + '</span>'
+          + '<p class="mt-3 text-sm font-bold text-slate-900 group-hover:text-blue-700">' + esc(c.title || c.slug) + '</p>'
+          + '<p class="mt-1 text-xs text-slate-500 leading-relaxed">' + esc(c.subtitle || '') + '</p></a>';
+      }).join('');
+    }
+  }
+
+  /* ---- Boot ---- */
+  var params = new URLSearchParams(window.location.search);
+  var slug = params.get('slug') || 'swp-calculator';
+  var registry = window.FIGUREQUICK_CALCULATORS || null;
+  var cfg = null;
+  try {
+    if (registry) {
+      cfg = typeof registry.get === 'function' ? registry.get(slug) : registry[slug];
+    }
+  } catch (e) { cfg = null; }
+  if (!cfg) {
+    if (!registry) console.error('FigureQuick: calculators-config.js did not load — window.FIGUREQUICK_CALCULATORS is missing.');
+    else console.error('FigureQuick: unknown calculator slug "' + slug + '".');
+    showNotFound(registry);
+    wireChromeOnly();
+    return;
+  }
+
+  /* ---- Head / hero (Sections 2) ---- */
+  document.title = cfg.seoTitle || (cfg.title + ' — ' + cfg.subtitle + ' | FigureQuick');
+  var metaDesc = $('metaDescription');
+  if (metaDesc) metaDesc.setAttribute('content', cfg.metaDescription || cfg.subtitle);
+  var canon = $('canonicalLink');
+  if (canon) canon.setAttribute('href', 'https://figurequick.com/' + encodeURIComponent(slug) + '.html');
+  $('pageTitle').textContent = cfg.title;
+  $('pageSubtitle').textContent = cfg.subtitle;
+  $('workspaceHeading').textContent = 'Your ' + cfg.title.replace(/ Calculator$/i, '') + ' Details';
+  $('heroLabel').textContent = cfg.heroLabel || 'Your Result';
+
+  /* ---- Section 7 gate: Pro renders ONLY for professional intent ----
+     CLS: #proSection is display:none in CSS by default, so it never takes
+     layout space before paint. Show it (inline block) only for
+     professional intent; non-pro slugs keep it hidden/removed, so the
+     content below never jumps when JS runs. */
+  var proSection = $('proSection');
+  if (cfg.isProfessionalIntent) {
+    if (proSection) proSection.style.display = 'block';
+  } else {
+    if (proSection) proSection.remove();
+  }
+
+  /* ---- Section 11 gate: category-matched affiliate offer only.
+     The entry's `affiliate` key wins when present, else its
+     category. No matching offer -> the section is removed
+     entirely rather than showing a mismatched offer. ---- */
+  var offer = AFFILIATE_OFFERS[cfg.affiliate || cfg.category];
+  var affSection = $('affiliateSection');
+  if (!offer) {
+    if (affSection) affSection.remove();
+  } else {
+    $('affiliateHeadline').textContent = offer.headline;
+    var cta = $('affiliateCta');
+    cta.textContent = offer.cta;
+    cta.href = offer.href;
+    var body = $('affiliateBody');
+    body.dataset.template = offer.bodyTemplate;
+  }
+
+  /* ---- ?embed=1 mode (execution-prompt upgrade): hide EXACTLY
+     Sections 1, 5, 6, 7, 8, 9, 10, 11, 12, 13 and render ONLY
+     Hero (2), Calculator (3), Results (4) plus the attribution
+     link. Sections stay in the DOM — hidden via CSS/JS only, never
+     deleted. ?embed=1&accent=<hex> applies the hex as the primary
+     CTA/brand color in embed mode. ---- */
+  var isEmbed = params.get('embed') === '1';
+  if (isEmbed) {
+    document.body.classList.add('embed-mode');
+    ['siteHeader', 'plusSection', 'emailSection', 'proSection', 'embedCtaSection',
+     'relatedSection', 'guideArticle', 'affiliateSection', 'trustSection', 'siteFooter',
+     'popularScenarios'
+    ].forEach(function (id) {
+      var el = $(id);
+      if (el) el.style.display = 'none';
+    });
+    /* White-label zero-leak: hide the Pro upsell band in embed mode. */
+    var _proBand = document.querySelector('.fq-pro-band');
+    if (_proBand) _proBand.style.display = 'none';
+    var saveLink = $('saveExportLink');
+    if (saveLink) saveLink.style.display = 'none';
+    var accent = params.get('accent');
+    if (accent && /^[0-9a-fA-F]{3,6}$/.test(accent)) {
+      var accentHex = '#' + accent;
+      document.documentElement.style.setProperty('--fq-accent', accentHex);
+      var calcBtnEl = $('calcBtn');
+      if (calcBtnEl) calcBtnEl.style.backgroundColor = accentHex;
+    }
+    /* D8 (2026-11-28): white-label brand + CTA passthrough. Reads ?brand=
+       (max 60 chars) and ?cta= (max 40 chars) and applies them via
+       textContent only (never innerHTML), so a malicious value renders as
+       harmless text. A malformed % sequence must not throw. */
+    var _fqBrandRaw = params.get('brand');
+    var _fqBrand = '';
+    if (_fqBrandRaw) {
+      try { _fqBrand = decodeURIComponent(_fqBrandRaw); } catch (e) { _fqBrand = _fqBrandRaw; }
+      _fqBrand = _fqBrand.trim().slice(0, 60);
+    }
+    if (_fqBrand) {
+      var _fqBrandEl = document.getElementById('fqEmbedBrand');
+      if (!_fqBrandEl) {
+        _fqBrandEl = document.createElement('div');
+        _fqBrandEl.id = 'fqEmbedBrand';
+        _fqBrandEl.style.cssText = 'text-align:center;font-weight:800;font-size:1.05rem;color:#0f172a;padding:12px 16px 0;';
+        var _fqHero = document.getElementById('heroSection');
+        if (_fqHero && _fqHero.parentNode) { _fqHero.parentNode.insertBefore(_fqBrandEl, _fqHero); }
+        else { var _fqMain = document.querySelector('main'); if (_fqMain) { _fqMain.insertBefore(_fqBrandEl, _fqMain.firstChild); } else if (document.body) { document.body.insertBefore(_fqBrandEl, document.body.firstChild); } }
+      }
+      _fqBrandEl.textContent = _fqBrand;
+    }
+    var _fqCtaRaw = params.get('cta');
+    var _fqCta = '';
+    if (_fqCtaRaw) {
+      try { _fqCta = decodeURIComponent(_fqCtaRaw); } catch (e) { _fqCta = _fqCtaRaw; }
+      _fqCta = _fqCta.trim().slice(0, 40);
+    }
+    if (_fqCta) {
+      var _fqCtaBtn = document.getElementById('calcBtn');
+      if (_fqCtaBtn) _fqCtaBtn.textContent = _fqCta;
+    }
+    var attr = $('embedAttribution');
+    var attrLink = $('embedAttributionLink');
+    var _wlKey = params.get('wl') || '';
+    var _wlCat = 'investing-calculators';
+    var _showAttr = function () {
+      if (attr && attrLink) {
+        attrLink.href = 'https://figurequick.com/' + encodeURIComponent(slug);
+        attrLink.textContent = 'Powered by FigureQuick ' + cfg.title;
+        attr.classList.remove('hidden');
+      }
+    };
+    if (!_wlKey) { _showAttr(); }
+    else {
+      /* White-label (mirrors the legacy calculators): validate the wl=
+         key the same way — local FIGUREQUICK_CONFIG keys first, then the
+         server-side validate-key endpoint. A valid key keeps the
+         "Powered by FigureQuick" attribution hidden and marks the page
+         as a white-label embed. An invalid/missing key shows it. */
+      var _wlValid = false;
+      try {
+        var _wlCfg = window.FIGUREQUICK_CONFIG || {};
+        var _wlKeys = _wlCfg.whiteLabelKeys || [];
+        for (var _ki = 0; _ki < _wlKeys.length; _ki++) {
+          var _ke = _wlKeys[_ki];
+          var _ks = typeof _ke === 'string' ? _ke : (_ke && _ke.key);
+          var _sc = (_ke && _ke.scope) || { type: 'all' };
+          if (!_ks || String(_ks).toUpperCase() !== _wlKey.toUpperCase()) continue;
+          if (_sc.type === 'all') _wlValid = true;
+          else if (_sc.type === 'calculator' && String(_sc.value || '').toLowerCase() === slug.toLowerCase()) _wlValid = true;
+          else if (_sc.type === 'category' && String(_sc.value || '').toLowerCase() === _wlCat.toLowerCase()) _wlValid = true;
+          if (_wlValid) break;
+        }
+      } catch (e) { /* fall through to the server check */ }
+      if (_wlValid) { document.documentElement.setAttribute('data-embed', 'white-label'); }
+      else if (window.fetch) {
+        /* Demo-key lock: pass the embedding parent host (document.referrer
+           is the parent page URL inside an iframe) so validate-key can
+           restrict the public demo key to figurequick.com only. */
+        var _wlParent = '';
+        try { var _wlRef = document.referrer || ''; if (_wlRef) { _wlParent = new URL(_wlRef).hostname.toLowerCase(); } } catch (e4) { _wlParent = ''; }
+        var _wlUrl = '/.netlify/functions/validate-key?key=' + encodeURIComponent(_wlKey) + '&slug=' + encodeURIComponent(slug) + '&category=' + encodeURIComponent(_wlCat) + '&parent=' + encodeURIComponent(_wlParent);
+        /* White-label validation: 8s timeout per attempt, 1 automatic
+           retry (400ms delay) on timeout, network error, or HTTP 5xx.
+           An explicit { valid: false } HTTP 200 is fail-closed: no retry,
+           attribution stays shown. */
+        var _wlTry = function (_attempt) {
+          var _ctl = null;
+          try { _ctl = new AbortController(); setTimeout(function () { try { _ctl.abort(); } catch (e2) {} }, 8000); } catch (e3) {}
+          fetch(_wlUrl, _ctl ? { signal: _ctl.signal } : {})
+            .then(function (r) {
+              if (!r.ok) {
+                if (r.status >= 500 && _attempt === 0) { throw { _retry: true }; }
+                return null;
+              }
+              return r.json().catch(function () { return null; });
+            })
+            .then(function (d) {
+              if (d && d.valid) { document.documentElement.setAttribute('data-embed', 'white-label'); }
+              else { _showAttr(); }
+            })
+            .catch(function () {
+              if (_attempt === 0) { setTimeout(function () { _wlTry(1); }, 400); }
+              else { _showAttr(); }
+            });
+        };
+        _wlTry(0);
+      } else { _showAttr(); }
+    }
+  }
+
+  /* ---- Section 3: dynamic inputs ---- */
+  var inputs = cfg.inputs || [];
+  var defaults = cfg.defaults || {};
+  var container = $('inputsContainer');
+
+  function optionParts(opt) {
+    if (Array.isArray(opt)) return { value: opt[0], label: opt[1] == null ? String(opt[0]) : opt[1] };
+    if (opt && typeof opt === 'object') return { value: opt.value, label: opt.label == null ? String(opt.value) : opt.label };
+    return { value: opt, label: String(opt) };
+  }
+  function inputDefault(inp) {
+    if (inp.value != null) return inp.value;
+    if (defaults[inp.id] != null) return defaults[inp.id];
+    return inp.min;
+  }
+
+  container.innerHTML = inputs.map(function (inp) {
+    if (inp.type === 'text') {
+      return '<div data-input-id="' + esc(inp.id) + '">'
+        + '<div class="flex items-end justify-between gap-3">'
+        + '<label for="input-' + esc(inp.id) + '" class="text-sm font-semibold text-slate-700">' + esc(inp.label) + '</label>'
+        + '<input id="input-' + esc(inp.id) + '" type="text" value="' + esc(inputDefault(inp)) + '" placeholder="' + esc(inp.placeholder || '') + '"'
+        + ' class="w-44 sm:w-52 rounded-lg border border-slate-300 px-3 py-2 text-right text-base font-bold text-slate-900 tabular-nums outline-none focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20 bg-white" aria-label="' + esc(inp.label) + '">'
+        + '</div>'
+        + (inp.hint ? '<p class="text-xs text-slate-400 mt-1">' + esc(inp.hint) + '</p>' : '')
+        + '</div>';
+    }
+    if (inp.type === 'select') {
+      var opts = (inp.options || []).map(function (o) {
+        var p = optionParts(o);
+        return '<option value="' + esc(p.value) + '">' + esc(p.label) + '</option>';
+      }).join('');
+      return '<div data-input-id="' + esc(inp.id) + '">'
+        + '<div class="flex items-center justify-between gap-4 rounded-xl bg-slate-50 border border-slate-200 px-4 py-3">'
+        + '<div><label for="select-' + esc(inp.id) + '" class="text-sm font-semibold text-slate-700">' + esc(inp.label) + '</label>'
+        + (inp.hint ? '<p class="text-xs text-slate-500 mt-0.5">' + esc(inp.hint) + '</p>' : '')
+        + '</div>'
+        + '<div class="flex items-center gap-2 shrink-0">'
+        + '<select id="select-' + esc(inp.id) + '" class="rounded-lg border border-slate-300 bg-white px-2 py-2 text-sm font-bold text-slate-900 tabular-nums outline-none focus:border-blue-600" aria-label="' + esc(inp.label) + '">' + opts + '</select>'
+        + '<button id="toggle-' + esc(inp.id) + '" type="button" role="switch" aria-checked="false" aria-label="Enable ' + esc(inp.label) + '"'
+        + ' class="relative inline-flex h-7 w-12 items-center rounded-full bg-slate-300 transition-colors">'
+        + '<span class="toggle-knob inline-block h-5 w-5 transform rounded-full bg-white shadow transition-transform translate-x-1"></span>'
+        + '</button></div></div></div>';
+    }
+    var unit = inp.unit || '';
+    var prefix = unit === '$' ? '<span class="pl-3 text-slate-500 font-semibold tabular-nums">$</span>' : '';
+    var suffix = unit && unit !== '$' ? '<span class="pr-3 text-slate-500 font-semibold tabular-nums">' + esc(unit) + '</span>' : '';
+    var step = inp.step != null ? inp.step : 1;
+    var inputmode = (String(step).indexOf('.') >= 0 || unit === '%') ? 'decimal' : 'numeric';
+    return '<div data-input-id="' + esc(inp.id) + '">'
+      + '<div class="flex items-end justify-between gap-3">'
+      + '<label for="input-' + esc(inp.id) + '" class="text-sm font-semibold text-slate-700">' + esc(inp.label) + '</label>'
+      + '<div class="flex items-center rounded-lg border border-slate-300 focus-within:border-blue-600 focus-within:ring-2 focus-within:ring-blue-600/20">'
+      + prefix
+      + '<input id="input-' + esc(inp.id) + '" type="number" min="' + esc(inp.min) + '" max="' + esc(inp.max) + '" step="' + esc(step) + '" value="' + esc(inputDefault(inp)) + '" inputmode="' + inputmode + '"'
+      + ' class="w-28 sm:w-32 px-2 py-2 text-right text-base font-bold text-slate-900 tabular-nums outline-none bg-transparent" aria-label="' + esc(inp.label) + '">'
+      + suffix
+      + '</div></div>'
+      + '<input id="slider-' + esc(inp.id) + '" type="range" min="' + esc(inp.min) + '" max="' + esc(inp.max) + '" step="' + esc(step) + '" value="' + esc(inputDefault(inp)) + '" class="w-full mt-3" aria-label="' + esc(inp.label) + ' slider">'
+      + '<div class="flex justify-between text-xs text-slate-400 tabular-nums mt-1"><span>' + esc(formatRangeLabel(inp.min, unit)) + '</span><span>' + esc(formatRangeLabel(inp.max, unit)) + '</span></div>'
+      + (inp.hint ? '<p class="text-xs text-slate-400 mt-1">' + esc(inp.hint) + '</p>' : '')
+      + '</div>';
+  }).join('');
+
+  /* ---- Read current input values ---- */
+  function readValues() {
+    var values = {};
+    inputs.forEach(function (inp) {
+      if (inp.type === 'text') {
+        var txtEl = $('input-' + inp.id);
+        values[inp.id] = txtEl ? String(txtEl.value || inputDefault(inp)) : String(inputDefault(inp));
+      } else if (inp.type === 'select') {
+        var toggle = $('toggle-' + inp.id);
+        var select = $('select-' + inp.id);
+        var first = optionParts((inp.options || [])[0] || 0).value;
+        if (toggle && toggle.getAttribute('aria-checked') !== 'true') {
+          values[inp.id] = first;
+        } else if (select) {
+          var v = select.value;
+          var num = parseFloat(v);
+          values[inp.id] = isNaN(num) ? v : num;
+        } else {
+          values[inp.id] = first;
+        }
+      } else {
+        var el = $('input-' + inp.id);
+        values[inp.id] = clamp(el ? el.value : inputDefault(inp), inp.min, inp.max);
+      }
+    });
+    return values;
+  }
+
+  /* ---- rAF-batched rendering: slider drags and numeric keystrokes
+     coalesce SVG chart redraws into one requestAnimationFrame so
+     dragging stays at 60fps with zero layout thrashing. Discrete
+     changes (change events, select toggles, preset clicks, the
+     Calculate button) still render immediately. ---- */
+  var rafPending = false;
+  function scheduleRender() {
+    if (typeof window.requestAnimationFrame === 'function') {
+      if (rafPending) return;
+      rafPending = true;
+      window.requestAnimationFrame(function () { rafPending = false; render(true); });
+    } else {
+      render(true);
+    }
+  }
+
+  /* ---- Wire input sync + select toggles ---- */
+  inputs.forEach(function (inp) {
+    if (inp.type === 'select') {
+      var select = $('select-' + inp.id);
+      var toggle = $('toggle-' + inp.id);
+      var firstVal = optionParts((inp.options || [])[0] || 0).value;
+      var defVal = inputDefault(inp);
+      var startOn = String(defVal) !== String(firstVal);
+      select.value = String(defVal);
+      setToggle(toggle, select, startOn);
+      toggle.addEventListener('click', function () {
+        var on = toggle.getAttribute('aria-checked') !== 'true';
+        setToggle(toggle, select, on);
+        render(true);
+      });
+      select.addEventListener('change', function () { render(true); });
+    } else if (inp.type === 'text') {
+      /* Text inputs have no slider: wire keystrokes to the batched
+         render and discrete changes to an immediate render. (Step 1
+         added text support to the builder/readValues/setInputValue
+         but not to this wiring loop, so a text input threw on load:
+         slider-<id> does not exist. Found by Step 4 verification
+         on lcm-calculator.) */
+      var txt = $('input-' + inp.id);
+      if (txt) {
+        txt.addEventListener('input', function () { scheduleRender(); });
+        txt.addEventListener('change', function () { render(true); });
+      }
+    } else {
+      var num = $('input-' + inp.id);
+      var sld = $('slider-' + inp.id);
+      num.addEventListener('input', function () { sld.value = clamp(num.value, inp.min, inp.max); scheduleRender(); });
+      num.addEventListener('change', function () { num.value = clamp(num.value, inp.min, inp.max); sld.value = num.value; render(true); });
+      sld.addEventListener('input', function () { num.value = sld.value; scheduleRender(); });
+    }
+  });
+  function setToggle(toggle, select, on) {
+    toggle.setAttribute('aria-checked', String(on));
+    toggle.classList.toggle('bg-blue-600', on);
+    toggle.classList.toggle('bg-slate-300', !on);
+    var knob = toggle.querySelector('.toggle-knob');
+    if (knob) {
+      knob.classList.toggle('translate-x-6', on);
+      knob.classList.toggle('translate-x-1', !on);
+    }
+    select.disabled = !on;
+    select.classList.toggle('opacity-50', !on);
+  }
+
+  /* ---- Section 3: Quick Scenarios presets (execution-prompt
+     upgrade). A pill populates ALL inputs from preset.values,
+     recalculates Section 4 immediately, and updates ?preset=
+     via history.replaceState — no reload, no navigation. ---- */
+  function inputById(id) {
+    for (var i = 0; i < inputs.length; i++) { if (inputs[i].id === id) return inputs[i]; }
+    return null;
+  }
+  function setInputValue(inp, val) {
+    if (inp.type === 'text') {
+      var txtNum = $('input-' + inp.id);
+      if (txtNum) txtNum.value = String(val == null ? '' : val);
+    } else if (inp.type === 'select') {
+      var select = $('select-' + inp.id);
+      var toggle = $('toggle-' + inp.id);
+      var firstVal = optionParts((inp.options || [])[0] || 0).value;
+      if (select) select.value = String(val);
+      if (toggle && select) setToggle(toggle, select, String(val) !== String(firstVal));
+    } else {
+      var num = $('input-' + inp.id);
+      var sld = $('slider-' + inp.id);
+      var clamped = clamp(val, inp.min, inp.max);
+      if (num) num.value = clamped;
+      if (sld) sld.value = clamped;
+    }
+  }
+  function applyPreset(index, opts) {
+    var presets = cfg.presets || [];
+    var p = presets[index];
+    if (!p) return false;
+    Object.keys(p.values || {}).forEach(function (id) {
+      var inp = inputById(id);
+      if (inp) setInputValue(inp, p.values[id]);
+    });
+    if (!opts || opts.render !== false) render(true);
+    if (!opts || opts.updateUrl !== false) {
+      try {
+        var u = new URLSearchParams(window.location.search);
+        u.set('preset', String(index));
+        window.history.replaceState(null, '', window.location.pathname + '?' + u.toString());
+      } catch (e) { /* URL update is best-effort; results already updated */ }
+    }
+    Array.prototype.forEach.call(document.querySelectorAll('#presetPills .preset-pill'), function (pill, i) {
+      pill.setAttribute('aria-pressed', String(i === index));
+    });
+    return true;
+  }
+  function presetIndexFromParam(raw) {
+    var presets = cfg.presets || [];
+    if (raw == null || raw === '') return -1;
+    if (/^\d+$/.test(raw)) {
+      var i = parseInt(raw, 10);
+      return (i >= 0 && i < presets.length) ? i : -1;
+    }
+    var slugified = String(raw).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+    for (var j = 0; j < presets.length; j++) {
+      var labelSlug = String(presets[j].label || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+      if (labelSlug === slugified) return j;
+    }
+    return -1;
+  }
+  (function renderPresets() {
+    var presets = cfg.presets || [];
+    var row = $('presetRow');
+    var pillsWrap = $('presetPills');
+    if (!presets.length || !row || !pillsWrap) return;
+    pillsWrap.innerHTML = presets.map(function (p, i) {
+      return '<button type="button" class="preset-pill rounded-full border border-slate-300 bg-white px-3.5 py-1.5 text-xs font-semibold text-slate-700 hover:border-blue-500 hover:text-blue-700 transition-colors" data-preset-index="' + i + '" aria-pressed="false">' + esc(p.label) + '</button>';
+    }).join('');
+    row.classList.remove('hidden');
+    Array.prototype.forEach.call(pillsWrap.querySelectorAll('.preset-pill'), function (pill) {
+      pill.addEventListener('click', function () {
+        applyPreset(parseInt(pill.getAttribute('data-preset-index'), 10));
+      });
+    });
+  })();
+
+  /* ---- Charts: config helpers first, local fallback second ---- */
+  function fallbackGrowthChart(yearly, opts) {
+    if (!yearly || !yearly.length) return '';
+    var W = 640, H = 260, padL = 46, padB = 26, padT = 12, padR = 10;
+    opts = opts || {};
+    /* Payoff mode: single declining remaining-balance curve (see buildGrowthChart). */
+    if (opts.mode === 'payoff') {
+      var pSeries = yearly;
+      var pStart = Number(opts.startValue);
+      if (isFinite(pStart) && pStart > 0) pSeries = [{ year: 0, value: pStart }].concat(yearly);
+      var pMaxV = Math.max.apply(null, pSeries.map(function (d) { return Number(d.value) || 0; })) || 1;
+      var px = function (i) { return padL + (i / Math.max(pSeries.length - 1, 1)) * (W - padL - padR); };
+      var py = function (v) { return H - padB - (v / pMaxV) * (H - padB - padT); };
+      var pPts = pSeries.map(function (d, i) { return px(i).toFixed(1) + ',' + py(Number(d.value) || 0).toFixed(1); });
+      var pArea = 'M' + padL + ',' + (H - padB) + ' L' + pPts.join(' L') + ' L' + px(pSeries.length - 1).toFixed(1) + ',' + (H - padB) + ' Z';
+      var pGrid = '';
+      for (var pg = 0; pg <= 4; pg++) {
+        var pgv = pMaxV * pg / 4, pgy = py(pgv);
+        pGrid += '<line x1="' + padL + '" y1="' + pgy + '" x2="' + (W - padR) + '" y2="' + pgy + '" stroke="#e2e8f0" stroke-width="1"/>'
+          + '<text x="' + (padL - 6) + '" y="' + (pgy + 4) + '" text-anchor="end" font-size="10" fill="#94a3b8">$' + (pgv >= 1000000 ? (pgv / 1000000).toFixed(1) + 'M' : Math.round(pgv / 1000) + 'k') + '</text>';
+      }
+      var pLabels = '';
+      var pStep = pSeries.length > 10 ? Math.ceil(pSeries.length / 5) : 1;
+      pSeries.forEach(function (d, i) {
+        if (i % pStep === 0 || i === pSeries.length - 1) {
+          pLabels += '<text x="' + px(i) + '" y="' + (H - 8) + '" text-anchor="middle" font-size="10" fill="#94a3b8">' + (d.year === 0 ? 'Start' : 'Yr ' + (d.year || i + 1)) + '</text>';
+        }
+      });
+      return '<svg viewBox="0 0 ' + W + ' ' + H + '" class="w-full h-auto tabular-nums" role="img" aria-label="Remaining balance declining to zero by year">'
+        + pGrid + '<path d="' + pArea + '" fill="#059669" fill-opacity="0.85"/>' + pLabels + '</svg>';
+    }
+    var vals = yearly.map(function (d) { return Number(d.value != null ? d.value : d.total) || 0; });
+    var maxV = Math.max.apply(null, vals) || 1;
+    function x(i) { return padL + (i / Math.max(yearly.length - 1, 1)) * (W - padL - padR); }
+    function y(v) { return H - padB - (v / maxV) * (H - padB - padT); }
+    function areaPath(key) {
+      var pts = yearly.map(function (d, i) {
+        var v = key === 'value' ? (Number(d.value != null ? d.value : d.total) || 0) : (Number(d.invested) || 0);
+        return x(i).toFixed(1) + ',' + y(v).toFixed(1);
+      });
+      return 'M' + padL + ',' + (H - padB) + ' L' + pts.join(' L') + ' L' + x(yearly.length - 1).toFixed(1) + ',' + (H - padB) + ' Z';
+    }
+    var grid = '';
+    for (var g = 0; g <= 4; g++) {
+      var gv = maxV * g / 4, gy = y(gv);
+      grid += '<line x1="' + padL + '" y1="' + gy + '" x2="' + (W - padR) + '" y2="' + gy + '" stroke="#e2e8f0" stroke-width="1"/>'
+        + '<text x="' + (padL - 6) + '" y="' + (gy + 4) + '" text-anchor="end" font-size="10" fill="#94a3b8">$' + (gv >= 1000000 ? (gv / 1000000).toFixed(1) + 'M' : Math.round(gv / 1000) + 'k') + '</text>';
+    }
+    var xlabels = '';
+    var step = yearly.length > 10 ? Math.ceil(yearly.length / 5) : 1;
+    yearly.forEach(function (d, i) {
+      if (i % step === 0 || i === yearly.length - 1) {
+        xlabels += '<text x="' + x(i) + '" y="' + (H - 8) + '" text-anchor="middle" font-size="10" fill="#94a3b8">Yr ' + (d.year || i + 1) + '</text>';
+      }
+    });
+    return '<svg viewBox="0 0 ' + W + ' ' + H + '" class="w-full h-auto tabular-nums" role="img" aria-label="Stacked growth chart by year">'
+      + grid
+      + '<path d="' + areaPath('value') + '" fill="#059669" fill-opacity="0.85"/>'
+      + '<path d="' + areaPath('invested') + '" fill="#2563eb" fill-opacity="0.9"/>'
+      + xlabels + '</svg>';
+  }
+  function normalizeDonut(d) {
+    if (!d) return null;
+    if (Array.isArray(d)) return { a: Number(d[0]) || 0, b: Number(d[1]) || 0, labels: d[2] || ['Invested', 'Gains'], centerLabel: d.centerLabel || d[3] || null };
+    if ('a' in d || 'b' in d) return { a: Number(d.a) || 0, b: Number(d.b) || 0, labels: d.labels || [d.aLabel || 'Invested', d.bLabel || 'Gains'], centerLabel: d.centerLabel || null };
+    if ('invested' in d || 'gain' in d) return { a: Number(d.invested) || 0, b: Number(d.gain) || 0, labels: d.labels || [d.aLabel || 'Contributions', d.bLabel || 'Gains'], centerLabel: d.centerLabel || null };
+    if ('principal' in d || 'interest' in d) return { a: Number(d.principal) || 0, b: Number(d.interest) || 0, labels: d.labels || [d.aLabel || 'Principal', d.bLabel || 'Interest'], centerLabel: d.centerLabel || null };
+    return null;
+  }
+  function fallbackDonut(norm) {
+    var total = norm.a + norm.b || 1;
+    var aPct = norm.a / total * 100, bPct = norm.b / total * 100;
+    var C = 2 * Math.PI * 54;
+    return '<svg width="160" height="160" viewBox="0 0 160 160" class="tabular-nums" role="img" aria-label="Breakdown: ' + aPct.toFixed(1) + '% ' + esc(norm.labels[0]) + ', ' + bPct.toFixed(1) + '% ' + esc(norm.labels[1]) + '">'
+      + '<circle cx="80" cy="80" r="54" fill="none" stroke="#e2e8f0" stroke-width="22"/>'
+      + '<circle cx="80" cy="80" r="54" fill="none" stroke="#059669" stroke-width="22" stroke-dasharray="' + (C * norm.b / total).toFixed(1) + ' ' + C.toFixed(1) + '" transform="rotate(-90 80 80)"/>'
+      + '<circle cx="80" cy="80" r="54" fill="none" stroke="#2563eb" stroke-width="22" stroke-dasharray="' + (C * norm.a / total).toFixed(1) + ' ' + C.toFixed(1) + '" stroke-dashoffset="' + (-C * norm.b / total).toFixed(1) + '" transform="rotate(-90 80 80)"/>'
+      + '<text x="80" y="76" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">' + bPct.toFixed(1) + '%</text>'
+      + '<text x="80" y="94" text-anchor="middle" font-size="10" fill="#64748b">' + esc(norm.centerLabel || 'gains') + '</text></svg>';
+  }
+
+  /* ---- Section 4: benchmark gauges (execution-prompt upgrade).
+     Renders from the compute result's `benchmark` field; hidden
+     when benchmark is null. Numbers come straight from the
+     registry — no re-derived figures. ---- */
+  function benchmarkBadge(text, color) {
+    var map = {
+      emerald: 'bg-emerald-50 border-emerald-200 text-emerald-700',
+      blue: 'bg-blue-50 border-blue-200 text-blue-700',
+      amber: 'bg-amber-50 border-amber-200 text-amber-700',
+      rose: 'bg-rose-50 border-rose-200 text-rose-700',
+      slate: 'bg-slate-50 border-slate-200 text-slate-700'
+    };
+    return '<span class="rounded-full border px-3 py-1 text-xs font-bold ' + (map[color] || map.slate) + '">' + esc(text) + '</span>';
+  }
+  function renderBenchmark(b) {
+    var wrap = $('benchmarkWrap');
+    if (!wrap) return;
+    if (!b) { wrap.classList.add('hidden'); wrap.innerHTML = ''; wrap.removeAttribute('data-benchmark-kind'); return; }
+    var html = '';
+    if (b.kind === 'dscr') {
+      var dscrVal = Number(b.value) || 0;
+      var dscrMax = 2;
+      var dscrPct = Math.min(100, Math.max(0, dscrVal / dscrMax * 100));
+      var dscrStatus = dscrVal < 1 ? 'Negative Cash Flow' : dscrVal < 1.2 ? 'Sub-Prime' : dscrVal < 1.25 ? 'Standard Tier' : 'Preferred Rate Tier';
+      var dscrTone = dscrVal < 1 ? 'rose' : dscrVal < 1.2 ? 'amber' : dscrVal < 1.25 ? 'blue' : 'emerald';
+      html = '<h3 class="text-sm font-bold text-slate-900">DSCR Lender Benchmark</h3>'
+        + '<div class="mt-2 flex flex-wrap items-center justify-between gap-2"><p class="text-sm text-slate-600">Your DSCR: <strong class="text-slate-900 tabular-nums" data-benchmark-value>' + dscrVal.toFixed(2) + '</strong></p>' + benchmarkBadge(dscrStatus, dscrTone) + '</div>'
+        + '<div class="relative mt-3"><div class="flex h-3 overflow-hidden rounded-full">'
+        + '<div class="h-full bg-rose-400" style="width:50%"></div>'
+        + '<div class="h-full bg-amber-400" style="width:10%"></div>'
+        + '<div class="h-full bg-blue-400" style="width:2.5%"></div>'
+        + '<div class="h-full bg-emerald-500" style="width:37.5%"></div></div>'
+        + '<div data-benchmark-marker data-marker-value="' + dscrVal.toFixed(2) + '" class="absolute -top-1 h-5 w-[3px] -translate-x-1/2 rounded bg-slate-900" style="left:' + dscrPct.toFixed(1) + '%"></div></div>'
+        + '<div class="mt-2 flex justify-between gap-2 text-[11px] font-medium text-slate-500"><span>Negative Cash Flow &lt;1.00</span><span>Sub-Prime 1.00–1.19</span><span>Standard Tier 1.20–1.24</span><span>Preferred Rate Tier 1.25+</span></div>';
+    } else if (b.kind === 'swr') {
+      var nestEgg = Number(b.nestEgg) || 0;
+      var monthlyIncome = Number(b.monthlyIncome) || 0;
+      var targetMonthly = b.targetMonthly == null ? null : Number(b.targetMonthly);
+      var covers = targetMonthly != null && monthlyIncome >= targetMonthly;
+      html = '<h3 class="text-sm font-bold text-slate-900">4% Safe Withdrawal Benchmark</h3>'
+        + '<div class="mt-3 grid grid-cols-1 sm:grid-cols-2 gap-3">'
+        + '<div class="rounded-xl bg-emerald-50 border border-emerald-200 p-4"><p class="text-xs font-semibold uppercase tracking-wide text-emerald-700">Monthly Income (4% Rule)</p><p class="mt-1 text-xl font-extrabold text-emerald-600 tabular-nums" data-benchmark-value>' + fmtUSD(monthlyIncome) + '</p></div>'
+        + (targetMonthly != null
+          ? '<div class="rounded-xl bg-slate-50 border border-slate-200 p-4"><p class="text-xs font-semibold uppercase tracking-wide text-slate-500">Target Monthly Spending</p><p class="mt-1 text-xl font-extrabold text-slate-900 tabular-nums" data-benchmark-target>' + fmtUSD(targetMonthly) + '</p></div>'
+          : '<div class="rounded-xl bg-slate-50 border border-slate-200 p-4"><p class="text-xs font-semibold uppercase tracking-wide text-slate-500">Nest Egg at Retirement</p><p class="mt-1 text-xl font-extrabold text-slate-900 tabular-nums" data-benchmark-target>' + fmtUSD(nestEgg) + '</p></div>')
+        + '</div>'
+        + '<div class="mt-3 flex flex-wrap items-center gap-2">' + (targetMonthly != null ? benchmarkBadge(covers ? 'Covers your target spending' : 'Below your target spending', covers ? 'emerald' : 'amber') : benchmarkBadge('From a ' + fmtUSD(nestEgg) + ' nest egg', 'slate')) + '</div>';
+    } else if (b.kind === 'cost-of-waiting') {
+      var cost = Number(b.cost) || 0;
+      var fvNow = Number(b.fvNow) || 0;
+      var fvDelayed = Number(b.fvDelayed) || 0;
+      html = '<h3 class="text-sm font-bold text-slate-900">Cost of Waiting 5 Years</h3>'
+        + '<p class="mt-2 text-base font-bold text-slate-900">Delaying by 5 years would cost you <span class="text-rose-600 tabular-nums" data-benchmark-value>' + fmtUSD(cost) + '</span></p>'
+        + '<div class="mt-3 grid grid-cols-1 sm:grid-cols-2 gap-3">'
+        + '<div class="rounded-xl bg-emerald-50 border border-emerald-200 p-4"><p class="text-xs font-semibold uppercase tracking-wide text-emerald-700">Start Now</p><p class="mt-1 text-xl font-extrabold text-emerald-600 tabular-nums" data-benchmark-fv-now>' + fmtUSD(fvNow) + '</p></div>'
+        + '<div class="rounded-xl bg-slate-50 border border-slate-200 p-4"><p class="text-xs font-semibold uppercase tracking-wide text-slate-500">Start in 5 Years</p><p class="mt-1 text-xl font-extrabold text-slate-900 tabular-nums" data-benchmark-fv-delayed>' + fmtUSD(fvDelayed) + '</p></div>'
+        + '</div>';
+    } else if (b.kind === 'margin') {
+      var margin = Number(b.margin) || 0;
+      var marginPct = Math.min(100, Math.max(0, margin));
+      var marginStatus = margin < 30 ? 'Thin Margin' : margin < 50 ? 'Healthy Retail/Ecom' : margin >= 70 ? 'High-Margin SaaS/Digital' : '';
+      var marginTone = margin < 30 ? 'rose' : margin < 50 ? 'blue' : margin >= 70 ? 'emerald' : 'slate';
+      html = '<h3 class="text-sm font-bold text-slate-900">Profit Margin Benchmark</h3>'
+        + '<div class="mt-2 flex flex-wrap items-center justify-between gap-2"><p class="text-sm text-slate-600">Your Margin: <strong class="text-slate-900 tabular-nums" data-benchmark-value>' + margin.toFixed(2) + '%</strong></p>' + (marginStatus ? benchmarkBadge(marginStatus, marginTone) : '') + '</div>'
+        + '<div class="relative mt-3"><div class="flex h-3 overflow-hidden rounded-full">'
+        + '<div class="h-full bg-rose-400" style="width:30%"></div>'
+        + '<div class="h-full bg-blue-400" style="width:20%"></div>'
+        + '<div class="h-full bg-slate-300" style="width:20%"></div>'
+        + '<div class="h-full bg-emerald-500" style="width:30%"></div></div>'
+        + '<div data-benchmark-marker data-marker-value="' + margin.toFixed(2) + '" class="absolute -top-1 h-5 w-[3px] -translate-x-1/2 rounded bg-slate-900" style="left:' + marginPct.toFixed(1) + '%"></div></div>'
+        + '<div class="mt-2 flex justify-between gap-2 text-[11px] font-medium text-slate-500"><span>&lt;30% Thin Margin</span><span>30%–50% Healthy Retail/Ecom</span><span>70%+ High-Margin SaaS/Digital</span></div>';
+    } else if (b.kind === 'calories') {
+      var cal = function (n) { return Math.round(Number(n) || 0).toLocaleString('en-US'); };
+      html = '<h3 class="text-sm font-bold text-slate-900">Daily Calorie Breakdown</h3>'
+        + '<div class="mt-3 grid grid-cols-2 lg:grid-cols-4 gap-3">'
+        + '<div class="rounded-xl bg-slate-50 border border-slate-200 p-4"><p class="text-xs font-semibold uppercase tracking-wide text-slate-500">Mild Loss</p><p class="mt-1 text-xl font-extrabold text-slate-900 tabular-nums" data-benchmark-mild-loss>' + cal(b.mildLoss) + '</p><p class="text-xs text-slate-500">kcal/day</p></div>'
+        + '<div class="rounded-xl bg-slate-50 border border-slate-200 p-4"><p class="text-xs font-semibold uppercase tracking-wide text-slate-500">Steady Loss</p><p class="mt-1 text-xl font-extrabold text-slate-900 tabular-nums" data-benchmark-steady-loss>' + cal(b.steadyLoss) + '</p><p class="text-xs text-slate-500">kcal/day</p></div>'
+        + '<div class="rounded-xl bg-blue-50 border border-blue-200 p-4"><p class="text-xs font-semibold uppercase tracking-wide text-blue-700">Maintenance</p><p class="mt-1 text-xl font-extrabold text-blue-600 tabular-nums" data-benchmark-maintenance>' + cal(b.maintenance) + '</p><p class="text-xs text-slate-500">kcal/day</p></div>'
+        + '<div class="rounded-xl bg-emerald-50 border border-emerald-200 p-4"><p class="text-xs font-semibold uppercase tracking-wide text-emerald-700">Lean Bulk</p><p class="mt-1 text-xl font-extrabold text-emerald-600 tabular-nums" data-benchmark-lean-bulk>' + cal(b.leanBulk) + '</p><p class="text-xs text-slate-500">kcal/day</p></div>'
+        + '</div>';
+    } else {
+      wrap.classList.add('hidden'); wrap.innerHTML = ''; wrap.removeAttribute('data-benchmark-kind'); return;
+    }
+    wrap.innerHTML = html;
+    wrap.setAttribute('data-benchmark-kind', b.kind);
+    wrap.classList.remove('hidden');
+  }
+
+  /* ---- Section 4: render results ---- */
+  var lastResult = null;
+  function heroText(result) {
+    if (typeof result.hero === 'string') return result.hero;
+    if (typeof result.hero === 'number') return fmtUSD(result.hero);
+    return result.heroValue != null ? fmtUSD(result.heroValue) : '$0';
+  }
+  function cardToneClass(tone) {
+    var t = String(tone || '').toLowerCase();
+    if (t === 'positive' || t === 'good' || t === 'emerald' || t === 'green') {
+      return { box: 'rounded-xl bg-emerald-50 border border-emerald-200 p-4', label: 'text-xs font-semibold uppercase tracking-wide text-emerald-700', value: 'mt-1 text-xl font-extrabold text-emerald-600 tabular-nums' };
+    }
+    if (t === 'negative' || t === 'bad' || t === 'red' || t === 'rose') {
+      return { box: 'rounded-xl bg-rose-50 border border-rose-200 p-4', label: 'text-xs font-semibold uppercase tracking-wide text-rose-700', value: 'mt-1 text-xl font-extrabold text-rose-600 tabular-nums' };
+    }
+    return { box: 'rounded-xl bg-slate-50 border border-slate-200 p-4', label: 'text-xs font-semibold uppercase tracking-wide text-slate-500', value: 'mt-1 text-xl font-extrabold text-slate-900 tabular-nums' };
+  }
+  function render(showBadge) {
+    var values = readValues();
+    var result = cfg.compute(values);
+    lastResult = result;
+    var hero = heroText(result);
+    $('heroValue').textContent = hero;
+    if (result.heroSub != null) $('heroSub').textContent = result.heroSub;
+    if (result.heroLabel != null) $('heroLabel').textContent = result.heroLabel;
+    var cards = result.cards || [];
+    $('statCards').innerHTML = cards.map(function (c) {
+      var cls = cardToneClass(c.tone);
+      return '<div class="' + cls.box + '"><p class="' + cls.label + '">' + esc(c.label) + '</p>'
+        + '<p class="' + cls.value + '">' + esc(c.value) + '</p></div>';
+    }).join('');
+    var legendLabels = (cfg && cfg.chartLegend) || ['Invested', 'Compound Gains'];
+    var legendBlue = $('chartLegendBlue'); if (legendBlue) legendBlue.textContent = legendLabels[0];
+    var legendGreen = $('chartLegendGreen'); if (legendGreen) legendGreen.textContent = legendLabels[1];
+    /* Addition A (2026-11-26): payoff mode is a single-series remaining-
+       balance chart - retitle it and hide the blue swatch, which has no
+       matching series. Growth mode keeps "Growth Over Time" + both swatches.
+       Donut untouched; green swatch label left as-is per Jacob's order. */
+    var isPayoffChart = !!(cfg && cfg.chartMode === 'payoff');
+    var chartTitle = $('growthChartTitle'); if (chartTitle) chartTitle.textContent = isPayoffChart ? 'Remaining Balance' : 'Growth Over Time';
+    var legendBlueWrap = $('chartLegendBlueWrap'); if (legendBlueWrap) legendBlueWrap.style.display = isPayoffChart ? 'none' : '';
+    var chartOpts = { labels: legendLabels };
+    if (cfg && cfg.chartMode === 'payoff') {
+      chartOpts.mode = 'payoff';
+      if (result.donut && typeof result.donut.a === 'number') chartOpts.startValue = result.donut.a;
+    }
+    var growthSvg = '';
+    try {
+      growthSvg = (registry && typeof registry.buildGrowthChart === 'function')
+        ? registry.buildGrowthChart(result.yearly, chartOpts)
+        : fallbackGrowthChart(result.yearly, chartOpts);
+    } catch (e) { growthSvg = fallbackGrowthChart(result.yearly, chartOpts); }
+    $('growthChart').innerHTML = growthSvg || '';
+    var growthWrap = $('growthChartWrap');
+    if (growthWrap) growthWrap.classList.toggle('hidden', !growthSvg);
+    var norm = normalizeDonut(result.donut);
+    var donutWrap = $('donutWrap');
+    if (donutWrap) donutWrap.classList.toggle('hidden', !norm);
+    if (norm) {
+      var donutSvg = '';
+      try {
+        donutSvg = (registry && typeof registry.buildDonut === 'function')
+          ? registry.buildDonut(norm.a, norm.b, norm.labels, norm.centerLabel)
+          : fallbackDonut(norm);
+      } catch (e) { donutSvg = fallbackDonut(norm); }
+      $('donutChart').innerHTML = donutSvg || '';
+      var total = norm.a + norm.b || 1;
+      $('donutLegend').innerHTML = esc(norm.labels[0]) + ': <strong class="text-slate-900 tabular-nums">' + fmtUSD(norm.a) + ' (' + (norm.a / total * 100).toFixed(1) + '%)</strong><br>'
+        + esc(norm.labels[1]) + ': <strong class="text-emerald-600 tabular-nums">' + fmtUSD(norm.b) + ' (' + (norm.b / total * 100).toFixed(1) + '%)</strong>';
+    }
+    if (result.insight != null) $('insight').textContent = result.insight;
+    if (result.chartCaption != null) $('chartCaption').textContent = result.chartCaption;
+    renderBenchmark(result.benchmark || null);
+    var emailHeadline = $('emailHeadline');
+    if (emailHeadline) emailHeadline.textContent = 'Send Your ' + hero + ' Report To Your Email';
+    var affBody = $('affiliateBody');
+    if (affBody && affBody.dataset.template) {
+      affBody.innerHTML = affBody.dataset.template.replace('{OUTCOME}', '<strong class="text-slate-900 tabular-nums">' + esc(hero) + '</strong>');
+    }
+    var previewHero = $('embedPreviewHero');
+    if (previewHero) previewHero.textContent = hero;
+    /* Keep the #embedDemoBtn attributes live so the delegated
+       js/modals.js handler passes the live result and the exact
+       slug (not a slugified title) into the embed demo modal. */
+    var embedBtn = $('embedDemoBtn');
+    if (embedBtn) {
+      embedBtn.setAttribute('data-result', hero);
+      embedBtn.setAttribute('data-calculator-slug', cfg.slug);
+    }
+    if (showBadge) {
+      var badge = $('updatedBadge');
+      badge.classList.remove('hidden'); badge.classList.add('inline-flex');
+      badge.classList.remove('fade-in'); void badge.offsetWidth; badge.classList.add('fade-in');
+    }
+  }
+
+  $('calcBtn').addEventListener('click', function () {
+    render(true);
+    this.classList.remove('pulse-once'); void this.offsetWidth; this.classList.add('pulse-once');
+    if (window.innerWidth < 768) {
+      $('resultsSection').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+
+  /* ---- Sections 5 + 7: checkout modal with the live deliverable.
+     Payload matches the window.FQModals.openCheckout contract
+     (see js/modals.js and pricing.html): deliverable is
+     {title, lines}, and the active calculation is carried over as
+     result + slug + inputs + calculatorTitle. ---- */
+  function currentDeliverable() {
+    var r = lastResult || {};
+    var hero = heroText(r);
+    var shortName = String(cfg.title || 'SIP Calculator').replace(/ Calculator$/i, '');
+    return {
+      title: 'Unlock Your ' + hero + ' ' + shortName + ' PDF & Editable Excel Model',
+      lines: ['Full PDF report of your calculation', 'Editable Excel model with your inputs and result']
+    };
+  }
+  function openCheckout(plan) {
+    var hero = lastResult ? heroText(lastResult) : null;
+    var payload = {
+      plan: plan,
+      billing: 'annual',
+      deliverable: currentDeliverable(),
+      result: hero,
+      formattedResult: hero,
+      slug: cfg.slug,
+      inputs: readValues(),
+      calculatorTitle: cfg.title
+    };
+    if (window.FQModals && typeof window.FQModals.openCheckout === 'function') {
+      window.FQModals.openCheckout(payload);
+    } else {
+      console.error('FigureQuick: window.FQModals.openCheckout is unavailable (js/modals.js did not load).');
+    }
+  }
+  var plusCta = $('plusCta');
+  if (plusCta) plusCta.addEventListener('click', function () { openCheckout('pro'); });
+  var proCta = $('proCta');
+  if (proCta) proCta.addEventListener('click', function () { openCheckout('pro'); });
+
+  /* ---- Section 6: email capture (simulated, no network) ---- */
+  $('emailForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var email = $('emailAddr').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email);
+    $('emailError').classList.toggle('hidden', ok);
+    if (!ok) { $('emailAddr').focus(); return; }
+    $('emailForm').classList.add('hidden');
+    $('emailSuccess').classList.remove('hidden');
+  });
+
+  /* ---- Section 8: embed demo ---- */
+  var embedModal = $('embedModal');
+  function openEmbedModal() {
+    $('embedPreviewTitle').textContent = cfg.title;
+    $('embedPreviewSub').textContent = cfg.subtitle;
+    $('embedPreviewHeroLabel').textContent = cfg.heroLabel || 'Result';
+    $('embedPreviewHero').textContent = lastResult ? heroText(lastResult) : '$0';
+    embedModal.classList.remove('modal-hidden'); embedModal.classList.add('flex');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeEmbedModal() {
+    embedModal.classList.add('modal-hidden'); embedModal.classList.remove('flex');
+    document.body.style.overflow = '';
+  }
+  /* Section 8: embed demo. js/modals.js owns the #embedDemoBtn click via a
+     delegated handler that reads data-calculator-title — set it so the
+     real modal gets this calculator's title, not the 'SIP Calculator'
+     default. This page's own handler only covers the fallback case
+     (modals.js absent), when it opens the in-page embed modal. */
+  $('embedDemoBtn').setAttribute('data-calculator-title', cfg.title);
+  $('embedDemoBtn').setAttribute('data-calculator-slug', cfg.slug);
+  $('embedDemoBtn').addEventListener('click', function () {
+    if (!(window.FQModals && typeof window.FQModals.openEmbed === 'function')) {
+      openEmbedModal();
+    }
+  });
+  $('embedModalClose').addEventListener('click', closeEmbedModal);
+  $('embedModalBackdrop').addEventListener('click', closeEmbedModal);
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeEmbedModal(); });
+  $('embedForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test($('workEmail').value.trim());
+    var urlOk = /^https?:\/\/.+\..+/.test($('websiteUrl').value.trim()) || /^[a-z0-9-]+\.[a-z]{2,}.*$/i.test($('websiteUrl').value.trim());
+    $('embedError').classList.toggle('hidden', emailOk && urlOk);
+    if (!emailOk || !urlOk) return;
+    var embedEmail = $('workEmail').value.trim();
+    var embedWebsite = $('websiteUrl').value.trim();
+    /* Embed lead ping: fire-and-forget POST to notify-engagement so Jacob
+       is emailed the lead. The success UI never depends on the network
+       result — the embed snippet below is revealed immediately. */
+    try {
+      fetch('/.netlify/functions/notify-engagement', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ slug: slug, event: 'embed_lead', email: embedEmail, website: embedWebsite }),
+        keepalive: true
+      }).catch(function () { /* success UI must not depend on the ping */ });
+    } catch (e2) { /* lead ping must never break the form */ }
+    $('embedForm').classList.add('hidden');
+    $('embedSuccess').classList.remove('hidden');
+    var snippetWrap = $('embedSnippetWrap');
+    if (snippetWrap) { snippetWrap.classList.remove('hidden'); snippetWrap.scrollIntoView({ block: 'nearest' }); }
+  });
+
+  /* Copy button for the revealed embed snippet: copies the live
+     <iframe> snippet. Clipboard only — no form field is written. */
+  var embedCopyBtn = $('embedCopyBtn');
+  if (embedCopyBtn) embedCopyBtn.addEventListener('click', function () {
+    var code = $('embedSnippetCode');
+    var snippet = code ? (code.textContent || '') : '';
+    var feedback = $('embedCopyFeedback');
+    if (!snippet) return;
+    function selectSnippetText() {
+      try {
+        var range = document.createRange();
+        range.selectNodeContents(code);
+        var sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+        if (feedback) { feedback.textContent = 'Snippet selected — press Ctrl+C / Cmd+C to copy.'; feedback.classList.remove('hidden'); }
+      } catch (e4) { /* clipboard unavailable; snippet is visible to copy manually */ }
+    }
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(snippet).then(function () {
+          if (feedback) feedback.classList.remove('hidden');
+        }, selectSnippetText);
+      } else {
+        selectSnippetText();
+      }
+    } catch (e3) { selectSnippetText(); }
+  });
+
+  /* ---- Section 9: related calculators — 8 intent-aligned cards.
+     Source, in order: (1) the entry's relatedSlugs from the
+     registry, resolved through registry.get(); (2) the other
+     registry entries, to fill up to 8. Every card links to
+     /<slug>.html. No hardcoded calculators. ---- */
+  (function renderRelated() {
+    var seen = {};
+    seen[cfg.slug] = true;
+    var related = [];
+    function pushEntry(c) {
+      if (c && c.slug && !seen[c.slug]) { seen[c.slug] = true; related.push(c); }
+    }
+    try {
+      if (cfg.relatedSlugs && cfg.relatedSlugs.length && registry && typeof registry.get === 'function') {
+        cfg.relatedSlugs.forEach(function (s) { pushEntry(registry.get(s)); });
+      }
+    } catch (e) { /* fall through to the registry list below */ }
+    try {
+      if (registry && typeof registry.list === 'function') {
+        registry.list().forEach(function (c) { if (related.length < 8) pushEntry(c); });
+      }
+    } catch (e) { /* fall through */ }
+    if (!related.length) {
+      KNOWN_CALCULATORS.forEach(function (c) { if (related.length < 8) pushEntry(c); });
+    }
+    $('relatedGrid').innerHTML = related.slice(0, 8).map(function (c, i) {
+      var desc = c.subtitle || c.category || '';
+      return relatedCard(c.title || c.slug, desc, '/' + encodeURIComponent(c.slug) + '.html', i);
+    }).join('');
+    function relatedCard(title, desc, href, i) {
+      var style = BADGE_STYLES[i % BADGE_STYLES.length];
+      return '<a href="' + esc(href) + '" class="group rounded-2xl border border-slate-200 bg-white p-4 hover:border-blue-300 hover:shadow-md transition-all">'
+        + '<span class="inline-flex items-center justify-center w-10 h-10 rounded-xl ' + style + ' font-extrabold">' + esc(String(title).charAt(0).toUpperCase()) + '</span>'
+        + '<p class="mt-3 text-sm font-bold text-slate-900 group-hover:text-blue-700">' + esc(title) + '</p>'
+        + '<p class="mt-1 text-xs text-slate-500 leading-relaxed">' + esc(desc) + '</p></a>';
+    }
+  })();
+
+  /* ---- Section 10: SEO guide ----
+     Guide copy lives in js/calculators-guides.js (loaded with defer, so it
+     executes after parsing, before DOMContentLoaded) and is resolved here
+     by cfg.guideKey. The FAQ renders immediately from cfg.faqs, which
+     stays in the critical-path config — it never waits for the guides file. */
+  (function renderGuide() {
+    var faqHeading = $('guideFaqHeading');
+    faqHeading.textContent = '8. Frequently Asked Questions';
+    $('guideFaqs').innerHTML = (cfg.faqs || []).map(function (f) {
+      return '<div><h3 class="text-base font-bold text-slate-900">' + esc(f.q) + '</h3>'
+        + '<p class="text-slate-600 leading-relaxed mt-1">' + esc(f.a) + '</p></div>';
+    }).join('');
+    function renderGuideSections() {
+      var guides = window.FIGUREQUICK_GUIDES || {};
+      var guide = guides[cfg.guideKey] || {};
+      if (!guide.sections) return false;
+      $('guideTitle').textContent = guide.title || ('The Complete Guide to ' + cfg.title.replace(/ Calculator$/i, ''));
+      var toc = guide.toc || [];
+      var faqId = 'faq';
+      toc.forEach(function (t) {
+        if (/frequent/i.test(t.label || '')) faqId = t.id;
+      });
+      $('guideToc').innerHTML = toc.map(function (t) {
+        return '<li><a href="#' + esc(t.id) + '" class="hover:text-blue-700">' + esc(t.label) + '</a></li>';
+      }).join('');
+      var _qaEl = document.getElementById('fqQuickAnswer');
+      var _qaHtml = _qaEl ? _qaEl.outerHTML : '';
+      $('guideSections').innerHTML = _qaHtml + (guide.sections || []).filter(function (s) {
+        /* The FAQ section lives in config.faqs and is rendered below as the
+           FAQ block — rendering the guide's own FAQ section too would
+           duplicate the questions and duplicate the FAQ anchor id. */
+        return s.id !== faqId;
+      }).map(function (s) {
+        return '<h2 id="' + esc(s.id) + '" class="text-xl md:text-2xl font-bold tracking-tight text-slate-900 mt-10">' + esc(s.heading) + '</h2>' + (s.html || '');
+      }).join('');
+      faqHeading.id = faqId;
+      return true;
+    }
+    /* Deferred guides file: if it has already run, render now; otherwise
+       render when DOMContentLoaded fires (deferred scripts always run
+       before it). The window-load retry covers a slow guides file so the
+       guide never stays empty when the file does arrive. */
+    if (window.FIGUREQUICK_GUIDES && window.FIGUREQUICK_GUIDES[cfg.guideKey]) {
+      renderGuideSections();
+    } else if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', function () {
+        if (!renderGuideSections()) window.addEventListener('load', renderGuideSections);
+      });
+    } else {
+      if (!renderGuideSections()) window.addEventListener('load', renderGuideSections);
+    }
+  })();
+
+  /* ---- Section 12: interactive star feedback collector ---- */
+  var starBtns = Array.prototype.slice.call(document.querySelectorAll('.star-btn'));
+  var selectedRating = 0;
+  function paintStars(n) {
+    starBtns.forEach(function (btn) {
+      var v = parseInt(btn.getAttribute('data-value'), 10);
+      btn.classList.toggle('text-amber-400', v <= n);
+      btn.classList.toggle('text-slate-300', v > n);
+      btn.setAttribute('aria-checked', String(v === selectedRating));
+    });
+  }
+  starBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      selectedRating = parseInt(btn.getAttribute('data-value'), 10);
+      paintStars(selectedRating);
+      $('starHint').textContent = 'You rated this calculator ' + selectedRating + ' out of 5 — thank you!';
+      /* Lockdown 2026-11-28 (Agent C §2D): fire-and-forget star rating POST; never blocks UI, failures are silent. */
+      try { fetch('/.netlify/functions/submit-rating', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ slug: slug, stars: selectedRating }) }).catch(function () {}); } catch (e) {}
+      var box = $('feedbackBox');
+      box.classList.remove('hidden');
+      box.classList.remove('fade-in'); void box.offsetWidth; box.classList.add('fade-in');
+      $('feedbackInput').focus();
+    });
+    btn.addEventListener('mouseenter', function () { paintStars(parseInt(btn.getAttribute('data-value'), 10)); });
+    btn.addEventListener('mouseleave', function () { paintStars(selectedRating); });
+  });
+  $('feedbackSubmit').addEventListener('click', function () {
+    $('feedbackBox').classList.add('hidden');
+    $('feedbackThanks').classList.remove('hidden');
+  });
+
+  /* ---- Mobile menu + init ---- */
+  /* Mobile menu is wired by the inline script in <header>; the duplicate
+     binding that used to live here double-toggled the menu, so this is
+     intentionally a no-op (kept so the existing calls to this function stay valid). */
+  function wireChromeOnly() {
+  }
+  wireChromeOnly();
+
+  /* ---- Structured data (FAQPage JSON-LD) ---- */
+  try {
+    if (!document.querySelector('script[data-fq-static-schema="1"]') && registry && typeof registry.injectSchema === 'function') registry.injectSchema(slug);
+  } catch (e) { console.error('FigureQuick: injectSchema failed for "' + slug + '".', e); }
+
+  /* ---- Init: pre-populate results on load (Endowed Progress).
+     A ?preset= in the URL applies that preset before the first
+     render so the initial results match the preset. ---- */
+  var presetIdx = presetIndexFromParam(params.get('preset'));
+  if (presetIdx >= 0) {
+    applyPreset(presetIdx, { render: false, updateUrl: false });
+  }
+  render(false);
+})();
+</script>
+<!-- Phase 2 M3 (2026-11-30): sticky mobile mini-result bar -->
+<div id="fqMobileResultBar" role="status" aria-live="polite"><div class="fq-bar-text"><span id="fqBarLabel"></span><span id="fqBarValue"></span></div><button id="fqBarJump" type="button">View Result ↑</button></div>
+<script>(function(){'use strict';var bar=document.getElementById('fqMobileResultBar');var labelEl=document.getElementById('fqBarLabel');var valueEl=document.getElementById('fqBarValue');var jump=document.getElementById('fqBarJump');var hero=document.getElementById('heroValue');var heroLabel=document.getElementById('heroLabel');if(!bar||!hero||!jump){return;}try{if(new URLSearchParams(window.location.search).get('embed')==='1'){return;}}catch(e){}var card=hero.parentElement;function sync(){if(heroLabel){labelEl.textContent=heroLabel.textContent||'';}valueEl.textContent=hero.textContent||'';}sync();try{var mo=new MutationObserver(sync);mo.observe(hero,{childList:true,characterData:true,subtree:true});if(heroLabel){mo.observe(heroLabel,{childList:true,characterData:true,subtree:true});}}catch(e){}document.addEventListener('input',sync,true);var seen=false;var shown=false;function setShown(v){if(v===shown){return;}shown=v;if(v){bar.classList.add('fq-bar-visible');}else{bar.classList.remove('fq-bar-visible');}}if('IntersectionObserver' in window&&card){new IntersectionObserver(function(entries){var e=entries[0];if(e.isIntersecting){seen=true;}setShown(seen&&!e.isIntersecting);},{threshold:0}).observe(card);}jump.addEventListener('click',function(){if(card&&card.scrollIntoView){card.scrollIntoView({behavior:'smooth',block:'start'});}});})();</script>
+</body>
+</html>

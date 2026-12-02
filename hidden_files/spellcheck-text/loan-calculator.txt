@@ -1,0 +1,66 @@
+Loan Calculator — Monthly Payments — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Loan Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/loan-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Financial Calculators
+Loan Calculator
+Use this free loan calculator to work out your monthly payment, total interest, and total cost before you borrow. Enter the loan amount, annual rate, and term to see your monthly loan payment and compare loan options side by side. Enter your numbers below and the calculator shows your monthly payment instantly.
+Loan amount ($) Annual interest rate (%) Loan term (years)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/loan-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Mortgage Calculator Auto Loan Calculator Interest Calculator Payment Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Financial Calculators The Complete Guide to Personal Finance: Loans, Interest, Debt, and Savings Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Mortgage Calculator Calculate your monthly mortgage payment with taxes, PMI, and amortization. Open Related Calculator → Interest Rate Calculator Find the interest rate on a loan from the amount, payment, and term. Open Related Calculator → Amortization Calculator See the monthly payment and a year-by-year amortization schedule for any loan. Open Related Calculator → Interest Calculator Calculate simple interest or compound interest on savings or loans. Open Related Calculator → Student Loan Calculator Work out a student loan payment, total interest, and total cost. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+A loan payment is calculated from three numbers: how much you borrow, the annual interest rate, and how many years you take to repay it. Each monthly payment covers that month's interest first, and the rest reduces the balance. The formula is M = P × r / (1 − (1 + r) −n ), where P is the loan amount, r is the monthly interest rate, and n is the number of payments.
+Because interest is charged on the remaining balance, you pay the most interest early in the loan and the most principal late in the loan. A shorter term raises the monthly payment but cuts the total interest sharply: a $200,000 loan at 6% costs about $232,000 in interest over 30 years, but only about $116,000 over 15 years. When comparing loans, look at the total interest as well as the monthly payment. A longer term always lowers the payment but raises the total cost, so two loans with the same rate can differ by thousands of dollars in interest. Also check whether the lender allows extra payments without a penalty, since paying a little more each month is the fastest way to cut the total interest. Worked example: borrow $25,000 at 8% for 5 years (60 payments). The monthly payment is $506.91 , the total paid over the life of the loan is $30,414.59 , and the total interest is $5,414.59 .
+Frequently asked questions
+How do I calculate my monthly loan payment? Enter the loan amount, the annual interest rate, and the term in years, then click Calculate. The calculator shows your monthly payment, total interest, and total amount paid.
+Why does a shorter loan term save so much interest? Interest is charged on the remaining balance, so you pay the most interest early in the loan and the most principal late in the loan. A $200,000 loan at 6% costs about $232,000 in interest over 30 years, but only about $116,000 over 15 years.
+What is the total cost of a loan? The total cost is your monthly payment times the number of months. The calculator shows it as Total Amount Paid, alongside Total Interest Paid, so you can compare loan options side by side.
+What does a payment calculator show? A payment calculator shows the monthly payment on a loan from the amount, interest rate, and term — plus the total interest and the total amount paid. Enter those three numbers and this loan calculator shows all three.
+How do I calculate my pay down loan? Enter the loan amount, annual interest rate, and loan term, then click Calculate. The calculator shows your monthly payment. Because interest is charged on the remaining balance, you pay the most interest early in the loan and the most principal late in the loan.
+How do I calculate my borrowing rate? Enter the loan amount, annual interest rate, and loan term, then click Calculate. The calculator shows your monthly payment. Calculate the monthly payment, total amount paid, and total interest on any loan from the loan amount, interest rate, and term.
+How do I calculate my loan rate? Enter the loan amount, annual interest rate, and loan term, then click Calculate. The calculator shows your monthly payment. Calculate the monthly payment, total amount paid, and total interest on any loan from the loan amount, interest rate, and term.
+How do I calculate my 15-year loan? Enter the loan amount, annual interest rate, and loan term, then click Calculate. The calculator shows your monthly payment. A shorter term raises the monthly payment but cuts the total interest sharply: a $200,000 loan at 6% costs about $232,000 in interest over 30 years, but only about $116,000 over 15 years.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Financial Calculators Mortgage Calculator Auto Loan Calculator Interest Calculator Payment Calculator Retirement Calculator Amortization Calculator Investment Calculator Inflation Calculator Finance Calculator Income Tax Calculator Compound Interest Calculator Salary Calculator Interest Rate Calculator Sales Tax Calculator Annuity Calculator Annuity Payout Calculator APR Calculator Budget Calculator College Cost Calculator Credit Card Calculator Credit Card Payoff Calculator Debt Consolidation Calculator Debt-to-Income Ratio Calculator Discount Calculator Future Value Calculator Personal Loan Calculator Present Value Calculator Loan Repayment Calculator Savings Calculator Simple Interest Calculator Student Loan Calculator Take-Home Pay Calculator EMI Calculator IBAN Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

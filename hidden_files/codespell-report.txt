@@ -1,0 +1,48 @@
+./about.txt:64: ACI ==> ACPI
+./construction-calculators.txt:17: tread ==> thread, treat
+./construction-costs-guide.txt:25: tread ==> thread, treat
+./construction-costs-guide.txt:26: tread ==> thread, treat
+./construction-costs-guide.txt:26: tread ==> thread, treat
+./construction-costs-guide.txt:28: tread ==> thread, treat
+./construction-costs-guide.txt:47: tread ==> thread, treat
+./construction-costs-guide.txt:47: tread ==> thread, treat
+./construction-costs-guide.txt:56: tread ==> thread, treat
+./construction-costs-guide.txt:56: tread ==> thread, treat
+./currency-calculator.txt:15: ZAR ==> CZAR, ZARR
+./currency-calculator.txt:16: ZAR ==> CZAR, ZARR
+./ecommerce-fees-guide.txt:31: fulfilment ==> fulfillment
+./ecommerce-roas-calculator.txt:46: fulfilment ==> fulfillment
+./fitness-health-guide.txt:11: Devine ==> Define, Divine
+./fitness-health-guide.txt:65: Devine ==> Define, Divine
+./how-to-lose-weight-walking.txt:18: Devine ==> Define, Divine
+./how-to-lose-weight-walking.txt:21: Devine ==> Define, Divine
+./ideal-weight-calculator.txt:13: Devine ==> Define, Divine
+./ideal-weight-calculator.txt:13: devine ==> define, divine
+./ideal-weight-calculator.txt:43: Devine ==> Define, Divine
+./ideal-weight-calculator.txt:45: Devine ==> Define, Divine
+./ideal-weight-calculator.txt:46: devine ==> define, divine
+./ideal-weight-calculator.txt:48: Devine ==> Define, Divine
+./ideal-weight-calculator.txt:51: devine ==> define, divine
+./ideal-weight-calculator.txt:51: Devine ==> Define, Divine
+./ideal-weight-calculator.txt:52: devine ==> define, divine
+./ideal-weight-calculator.txt:52: Devine ==> Define, Divine
+./privacy-policy.txt:59: DoubleClick ==> double-click
+./privacy-policy.txt:59: DoubleClick ==> double-click
+./required-minimum-distributions-explained.txt:13: sting ==> string
+./stair-calculator.txt:13: tread ==> thread, treat
+./stair-calculator.txt:14: Tread ==> Thread, Treat
+./stair-calculator.txt:43: tread ==> thread, treat
+./stair-calculator.txt:44: tread ==> thread, treat
+./stair-calculator.txt:44: tread ==> thread, treat
+./stair-calculator.txt:46: tread ==> thread, treat
+./stair-calculator.txt:47: tread ==> thread, treat
+./stair-calculator.txt:49: tread ==> thread, treat
+./stair-calculator.txt:50: tread ==> thread, treat
+./stair-calculator.txt:50: tread ==> thread, treat
+./stair-calculator.txt:50: tread ==> thread, treat
+./stair-calculator.txt:52: tread ==> thread, treat
+./stair-calculator.txt:53: tread ==> thread, treat
+./stair-calculator.txt:53: tread ==> thread, treat
+./stair-calculator.txt:54: tread ==> thread, treat
+./stair-calculator.txt:54: tread ==> thread, treat
+./terms-of-service.txt:86: MERCHANTIBILITY ==> MERCHANTABILITY

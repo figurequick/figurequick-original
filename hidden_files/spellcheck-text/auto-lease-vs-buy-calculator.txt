@@ -1,0 +1,64 @@
+Car Lease vs Buy Calculator (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Car Lease vs Buy Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/auto-lease-vs-buy-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Auto Loan & Lease Calculators
+Car Lease vs Buy Calculator
+Use this free car lease vs buy calculator to compare the true 36-month net cost of leasing against buying. The lease vs buy calculator counts the resale equity a buyer keeps and the zero equity a lease ends with. Enter your numbers below and the calculator shows your 36-mo net cost of buying instantly.
+Vehicle Purchase Price / MSRP ($) Upfront Cash Due at Signing / Down ($) Purchase Loan APR (%) Purchase Loan Term (Months) Monthly Lease Payment Offer ($) Lease Term (Months) Expected Resale Value After 3 Yrs (% of Price)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/auto-lease-vs-buy-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Auto Refinance Calculator Auto Lease Payment Calculator Boat Loan Calculator Cash-Back or Low-Interest Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Auto Loan & Lease Calculators The Complete Guide to Auto Loans, Leases, and Car Costs Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Auto Lease Payment Calculator Work out your monthly lease payment and see the depreciation and finance fees behind it. Open Related Calculator → Auto Refinance Calculator See how much refinancing your car loan saves each month and in total interest. Open Related Calculator → Gas Mileage Calculator Work out your miles per gallon and what that fuel cost. Open Related Calculator → Mileage Calculator Work out a mileage reimbursement from miles driven and a per-mile rate. Open Related Calculator → Fuel Cost Calculator Work out how much fuel a trip needs and what it will cost. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Leasing and buying look very different once you count what you own at the end. Buying costs the down payment plus every monthly loan payment over the comparison period, minus the equity left in the car — its resale value less the loan balance still owed. Leasing costs the upfront cash plus every lease payment plus a $495 lease-end fee, and leaves you with nothing to sell.
+The monthly loan payment uses the standard amortization formula on the amount financed, which here includes 7% sales tax on the purchase price less the down payment. The remaining loan balance after the lease term is found by running that payment month by month against the interest charged, which is why the equity figure is exact rather than an estimate.
+Leasing usually wins on monthly cash flow and loses on total cost if you would have kept the car, because the buyer ends up owning an asset worth thousands. It can still be the right choice if you drive few miles, want a new car every three years, and value the lower payment — just compare the true net cost, not the monthly payment alone.
+Example: On a $42,000 car with $3,500 down, a 6.49% APR 60-month loan, a $489 monthly lease offer over 36 months, and a 55% expected resale value, buying costs $27,781.85 net over 36 months while leasing costs $21,599.00 — so leasing saves $6,182.85.
+Worked example: With the vehicle purchase price / msrp of $42,000, the upfront cash due at signing / down of $3,500, the purchase loan APR of 6.49%, the purchase loan term (months) of 60, the monthly lease payment offer of $489, the lease term (months) of 36 and the expected resale value after 3 yrs (% of price) of 55, the 36-mo net cost of buying is $27,781.85.
+Frequently asked questions
+How does the car lease vs buy calculator work out the true cost? Buying costs the down payment plus monthly loan payments over the comparison period, minus the equity left in the car, which is its resale value less the loan balance still owed. Leasing costs the upfront cash plus every lease payment plus a $495 lease-end fee, and leaves nothing to sell.
+Why does leasing usually look cheaper month to month? Leasing usually wins on monthly cash flow because the lease payment is lower than a loan payment. It can still lose on total cost, because the buyer ends up owning an asset worth thousands while the lease ends with zero equity.
+Does the calculator include sales tax? Yes. The amount financed includes 7% sales tax on the purchase price less the down payment.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Auto Loan & Lease Calculators Auto Refinance Calculator Auto Lease Payment Calculator Boat Loan Calculator Cash-Back or Low-Interest Calculator Fuel Cost Calculator Gas Mileage Calculator Horsepower Calculator Mileage Calculator Tire Size Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

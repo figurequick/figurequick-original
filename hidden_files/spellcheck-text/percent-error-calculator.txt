@@ -1,0 +1,64 @@
+Percent Error Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Percent Error Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/percent-error-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Math Calculators
+Percent Error Calculator
+Use this free percent error calculator to measure how far a measured value is from the true value. Enter the experimental and theoretical values to see the absolute error and the percent error. Percent error is always positive, whether the measurement came in high or low. Enter your numbers below and the calculator shows your absolute error instantly.
+Experimental Value Theoretical Value
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/percent-error-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Scientific Calculator Fraction Calculator Percentage Calculator Random Number Generator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Math Calculators The Complete Guide to Everyday Math: Percentages, Algebra, Geometry, and Statistics Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Scientific Calculator Scientific calculator with trig, logs, powers, and roots. Open Related Calculator → Fraction Calculator Add, subtract, multiply, and divide fractions with simplified answers. Open Related Calculator → Percentage Calculator Find percentages, percent of a number, and percent change. Open Related Calculator → Random Number Generator Generate random numbers between any minimum and maximum. Open Related Calculator → Triangle Calculator Solve any triangle: all sides, angles, area, and perimeter. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Percent error measures how far an experimental result sits from the accepted or theoretical value. The absolute error is the size of the gap, |experimental − theoretical|, and the percent error is that gap divided by the theoretical value, times 100. For an experimental value of 10.5 against a theoretical value of 10, the absolute error is 0.5 and the percent error is 0.5 / 10 × 100 = 5%.
+The absolute value signs matter: percent error is always positive, whether the measurement came in high or low. That way a reading of 9.5 against a true value of 10 also gives 5% error, and the two readings can be compared fairly.
+Percent error is the standard way to report accuracy in lab work and quality checks. A small percent error means the measurement is close to the true value, but it does not by itself say whether the error came from the instrument, the method, or random variation — repeating the measurement and comparing the spread answers that.
+Example: An experimental value of 98 against a theoretical value of 100 has an absolute error of 2.00 and a percent error of 2.00%.
+Worked example: With the experimental value of 10.5 and the theoretical value of 10, the absolute error is 0.50.
+Frequently asked questions
+How do I calculate percent error? Take the absolute difference between the experimental and theoretical values, divide by the theoretical value, and multiply by 100. Enter both values and the percent error calculator shows the percent error and the absolute error.
+Why is percent error always positive? The absolute value signs in the formula remove the sign, so a reading that is too high and one that is too low by the same amount give the same percent error.
+What is the difference between percent error and percent change? Percent error compares a measured value with a known true value, while a percent change calculator compares a new value with an old one. The formulas look alike — both divide a difference by a reference value and multiply by 100 — but percent error divides by the true value, and percent change divides by the starting value.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Math Calculators Scientific Calculator Fraction Calculator Percentage Calculator Random Number Generator Triangle Calculator Standard Deviation Calculator Area Calculator Average Calculator Binary Calculator Circle Calculator Common Factor Calculator Confidence Interval Calculator Exponent Calculator Factor Calculator GCF Calculator Half-Life Calculator Hex Calculator LCM Calculator Log Calculator Long Division Calculator Matrix Calculator Mean, Median, Mode & Range Calculator Number Sequence Calculator P-Value Calculator Percent Off Calculator Permutation & Combination Calculator Prime Factorization Calculator Probability Calculator Pythagorean Theorem Calculator Quadratic Formula Calculator Ratio Calculator Right Triangle Calculator Root Calculator Rounding Calculator Sample Size Calculator Scientific Notation Calculator Slope Calculator Statistics Calculator Surface Area Calculator Volume Calculator Z-Score Calculator Big Number Calculator Graphing Calculator Integral Calculator Derivative Calculator Algebra Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

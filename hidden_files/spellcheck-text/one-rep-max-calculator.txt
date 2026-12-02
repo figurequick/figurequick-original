@@ -1,0 +1,66 @@
+One-Rep Max (1RM) Calculator (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+One-Rep Max (1RM) Bench, Squat & Deadlift Percentage Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/one-rep-max-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Fitness & Health Calculators
+One-Rep Max (1RM) Bench, Squat & Deadlift Percentage Calculator
+Use this free one rep max calculator to estimate your true 1RM from any set taken to failure, plus your full 70% to 95% working weight chart. Enter the weight lifted and reps completed and the 1RM calculator averages the Epley and Brzycki equations for you. Enter your numbers below and the calculator shows your estimated one-rep max (1rm) instantly.
+Weight Lifted (lbs/kg) Repetitions Completed to Failure (1–15) Rounding Increment for Working Sets Round to nearest 5 lbs Round to nearest 2.5 lbs / kg Exact 1 lb / kg
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/one-rep-max-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. BMI Calculator Calorie Calculator Body Fat Calculator BMR Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Fitness & Health Calculators The Complete Guide to Fitness and Health: BMI, Calories, and Training Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Protein Calculator Work out your daily protein target in grams from weight and activity. Open Related Calculator → Calorie Calculator Your maintenance calories, resting BMR, daily macro targets, and 12-week weight projection from the Mifflin-St Jeor equation. Open Related Calculator → Target Heart Rate Calculator Find your max heart rate and training zones from age and resting heart rate. Open Related Calculator → Body Fat Calculator Estimate body fat percentage with the U.S. Navy tape-measure method. Open Related Calculator → BMR Calculator Calculate the calories your body burns at rest each day. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+You do not need to test a true one-rep max to know it: two classic strength equations estimate it from any set taken to failure. The Epley equation says 1RM = Weight × (1 + Reps / 30), and the Brzycki equation says 1RM = Weight × 36 / (37 − Reps). This calculator averages the two, which is more accurate than either alone — for example, 225 lbs for 5 reps gives an Epley estimate of about 263 lbs and a Brzycki estimate of about 253 lbs, averaging to roughly 258 lbs.
+Once the max is known, every training weight is a percentage of it: 90% is heavy strength work for 3–4 reps, 80% is the hypertrophy sweet spot for around 8 reps, and 70% is volume and endurance work for 12 reps. The chart rounds each weight to your chosen increment — nearest 5 lbs by default — so the numbers match the plates you can actually load on the bar.
+The estimates are most accurate between 2 and 10 reps; beyond 10 reps the formulas drift, and a single rep is exact by definition. The set must be a true failure set — if you stopped with reps left in the tank, the estimate will be low. A tested max is still the gold standard, but for programming your working sets week to week, the Epley-Brzycki average is close enough to train on.
+Example: Lifting 225 lbs for 5 reps to failure gives an estimated one-rep max of 260 lbs (257.8 lbs exact), with a heavy strength load of 230 lbs at 90% and a hypertrophy load of 205 lbs at 80%.
+Worked example: With the weight lifted (lbs/kg) of 225, the repetitions completed to failure (1–15) of 5 and the rounding increment for working sets of Round to nearest 5 lbs, the estimated one-rep max (1rm) is 260 lbs.
+Frequently asked questions
+How does the one rep max calculator estimate my max? The calculator averages the Epley and Brzycki equations: Epley says 1RM equals weight times (1 plus reps divided by 30), and Brzycki says 1RM equals weight times 36 divided by (37 minus reps). For example, 225 lbs for 5 reps averages to roughly 258 lbs.
+What working weights does the chart show? The chart shows weights from 70% to 100% of your estimated max, rounded to your chosen increment. 90% is heavy strength work for 3 to 4 reps, 80% is the hypertrophy sweet spot for around 8 reps, and 70% is volume and endurance work for 12 reps.
+How accurate is the estimate? Estimates are most accurate between 2 and 10 reps; beyond 10 reps the formulas drift, and a single rep is exact by definition. The set must be a true failure set, or the estimate will be low. Results are estimates, and a tested max is still the gold standard.
+How do I calculate my 1 rep? Enter the weight lifted, repetitions completed to failure, and rounding increment for working sets, then click Calculate. The calculator shows your estimated one-rep max (1rm), exact average 1rm, and heavy strength load (90% / 3–4 reps). Estimate your true 1-Rep Max and full 70%–95% working weight chart using the combined Epley and Brzycki strength equations.
+How do I calculate my 1 rep max bench? Enter the weight lifted, repetitions completed to failure, and rounding increment for working sets, then click Calculate. The calculator shows your estimated one-rep max (1rm), exact average 1rm, and heavy strength load (90% / 3–4 reps). Estimate your true 1-Rep Max and full 70%–95% working weight chart using the combined Epley and Brzycki strength equations.
+Methodology: uses the standard published formula shown in “How it works” above. The result is an estimate for information only — it is not medical advice.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Fitness & Health Calculators BMI Calculator Calorie Calculator Body Fat Calculator BMR Calculator Ideal Weight Calculator Bodybuilding & Fitness Macro Split Calculator (Per Day & Per Meal) Pace Calculator Pregnancy Calculator Pregnancy Conception Calculator Due Date Calculator BAC Calculator Body Surface Area Calculator Calories Burned Calculator Carbohydrate Calculator Fat Intake Calculator Lean Body Mass Calculator Ovulation Calculator Period Calculator Pregnancy Weight Gain Calculator Protein Calculator Sleep Calculator Target Heart Rate Calculator Creatinine Clearance Calculator ASCVD Risk Calculator eGFR Calculator GFR Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

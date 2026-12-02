@@ -1,0 +1,64 @@
+P-Value Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+P-Value Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/p-value-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Math Calculators
+P-Value Calculator
+Use this free p-value calculator to turn a z-score into its one-tailed and two-tailed p-value. Enter the z-score to see the probability of a result at least as extreme, from the standard normal distribution. Enter your numbers below and the calculator shows your two-tailed p-value instantly.
+Z-Score
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/p-value-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Scientific Calculator Fraction Calculator Percentage Calculator Random Number Generator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Math Calculators The Complete Guide to Everyday Math: Percentages, Algebra, Geometry, and Statistics Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Sample Size Calculator Find the survey sample size for your confidence level and margin of error. Open Related Calculator → Confidence Interval Calculator Turn a sample mean into a range for the true population mean. Open Related Calculator → Slope Calculator Find the slope and equation of the line through two points. Open Related Calculator → Standard Deviation Calculator Find the mean, population and sample standard deviation of any list. Open Related Calculator → Statistics Calculator Summarize a list of numbers: mean, median, mode, range, standard deviation. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+A p-value is the probability of seeing a result at least as extreme as the one observed, if there were really no effect. For a z-score, it comes from the standard normal distribution: the one-tailed p-value is the area in the tail beyond the z-score, and the two-tailed p-value is twice that, covering both tails. A z-score of 1.96 gives a two-tailed p-value of about 0.05, which is why 1.96 is the familiar cutoff for 95% confidence.
+The calculator finds the tail area with the Abramowitz-Stegun approximation to the error function, which matches the exact normal curve to within about one hundred-thousandth. The p-value is then 2 × (1 − CDF(|z|)) for two tails and 1 − CDF(|z|) for one tail, where CDF is the area under the normal curve up to the z-score.
+A small p-value means the result would be unusual if there were no effect, while a large one means it is ordinary. The usual rule of thumb is to call a result statistically significant when the two-tailed p-value is below 0.05, but the p-value alone does not say how big or important the effect is.
+Example: A z-score of 2.58 gives a two-tailed p-value of 0.0099 and a one-tailed p-value of 0.0049.
+Worked example: With the z-score of 1.96, the two-tailed p-value is 0.0500.
+Frequently asked questions
+How do I find a p-value from a z-score? Enter the z-score and the p-value calculator finds the tail area under the standard normal curve. It shows both the one-tailed p-value and the two-tailed p-value.
+What does a p-value of 0.05 mean? It means a result at least as extreme would occur about 5% of the time if there were really no effect. A z-score of 1.96 gives a two-tailed p-value of about 0.05.
+What is the difference between a one-tailed and a two-tailed p-value? The one-tailed p-value covers the tail on one side of the distribution, while the two-tailed p-value covers both tails and is twice as large. The calculator shows both.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Math Calculators Scientific Calculator Fraction Calculator Percentage Calculator Random Number Generator Triangle Calculator Standard Deviation Calculator Area Calculator Average Calculator Binary Calculator Circle Calculator Common Factor Calculator Confidence Interval Calculator Exponent Calculator Factor Calculator GCF Calculator Half-Life Calculator Hex Calculator LCM Calculator Log Calculator Long Division Calculator Matrix Calculator Mean, Median, Mode & Range Calculator Number Sequence Calculator Percent Error Calculator Percent Off Calculator Permutation & Combination Calculator Prime Factorization Calculator Probability Calculator Pythagorean Theorem Calculator Quadratic Formula Calculator Ratio Calculator Right Triangle Calculator Root Calculator Rounding Calculator Sample Size Calculator Scientific Notation Calculator Slope Calculator Statistics Calculator Surface Area Calculator Volume Calculator Z-Score Calculator Big Number Calculator Graphing Calculator Integral Calculator Derivative Calculator Algebra Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

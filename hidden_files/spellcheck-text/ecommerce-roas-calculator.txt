@@ -1,0 +1,64 @@
+E-Commerce ROAS Calculator (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+E-Commerce ROAS Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/ecommerce-roas-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← E-Commerce & Seller Tools Calculators
+E-Commerce ROAS Calculator
+Use this free ROAS calculator to find your exact break-even return on ad spend, maximum cost per acquisition, day-1 net profit, and 90-day LTV profit. Enter your average order value, costs, and ad spend to see if your ads pay. Enter your numbers below and the calculator shows your break-even roas instantly.
+Average Order Value (AOV) ($) Product COGS + Fulfillment Cost ($) Payment Processing Fee (%) Monthly Meta / Google Ad Spend ($) Current Ad Campaign ROAS (x) 90-Day Repeat Customer LTV Multiplier (x)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/ecommerce-roas-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Shopify Fee Calculator Etsy Fee Calculator Amazon FBA Fee Calculator eBay Fee Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in E-Commerce & Seller Tools Calculators The Complete Guide to E-Commerce Fees: eBay, Amazon, Etsy, and Shopify Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Amazon FBA Fee Calculator See what Amazon takes from every sale before you launch or reprice a product. Open Related Calculator → eBay Fee Calculator See eBay’s Final Value Fee on every sale — and what you actually pocket. Open Related Calculator → Etsy Fee Calculator See your true Etsy take-home after listing, transaction, and payment fees. Open Related Calculator → Gumroad Fee Calculator See exactly how much Gumroad takes from every digital sale. Open Related Calculator → Lemon Squeezy Fee Calculator See Lemon Squeezy’s Merchant of Record fee and your net on every sale. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Break-even ROAS is the ad return at which a campaign exactly pays for itself. The formula is Break-Even ROAS = Average Order Value / (AOV − COGS − Shipping − Processing Fee), where the processing fee is the entered percentage of the order plus a $0.30 per-order fixed fee. The denominator is the unit margin before ads — the cash each order leaves to pay for its own acquisition — and the break-even CPA is that same margin: the most you can spend to acquire one order without losing money on day one.
+Day-1 profit comes from the orders the spend actually buys: ad revenue divided by AOV gives the order count, times unit margin, minus the spend. The 90-day LTV view multiplies that margin by the repeat-purchase multiplier, because a customer who comes back is worth more than the first order — at break-even ROAS the day-1 profit is zero, but the LTV profit is the spend times (LTV − 1).
+The practical rule is to scale only above break-even and kill or fix anything below it: a campaign at 2.8x ROAS against a 1.37x break-even is profitable, but raising AOV or cutting COGS moves break-even down and makes every campaign more profitable at once, which is usually cheaper than buying better ads.
+Example: With a $68 average order, $16 in product and fulfillment costs, a 3.2% processing fee, $10,000 in monthly ad spend, and a 2.8x ROAS, the unit margin is $49.52, break-even ROAS is 1.37x, and the campaign nets $10,392.24 on day one.
+Worked example: With the average order value (aov) of $68, the product COGS + fulfillment cost of $16, the payment processing fee of 3.2%, the monthly meta / google ad spend of $10,000, the current ad campaign roas (x) of 2.8 and the 90-day repeat customer ltv multiplier (x) of 1.3, the break-even roas is 1.37x.
+Frequently asked questions
+How is break-even ROAS calculated? The ROAS calculator finds break-even ROAS as average order value divided by (AOV minus COGS minus shipping minus processing fee), where the processing fee is the entered percentage of the order plus a $0.30 per-order fixed fee. The denominator is the unit margin before ads.
+What is the break-even CPA? The break-even CPA is the same as the unit margin before ads: the most you can spend to acquire one order without losing money on day one.
+When should I scale a campaign? Scale only above break-even and kill or fix anything below it: a campaign at 2.8x ROAS against a 1.37x break-even is profitable. Raising AOV or cutting COGS moves break-even down and makes every campaign more profitable at once.
+Methodology: uses each platform’s published fee schedule as described in “How it works” above. Platforms change their fees — confirm the current schedule on the platform’s own site.
+Last reviewed 2026-11-21 · Built by Jacob Levy, Founder of FigureQuick.com
+More E-Commerce & Seller Tools Calculators Shopify Fee Calculator Etsy Fee Calculator Amazon FBA Fee Calculator eBay Fee Calculator TikTok Shop Fee Calculator Gumroad Fee Calculator Lemon Squeezy Fee Calculator Shopify vs Etsy Fee & Profit Comparison Shopify vs Amazon Profit Margin Calculator Shopify vs TikTok Shop Margin Comparison Etsy vs eBay Fee & Profit Calculator Amazon vs eBay Seller Fee Calculator Gumroad vs Lemon Squeezy Fee Calculator Gumroad vs Shopify Profit Calculator E-Commerce Net Profit Margin Calculator All-in-One Marketplace Fee Comparison Digital Product Fee & Revenue Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

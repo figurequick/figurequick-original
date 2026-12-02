@@ -1,0 +1,89 @@
+/* FigureQuick extension popup — official palette only:
+   Logo Green #199D17, Logo Ink #121418, White, Pale Green #EAF6EA,
+   Dark Green #0E5A0E, pale green-grays #D5E8D5 / #DCE6DC.
+   Functional red #B91C1C is used only for fee/negative amounts. */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  width: 370px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #ffffff;
+  color: #121418;
+  padding: 14px;
+}
+.ext-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 11px;
+  border-bottom: 1px solid #dce6dc;
+  margin-bottom: 12px;
+}
+.ext-brand { display: flex; align-items: center; gap: 8px; }
+.ext-logo {
+  width: 28px; height: 28px; border-radius: 50%;
+  display: block;
+}
+.ext-title { font-weight: 800; font-size: 0.95rem; color: #121418; }
+.ext-sub { font-size: 0.7rem; color: #4b5b4b; }
+.ext-full-btn {
+  font-size: 0.72rem;
+  color: #0e5a0e;
+  text-decoration: none;
+  background: #eaf6ea;
+  padding: 5px 8px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+.field { margin-bottom: 10px; }
+.field label { display: block; font-size: 0.74rem; color: #4b5b4b; margin-bottom: 4px; font-weight: 600; }
+input[type="number"], select {
+  width: 100%; padding: 8px; background: #ffffff; border: 1px solid #d5e8d5;
+  border-radius: 8px; color: #121418; font-weight: 600; font-size: 0.86rem; outline: none;
+}
+input[type="number"]:focus, select:focus { border-color: #199d17; }
+.grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
+.checks { display: flex; gap: 14px; font-size: 0.76rem; color: #4b5b4b; margin: 4px 0 12px; }
+.checks label { display: flex; align-items: center; gap: 5px; cursor: pointer; }
+.kpi-row { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin-bottom: 10px; }
+.kpi {
+  background: #eaf6ea; border: 1px solid #d5e8d5; border-radius: 9px; padding: 9px;
+  display: flex; flex-direction: column;
+}
+.kpi span { font-size: 0.68rem; color: #4b5b4b; text-transform: uppercase; }
+.kpi strong { font-size: 1.02rem; margin: 2px 0; color: #121418; }
+.kpi small { font-size: 0.68rem; color: #4b5b4b; }
+.emerald { color: #0e5a0e; }
+.danger { color: #b91c1c; }
+.reverse-box {
+  background: #eaf6ea;
+  border: 1px dashed #199d17;
+  border-radius: 8px;
+  padding: 8px 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.76rem;
+  margin-bottom: 10px;
+}
+.reverse-box strong { color: #0e5a0e; font-size: 0.9rem; }
+.ext-aff {
+  background: #eaf6ea;
+  border: 1px solid #199d17;
+  border-radius: 9px;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.ext-aff-badge {
+  display: inline-block; background: #0e5a0e; color: #ffffff;
+  font-size: 0.64rem; font-weight: 800; padding: 2px 6px; border-radius: 99px;
+  text-transform: uppercase; margin-bottom: 3px;
+}
+.ext-aff-title { font-size: 0.78rem; font-weight: 700; color: #121418; }
+.ext-aff-cta {
+  background: #0e5a0e; color: #ffffff; text-decoration: none;
+  font-size: 0.75rem; font-weight: 800; padding: 7px 10px; border-radius: 7px;
+  white-space: nowrap;
+}

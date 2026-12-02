@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Triangle Calculator — FigureQuick</title>
+<meta name="description" content="Solve a triangle from three sides, two sides and the included angle, or two angles and a side. Finds all sides, angles, area, and perimeter." />
+<link rel="canonical" href="https://figurequick.com/triangle-calculator.html" />
+<link rel="stylesheet" href="./home.css" />
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<script type="text/javascript">(function(i,m,p,a,c,t){c.ire_o=p;c[p]=c[p]||function(){(c[p].a=c[p].a||[]).push(arguments)};t=a.createElement(m);var z=a.getElementsByTagName(m)[0];t.async=1;t.src=i;z.parentNode.insertBefore(t,z)})('https://utt.impactcdn.com/P-A8221146-2dc5-46b4-b42e-a333a88e89c01.js','script','impactStat',document,window);impactStat('transformLinks');impactStat('trackImpression');</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a href="./index.html"><img src="./figurequick-header-light.png" alt="FigureQuick.com - Solving all Your Problems"></a>
+<nav><a href="./index.html">Home</a><a href="./all-calculators.html">All Calculators</a><a href="./about.html">About</a><a href="./affiliate-disclosure.html">Disclosure</a></nav>
+</div></header>
+<div class="wrap">
+<a class="back-link" href="./math-calculators.html">&larr; Math Calculators</a>
+<h1>Triangle Calculator</h1>
+<p class="calc-intro">Solve any triangle: all sides, angles, area, and perimeter.</p>
+<form id="calcForm" onsubmit="return false;">
+<table class="calc-form">
+<tr><td><label for="a">Side a (0 if unknown)</label></td><td><input type="number" id="a" data-f="num" value="3" step="any"></td></tr><tr><td><label for="b">Side b (0 if unknown)</label></td><td><input type="number" id="b" data-f="num" value="4" step="any"></td></tr><tr><td><label for="c">Side c (0 if unknown)</label></td><td><input type="number" id="c" data-f="num" value="5" step="any"></td></tr><tr><td><label for="A">Angle A in degrees (0 if unknown)</label></td><td><input type="number" id="A" data-f="num" value="0" step="any"></td></tr><tr><td><label for="B">Angle B in degrees (0 if unknown)</label></td><td><input type="number" id="B" data-f="num" value="0" step="any"></td></tr><tr><td><label for="C">Angle C in degrees (0 if unknown)</label></td><td><input type="number" id="C" data-f="num" value="0" step="any"></td></tr></table>
+<button type="button" class="calc-btn" id="calcBtn">Calculate</button>
+<button type="button" class="calc-btn secondary" id="clearBtn">Clear</button>
+</form>
+<div class="calc-results" id="results"></div>
+<div class="aff-slot" data-aff-card="ecommerce"></div>
+<div class="aff-slot" data-aff-zip="ecommerce"></div>
+<div class="explainer"><h2>How it works</h2>
+<p>Any triangle is fully determined by three pieces of information, as long as at least one of them is a side: three sides, two sides and the angle between them, or two angles and one side. The three angles always add to 180 degrees.</p>
+<p>With three sides, the angles come from the law of cosines, and the area from Heron's formula: area = √(s(s−a)(s−b)(s−c)), where s is half the perimeter. With two angles and a side, the third angle is 180 minus the other two, and the remaining sides come from the law of sines: each side divided by the sine of its opposite angle is the same number for all three sides.</p>
+</div>
+<div class="aff-slot" data-aff-top3="ecommerce"></div>
+<div class="explainer"><h2>More Math Calculators</h2><ul class="niche-list"><li><a href="./scientific-calculator.html">Scientific Calculator</a></li><li><a href="./fraction-calculator.html">Fraction Calculator</a></li><li><a href="./percentage-calculator.html">Percentage Calculator</a></li><li><a href="./random-number-generator.html">Random Number Generator</a></li><li><a href="./standard-deviation-calculator.html">Standard Deviation Calculator</a></li></ul></div>
+<a class="back-link" href="./index.html">&larr; Back to all calculators</a>
+</div>
+<footer class="site-footer"><div class="wrap">
+<a href="./index.html">Home</a><a href="./about.html">About</a><a href="./affiliate-disclosure.html">FTC Affiliate Disclosure</a><a href="./privacy-policy.html">Privacy Policy</a><a href="./terms-of-service.html">Terms</a>
+<p class="cat-links"><a href="./financial-calculators.html">Financial Calculators</a><a href="./fitness-health-calculators.html">Fitness &amp; Health Calculators</a><a href="./math-calculators.html">Math Calculators</a><a href="./other-calculators.html">Other Calculators</a></p>
+<p>FigureQuick is an independent financial education publisher, not a bank, lender, adviser, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.</p>
+<p>&copy; 2026 FigureQuick. Free to use. No account needed. Just answers.</p>
+</div></footer>
+<script>
+
+function calc(inp){
+  var a = inp.a, b = inp.b, c = inp.c, A = inp.A, B = inp.B, C = inp.C;
+  var rad = Math.PI / 180, deg = 180 / Math.PI;
+  var knownSides = [a, b, c].filter(function(v){ return v > 0; }).length;
+  var knownAngles = [A, B, C].filter(function(v){ return v > 0; }).length;
+  if (knownSides === 3) {
+    A = Math.acos((b*b + c*c - a*a) / (2*b*c)) * deg;
+    B = Math.acos((a*a + c*c - b*b) / (2*a*c)) * deg;
+    C = 180 - A - B;
+  } else if (knownSides === 2 && knownAngles === 1) {
+    if (a > 0 && b > 0 && C > 0) { c = Math.sqrt(a*a + b*b - 2*a*b*Math.cos(C*rad)); A = Math.asin(a*Math.sin(C*rad)/c)*deg; B = 180 - A - C; }
+    else if (a > 0 && c > 0 && B > 0) { b = Math.sqrt(a*a + c*c - 2*a*c*Math.cos(B*rad)); A = Math.asin(a*Math.sin(B*rad)/b)*deg; C = 180 - A - B; }
+    else if (b > 0 && c > 0 && A > 0) { a = Math.sqrt(b*b + c*c - 2*b*c*Math.cos(A*rad)); B = Math.asin(b*Math.sin(A*rad)/a)*deg; C = 180 - A - B; }
+    else return [['Result', 'Enter 3 sides, or 2 sides with the angle between them, or 2 angles and a side.']];
+  } else if (knownAngles === 2 && knownSides === 1) {
+    if (A === 0) A = 180 - B - C;
+    if (B === 0) B = 180 - A - C;
+    if (C === 0) C = 180 - A - B;
+    var k = (a > 0 ? a / Math.sin(A*rad) : b > 0 ? b / Math.sin(B*rad) : c / Math.sin(C*rad));
+    a = k * Math.sin(A*rad); b = k * Math.sin(B*rad); c = k * Math.sin(C*rad);
+  } else {
+    return [['Result', 'Enter 3 sides, or 2 sides with the angle between them, or 2 angles and a side.']];
+  }
+  var s = (a + b + c) / 2;
+  var area = Math.sqrt(s * (s - a) * (s - b) * (s - c));
+  return [['Side a', num(a, 2)], ['Side b', num(b, 2)], ['Side c', num(c, 2)],
+          ['Angle A', num(A, 2) + '°'], ['Angle B', num(B, 2) + '°'], ['Angle C', num(C, 2) + '°'],
+          ['Area', num(area, 2)], ['Perimeter', num(a + b + c, 2)]];
+}
+
+
+function money(v){ return '$' + Number(v).toLocaleString('en-US',{minimumFractionDigits:2, maximumFractionDigits:2}); }
+function num(v, d){ if(d===undefined) d=2; return Number(v).toLocaleString('en-US',{minimumFractionDigits:d, maximumFractionDigits:d}); }
+function num0(v){ return Number(v).toLocaleString('en-US',{maximumFractionDigits:0}); }
+function pct(v, d){ if(d===undefined) d=2; return num(v, d) + '%'; }
+function parseDate(s){ var p = String(s).split('-'); return new Date(+p[0], +p[1]-1, +p[2]); }
+function fmtDate(d){ return d.toLocaleDateString('en-US',{year:'numeric', month:'long', day:'numeric'}); }
+function addDays(d, n){ var r = new Date(d); r.setDate(r.getDate()+n); return r; }
+function daysBetween(a, b){ return Math.round((b - a) / 86400000); }
+function renderOut(out){
+  var html = '';
+  out.forEach(function(pair){
+    var label = pair[0], v = pair[1];
+    if (v && typeof v === 'object' && v.table){
+      html += '<div class="res-line"><b>' + label + '</b></div><table><tr>' +
+        v.table.headers.map(function(h){ return '<th>'+h+'</th>'; }).join('') + '</tr>' +
+        v.table.rows.map(function(r){ return '<tr>' + r.map(function(c){ return '<td>'+c+'</td>'; }).join('') + '</tr>'; }).join('') + '</table>';
+    } else {
+      html += '<div class="res-line">' + label + ': <b>' + v + '</b></div>';
+    }
+  });
+  return html;
+}
+if (typeof document !== 'undefined') {
+  document.addEventListener('DOMContentLoaded', function(){
+    var btn = document.getElementById('calcBtn');
+    function run(){
+      var inp = {};
+      document.querySelectorAll('#calcForm [data-f]').forEach(function(el){
+        var t = el.getAttribute('data-f');
+        if (t === 'str') inp[el.id] = el.value;
+        else inp[el.id] = parseFloat(el.value);
+      });
+      try {
+        var out = calc(inp);
+        document.getElementById('results').innerHTML = renderOut(out);
+      } catch(e){
+        document.getElementById('results').innerHTML = '<div class="res-line">Please check your inputs.</div>';
+      }
+    }
+    var unitSel = document.getElementById('unitSel');
+    function applyUnits(){
+      if(!unitSel) return;
+      var u = unitSel.value;
+      document.querySelectorAll('#calcForm tr[data-grp]').forEach(function(tr){
+        tr.style.display = (tr.getAttribute('data-grp') === u) ? '' : 'none';
+      });
+    }
+    if (unitSel) { unitSel.addEventListener('change', function(){ applyUnits(); run(); }); applyUnits(); }
+    if (btn) btn.addEventListener('click', run);
+    var clr = document.getElementById('clearBtn');
+    if (clr) clr.addEventListener('click', function(){ document.getElementById('results').innerHTML = ''; });
+    run();
+  });
+}
+if (typeof module !== 'undefined' && typeof calc !== 'undefined') { module.exports = { calc: calc }; }
+
+</script>
+<script src="./config.js" defer></script>
+<script src="./affiliate-cards.js" defer></script>
+</body>
+</html>

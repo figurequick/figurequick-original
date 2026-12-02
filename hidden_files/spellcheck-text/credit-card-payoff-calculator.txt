@@ -1,0 +1,67 @@
+Credit Card Payoff Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Credit Card Payoff Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/credit-card-payoff-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Financial Calculators
+Credit Card Payoff Calculator
+Use this free credit card payoff calculator to pick a payoff date for a card balance and plan around it. Enter the balance, APR, and payoff time in this credit card debt payoff plan calculator to see the monthly payment, total interest, and total paid. Enter your numbers below and the calculator shows your monthly payment instantly.
+Card Balance ($) Annual Percentage Rate (%) Payoff Time (months)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/credit-card-payoff-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Mortgage Calculator Loan Calculator Auto Loan Calculator Interest Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Financial Calculators The Complete Guide to Personal Finance: Loans, Interest, Debt, and Savings Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Mortgage Calculator Calculate your monthly mortgage payment with taxes, PMI, and amortization. Open Related Calculator → Loan Calculator Calculate monthly payments, total paid, and total interest on any loan. Open Related Calculator → Credit Card Calculator See how long a card balance takes to clear — and what the interest costs. Open Related Calculator → Student Loan Calculator Work out a student loan payment, total interest, and total cost. Open Related Calculator → Payment Calculator Calculate the monthly payment on any loan from amount, rate, and term. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+To clear a balance by a chosen date, the monthly payment is PMT = Balance × r / (1 − (1 + r)^−n), where r is the monthly rate (APR divided by 12) and n is the number of months. The payment stays the same every month; early on most of it is interest, and as the balance falls more of it goes to principal.
+Total Paid is the payment times the number of months, and Total Interest is that total minus the starting balance. A shorter payoff time means a bigger monthly payment but less total interest, because the balance is charged interest for fewer months.
+Try a few payoff times before committing: stretching a $5,000 balance at 18% from 24 months to 36 months drops the payment by about $50 a month but adds roughly $500 of interest. Pick the shortest payoff time whose payment still fits your budget.
+Example: To clear a $5,000 balance at 18% APR in 36 months takes a fixed payment of $180.76 a month, costing $1,507.43 in interest for $6,507.43 paid in total.
+Learn more in our guide: Debt Snowball vs Avalanche .
+Worked example: With the card balance of $5,000, the annual percentage rate of 18% and the payoff time (months) of 36, the monthly payment is $180.76.
+Frequently asked questions
+How does this credit card payoff calculator work out my monthly payment? Enter the balance, the APR, and the number of months until your target date. The calculator uses the level-payment formula to find the fixed monthly payment that clears the balance in that time.
+Does a shorter payoff time save money? Yes. A shorter payoff time means a bigger monthly payment but less total interest, because the balance is charged interest for fewer months.
+What is Total Interest on a payoff plan? Total Interest is the monthly payment times the number of months, minus the starting balance. It is the full cost of carrying the balance until it is paid off.
+What is APR? To clear a balance by a chosen date, the monthly payment is PMT = Balance × r / (1 − (1 + r)^−n), where r is the monthly rate (APR divided by 12) and n is the number of months.
+How do I calculate my balance payoff? Enter the card balance, annual percentage rate, and payoff time, then click Calculate. The calculator shows your monthly payment, total interest, and total paid. Pick a payoff date for a credit card balance and find the fixed monthly payment that clears it, plus the interest cost.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Financial Calculators Mortgage Calculator Loan Calculator Auto Loan Calculator Interest Calculator Payment Calculator Retirement Calculator Amortization Calculator Investment Calculator Inflation Calculator Finance Calculator Income Tax Calculator Compound Interest Calculator Salary Calculator Interest Rate Calculator Sales Tax Calculator Annuity Calculator Annuity Payout Calculator APR Calculator Budget Calculator College Cost Calculator Credit Card Calculator Debt Consolidation Calculator Debt-to-Income Ratio Calculator Discount Calculator Future Value Calculator Personal Loan Calculator Present Value Calculator Loan Repayment Calculator Savings Calculator Simple Interest Calculator Student Loan Calculator Take-Home Pay Calculator EMI Calculator IBAN Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

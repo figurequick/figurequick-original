@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<rect x="2" y="2" width="1020" height="1020" rx="205" fill="#0f2a44"/>
+<rect x="58" y="58" width="908" height="908" rx="150" fill="none" stroke="#f2c14e" stroke-width="26"/>
+<text x="512" y="512" font-family="Liberation Sans, Arial, sans-serif" font-size="470" font-weight="900" fill="#f2c14e" text-anchor="middle" dominant-baseline="central">FQ</text>
+</svg>

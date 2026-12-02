@@ -1,0 +1,64 @@
+Prime Factorization Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Prime Factorization Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/prime-factorization-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Math Calculators
+Prime Factorization Calculator
+Use this free prime factorization calculator to break any whole number into its prime factors. Enter a number to see its factors written as a product of primes, plus how many prime factors it has in total. Enter your numbers below and the calculator shows your prime factorization instantly.
+Number
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/prime-factorization-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Scientific Calculator Fraction Calculator Percentage Calculator Random Number Generator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Math Calculators The Complete Guide to Everyday Math: Percentages, Algebra, Geometry, and Statistics Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Exponent Calculator Raise any base to any power, negative exponents included. Open Related Calculator → Fraction Calculator Add, subtract, multiply, and divide fractions with simplified answers. Open Related Calculator → GCF Calculator Find the largest number that divides both numbers evenly. Open Related Calculator → Scientific Notation Calculator Write any number as a mantissa times a power of 10. Open Related Calculator → Factor Calculator List every number that divides your number evenly. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Prime factorization splits a whole number into prime numbers that multiply together to make it. A prime number has only two divisors, 1 and itself, so it cannot be broken down any further. Every whole number greater than 1 has exactly one prime factorization, up to the order of the factors.
+The usual way to find it is trial division: divide by 2 as many times as possible, then by 3, then by 5, and so on, keeping each divisor that divides evenly. When the remaining number is itself prime, it is the last factor. For 60, dividing by 2 twice leaves 15, dividing by 3 leaves 5, and 5 is prime, so 60 = 2 x 2 x 3 x 5.
+Prime factors are the building blocks behind greatest common divisors and least common multiples. If two numbers share prime factors, those shared factors make up their greatest common divisor, which is how fractions get reduced to lowest terms.
+Example: The prime factorization of 60 is 2 × 2 × 3 × 5 — four prime factors in total.
+Worked example: With the number of 60, the prime factorization is 2 × 2 × 3 × 5.
+Frequently asked questions
+What is prime factorization? Prime factorization splits a whole number into prime numbers that multiply together to make it. A prime number has only two divisors, 1 and itself, so it cannot be broken down any further.
+Is a prime number its own prime factorization? Yes. A prime number like 97 has only one prime factor, itself, so its prime factorization is just 97. The prime factorization calculator shows it as a single factor with a count of 1.
+How do I calculate the product of prime factors? Enter the number, then click Calculate. The calculator shows your prime factorization, and number of prime factors. Break a whole number down into its prime factors, shown as a product of prime numbers.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Math Calculators Scientific Calculator Fraction Calculator Percentage Calculator Random Number Generator Triangle Calculator Standard Deviation Calculator Area Calculator Average Calculator Binary Calculator Circle Calculator Common Factor Calculator Confidence Interval Calculator Exponent Calculator Factor Calculator GCF Calculator Half-Life Calculator Hex Calculator LCM Calculator Log Calculator Long Division Calculator Matrix Calculator Mean, Median, Mode & Range Calculator Number Sequence Calculator P-Value Calculator Percent Error Calculator Percent Off Calculator Permutation & Combination Calculator Probability Calculator Pythagorean Theorem Calculator Quadratic Formula Calculator Ratio Calculator Right Triangle Calculator Root Calculator Rounding Calculator Sample Size Calculator Scientific Notation Calculator Slope Calculator Statistics Calculator Surface Area Calculator Volume Calculator Z-Score Calculator Big Number Calculator Graphing Calculator Integral Calculator Derivative Calculator Algebra Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

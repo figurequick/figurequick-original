@@ -1,0 +1,64 @@
+Scientific Notation Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Scientific Notation Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/scientific-notation-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Math Calculators
+Scientific Notation Calculator
+Use this free scientific notation calculator to convert any number to scientific notation. Enter a number to see it as a mantissa times 10 to a power, with the mantissa and the exponent shown separately. Enter your numbers below and the calculator shows your scientific notation instantly.
+Number
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/scientific-notation-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Scientific Calculator Fraction Calculator Percentage Calculator Random Number Generator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Math Calculators The Complete Guide to Everyday Math: Percentages, Algebra, Geometry, and Statistics Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Fraction Calculator Add, subtract, multiply, and divide fractions with simplified answers. Open Related Calculator → Quadratic Formula Calculator Find the roots of a quadratic equation. Open Related Calculator → Exponent Calculator Raise any base to any power, negative exponents included. Open Related Calculator → Log Calculator Find the log of any number to any base you choose. Open Related Calculator → Algebra Calculator Solve linear and quadratic equations — roots, discriminant, and steps. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Scientific notation writes a number as a mantissa times 10 raised to a power, like 1.2345 x 10^4 for 12,345. The mantissa is a number between 1 and 10, and the exponent counts how many places the decimal point moved: positive when the number is large, negative when it is small, as in 5 x 10^-3 for 0.005.
+To convert by hand, move the decimal point until one non-zero digit is left before it, then count the moves. Moving the point left gives a positive exponent; moving it right gives a negative one. The exponent tells you the size of the number at a glance, which is the whole point of the notation.
+A practical use is comparing very large or very small numbers without counting zeros. The distance to the sun, about 1.496 x 10^8 kilometers, and the mass of an electron, about 9.11 x 10^-31 kilograms, are both readable at a glance in scientific notation and hopeless as plain strings of digits.
+Example: 12,345 in scientific notation is 1.2345 × 10^4, with a mantissa of 1.2345 and an exponent of 4.
+Worked example: With the number of 12,345, the scientific notation is 1.2345 × 10^4.
+Frequently asked questions
+What is scientific notation? Scientific notation writes a number as a mantissa times 10 raised to a power, like 1.2345 times 10 to the 4th for 12,345. The mantissa is a number between 1 and 10, and the exponent counts how many places the decimal point moved.
+How do I convert a small number to scientific notation? Move the decimal point right until one non-zero digit is left before it, then count the moves. Moving the point right gives a negative exponent, so 0.005 becomes 5 times 10 to the power of -3. The scientific notation calculator shows the mantissa and the exponent separately.
+How do I calculate my power notation? Enter the number, then click Calculate. The calculator shows your scientific notation, mantissa, and exponent. Convert any number to scientific notation: a mantissa times 10 to a power.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Math Calculators Scientific Calculator Fraction Calculator Percentage Calculator Random Number Generator Triangle Calculator Standard Deviation Calculator Area Calculator Average Calculator Binary Calculator Circle Calculator Common Factor Calculator Confidence Interval Calculator Exponent Calculator Factor Calculator GCF Calculator Half-Life Calculator Hex Calculator LCM Calculator Log Calculator Long Division Calculator Matrix Calculator Mean, Median, Mode & Range Calculator Number Sequence Calculator P-Value Calculator Percent Error Calculator Percent Off Calculator Permutation & Combination Calculator Prime Factorization Calculator Probability Calculator Pythagorean Theorem Calculator Quadratic Formula Calculator Ratio Calculator Right Triangle Calculator Root Calculator Rounding Calculator Sample Size Calculator Slope Calculator Statistics Calculator Surface Area Calculator Volume Calculator Z-Score Calculator Big Number Calculator Graphing Calculator Integral Calculator Derivative Calculator Algebra Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

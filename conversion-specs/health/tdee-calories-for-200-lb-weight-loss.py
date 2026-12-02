@@ -1,0 +1,37 @@
+SPEC = {
+ 'slug': 'tdee-calories-for-200-lb-weight-loss',
+ 'title': 'TDEE & Calorie Deficit Calculator for 200 lbs (Maintenance & Fat Loss)',
+ 'seo_title': 'TDEE Calories for 200 lb Weight Loss (2026)',
+ 'desc': 'See exact daily maintenance calories (TDEE), fat-loss calorie deficit target, and daily protein grams for a 200 lb body weight.',
+ 'base': 'tdee-calorie-calculator',
+ 'blurb': 'TDEE and fat-loss calories for a 200 lb body weight \u2014 maintenance, deficit target, and daily protein.',
+ 'fields': [
+   {'id': 'sex', 'label': 'Biological Sex (Mifflin-St Jeor Constant)', 'type': 'select', 'value': '5',
+    'options': [['5', 'Male (+5 Mifflin-St Jeor Constant)'], ['-161', 'Female (-161 Mifflin-St Jeor Constant)']]},
+   {'id': 'weight', 'label': 'Current Body Weight (lbs)', 'value': '200', 'step': 1},
+   {'id': 'height', 'label': "Height in Total Inches (e.g. 5'10\" = 70)", 'value': '70', 'step': 1},
+   {'id': 'age', 'label': 'Age (Years)', 'value': '32', 'step': 1},
+   {'id': 'activity', 'label': 'Weekly Activity Level', 'type': 'select', 'value': '1.55',
+    'options': [['1.2', 'Sedentary (Desk job, little exercise \u2014 1.2x)'],
+                ['1.375', 'Lightly Active (1\u20132 workouts/wk \u2014 1.375x)'],
+                ['1.55', 'Moderately Active (3\u20134 workouts/wk \u2014 1.55x)'],
+                ['1.725', 'Very Active (5\u20136 hard workouts/wk \u2014 1.725x)'],
+                ['1.9', 'Athlete / Physical Labor (2x/day \u2014 1.9x)']]},
+   {'id': 'goal', 'label': 'Calorie Goal (Deficit or Surplus)', 'type': 'select', 'value': '-500',
+    'options': [['-750', 'Aggressive Fat Loss (-750 kcal/day \u2192 -1.5 lb/wk)'],
+                ['-500', 'Standard Cut (-500 kcal/day \u2192 -1.0 lb/wk)'],
+                ['-250', 'Mild Recomp Cut (-250 kcal/day \u2192 -0.5 lb/wk)'],
+                ['0', 'Maintenance (0 kcal delta)'],
+                ['300', 'Lean Muscle Bulk (+300 kcal/day \u2192 +0.6 lb/wk)']]},
+ ],
+ 'test': [
+   {'inp': {'sex': 5, 'weight': 200, 'height': 70, 'age': 32, 'activity': 1.55, 'goal': -500},
+    'expect': [['Daily Target Calories', '2,388 kcal'], ['Resting Metabolic Rate (BMR)', '1,863 kcal'],
+               ['Recommended Daily Macros', '200g P / 242g C'], ['12-Week Projected Weight', '188.0 lbs']]},
+   {'inp': {'sex': 5, 'weight': 200, 'height': 70, 'age': 32, 'activity': 1.55, 'goal': 0},
+    'expect': [['Daily Target Calories', '2,888 kcal'], ['Resting Metabolic Rate (BMR)', '1,863 kcal'],
+               ['Recommended Daily Macros', '200g P / 335g C'], ['12-Week Projected Weight', '200.0 lbs']]},
+ ],
+}
+
+CATKEY = 'health'

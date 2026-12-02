@@ -1,0 +1,64 @@
+Roof Replacement Cost for 2200 Sq Ft House (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Roof Replacement Cost & Squares for a 2200 Sq Ft House (2026)
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/roof-replacement-cost-2200-sq-ft.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Construction & Home Improvement Calculators
+Roof Replacement Cost & Squares for a 2200 Sq Ft House (2026)
+Use this roof replacement cost calculator to work out the roof replacement cost for 2200 sq ft house: roofing squares, shingle bundles, and full turnkey cost. Enter the pitch and waste factor to see the material and labor cost for your 2200 sq ft roof. Enter your numbers below and the calculator shows your total roofing squares instantly.
+Building Ground Footprint (sq ft) Roof Pitch (Slope Multiplier) Low Pitch 4/12 (1.054x) Medium Pitch 6/12 (1.118x) Steep Pitch 8/12 (1.202x) Very Steep 10/12 (1.302x) Mansard / 12/12 (1.414x) Ridge, Hip & Valley Waste Factor (%) Cost Per Bundle of Shingles ($) Labor, Underlayment & Tear-Off Per Square ($)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/roof-replacement-cost-2200-sq-ft.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Roofing Calculator Roof Replacement Cost & Squares for a 1500 Sq Ft House (2026) Roof Replacement Cost & Squares for a 1800 Sq Ft House (2026) Roof Replacement Cost & Squares for a 2800 Sq Ft House (2026) Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Construction & Home Improvement Calculators The Complete Guide to Construction Costs: Concrete, Roofing, Flooring, and More Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Flooring & Tile Calculator Net room area, waste allowance, full cartons to buy, and installed cost for flooring or tile. Open Related Calculator → Roofing Calculator Turn a house footprint into roofing squares, shingle bundles, and a full replacement cost — pitch and waste included. Open Related Calculator → Roof Replacement Cost & Squares for a 1500 Sq Ft House (2026) Roof replacement cost for a 1500 sq ft home at a 6/12 pitch — squares, shingle bundles, and turnkey cost. Open Related Calculator → Roof Replacement Cost & Squares for a 1800 Sq Ft House (2026) Roof replacement cost for a 1800 sq ft home at a 6/12 pitch — squares, shingle bundles, and turnkey cost. Open Related Calculator → Roof Replacement Cost & Squares for a 2800 Sq Ft House (2026) Roof replacement cost for a 2800 sq ft home at a 6/12 pitch — squares, shingle bundles, and turnkey cost. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+A roof is bigger than the footprint of the house it covers, because the slope stretches the surface. The formula is Roofing Squares = [(Footprint Sq Ft × Roof Pitch Multiplier) × (1 + Waste %)] ÷ 100. One roofing square is 100 square feet of roof surface. The pitch multiplier turns a flat footprint into sloped area — a 4/12 pitch is 1.054x, a common 6/12 pitch is 1.118x, an 8/12 pitch is 1.202x, and a steep 12/12 mansard is 1.414x.
+Shingles are sold by the bundle, with 3 bundles per square, and the bundle count is always rounded up — a half bundle cannot be ordered and the extra covers starter strips and ridge caps. Shingle material cost is bundles times the price per bundle. Tear-off, underlayment, flashing, and labor are charged per square, so the turnkey estimate is material plus labor per square times the number of squares.
+Use about 10% waste for a simple gable roof and 15% for a roof with hips, valleys, and dormers, where every cut leaves a scrap. Include the roof overhangs in the footprint — roughly 100 to 150 extra square feet — and get the pitch right: a steep roof can have 20% to 40% more surface than the footprint it covers, which is the most common reason a roofing estimate comes in low.
+Example: A 2,000 sq ft footprint with a 6/12 pitch (1.118x) and 12% waste needs 25.0 roofing squares and 76 shingle bundles, at a material cost of $3,192.00 and a total turnkey estimate of $9,703.23.
+Worked example: With the building ground footprint (sq ft) of 2,200, the roof pitch (slope multiplier) of Medium Pitch 6/12 (1.118x), the ridge, hip & valley waste factor of 12%, the cost per bundle of shingles of $42 and the labor, underlayment & tear-off per square of $260, the total roofing squares is 27.5 Squares.
+Frequently asked questions
+How much does a roof replacement cost for a 2200 sq ft house? With the calculator starting values of a 6/12 pitch, 12 percent waste, $42 per bundle, and $260 per square for labor, tear-off, and underlayment, a 2200 sq ft house needs 27.5 roofing squares and 83 shingle bundles. The shingle material cost is $3,486.00 and the total turnkey roof estimate is $10,648.36.
+What is a roofing square? One roofing square is 100 square feet of roof surface. A 2,200 sq ft house at a 6/12 pitch with 12 percent waste works out to 27.5 squares, because the slope stretches the roof surface beyond the flat footprint.
+How much waste should I allow for a 2200 sq ft roof? Use about 10 percent waste for a simple gable roof and 15 percent for a roof with hips, valleys, and dormers, where every cut leaves a scrap. The calculator starts at 12 percent waste for a 2,200 sq ft house.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Construction & Home Improvement Calculators Roofing Calculator Roof Replacement Cost & Squares for a 1500 Sq Ft House (2026) Roof Replacement Cost & Squares for a 1800 Sq Ft House (2026) Roof Replacement Cost & Squares for a 2800 Sq Ft House (2026) Roof Replacement Cost & Squares for a 3500 Sq Ft House (2026)
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

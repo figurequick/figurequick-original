@@ -1,0 +1,64 @@
+Distance Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Distance Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/distance-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Other Calculators
+Distance Calculator
+Use this free distance calculator to find the straight-line distance between two points. Enter two sets of coordinates to see the distance and the midpoint between them - the same math behind measuring a gap on a map, a drawing, or a floor plan. Enter your numbers below and the calculator shows your distance instantly.
+Point 1 — X Point 1 — Y Point 2 — X Point 2 — Y
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/distance-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Age Calculator Date Calculator Time Calculator Hours Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Other Calculators The Complete Guide to Everyday Numbers: Age, Dates, Time, Grades, and Conversions Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Speed Calculator Find speed from distance and time, with the formula rearranged both ways. Open Related Calculator → Age Calculator Calculate your exact age in years, months, and days. Open Related Calculator → Hours Calculator Calculate hours worked from start and end times, minus breaks. Open Related Calculator → Subnet Calculator Find the network, broadcast, mask, and usable hosts for any IPv4 subnet. Open Related Calculator → Time Zone Calculator Convert a time from your time zone to any UTC offset. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+The straight-line distance between two points comes from the Pythagorean theorem: take the difference in the x coordinates and the difference in the y coordinates, square both, add them, and take the square root. That is the shortest path between the two points, as the crow flies.
+The midpoint is the point exactly halfway between them, found by averaging the two x values and averaging the two y values. It sits on the line joining the points, at half the total distance from each end.
+This is the same math behind measuring a gap on a map, a drawing, or a floor plan. Enter the coordinates in the same units — meters, feet, or grid squares — and the distance comes out in those units.
+Example: The distance between the points (0, 0) and (3, 4) is 5.00, and their midpoint is (1.50, 2.00).
+Worked example: With the point 1 — x of 0, the point 1 — y of 0, the point 2 — x of 3 and the point 2 — y of 4, the distance is 5.00.
+Frequently asked questions
+How does the distance calculator find the distance between two points? Take the difference in the x coordinates and the difference in the y coordinates, square both, add them, and take the square root. That is the shortest path between the two points.
+What is the midpoint between two points? The midpoint is the point exactly halfway between them, found by averaging the two x values and averaging the two y values. It sits on the line joining the points, half the total distance from each end.
+How do I calculate my straight line distance? Enter the point 1 — x, point 1 — y, point 2 — x, and point 2 — y, then click Calculate. The calculator shows your distance, midpoint x, and midpoint y. Find the straight-line distance between two points and their midpoint, with this free distance calculator.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-21 · Built by Jacob Levy, Founder of FigureQuick.com
+More Other Calculators Age Calculator Date Calculator Time Calculator Hours Calculator GPA Calculator Grade Calculator Height Calculator Concrete Calculator IP Subnet Calculator Password Generator Conversion Calculator Day Counter Calculator Day of the Week Calculator Density Calculator GDP Calculator Molarity Calculator Molecular Weight Calculator Speed Calculator Time Card Calculator Time Duration Calculator Time Zone Calculator Currency Calculator BAH Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

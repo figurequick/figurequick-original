@@ -1,0 +1,67 @@
+VAT Calculator — Value Added Tax — FigureQuick
+Home All Calculators About Media Kit Disclosure
+VAT Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/vat-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Tax & S-Corp Strategy Calculators
+VAT Calculator
+Use this free VAT calculator to work out the VAT on a price at the rate you enter. Enter the price and VAT rate to find the VAT amount and gross price, or set the price to include VAT to pull the VAT out and see the net price. Enter your numbers below and the calculator shows your VAT amount instantly.
+Price ($) VAT Rate (%) Price includes VAT? No Yes
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/vat-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. LLC vs S-Corp Tax Calculator 1099 Self-Employment Tax Calculator Capital Gains Tax Calculator Estate Tax Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Tax & S-Corp Strategy Calculators The Complete Guide to Taxes: Income Tax, Capital Gains, and Self-Employment Tax Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → GST Calculator Add GST to a price or pull it out of a GST-inclusive price. Open Related Calculator → 1099 Self-Employment Tax Calculator Work out your Schedule C profit, 15.3% self-employment tax, QBI deduction, and exact quarterly 1040-ES payments. Open Related Calculator → Capital Gains Tax Calculator Compare short-term vs long-term capital gains tax on a sale — and see what holding over a year saves you. Open Related Calculator → PAYE Calculator Work out UK take-home pay — income tax and National Insurance for 2026-27. Open Related Calculator → Estate Tax Calculator Estimate the tax on an estate from its value, exemption, and rate. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+When the price does not include VAT, the VAT amount is the net price multiplied by the VAT rate, divided by 100, and the gross price is the net price plus that VAT. A $100 price at a 20% rate carries $20 of VAT, so the gross price is $120.
+When the price already includes VAT, the calculation runs in reverse: divide the gross price by one plus the rate as a decimal to get the net price, then subtract the net price from the gross price to get the VAT inside it. A $120 price that includes VAT at 20% has a net price of $100 and $20 of VAT — the VAT is not 20% of $120, because the $120 already contains the tax.
+The VAT rate is an input you enter, because rates differ by place and by what is being sold. The default of 20% is only a starting point — enter the rate that applies to your sale. The result is an estimate for planning and quoting; it does not check whether VAT applies to a particular sale or what rate a particular item carries.
+Example: A $250 price that excludes VAT at a 20% rate entered carries $50.00 of VAT, for a gross price of $300.00.
+Worked example: With the price of $100 and the VAT rate of 20%, the VAT amount is $20.00.
+Frequently asked questions
+How do I calculate VAT on a price? Multiply the net price by the VAT rate you enter and divide by 100. Enter the price and the rate and the calculator shows the VAT amount and the gross price.
+How do I find the VAT inside a price that already includes it? Set the price to include VAT. The calculator divides the gross price by one plus the rate to get the net price, then subtracts the net price from the gross price to get the VAT inside it.
+What VAT rate should I enter? Enter the rate that applies to your sale, since rates differ by place and by what is being sold. The default of 20% is only a starting point, and the result is an estimate for planning and quoting.
+Can I use this VAT calculator in the UK? Yes — UK users can use this VAT calculator with the UK standard rate of 20%, which has applied since 4 January 2011. Enter 20 as the rate, or use the reduced rate of 5% or the zero rate of 0% where they apply.
+How do I calculate my VAT in reverse? Enter the price, VAT rate, and price includes VAT?, then click Calculate. The calculator shows your VAT amount, and gross price. When the price already includes VAT, the calculation runs in reverse: divide the gross price by one plus the rate as a decimal to get the net price, then subtract the net price from the gross price to get the VAT inside it.
+How do I calculate my amount before VAT? Enter the price, VAT rate, and price includes VAT?, then click Calculate. The calculator shows your VAT amount, and gross price. When the price does not include VAT, the VAT amount is the net price multiplied by the VAT rate, divided by 100, and the gross price is the net price plus that VAT.
+Methodology: uses the VAT rate you enter — no rate is assumed. Confirm the rate that applies to your sale.
+Last reviewed 2026-11-21 · Built by Jacob Levy, Founder of FigureQuick.com
+More Tax & S-Corp Strategy Calculators LLC vs S-Corp Tax Calculator 1099 Self-Employment Tax Calculator Capital Gains Tax Calculator Estate Tax Calculator GST Calculator PAYE Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

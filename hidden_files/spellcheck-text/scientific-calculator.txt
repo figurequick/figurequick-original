@@ -1,0 +1,65 @@
+Scientific Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Scientific Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/scientific-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Math Calculators
+Scientific Calculator
+Use this free scientific calculator online to work out trig, logarithms, powers, and roots in seconds, with exact answers every time. This math calculator handles the functions a basic calculator cannot, right in your browser. Enter your numbers below to see your result instantly.
+0
+sin cos tan log ln
+√ ^ ( ) C
+7 8 9 ÷ π
+4 5 6 × e
+1 2 3 − %
+0 . ⌫ + =
+Trigonometry uses degrees. Type or tap an expression, then press =.
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/scientific-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Fraction Calculator Percentage Calculator Random Number Generator Triangle Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Math Calculators The Complete Guide to Everyday Math: Percentages, Algebra, Geometry, and Statistics Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Quadratic Formula Calculator Find the roots of a quadratic equation. Open Related Calculator → Algebra Calculator Solve linear and quadratic equations — roots, discriminant, and steps. Open Related Calculator → Log Calculator Find the log of any number to any base you choose. Open Related Calculator → Root Calculator Find the square root, cube root, or any nth root. Open Related Calculator → Integral Calculator Work out the definite integral of f(x) from a to b with Simpson's rule. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+A scientific calculator handles the functions a basic calculator cannot: trigonometry, logarithms, powers, and roots. Enter an expression with the buttons or type it, then press equals. Trigonometry here uses degrees, so sin(30) is 0.5.
+Order of operations applies: powers first, then multiplication and division, then addition and subtraction, with parentheses overriding everything. So 2 + 3 × 4 is 14, while (2 + 3) × 4 is 20. The log button is base 10 (log 100 = 2) and ln is the natural logarithm (ln e = 1). The most common mistake on a scientific calculator is mixing up degrees and radians, so remember this one always works in degrees. The % key turns a number into a hundredth, so typing 15% gives 0.15, which is what you want inside a larger calculation. If you see Error, check for a missing closing parenthesis or an unsupported word first, since those cause most failures. Worked example: sin(45) is about 0.7071 and log(1000) is 3, so sin(45) + log(1000) equals 3.7071 . And 3^4 equals 81 .
+Frequently asked questions
+What can a scientific calculator do that a basic calculator cannot? A scientific calculator handles trig functions, logarithms, powers, and roots, which a basic calculator does not offer.
+Can I use this scientific calculator online for trigonometry? Yes. The calculator includes trig functions, so you can work out sines, cosines, and tangents alongside logs, powers, and roots.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Math Calculators Fraction Calculator Percentage Calculator Random Number Generator Triangle Calculator Standard Deviation Calculator Area Calculator Average Calculator Binary Calculator Circle Calculator Common Factor Calculator Confidence Interval Calculator Exponent Calculator Factor Calculator GCF Calculator Half-Life Calculator Hex Calculator LCM Calculator Log Calculator Long Division Calculator Matrix Calculator Mean, Median, Mode & Range Calculator Number Sequence Calculator P-Value Calculator Percent Error Calculator Percent Off Calculator Permutation & Combination Calculator Prime Factorization Calculator Probability Calculator Pythagorean Theorem Calculator Quadratic Formula Calculator Ratio Calculator Right Triangle Calculator Root Calculator Rounding Calculator Sample Size Calculator Scientific Notation Calculator Slope Calculator Statistics Calculator Surface Area Calculator Volume Calculator Z-Score Calculator Big Number Calculator Graphing Calculator Integral Calculator Derivative Calculator Algebra Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

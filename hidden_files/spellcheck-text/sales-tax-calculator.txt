@@ -1,0 +1,63 @@
+Sales Tax Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Sales Tax Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/sales-tax-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Financial Calculators
+Sales Tax Calculator
+Use this free sales tax calculator to calculate sales tax on a purchase price, or work backward from a price that already includes tax. Enter the price and the sales tax rate to see the sales tax and the total with tax. Enter your numbers below and the calculator shows your sales tax instantly.
+Price ($) Sales tax rate (%) Calculation Add tax to price Tax already included
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/sales-tax-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Mortgage Calculator Loan Calculator Auto Loan Calculator Interest Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Financial Calculators The Complete Guide to Personal Finance: Loans, Interest, Debt, and Savings Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Income Tax Calculator Estimate your 2026 federal income tax from income and filing status. Open Related Calculator → Mortgage Calculator Calculate your monthly mortgage payment with taxes, PMI, and amortization. Open Related Calculator → Take-Home Pay Calculator Work out take-home pay — gross salary minus taxes and deductions. Open Related Calculator → Interest Rate Calculator Find the interest rate on a loan from the amount, payment, and term. Open Related Calculator → Loan Calculator Calculate monthly payments, total paid, and total interest on any loan. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Sales tax is a percentage of the selling price: tax = price × rate, and the total is price + tax. A $100 item with 8% sales tax costs $108 at the register. To work backward from a price that already includes tax, divide by (1 + rate): $108 including 8% tax means the pre-tax price was $108 ÷ 1.08 = $100.
+Sales tax rates vary by state, county, and city, and some places charge no sales tax at all. Some goods, such as groceries or clothing, are exempt in some states. Always check the rate where the purchase happens. Always check whether a quoted price already includes tax, because the same sticker price can mean a different amount out of pocket depending on the answer. For online orders, the tax is usually based on where the item is delivered, not where the seller is located, so the rate can change with the shipping address. When a receipt shows tax on a discounted price, the tax is charged on what you actually paid, not the original price. Worked example: a $250 item at a 9.5% tax rate carries $23.75 of sales tax, for a total of $273.75 . Working backward, a $273.75 price that already includes 9.5% tax has a pre-tax price of $250.00 .
+Frequently asked questions
+How does the sales tax calculator work? Sales tax is a percentage of the selling price: tax equals price times rate, and the total is price plus tax. A $100 item with 8% sales tax costs $108 at the register.
+How do I work backward from a price that already includes tax? Divide by (1 + rate): $108 including 8% tax means the pre-tax price was $108 divided by 1.08, which is $100. The calculator shows Price Before Tax and Sales Tax Included in this mode.
+Is the sales tax rate the same everywhere? No. Sales tax rates vary by state, county, and city, and some places charge no sales tax at all. Some goods, such as groceries or clothing, are exempt in some states, so always check the rate where the purchase happens.
+How do I calculate my add tax to price? Enter the price, sales tax rate, and calculation, then click Calculate. The calculator shows your sales tax, and total with tax. Calculate sales tax on a purchase price, or work backward from a price that already includes tax.
+How do I calculate my tax included in price? Enter the price, sales tax rate, and calculation, then click Calculate. The calculator shows your sales tax, and total with tax. Calculate sales tax on a purchase price, or work backward from a price that already includes tax.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Financial Calculators Mortgage Calculator Loan Calculator Auto Loan Calculator Interest Calculator Payment Calculator Retirement Calculator Amortization Calculator Investment Calculator Inflation Calculator Finance Calculator Income Tax Calculator Compound Interest Calculator Salary Calculator Interest Rate Calculator Annuity Calculator Annuity Payout Calculator APR Calculator Budget Calculator College Cost Calculator Credit Card Calculator Credit Card Payoff Calculator Debt Consolidation Calculator Debt-to-Income Ratio Calculator Discount Calculator Future Value Calculator Personal Loan Calculator Present Value Calculator Loan Repayment Calculator Savings Calculator Simple Interest Calculator Student Loan Calculator Take-Home Pay Calculator EMI Calculator IBAN Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

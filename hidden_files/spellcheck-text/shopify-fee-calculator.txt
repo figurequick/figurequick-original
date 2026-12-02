@@ -1,0 +1,62 @@
+Shopify Fee & Profit Margin Calculator (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Shopify Fee Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/shopify-fee-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← E-Commerce & Seller Tools Calculators
+Shopify Fee Calculator
+Use this free Shopify fee calculator to see what Shopify Payments takes per order, including the monthly plan cost. Enter your sale price, costs, and orders per month to see the fee, net payout, and profit margin. Enter your numbers below and the calculator shows your platform fee instantly.
+Sale price ($) Shipping charged to buyer ($) Product cost / COGS ($) Your shipping cost ($) Orders per month Fee rate (%) Fixed fee per order ($) International card? No Yes Currency conversion? No Yes
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/shopify-fee-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. E-Commerce ROAS Calculator Etsy Fee Calculator Amazon FBA Fee Calculator eBay Fee Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in E-Commerce & Seller Tools Calculators The Complete Guide to E-Commerce Fees: eBay, Amazon, Etsy, and Shopify Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → eBay Fee Calculator See eBay’s Final Value Fee on every sale — and what you actually pocket. Open Related Calculator → Etsy Fee Calculator See your true Etsy take-home after listing, transaction, and payment fees. Open Related Calculator → Amazon FBA Fee Calculator See what Amazon takes from every sale before you launch or reprice a product. Open Related Calculator → Lemon Squeezy Fee Calculator See Lemon Squeezy’s Merchant of Record fee and your net on every sale. Open Related Calculator → Amazon vs eBay Seller Fee Calculator Compare Amazon’s 15% referral fee against eBay’s 13.6% Final Value Fee to see which nets more per order. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Every Shopify (Basic) sale loses two slices to fees: a percentage of the gross sale (sale price plus shipping charged to the buyer) and a fixed amount per order. Shopify Payments on the Basic plan costs 2.9% plus $0.30 per order, with no marketplace referral fee on your own store. An international card adds another 1.0%, and a currency conversion adds 1.5%. The fee is Fee = Gross × Rate% + Fixed Fee, so the fee grows with the sale price while the fixed amount stays the same. What reaches your bank is the net payout — gross minus the fee. Subtract your product cost and what you paid to ship, and you get net profit per order; multiply that by your monthly orders for monthly net profit. The Basic plan costs $39 a month, and that subscription comes off the monthly profit — so the plan only pays for itself once your volume covers it. On a $100 sale with $25 of product cost, Shopify (Basic) takes $3.20, leaving $71.80 of profit per order — $7,141.00 a month at 100 orders. If you need to receive an exact amount, work backwards: charge (Desired Net + Fixed Fee) ÷ (1 − Rate%). That reverse invoice amount is what to put on the invoice so the fee comes out of the buyer's payment instead of your margin. The comparison table runs the same sale through all twelve platforms, so check the monthly column, not just the per-order rate: a low headline rate can still lose at low volume, and a subscription plan only wins once your orders cover its monthly cost. Example: Sell an item for $100 with $25 of product cost and 100 orders a month: Shopify takes a $3.20 fee, leaving a $96.80 payout and $71.80 profit per order — $7,141.00 a month after the $39 subscription.
+Worked example: With the sale price of $100, the shipping charged to buyer of $0, the product cost / COGS of $25, the shipping cost of $0, the orders per month of 100, the fee rate of 2.9% and the fixed fee per order of $0.3, the platform fee is $3.20.
+Frequently asked questions
+What does Shopify Payments charge per order? The Shopify fee calculator uses Shopify Payments on the Basic plan at 2.9% plus $0.30 per order, with no marketplace referral fee on your own store.
+How does the monthly plan affect my profit? The Basic plan costs $39 a month, and that subscription comes off your monthly profit, not the per-order fee. The plan only pays for itself once your volume covers it.
+How much does Shopify take on a $100 sale? On a $100 sale with $25 of product cost, Shopify (Basic) takes $3.20, leaving $71.80 of profit per order before the monthly plan cost.
+How do I calculate my Shopify fee? Enter the sale price, shipping charged to buyer, product cost / cogs, shipping cost, orders per month, fee rate, fixed fee per order, international card?, and currency conversion?, then click Calculate. The calculator shows your platform fee, net payout, and net profit / order.
+Methodology: uses each platform’s published fee schedule as described in “How it works” above. Platforms change their fees — confirm the current schedule on the platform’s own site.
+Last reviewed 2026-11-21 · Built by Jacob Levy, Founder of FigureQuick.com
+More E-Commerce & Seller Tools Calculators E-Commerce ROAS Calculator Etsy Fee Calculator Amazon FBA Fee Calculator eBay Fee Calculator TikTok Shop Fee Calculator Gumroad Fee Calculator Lemon Squeezy Fee Calculator Shopify vs Etsy Fee & Profit Comparison Shopify vs Amazon Profit Margin Calculator Shopify vs TikTok Shop Margin Comparison Etsy vs eBay Fee & Profit Calculator Amazon vs eBay Seller Fee Calculator Gumroad vs Lemon Squeezy Fee Calculator Gumroad vs Shopify Profit Calculator E-Commerce Net Profit Margin Calculator All-in-One Marketplace Fee Comparison Digital Product Fee & Revenue Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

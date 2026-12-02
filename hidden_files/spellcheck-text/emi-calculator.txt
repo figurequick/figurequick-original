@@ -1,0 +1,63 @@
+EMI Calculator — Monthly Loan Payment (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+EMI Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/emi-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Financial Calculators
+EMI Calculator
+Use this free EMI calculator to work out your equated monthly installment on any loan. Enter the loan amount, annual interest rate, and tenure to see the monthly EMI, total interest, and total payment. Enter your numbers below and the calculator shows your monthly EMI instantly.
+Loan Amount ($) Annual Interest Rate (%) Loan Tenure (Months)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/emi-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Mortgage Calculator Loan Calculator Auto Loan Calculator Interest Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Financial Calculators The Complete Guide to Personal Finance: Loans, Interest, Debt, and Savings Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Loan Calculator Calculate monthly payments, total paid, and total interest on any loan. Open Related Calculator → Interest Rate Calculator Find the interest rate on a loan from the amount, payment, and term. Open Related Calculator → Mortgage Calculator Calculate your monthly mortgage payment with taxes, PMI, and amortization. Open Related Calculator → Amortization Calculator See the monthly payment and a year-by-year amortization schedule for any loan. Open Related Calculator → Interest Calculator Calculate simple interest or compound interest on savings or loans. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+EMI stands for equated monthly installment: the fixed amount you pay every month until the loan is cleared. It is worked out from the loan amount P, the monthly interest rate r, and the number of months n, with the formula EMI = P × r × (1 + r) n / ((1 + r) n − 1). The monthly rate is the annual rate divided by 12 and by 100, so a 7% annual rate is 0.005833 per month.
+Every EMI is part interest and part principal. Early in the loan most of the payment is interest, because the balance is at its largest; as the balance falls, more of each payment goes to principal. Total interest is the EMI times the number of months, minus the amount borrowed, and total payment is the EMI times the number of months.
+A longer tenure lowers the monthly EMI but raises the total interest sharply, because interest is charged for more months on a balance that falls more slowly. A larger down payment or a shorter tenure is the most direct way to cut the total interest. The same formula is used for home loans, personal loans, and auto loans, and for Indian loans the figures are in rupees. Worked example: a $20,000 loan at 7% annual interest over 60 months has a monthly rate of 0.005833, so the EMI is $396.02 a month. Over 60 months that is $23,761.44 in total, of which $3,761.44 is interest.
+Frequently asked questions
+What is EMI? EMI is the equated monthly installment: the fixed amount you pay every month until a loan is cleared. Every EMI is part interest and part principal, and the split changes as the balance falls.
+How does the EMI calculator work? EMI = P × r × (1 + r)^n / ((1 + r)^n − 1), where P is the loan amount, r is the monthly interest rate (annual rate divided by 12 and by 100), and n is the number of months.
+Does a longer loan tenure lower my EMI? Yes, a longer tenure lowers the monthly EMI, but it raises the total interest sharply because interest is charged for more months. A shorter tenure or a larger down payment cuts the total interest.
+How do I calculate my home loan and EMI? Enter the loan amount, annual interest rate, and loan tenure, then click Calculate. The calculator shows your monthly EMI, total interest, and total payment. Free EMI calculator: work out your equated monthly installment on any loan from the amount, interest rate, and tenure — plus total interest and total payment.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-21 · Built by Jacob Levy, Founder of FigureQuick.com
+More Financial Calculators Mortgage Calculator Loan Calculator Auto Loan Calculator Interest Calculator Payment Calculator Retirement Calculator Amortization Calculator Investment Calculator Inflation Calculator Finance Calculator Income Tax Calculator Compound Interest Calculator Salary Calculator Interest Rate Calculator Sales Tax Calculator Annuity Calculator Annuity Payout Calculator APR Calculator Budget Calculator College Cost Calculator Credit Card Calculator Credit Card Payoff Calculator Debt Consolidation Calculator Debt-to-Income Ratio Calculator Discount Calculator Future Value Calculator Personal Loan Calculator Present Value Calculator Loan Repayment Calculator Savings Calculator Simple Interest Calculator Student Loan Calculator Take-Home Pay Calculator IBAN Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

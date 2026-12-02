@@ -1,0 +1,63 @@
+Surface Area Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Surface Area Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/surface-area-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Math Calculators
+Surface Area Calculator
+Use this free surface area calculator to find the surface area of a cube, rectangular box, sphere, or cylinder. Pick the shape, enter the dimensions it needs, and get the total outside area in square units. Enter your numbers below and the calculator shows your surface area instantly.
+Shape Cube Rectangular box Sphere Cylinder Length (cm) Width (cm) Height (cm) Radius (cm)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/surface-area-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Scientific Calculator Fraction Calculator Percentage Calculator Random Number Generator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Math Calculators The Complete Guide to Everyday Math: Percentages, Algebra, Geometry, and Statistics Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Area Calculator Find the area of rectangles, triangles, squares, and parallelograms. Open Related Calculator → Volume Calculator Find the volume of cubes, boxes, spheres, cylinders, and cones. Open Related Calculator → Percentage Calculator Find percentages, percent of a number, and percent change. Open Related Calculator → Triangle Calculator Solve any triangle: all sides, angles, area, and perimeter. Open Related Calculator → Slope Calculator Find the slope and equation of the line through two points. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Surface area is the total area of the outside of a solid shape, and each shape has its own formula. A cube has six identical square faces, so its area is 6 times the side squared. A rectangular box adds up its three pairs of faces: 2(lw + lh + wh). A sphere is 4πr², and a cylinder is 2πr(r + h), which covers the two round ends plus the curved side unrolled into a rectangle.
+Only the dimensions the shape needs matter. A cube uses just its length, a sphere just its radius, and a box or cylinder uses the rest. Enter the numbers in the same unit, and the answer comes back in square units of that unit.
+A practical use is working out how much material a job needs. Paint, wrapping paper, and sheet metal are all bought by area, so the surface area of the box, tank, or ball you are covering tells you how much to buy — with a little extra for overlap and waste.
+Example: A cube with a side of 3 has a surface area of 54.00.
+Worked example: With the shape of Cube, the length (cm) of 3, the width (cm) of 3, the height (cm) of 3 and the radius (cm) of 3, the surface area is 54.00.
+Frequently asked questions
+What is surface area? Surface area is the total area of the outside of a solid shape. A cube has six identical square faces, so its area is 6 times the side squared. A sphere is 4 times pi times r squared, and a cylinder is 2 times pi times r times r plus h.
+Which dimensions does each shape need? A cube uses just its length, a sphere just its radius, and a box or cylinder uses the rest. Enter the numbers in the same unit, and the surface area calculator gives the answer back in square units of that unit.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Math Calculators Scientific Calculator Fraction Calculator Percentage Calculator Random Number Generator Triangle Calculator Standard Deviation Calculator Area Calculator Average Calculator Binary Calculator Circle Calculator Common Factor Calculator Confidence Interval Calculator Exponent Calculator Factor Calculator GCF Calculator Half-Life Calculator Hex Calculator LCM Calculator Log Calculator Long Division Calculator Matrix Calculator Mean, Median, Mode & Range Calculator Number Sequence Calculator P-Value Calculator Percent Error Calculator Percent Off Calculator Permutation & Combination Calculator Prime Factorization Calculator Probability Calculator Pythagorean Theorem Calculator Quadratic Formula Calculator Ratio Calculator Right Triangle Calculator Root Calculator Rounding Calculator Sample Size Calculator Scientific Notation Calculator Slope Calculator Statistics Calculator Volume Calculator Z-Score Calculator Big Number Calculator Graphing Calculator Integral Calculator Derivative Calculator Algebra Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

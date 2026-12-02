@@ -1,0 +1,66 @@
+Mulch Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Mulch Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/mulch-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Construction & Home Improvement Calculators
+Mulch Calculator
+Use this free mulch calculator to work out how much mulch a garden bed needs. Enter the length, width, and depth to find the volume in cubic feet and cubic yards, and how many 2 cubic foot bags to buy. Enter your numbers below and the calculator shows your volume (cubic feet) instantly.
+Length (ft) Width (ft) Depth (in)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/mulch-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Roofing Calculator Flooring & Tile Calculator BTU Calculator Electricity Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Construction & Home Improvement Calculators The Complete Guide to Construction Costs: Concrete, Roofing, Flooring, and More Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Gravel Calculator Find how much gravel a driveway, path, or patio needs. Open Related Calculator → Square Footage Calculator Find the area of a room or plot in square feet, yards, and acres. Open Related Calculator → Flooring & Tile Calculator Net room area, waste allowance, full cartons to buy, and installed cost for flooring or tile. Open Related Calculator → BTU Calculator Work out how many BTUs a room needs to heat or cool it. Open Related Calculator → Stair Calculator Plan a staircase: riser count, riser height, treads, and total run. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Mulch is sold by volume, in bulk by the cubic yard or in bags that usually hold 2 cubic feet each. Multiply the bed's length by its width to get the area, then multiply by the depth — converted from inches to feet by dividing by 12 — to get cubic feet. Divide by 27 for cubic yards, or divide by 2 and round up for the number of standard 2 cubic foot bags.
+The bag count is rounded up because you cannot buy part of a bag, and it is better to have a little mulch left over than to run short halfway through a bed. If your bags are a different size, divide the cubic feet by that bag size instead.
+For most garden beds, a depth of 2 to 3 inches is enough to hold in moisture and keep weeds down. Piling mulch deeper than 4 inches, or heaping it against the trunk of a tree or shrub, can trap too much moisture and cause rot, so keep it a few inches away from stems and trunks.
+Example: A 20-foot by 10-foot bed mulched 3 inches deep needs 50.00 cubic feet of mulch, or 1.85 cubic yards — 25 bags of 2 cubic feet each.
+Worked example: With the length (ft) of 20, the width (ft) of 10 and the depth (in) of 3, the volume (cubic feet) is 50.00.
+Frequently asked questions
+How much mulch do I need for a garden bed? Enter the bed's length, width, and depth and the calculator shows the volume in cubic feet and cubic yards, plus the number of standard 2 cubic foot bags, rounded up.
+How deep should mulch be? A depth of 2 to 3 inches is enough for most garden beds to hold in moisture and keep weeds down. Keep mulch a few inches away from the stems and trunks of plants.
+How many bags of mulch do I need? The mulch calculator divides the cubic feet by 2, the size of a standard bag, and rounds up. If your bags are a different size, divide the cubic feet by that bag size instead.
+How do I calculate the yards of mulch? Enter the length, width, and depth, then click Calculate. The calculator shows your volume (cubic feet), volume (cubic yards), and bags needed (2 cu ft bags). Work out how much mulch you need for a garden bed from its length, width, and depth, in cubic feet, cubic yards, and standard 2 cubic foot bags.
+How do I calculate my cubic feet for mulch? Enter the length, width, and depth, then click Calculate. The calculator shows your volume (cubic feet), volume (cubic yards), and bags needed (2 cu ft bags). Work out how much mulch you need for a garden bed from its length, width, and depth, in cubic feet, cubic yards, and standard 2 cubic foot bags.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Construction & Home Improvement Calculators Roofing Calculator Flooring & Tile Calculator BTU Calculator Electricity Calculator Gravel Calculator Square Footage Calculator Stair Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

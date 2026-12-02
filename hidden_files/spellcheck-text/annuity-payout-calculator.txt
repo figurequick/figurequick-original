@@ -1,0 +1,65 @@
+Annuity Payout Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Annuity Payout Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/annuity-payout-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Financial Calculators
+Annuity Payout Calculator
+Use this free annuity payout calculator to turn a lump sum into a steady payout. Enter the lump sum, interest rate, and payout period in this lump sum to monthly payout calculator to see the payment per period, total payouts, and interest earned. Enter your numbers below and the calculator shows your payout per period instantly.
+Present Value / Lump Sum ($) Annual Interest Rate (%) Payout Period (years) Payments Per Year Monthly Quarterly Annually
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/annuity-payout-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Mortgage Calculator Loan Calculator Auto Loan Calculator Interest Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Financial Calculators The Complete Guide to Personal Finance: Loans, Interest, Debt, and Savings Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Mortgage Calculator Calculate your monthly mortgage payment with taxes, PMI, and amortization. Open Related Calculator → Loan Calculator Calculate monthly payments, total paid, and total interest on any loan. Open Related Calculator → Interest Rate Calculator Find the interest rate on a loan from the amount, payment, and term. Open Related Calculator → Interest Calculator Calculate simple interest or compound interest on savings or loans. Open Related Calculator → Retirement Calculator Estimate your retirement savings from current savings, contributions, and return. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+An annuity payout turns a lump sum into a level payment each period. The payment is PMT = PV × r / (1 − (1 + r)^−n), where PV is the lump sum, r is the rate per period, and n is the number of payments. It is the same formula a loan uses, run in reverse: the lump sum is drawn down while the remaining balance keeps earning interest.
+Total Payouts is the payment times the number of payments, and Total Interest Earned is that total minus the starting lump sum — the extra money the balance earned while it was being paid out. A higher rate or a longer payout period raises the total interest, while a shorter period raises each individual payment.
+Use it to sanity-check a retirement income plan: a $250,000 lump sum at 5% paid monthly over 20 years gives about $1,650 a month. Stretching the same lump sum over 30 years lowers the monthly payout, so match the payout period to how long the money actually needs to last.
+Example: A $100,000 lump sum at 4% paid out once a year over 15 years gives $8,994.11 a year, for $134,911.65 in total payouts including $34,911.65 of interest.
+Worked example: With the present value / lump sum of $250,000, the annual interest rate of 5%, the payout period (years) of 20 and the payments per year of Monthly, the payout per period is $1,649.89.
+Frequently asked questions
+How does this annuity payout calculator work out my payout? The calculator uses PMT = PV x r / (1 - (1 + r)^-n), where PV is the lump sum, r is the rate per period, and n is the number of payments. The remaining balance keeps earning interest while it is paid out.
+What does Total Interest Earned mean here? Total Interest Earned is Total Payouts minus the starting lump sum. It is the extra money the balance earned while it was being drawn down over the payout period.
+Does a longer payout period mean smaller payments? Yes. Spreading the same lump sum over more years lowers each payment, while a shorter period raises each payment and lowers the total interest earned.
+How do I calculate my lump sum annuity payout? Enter the present value / lump sum, annual interest rate, payout period, and payments per year, then click Calculate. The calculator shows your payout per period, total payouts, and total interest earned. Turn a lump sum into a steady payout: work out the payment each period, the total paid out, and the interest earned.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Financial Calculators Mortgage Calculator Loan Calculator Auto Loan Calculator Interest Calculator Payment Calculator Retirement Calculator Amortization Calculator Investment Calculator Inflation Calculator Finance Calculator Income Tax Calculator Compound Interest Calculator Salary Calculator Interest Rate Calculator Sales Tax Calculator Annuity Calculator APR Calculator Budget Calculator College Cost Calculator Credit Card Calculator Credit Card Payoff Calculator Debt Consolidation Calculator Debt-to-Income Ratio Calculator Discount Calculator Future Value Calculator Personal Loan Calculator Present Value Calculator Loan Repayment Calculator Savings Calculator Simple Interest Calculator Student Loan Calculator Take-Home Pay Calculator EMI Calculator IBAN Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

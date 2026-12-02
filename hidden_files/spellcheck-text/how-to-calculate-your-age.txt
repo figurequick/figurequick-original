@@ -1,0 +1,31 @@
+How to Calculate Your Age — FigureQuick
+Home All Calculators About Media Kit Disclosure
+← Other Calculators
+How to Calculate Your Age
+Age is counted in calendar years, months, and days: a year counts when the birthday passes, and months count from the day of the month you were born on. Born May 15, 1990, you are 36 years and 6 months old on November 15, 2026.
+By Jacob Levy, Founder of FigureQuick.com · Last reviewed 2026-11-19
+The calendar rule
+Age is the time between a date of birth and today, counted in calendar years, months, and days. A year counts when the birthday passes, and months count from the day of the month the person was born on. Someone born on May 15 is exactly 36 years and 6 months old on November 15, because the birthday in May has passed and six months have passed since then. It is not simply the difference between the years: someone born in December 1990 is still 35 in November 2026, because their 36th birthday has not arrived yet.
+Days lived and leap years
+The total days lived is the exact day count between the date of birth and today, which is why it is not simply years times 365: leap years add extra days. A leap year is a year divisible by 4, except century years, which must be divisible by 400 — so 2024 was a leap year, 2000 was one, and 2100 will not be. The extra day, February 29, falls inside any long enough span and adds a day to the total. That is also why two people born a year apart can differ by 365 or 366 days lived, depending on whether a February 29 fell between their birthdays.
+Born on February 29
+Someone born on February 29 has a birthday only in leap years. In other years, the birthday is counted on February 28 or March 1, depending on the convention used — different countries and different systems choose differently, and there is no single universal rule. For age in whole years, the convention rarely matters: the person turns a year older on the day their birthday is counted, whichever of the two days it is.
+Worked example: born May 15, 1990
+On November 15, 2026, a person born on May 15, 1990 is 36 years, 6 months, and 0 days old. They have lived 13,333 days, and their next birthday — May 15, 2027 — is 181 days away. The Age Calculator reproduces this example exactly: enter the date of birth and it returns the age in years, months, and days, the total days lived, and the days until the next birthday. It can also work out an age on a specific date in the past or the future, using the same calendar rule — useful for checking an age on a date that matters, like a retirement date or a school enrollment date.
+Use this calculator with clients → White-label.
+Counting between dates
+The same calendar arithmetic answers nearby questions. The Date Calculator adds or subtracts days from a date — January 1 plus 100 days is April 11 — and finds the days between two dates. The Day Counter Calculator counts the exact days between two dates and gives the same span in weeks: January 1 to January 31 is 30 days, or 4.29 weeks. See also the pillar guide The Complete Guide to Everyday Numbers: Age, Dates, Time, Grades, and Conversions .
+Frequently asked questions
+How do I calculate how old I am? Subtract your date of birth from today's date in calendar years, months, and days: a year counts when your birthday passes, and months count from the day of the month you were born on. Someone born on May 15, 1990 is 36 years, 6 months, and 0 days old on November 15, 2026. The Age Calculator works it out exactly, including leap years.
+How do I find out how old someone is? You need their date of birth and the date you want the age on. Count the full years since the birthday, then the months and days since the last birthday. The Age Calculator has an 'age at this date' field for checking an age on a specific day in the past or the future.
+What if I was born on February 29? Your birthday falls only in leap years. In other years it is counted on February 28 or March 1, depending on the convention used. For age in whole years, the convention rarely matters: you turn a year older on the day your birthday is counted.
+How many days have I lived? Count the exact days from your date of birth to today, including leap days. Someone born on May 15, 1990 has lived 13,333 days as of November 15, 2026. The Age Calculator returns the total days lived alongside the age in years, months, and days.
+More Other Calculators Age Calculator Date Calculator Day Counter Calculator Time Card Calculator Currency Calculator Conversion Calculator Concrete Calculator
+← Back to all calculators
+Home About Contact FTC Affiliate Disclosure Privacy Policy Terms White-Label Calculators
+Financial Calculators Fitness & Health Calculators Math Calculators Other Calculators
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

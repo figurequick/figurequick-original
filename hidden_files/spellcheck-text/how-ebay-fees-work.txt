@@ -1,0 +1,36 @@
+How eBay Fees Work — FigureQuick
+Home All Calculators About Media Kit Disclosure
+← E-Commerce & Seller Tools Calculators
+How eBay Fees Work
+eBay charges a Final Value Fee of 13.6% for most categories plus $0.40 per order, on the sale price plus any shipping charged to the buyer. On a $100 sale that is a $14.00 fee, and eBay charges no monthly subscription. This guide works through the fee, the payout, and the profit, step by step.
+By Jacob Levy, Founder of FigureQuick.com · Last reviewed 2026-11-19
+The final value fee
+Every eBay Managed Payments sale loses two slices to fees: a percentage of the gross sale and a fixed amount per order. eBay's Final Value Fee is 13.6% for most categories plus $0.40 per order. The fee is Fee = Gross × Rate% + Fixed Fee, so the fee grows with the sale price while the fixed amount stays the same. The Final Value Fee rate varies by category, so 13.6% is the rate for most categories, not a universal one — check the category rate before pricing an item in a specialist category. The flat model also cannot capture the lower 2.35% tier on the portion of a sale over $7,500, the $0.30 per-order fee on orders of $10 or less, or the $0.35 insertion fee once free listings are used up.
+What counts as the gross sale
+Gross is the sale price plus any shipping charged to the buyer. The percentage is charged on that combined figure, so the shipping billed to the customer is charged a fee as well as the price. Offering free shipping keeps the fee base to the price alone, which is one more reason sellers weigh free shipping against charging for it. What reaches the bank is the net payout — gross minus the fee. Subtract the product cost and the shipping paid to the carrier, and the result is net profit per order.
+Worked example: a $60 item with $8 shipping
+Sell an item for $60, charge the buyer $8 for shipping, with a $20 product cost and $6 paid to ship it. The gross sale is $60 + $8 = $68. The fee is $68 × 13.6% + $0.40 = $9.25 + $0.40 = $9.65. The payout is $68 − $9.65 = $58.35, and the profit is $58.35 − $20 − $6 = $32.35 per order. At 100 orders a month that is $3,235.00 of monthly profit. The eBay Fee Calculator reproduces this example exactly — enter the same price, shipping charged, product cost, shipping paid, and order volume and it returns the same $9.65 fee and $32.35 profit.
+International sales and currency conversion
+An international sale adds another 1.65% to the rate, and a currency conversion adds 3.25%. On the same $68 gross sale, an international card makes the fee $68 × 15.25% + $0.40 = $10.37 + $0.40 = $10.77, which is $1.12 more than the domestic fee of $9.65. The surcharges stack with the base rate, so an international sale that also converts currency is charged the base rate plus both surcharges. Check where the buyer is and what currency they pay in before quoting a price that assumes the domestic rate.
+No monthly subscription
+eBay has no monthly subscription, so monthly profit is simply per-order profit times orders. That makes eBay straightforward to compare against subscription platforms: there is no fixed monthly cost to cover before the first order is profitable. The trade-off is the per-order rate — 13.6% is higher than Etsy's 9.5% combined rate and far higher than Shopify Payments at 2.9%, which is why the comparison calculators matter. The Amazon vs eBay Seller Fee Calculator and the Etsy vs eBay Fee & Profit Calculator run the same sale through each platform so the monthly column, not just the headline rate, can be compared.
+Working backwards: the reverse invoice
+If an exact amount needs to be received, work backwards: charge (Desired Net + Fixed Fee) ÷ (1 − Rate%). To net $50 after eBay's 13.6% plus $0.40 fee, charge ($50 + $0.40) ÷ (1 − 0.136) = $50.40 ÷ 0.864 = $58.33. Check it: $58.33 × 13.6% = $7.93, plus $0.40 is a $8.33 fee, and $58.33 − $8.33 = $50.00 net. That reverse invoice amount is what to put on the listing so the fee comes out of the buyer's payment instead of the margin. The eBay Fee Calculator runs the same calculation for any target amount.
+Use this calculator with clients → White-label.
+For the full comparison of eBay against Amazon, Etsy, and Shopify, see The Complete Guide to E-Commerce Fees: eBay, Amazon, Etsy, and Shopify .
+Sources and methodology
+The eBay rates in this guide are the ones the eBay Fee Calculator states, from eBay's published fee schedule: a Final Value Fee of 13.6% for most categories plus $0.40 per order, with +1.65% for international cards and +3.25% for currency conversion. Both worked examples ($68 gross sale and the $50 reverse invoice) were re-computed in Python against those rates. eBay changes its fees — confirm the current schedule on eBay's own site before pricing. This guide is educational: it describes what the calculator computes, not advice about what to sell or where to sell it. Last reviewed 2026-11-19.
+Frequently asked questions
+What percentage does eBay take from a sale? eBay's Final Value Fee is 13.6% for most categories plus $0.40 per order under eBay Managed Payments. The rate varies by category, so check the category rate before pricing. An international sale adds 1.65% and a currency conversion adds 3.25%.
+Does eBay charge fees on shipping? Yes. The fee percentage is charged on the gross sale, which is the sale price plus any shipping charged to the buyer. On a $60 item with $8 shipping charged, the fee is charged on $68, not $60. Offering free shipping keeps the fee base to the price alone.
+How much does eBay take on a $100 sale? On a $100 sale with no shipping charged, eBay takes $100 × 13.6% + $0.40 = $14.00, leaving an $86.00 payout. With a $25 product cost, the profit is $61.00 per order.
+Does eBay charge a monthly fee? No. eBay charges no monthly subscription, so monthly profit is simply per-order profit times the number of orders. That is different from Amazon's $39.99 Professional plan and Shopify's $39 Basic plan, which are charged every month whether anything sells or not.
+More E-Commerce & Seller Tools Calculators eBay Fee Calculator Etsy Fee Calculator Amazon vs eBay Seller Fee Calculator The Complete Guide to E-Commerce Fees: eBay, Amazon, Etsy, and Shopify
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms White-Label Calculators
+Financial Calculators Fitness & Health Calculators Math Calculators Other Calculators
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

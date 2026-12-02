@@ -1,0 +1,67 @@
+Auto Loan Payment Calculator (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Auto Loan Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/auto-loan-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Financial Calculators
+Auto Loan Calculator
+Use this free auto loan calculator to work out your monthly car payment from the amount actually financed, not just the sticker price. Enter the vehicle price, down payment, trade-in, APR, and term, and the car payment calculator shows your monthly payment and total loan interest. Enter your numbers below and the calculator shows your monthly car payment instantly.
+Vehicle Negotiated Price ($) Cash Down Payment ($) Trade-In Vehicle Value ($) Loan Payoff Owed on Trade-In ($) Auto Loan APR (%) Loan Term (Months) 36 Months (3 Years) 48 Months (4 Years) 60 Months (5 Years) 72 Months (6 Years) 84 Months (7 Years) Sales Tax & Registration Fees (%)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/auto-loan-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Auto Refinance Calculator Loan Calculator Payment Calculator Amortization Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Financial Calculators The Complete Guide to Personal Finance: Loans, Interest, Debt, and Savings Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Mortgage Calculator Calculate your monthly mortgage payment with taxes, PMI, and amortization. Open Related Calculator → Loan Calculator Calculate monthly payments, total paid, and total interest on any loan. Open Related Calculator → Interest Rate Calculator Find the interest rate on a loan from the amount, payment, and term. Open Related Calculator → Amortization Calculator See the monthly payment and a year-by-year amortization schedule for any loan. Open Related Calculator → Interest Calculator Calculate simple interest or compound interest on savings or loans. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Your car payment is set by the amount actually financed, not the sticker price. The amount financed is the negotiated price plus sales tax — charged on the price after any trade-in credit in most states — minus your cash down payment and any positive equity in the trade-in. If you owe more on the trade-in than it is worth, that negative equity is rolled into the new loan instead.
+The monthly payment uses the standard loan formula, M = P × r / (1 − (1 + r) −n ), with P as the financed amount, r as the monthly APR, and n as the number of months. Total interest is the monthly payment times the number of months, minus the amount financed.
+A longer term lowers the monthly payment but raises the total interest sharply, and can leave you owing more than the car is worth for years. A bigger down payment or a trade-in with real equity is the most direct way to cut both the payment and the interest. Settle the vehicle price before you talk about monthly payments: a dealer can hit almost any payment target by stretching the term, while the total interest quietly climbs. Negative equity is the other trap to watch, because rolling an old loan balance into a new one means you start out owing more than the car is worth. A pre-approval from your own bank gives you a rate to compare against the dealer's offer. Worked example: a $30,000 car with $3,000 down and a trade-in worth $5,000 against a $4,000 payoff leaves $1,000 of trade equity. Sales tax of 6% on the $25,000 after the trade-in credit is $1,500, so the amount financed is $27,500.00 . At 7% APR over 60 months the payment is $544.53 a month and the total interest is $5,171.98 .
+Frequently asked questions
+How is the amount financed worked out? The amount financed is the negotiated price plus sales tax, charged on the price after any trade-in credit in most states, minus your cash down payment and any positive equity in the trade-in. If you owe more on the trade-in than it is worth, that negative equity is rolled into the new loan instead.
+How does the loan term affect my car payment? A longer term lowers the monthly payment but raises the total interest sharply, and it can leave you owing more than the car is worth for years. A bigger down payment or a trade-in with real equity is the most direct way to cut both the payment and the interest.
+How is total loan interest calculated? Total interest is the monthly payment times the number of months, minus the amount financed. The monthly payment uses the standard loan formula, with the financed amount, the monthly APR, and the number of months.
+Is this a car loan calculator? Yes — this auto loan calculator is a car loan calculator: it works out your monthly car payment from the amount actually financed, including trade-in equity and sales tax, not just the sticker price.
+How do I calculate my auto loan? Enter the vehicle negotiated price, cash down payment, trade-in vehicle value, loan payoff owed on trade-in, auto loan APR, loan term, and sales tax & registration fees, then click Calculate. The calculator shows your monthly car payment, total amount financed, and total loan interest.
+How do I calculate my auto finance rate? Enter the vehicle negotiated price, cash down payment, trade-in vehicle value, loan payoff owed on trade-in, auto loan APR, loan term, and sales tax & registration fees, then click Calculate. The calculator shows your monthly car payment, total amount financed, and total loan interest. A pre-approval from your own bank gives you a rate to compare against the dealer's offer.
+How do I calculate my vehicle loan interest? Enter the vehicle negotiated price, cash down payment, trade-in vehicle value, loan payoff owed on trade-in, auto loan APR, loan term, and sales tax & registration fees, then click Calculate. The calculator shows your monthly car payment, total amount financed, and total loan interest. Total interest is the monthly payment times the number of months, minus the amount financed.
+What is APR? At 7% APR over 60 months the payment is $544.53 a month and the total interest is $5,171.98.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Financial Calculators Mortgage Calculator Loan Calculator Interest Calculator Payment Calculator Retirement Calculator Amortization Calculator Investment Calculator Inflation Calculator Finance Calculator Income Tax Calculator Compound Interest Calculator Salary Calculator Interest Rate Calculator Sales Tax Calculator Annuity Calculator Annuity Payout Calculator APR Calculator Budget Calculator College Cost Calculator Credit Card Calculator Credit Card Payoff Calculator Debt Consolidation Calculator Debt-to-Income Ratio Calculator Discount Calculator Future Value Calculator Personal Loan Calculator Present Value Calculator Loan Repayment Calculator Savings Calculator Simple Interest Calculator Student Loan Calculator Take-Home Pay Calculator EMI Calculator IBAN Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

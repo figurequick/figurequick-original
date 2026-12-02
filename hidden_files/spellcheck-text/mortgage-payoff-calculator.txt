@@ -1,0 +1,69 @@
+Mortgage Payoff Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Mortgage Payoff Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/mortgage-payoff-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Real Estate & Mortgages Calculators
+Mortgage Payoff Calculator
+Use this free mortgage payoff calculator to see how extra monthly payments shorten your mortgage. Enter your balance, rate, and extra payment to find your new payoff date and total interest saved in seconds. Enter your numbers below and the calculator shows your new monthly payment instantly.
+Current Mortgage Balance ($) Interest Rate (APR) (%) Years Left on Mortgage Extra Payment Each Month ($)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/mortgage-payoff-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Rental Property ROI Calculator Mortgage Refinance Calculator House Flipping Calculator Down Payment Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Real Estate & Mortgages Calculators The Complete Guide to Mortgage Costs and Home Buying Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → HELOC Calculator See how much you can borrow with a HELOC and what each phase of the loan costs. Open Related Calculator → Home Equity Loan Calculator Work out your home equity loan payment, total interest, and combined loan-to-value. Open Related Calculator → FHA Loan Calculator Work out your FHA loan payment, including the upfront MIP and monthly MIP. Open Related Calculator → Down Payment Calculator See what your down payment buys you: loan size, LTV, and PMI, at any percentage. Open Related Calculator → Mortgage Refinance Calculator See how much refinancing saves each month and when the closing costs pay for themselves. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Every mortgage payment is split between interest and principal, and the interest is always charged on the balance that is left. An extra payment goes straight to principal, so it shrinks the balance that all future interest is charged on. The effect compounds month after month, which is why a modest extra payment can cut years off a loan: $200 extra a month on a $300,000 mortgage at 6.5% with 25 years left pays it off 57 months early and saves about $68,042 in interest.
+The calculation runs a month-by-month simulation. It starts from the standard payment M = P × r / (1 − (1 + r) −n ), adds your extra payment, then steps forward: each month adds one month of interest to the balance and subtracts the full payment, until the balance reaches zero. The months saved are the original remaining months minus the simulated months, and the interest saved is the interest on the original schedule minus the interest in the simulation.
+Extra payments help most early in the loan, when the balance is biggest and most of each payment is interest. The same $200 a month saves far less on a loan with only a few years left, because there is less future interest left to avoid. Before committing to extra payments, make sure the lender applies them to principal and that you still keep an emergency fund — money sent to the mortgage is hard to get back.
+Example: On a $300,000 mortgage at 6.5% with 25 years left, adding $200 extra each month raises the payment to $2,225.62, pays the loan off in 20 years and 3 months — 57 months early — and saves $68,041.94 in interest.
+Worked example: With the current mortgage balance of $300,000, the interest rate (APR) of 6.5%, the years left on mortgage of 25 and the extra payment each month of $200, the new monthly payment is $2,225.62.
+Frequently asked questions
+How does a mortgage payoff calculator show extra payments saving interest? An extra payment goes straight to principal, so it shrinks the balance that all future interest is charged on. The calculator runs a month-by-month simulation and shows the months saved and total interest saved.
+How much faster will I pay off my mortgage? Enter your balance, rate, years left, and extra monthly payment. The calculator shows your new payoff time, the months saved, and your new monthly payment.
+What if I make no extra payment? With no extra payment the payoff time is the same as the years left on the mortgage and the interest saved is zero. The calculator shows that so you can compare it with any extra payment amount.
+How do I calculate my early pay off mortgage? Enter the current mortgage balance, interest rate, years left on mortgage, and extra payment each month, then click Calculate. The calculator shows your new monthly payment, time to pay off, and months saved. The effect compounds month after month, which is why a modest extra payment can cut years off a loan: $200 extra a month on a $300,000 mortgage at 6.5% with 25 years left pays it off 57 months early and saves about $68,042 in interest.
+How do I calculate my mortgage early payoff? Enter the current mortgage balance, interest rate, years left on mortgage, and extra payment each month, then click Calculate. The calculator shows your new monthly payment, time to pay off, and months saved. The effect compounds month after month, which is why a modest extra payment can cut years off a loan: $200 extra a month on a $300,000 mortgage at 6.5% with 25 years left pays it off 57 months early and saves about $68,042 in interest.
+How do I calculate my loan payoff estimator? Enter the current mortgage balance, interest rate, years left on mortgage, and extra payment each month, then click Calculate. The calculator shows your new monthly payment, time to pay off, and months saved. The effect compounds month after month, which is why a modest extra payment can cut years off a loan: $200 extra a month on a $300,000 mortgage at 6.5% with 25 years left pays it off 57 months early and saves about $68,042 in interest.
+How do I calculate my mortgage payment pay extra? Enter the current mortgage balance, interest rate, years left on mortgage, and extra payment each month, then click Calculate. The calculator shows your new monthly payment, time to pay off, and months saved. See how extra monthly payments shorten your mortgage, how many months you save, and how much interest you avoid paying.
+How do I calculate my mortgage payoff faster? Enter the current mortgage balance, interest rate, years left on mortgage, and extra payment each month, then click Calculate. The calculator shows your new monthly payment, time to pay off, and months saved. Find out how much faster your mortgage disappears with extra monthly payments.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Real Estate & Mortgages Calculators Rental Property ROI Calculator Mortgage Refinance Calculator House Flipping Calculator Down Payment Calculator FHA Loan Calculator HELOC Calculator Home Equity Loan Calculator House Affordability Calculator Rent Calculator Rent vs Buy Calculator VA Mortgage Calculator Stamp Duty Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

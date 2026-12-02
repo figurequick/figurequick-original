@@ -1,0 +1,65 @@
+Lean Body Mass Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Lean Body Mass Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/lean-body-mass-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Fitness & Health Calculators
+Lean Body Mass Calculator
+Use this free lean body mass calculator to estimate your lean mass in kilograms from weight, height, and sex. Enter your weight and height in this lbm calculator to see your lean body mass, body fat mass, and body fat percentage. Enter your numbers below and the calculator shows your lean body mass instantly.
+Body weight (kg) Height (cm) Sex Male Female
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/lean-body-mass-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. BMI Calculator Calorie Calculator Body Fat Calculator BMR Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Fitness & Health Calculators The Complete Guide to Fitness and Health: BMI, Calories, and Training Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Body Fat Calculator Estimate body fat percentage with the U.S. Navy tape-measure method. Open Related Calculator → BMR Calculator Calculate the calories your body burns at rest each day. Open Related Calculator → BMI Calculator Calculate your Body Mass Index and see your weight category. Open Related Calculator → Ideal Weight Calculator Find your ideal weight and healthy weight range for your height. Open Related Calculator → Calorie Calculator Your maintenance calories, resting BMR, daily macro targets, and 12-week weight projection from the Mifflin-St Jeor equation. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Lean body mass is everything in your body except fat: muscle, bone, water, and organs. This calculator uses the Boer formula. For men, lean mass = 0.407 × weight in kg + 0.267 × height in cm − 19.2. For women, it is 0.252 × weight in kg + 0.473 × height in cm − 48.3.
+Body fat mass is simply your total weight minus lean body mass, and body fat percentage is that fat mass divided by total weight. An 80 kg man at 180 cm has about 61.4 kg of lean mass, leaving about 18.6 kg of fat, or 23.2% body fat.
+Lean mass is useful for tracking progress: if your weight stays the same but your lean mass rises, you have swapped fat for muscle. Treat the numbers as estimates — the Boer formula is a population estimate, not a body scan, and it works best for adults of average build.
+Example: A woman weighing 65 kg at 165 cm tall has an estimated lean body mass of 46.1 kg, leaving 18.9 kg of body fat, or 29.0%.
+Worked example: With the body weight (kg) of 80, the height (cm) of 180 and the sex of Male, the lean body mass is 61.4 kg.
+Frequently asked questions
+How is lean body mass calculated? The lean body mass calculator uses the Boer formula, which combines weight in kilograms and height in centimeters with different numbers for men and women. Body fat mass is total weight minus lean body mass.
+What is the difference between lean mass and body fat percentage? Lean body mass is everything except fat: muscle, bone, water, and organs. Body fat percentage is the fat mass divided by total weight, shown as a percentage.
+Is the lean body mass result exact? No, it is an estimate. The Boer formula is a population estimate, not a body scan, and it works best for adults of average build.
+How do I calculate my lean weight? Enter the body weight, height, and sex, then click Calculate. The calculator shows your lean body mass, body fat mass, and body fat percentage. Estimate lean body mass in kilograms with the Boer formula from weight, height, and sex, plus body fat mass and percentage.
+Methodology: uses the standard published formula shown in “How it works” above. The result is an estimate for information only — it is not medical advice.
+Last reviewed 2026-11-21 · Built by Jacob Levy, Founder of FigureQuick.com
+More Fitness & Health Calculators BMI Calculator Calorie Calculator Body Fat Calculator BMR Calculator Ideal Weight Calculator Bodybuilding & Fitness Macro Split Calculator (Per Day & Per Meal) One-Rep Max (1RM) Bench, Squat & Deadlift Percentage Calculator Pace Calculator Pregnancy Calculator Pregnancy Conception Calculator Due Date Calculator BAC Calculator Body Surface Area Calculator Calories Burned Calculator Carbohydrate Calculator Fat Intake Calculator Ovulation Calculator Period Calculator Pregnancy Weight Gain Calculator Protein Calculator Sleep Calculator Target Heart Rate Calculator Creatinine Clearance Calculator ASCVD Risk Calculator eGFR Calculator GFR Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

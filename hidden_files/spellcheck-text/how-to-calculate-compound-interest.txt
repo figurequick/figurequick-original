@@ -1,0 +1,26 @@
+How to Calculate Compound Interest — FigureQuick
+Home All Calculators About Disclosure
+← Investing & Wealth Calculators
+How to Calculate Compound Interest
+To learn how to calculate compound interest, start with one idea: interest earned on interest. It is the reason small, regular savings grow into large sums over decades — and the reason debt grows just as fast. Here is the formula and how to use it.
+The compound interest formula
+Compound interest works like this: interest is calculated on the balance, added to the balance, and then the next round of interest is calculated on the bigger balance. The formula is A = P × (1 + r / n) n × t , where A is the final amount, P is the starting amount, r is the annual interest rate as a decimal, n is how many times per year interest compounds, and t is the number of years. The exponent is what makes the growth speed up over time.
+Take a worked example. Put $10,000 in an account earning 7% a year, compounded once a year, and leave it for 30 years. The calculation is $10,000 × 1.07 30 , which gives about $76,123. You put in $10,000 and earned about $66,123 in interest — more than six times your original deposit. After 10 years the same deposit would be worth about $19,672, and after 20 years about $38,697. Notice how the growth accelerates: the second 10 years added about $19,000, and the third 10 years added about $37,000.
+Compounding frequency matters, but less than time does. Compounding monthly instead of yearly on the same account adds a little extra, because interest starts earning interest sooner. The difference is small over a few years and grows over decades, which is why the annual percentage yield of a savings account is slightly higher than its stated rate when interest compounds more than once a year.
+Simple interest vs compound interest
+Simple interest is charged only on the original amount: interest = principal × rate × time. That same $10,000 at 7% simple interest earns $700 a year, every year, for a total of $21,000 over 30 years and a final balance of $31,000. Compare that with about $76,123 under compound interest. The gap between $31,000 and $76,123 is the whole point of compounding, and it is why the length of time matters more than the starting amount.
+Regular contributions make the effect even stronger. Saving $200 a month at 7% for 30 years grows to about $243,994, even though you only put in $72,000. The contributions add up steadily, but the interest on earlier contributions does the heavy lifting in the later years. Starting early beats saving more later: money saved at 30 has 35 years to compound, while money saved at 50 has only 15.
+Compounding works against you on debt in exactly the same way. A credit card balance left unpaid grows every month, because interest is charged on the balance plus the interest already added. Paying more than the minimum, or paying the balance off sooner, cuts the total interest in the same way that starting early grows savings. Use our compound interest calculator to test your own numbers.
+Frequently asked questions
+How to calculate compound interest? A = P x (1 + r / n)^(n x t), where A is the final amount, P is the starting amount, r is the annual rate as a decimal, n is how many times per year interest compounds, and t is the number of years.
+How is compound interest different from simple interest? Simple interest is charged only on the original amount, so it grows by the same dollar amount every year. Compound interest is charged on the balance plus all interest earned so far, so it grows faster the longer it runs.
+Why does starting early matter so much? Because the growth accelerates over time. Money saved at 30 has 35 years to compound, while money saved at 50 has only 15 — and the later years add far more than the early ones, since interest is earned on a much larger balance.
+More Investing & Wealth Calculators Compound Interest Calculator Investment Calculator Future Value Calculator Savings Calculator ROI Calculator
+← Back to all calculators
+Home About Contact FTC Affiliate Disclosure Privacy Policy Terms White-Label Calculators
+Financial Calculators Fitness & Health Calculators Math Calculators Other Calculators
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

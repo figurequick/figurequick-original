@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FigureQuick — 11-Niche Owner Control Panel</title>
+  <style>
+    :root {
+      --bg: #0b0f19;
+      --card: #131b2e;
+      --border: #263354;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #6366f1;
+      --emerald: #10b981;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 36px 20px;
+    }
+    .container { max-width: 1040px; margin: 0 auto; }
+    h1 { font-size: 2rem; margin-bottom: 6px; }
+    .sub { color: var(--muted); margin-bottom: 28px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+    h2 { font-size: 1.25rem; margin-bottom: 14px; display: flex; align-items: center; gap: 10px; }
+    .step-num {
+      background: var(--primary);
+      color: #fff;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.85rem;
+      font-weight: 800;
+    }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; margin-top: 12px; }
+    @media (max-width: 700px) { .grid-2 { grid-template-columns: 1fr; } }
+    .field { margin-bottom: 12px; }
+    .field label { display: block; font-size: 0.82rem; font-weight: 600; color: #cbd5e1; margin-bottom: 4px; }
+    .field small { display: block; font-size: 0.74rem; color: var(--muted); margin-top: 2px; }
+    input[type="text"], input[type="url"] {
+      width: 100%;
+      padding: 9px 11px;
+      background: #0b0f19;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: #fff;
+      font-size: 0.88rem;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 15px;
+      border-radius: 9px;
+      font-weight: 700;
+      font-size: 0.84rem;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .btn-emerald { background: var(--emerald); color: #052e16; }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-outline { background: #19233c; border: 1px solid var(--border); color: #f8fafc; }
+    .btn-outline:hover { border-color: var(--primary); }
+    .checklist li { margin-bottom: 12px; margin-left: 20px; color: #e2e8f0; }
+    .checklist a { color: #818cf8; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🚀 FigureQuick &amp; FigureQuick — 11-Niche Owner Control Panel</h1>
+    <p class="sub">Your complete site now includes <strong>58 total calculator pages</strong>: all <strong>25 Original E-Commerce &amp; Payment Fee Calculators</strong> + <strong>32 Specialized High-Accuracy Calculators across all 11 Niches</strong> + <strong>11-Niche Chrome Extension</strong>.</p>
+
+    <div class="card">
+      <h2><span class="step-num">1</span> Preview All 11 Niches &amp; Original Calculators</h2>
+      <p style="color:var(--muted);font-size:0.9rem;">Click any button below to test the bespoke calculator engines, one-click presets, and verified formulas:</p>
+      <div class="grid-3">
+        <a href="./site/index.html" target="_blank" class="btn btn-primary">🛒 Main Hub + 25 Original Fee Calcs ↗</a>
+        <a href="./site/mortgage-payment-calculator.html" target="_blank" class="btn btn-outline">🏠 1. Real Estate &amp; Mortgage ↗</a>
+        <a href="./site/sba-business-loan-calculator.html" target="_blank" class="btn btn-outline">💼 2. Small Business Finance ↗</a>
+        <a href="./site/life-insurance-calculator.html" target="_blank" class="btn btn-outline">🛡️ 3. Insurance (DIME / Home) ↗</a>
+        <a href="./site/ecommerce-roas-calculator.html" target="_blank" class="btn btn-outline">🛒 4. E-Commerce ROAS + Fees ↗</a>
+        <a href="./site/freelance-hourly-rate-calculator.html" target="_blank" class="btn btn-outline">💻 5. Freelancer &amp; Gig Work ↗</a>
+        <a href="./site/concrete-calculator.html" target="_blank" class="btn btn-outline">🏗️ 6. Construction &amp; Home ↗</a>
+        <a href="./site/llc-vs-scorp-tax-calculator.html" target="_blank" class="btn btn-outline">🧾 7. Tax &amp; S-Corp Savings ↗</a>
+        <a href="./site/fire-retirement-calculator.html" target="_blank" class="btn btn-outline">🏖️ 8. Retirement &amp; FIRE ↗</a>
+        <a href="./site/compound-interest-calculator.html" target="_blank" class="btn btn-outline">📈 9. Investing &amp; DRIP ↗</a>
+        <a href="./site/tdee-calorie-calculator.html" target="_blank" class="btn btn-outline">💪 10. Health, TDEE &amp; Macros ↗</a>
+        <a href="./site/auto-loan-calculator.html" target="_blank" class="btn btn-outline">🚗 11. Auto Loan &amp; Lease ↗</a>
+        <a href="./chrome-extension/popup.html" target="_blank" class="btn btn-emerald">🧩 Preview 11-Niche Chrome Extension ↗</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2><span class="step-num">2</span> Update Your Affiliate &amp; Pro Checkout Links Across All 11 Niches</h2>
+      <p style="color:var(--muted);font-size:0.88rem;margin-bottom:14px;">Paste your referral URLs below and click <strong>Download Updated config.js</strong>.</p>
+
+      <div class="grid-2">
+        <div class="field">
+          <label>Live Website URL</label>
+          <input type="url" id="cfgSiteUrl" value="https://figurequick.com" />
+        </div>
+        <div class="field">
+          <label>Stripe / LemonSqueezy $4.99/mo Pro Checkout URL</label>
+          <input type="url" id="cfgProUrl" value="https://buy.stripe.com/test_placeholder" />
+        </div>
+        <div class="field">
+          <label>1. Real Estate &amp; Mortgage Affiliate URL (LendingTree / Rocket)</label>
+          <input type="url" id="aff_realestate" value="https://www.lendingtree.com/?ref=YOUR_AFFILIATE_ID" />
+        </div>
+        <div class="field">
+          <label>2. Small Business Finance Affiliate URL (Mercury / Bluevine)</label>
+          <input type="url" id="aff_smallbiz" value="https://mercury.com/?ref=YOUR_AFFILIATE_ID" />
+        </div>
+        <div class="field">
+          <label>3. Insurance Affiliate URL (Policygenius / Insurify)</label>
+          <input type="url" id="aff_insurance" value="https://www.policygenius.com/?ref=YOUR_AFFILIATE_ID" />
+        </div>
+        <div class="field">
+          <label>4. E-Commerce &amp; Seller Affiliate URL (Shopify $150/sale)</label>
+          <input type="url" id="aff_shopify" value="https://www.shopify.com/?ref=YOUR_AFFILIATE_ID" />
+        </div>
+        <div class="field">
+          <label>5. Freelancer &amp; Gig Work Affiliate URL (Found / FreshBooks)</label>
+          <input type="url" id="aff_freelance" value="https://found.com/?ref=YOUR_AFFILIATE_ID" />
+        </div>
+        <div class="field">
+          <label>6. Construction &amp; Home Improvement Affiliate URL (Angi)</label>
+          <input type="url" id="aff_construction" value="https://www.angi.com/?ref=YOUR_AFFILIATE_ID" />
+        </div>
+        <div class="field">
+          <label>7. Tax &amp; S-Corp Affiliate URL (Keeper Tax / Collective)</label>
+          <input type="url" id="aff_tax" value="https://www.keepertax.com/?ref=YOUR_AFFILIATE_ID" />
+        </div>
+        <div class="field">
+          <label>8. Personal Finance &amp; Retirement Affiliate URL (Empower / SoFi)</label>
+          <input type="url" id="aff_retirement" value="https://www.empower.com/?ref=YOUR_AFFILIATE_ID" />
+        </div>
+        <div class="field">
+          <label>9. Investing Affiliate URL (Moomoo / Webull Bonus Stocks)</label>
+          <input type="url" id="aff_investing" value="https://www.moomoo.com/?ref=YOUR_AFFILIATE_ID" />
+        </div>
+        <div class="field">
+          <label>10. Health &amp; Fitness Affiliate URL (MyFitnessPal / MacroFactor)</label>
+          <input type="url" id="aff_health" value="https://www.myfitnesspal.com/?ref=YOUR_AFFILIATE_ID" />
+        </div>
+        <div class="field">
+          <label>11. Auto Loan &amp; Lease Affiliate URL (AutoApprove / LendingTree)</label>
+          <input type="url" id="aff_auto" value="https://www.autoapprove.com/?ref=YOUR_AFFILIATE_ID" />
+        </div>
+        <div class="field">
+          <label>Digital Products Affiliate URL (Lemon Squeezy)</label>
+          <input type="url" id="aff_lemon" value="https://www.lemonsqueezy.com/?ref=YOUR_AFFILIATE_ID" />
+        </div>
+      </div>
+
+      <button id="downloadConfigBtn" class="btn btn-emerald" style="margin-top:8px;">⬇ Download Updated config.js</button>
+      <span id="saveMsg" style="margin-left:12px;font-size:0.85rem;color:#10b981;display:none;">✓ Saved! Replace config.js in site/ and chrome-extension/.</span>
+    </div>
+  </div>
+
+  <script src="./site/config.js"></script>
+  <script>
+    document.getElementById('downloadConfigBtn').addEventListener('click', function() {
+      const cfg = JSON.parse(JSON.stringify(window.FIGUREQUICK_CONFIG));
+      cfg.siteUrl = document.getElementById('cfgSiteUrl').value.trim();
+      cfg.proCheckoutUrl = document.getElementById('cfgProUrl').value.trim();
+      cfg.affiliates['real-estate'].url = document.getElementById('aff_realestate').value.trim();
+      cfg.affiliates['small-business'].url = document.getElementById('aff_smallbiz').value.trim();
+      cfg.affiliates['insurance'].url = document.getElementById('aff_insurance').value.trim();
+      cfg.affiliates['shopify'].url = document.getElementById('aff_shopify').value.trim();
+      cfg.affiliates['freelance'].url = document.getElementById('aff_freelance').value.trim();
+      cfg.affiliates['construction'].url = document.getElementById('aff_construction').value.trim();
+      cfg.affiliates['tax'].url = document.getElementById('aff_tax').value.trim();
+      cfg.affiliates['retirement'].url = document.getElementById('aff_retirement').value.trim();
+      cfg.affiliates['investing'].url = document.getElementById('aff_investing').value.trim();
+      cfg.affiliates['health'].url = document.getElementById('aff_health').value.trim();
+      cfg.affiliates['auto'].url = document.getElementById('aff_auto').value.trim();
+      cfg.affiliates['lemonsqueezy'].url = document.getElementById('aff_lemon').value.trim();
+
+      const content =
+        "window.FIGUREQUICK_CONFIG = " + JSON.stringify(cfg, null, 2) + ";\n" +
+        "window.FIGUREQUICK_PLATFORMS = " + JSON.stringify(window.FIGUREQUICK_PLATFORMS, null, 2) + ";\n";
+
+      const blob = new Blob([content], { type: 'application/javascript' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'config.js';
+      a.click();
+      document.getElementById('saveMsg').style.display = 'inline';
+    });
+  </script>
+</body>
+</html>

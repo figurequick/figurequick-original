@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Hours Calculator — FigureQuick</title>
+<meta name="description" content="Calculate hours worked between a start and end time, minus any break." />
+<link rel="canonical" href="https://figurequick.com/hours-calculator.html" />
+<link rel="stylesheet" href="./home.css" />
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<script type="text/javascript">(function(i,m,p,a,c,t){c.ire_o=p;c[p]=c[p]||function(){(c[p].a=c[p].a||[]).push(arguments)};t=a.createElement(m);var z=a.getElementsByTagName(m)[0];t.async=1;t.src=i;z.parentNode.insertBefore(t,z)})('https://utt.impactcdn.com/P-A8221146-2dc5-46b4-b42e-a333a88e89c01.js','script','impactStat',document,window);impactStat('transformLinks');impactStat('trackImpression');</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a href="./index.html"><img src="./figurequick-header-light.png" alt="FigureQuick.com - Solving all Your Problems"></a>
+<nav><a href="./index.html">Home</a><a href="./all-calculators.html">All Calculators</a><a href="./about.html">About</a><a href="./affiliate-disclosure.html">Disclosure</a></nav>
+</div></header>
+<div class="wrap">
+<a class="back-link" href="./other-calculators.html">&larr; Other Calculators</a>
+<h1>Hours Calculator</h1>
+<p class="calc-intro">Calculate hours worked from start and end times, minus breaks.</p>
+<form id="calcForm" onsubmit="return false;">
+<table class="calc-form">
+<tr><td><label for="start">Start time (HH:MM, 24-hour)</label></td><td><input type="text" id="start" data-f="str" value="9:00" step="any"></td></tr><tr><td><label for="end">End time (HH:MM, 24-hour)</label></td><td><input type="text" id="end" data-f="str" value="17:00" step="any"></td></tr><tr><td><label for="breakMin">Unpaid break (minutes)</label></td><td><input type="number" id="breakMin" data-f="num" value="30" step="any"></td></tr></table>
+<button type="button" class="calc-btn" id="calcBtn">Calculate</button>
+<button type="button" class="calc-btn secondary" id="clearBtn">Clear</button>
+</form>
+<div class="calc-results" id="results"></div>
+<div class="aff-slot" data-aff-card="ecommerce"></div>
+<div class="aff-slot" data-aff-zip="ecommerce"></div>
+<div class="explainer"><h2>How it works</h2>
+<p>Hours worked is the time from clock-in to clock-out minus unpaid breaks. A 9:00 to 17:00 shift is 8 hours; subtract a 30-minute lunch break and you worked 7.5 hours. Shifts that cross midnight are handled by adding 24 hours to the end time.</p>
+<p>To turn hours into pay, multiply the hours by your hourly wage — 7.5 hours at $25 an hour is $187.50 for the shift. Overtime rules vary by state and employer and are not included here.</p>
+</div>
+<div class="aff-slot" data-aff-top3="ecommerce"></div>
+<div class="explainer"><h2>More Other Calculators</h2><ul class="niche-list"><li><a href="./age-calculator.html">Age Calculator</a></li><li><a href="./date-calculator.html">Date Calculator</a></li><li><a href="./time-calculator.html">Time Calculator</a></li><li><a href="./gpa-calculator.html">GPA Calculator</a></li><li><a href="./grade-calculator.html">Grade Calculator</a></li><li><a href="./height-calculator.html">Height Calculator</a></li><li><a href="./concrete-calculator.html">Concrete Calculator</a></li><li><a href="./subnet-calculator.html">IP Subnet Calculator</a></li><li><a href="./password-generator.html">Password Generator</a></li><li><a href="./conversion-calculator.html">Conversion Calculator</a></li></ul></div>
+<a class="back-link" href="./index.html">&larr; Back to all calculators</a>
+</div>
+<footer class="site-footer"><div class="wrap">
+<a href="./index.html">Home</a><a href="./about.html">About</a><a href="./affiliate-disclosure.html">FTC Affiliate Disclosure</a><a href="./privacy-policy.html">Privacy Policy</a><a href="./terms-of-service.html">Terms</a>
+<p class="cat-links"><a href="./financial-calculators.html">Financial Calculators</a><a href="./fitness-health-calculators.html">Fitness &amp; Health Calculators</a><a href="./math-calculators.html">Math Calculators</a><a href="./other-calculators.html">Other Calculators</a></p>
+<p>FigureQuick is an independent financial education publisher, not a bank, lender, adviser, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.</p>
+<p>&copy; 2026 FigureQuick. Free to use. No account needed. Just answers.</p>
+</div></footer>
+<script>
+
+function parseHM2(s){
+  var p = String(s).split(':');
+  return parseInt(p[0], 10) * 60 + parseInt(p[1] || '0', 10);
+}
+function calc(inp){
+  var s = parseHM2(inp.start), e = parseHM2(inp.end);
+  if (e < s) e += 1440;
+  var mins = e - s - inp.breakMin;
+  return [['Hours worked', num(mins / 60, 2) + ' hours (' + num0(mins) + ' minutes)']];
+}
+
+
+function money(v){ return '$' + Number(v).toLocaleString('en-US',{minimumFractionDigits:2, maximumFractionDigits:2}); }
+function num(v, d){ if(d===undefined) d=2; return Number(v).toLocaleString('en-US',{minimumFractionDigits:d, maximumFractionDigits:d}); }
+function num0(v){ return Number(v).toLocaleString('en-US',{maximumFractionDigits:0}); }
+function pct(v, d){ if(d===undefined) d=2; return num(v, d) + '%'; }
+function parseDate(s){ var p = String(s).split('-'); return new Date(+p[0], +p[1]-1, +p[2]); }
+function fmtDate(d){ return d.toLocaleDateString('en-US',{year:'numeric', month:'long', day:'numeric'}); }
+function addDays(d, n){ var r = new Date(d); r.setDate(r.getDate()+n); return r; }
+function daysBetween(a, b){ return Math.round((b - a) / 86400000); }
+function renderOut(out){
+  var html = '';
+  out.forEach(function(pair){
+    var label = pair[0], v = pair[1];
+    if (v && typeof v === 'object' && v.table){
+      html += '<div class="res-line"><b>' + label + '</b></div><table><tr>' +
+        v.table.headers.map(function(h){ return '<th>'+h+'</th>'; }).join('') + '</tr>' +
+        v.table.rows.map(function(r){ return '<tr>' + r.map(function(c){ return '<td>'+c+'</td>'; }).join('') + '</tr>'; }).join('') + '</table>';
+    } else {
+      html += '<div class="res-line">' + label + ': <b>' + v + '</b></div>';
+    }
+  });
+  return html;
+}
+if (typeof document !== 'undefined') {
+  document.addEventListener('DOMContentLoaded', function(){
+    var btn = document.getElementById('calcBtn');
+    function run(){
+      var inp = {};
+      document.querySelectorAll('#calcForm [data-f]').forEach(function(el){
+        var t = el.getAttribute('data-f');
+        if (t === 'str') inp[el.id] = el.value;
+        else inp[el.id] = parseFloat(el.value);
+      });
+      try {
+        var out = calc(inp);
+        document.getElementById('results').innerHTML = renderOut(out);
+      } catch(e){
+        document.getElementById('results').innerHTML = '<div class="res-line">Please check your inputs.</div>';
+      }
+    }
+    var unitSel = document.getElementById('unitSel');
+    function applyUnits(){
+      if(!unitSel) return;
+      var u = unitSel.value;
+      document.querySelectorAll('#calcForm tr[data-grp]').forEach(function(tr){
+        tr.style.display = (tr.getAttribute('data-grp') === u) ? '' : 'none';
+      });
+    }
+    if (unitSel) { unitSel.addEventListener('change', function(){ applyUnits(); run(); }); applyUnits(); }
+    if (btn) btn.addEventListener('click', run);
+    var clr = document.getElementById('clearBtn');
+    if (clr) clr.addEventListener('click', function(){ document.getElementById('results').innerHTML = ''; });
+    run();
+  });
+}
+if (typeof module !== 'undefined' && typeof calc !== 'undefined') { module.exports = { calc: calc }; }
+
+</script>
+<script src="./config.js" defer></script>
+<script src="./affiliate-cards.js" defer></script>
+</body>
+</html>

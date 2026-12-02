@@ -1,0 +1,64 @@
+Exponent Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Exponent Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/exponent-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Math Calculators
+Exponent Calculator
+Use this free exponent calculator to raise any base to any power, including negative exponents. Enter the base and the exponent to work out the result in seconds. A negative exponent gives a fraction, and an exponent of zero always gives 1. Enter your numbers below and the calculator shows your result instantly.
+Base Exponent
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/exponent-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Scientific Calculator Fraction Calculator Percentage Calculator Random Number Generator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Math Calculators The Complete Guide to Everyday Math: Percentages, Algebra, Geometry, and Statistics Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Scientific Notation Calculator Write any number as a mantissa times a power of 10. Open Related Calculator → Log Calculator Find the log of any number to any base you choose. Open Related Calculator → Fraction Calculator Add, subtract, multiply, and divide fractions with simplified answers. Open Related Calculator → Quadratic Formula Calculator Find the roots of a quadratic equation. Open Related Calculator → Factor Calculator List every number that divides your number evenly. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+An exponent says how many times to multiply the base by itself. So 2 raised to the 10th power means 2 multiplied by itself 10 times, which is 1,024. The calculator works out base raised to the exponent directly, for whole-number, decimal, and negative exponents alike.
+A negative exponent flips the result into a fraction: a number raised to −2 is 1 divided by that number squared, so 5 to the power of −2 is 1/25, or 0.04. An exponent of 0 always gives 1 for any non-zero base, and an exponent of 1 leaves the base unchanged.
+Exponents show up wherever things grow or shrink by a fixed factor — compound interest, population growth, and radioactive decay all use them. When a result gets very large, check whether the answer makes sense in context: each extra step of the exponent multiplies the total again, so powers grow fast.
+Example: 3 raised to the 3rd power is 27.00, because 3 × 3 × 3 = 27.
+Worked example: With the base of 2 and the exponent of 10, the result is 1,024.00.
+Frequently asked questions
+How do I calculate an exponent? Multiply the base by itself as many times as the exponent says. Enter the base and the exponent and the exponent calculator works out the result.
+What does a negative exponent mean? A negative exponent flips the result into a fraction: a number raised to -2 is 1 divided by that number squared. The calculator handles negative exponents directly.
+How do I calculate my base and exponent? Enter the base and exponent, then click Calculate. The calculator shows your result. Raise a base to any exponent, including negative exponents, and see the result.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Math Calculators Scientific Calculator Fraction Calculator Percentage Calculator Random Number Generator Triangle Calculator Standard Deviation Calculator Area Calculator Average Calculator Binary Calculator Circle Calculator Common Factor Calculator Confidence Interval Calculator Factor Calculator GCF Calculator Half-Life Calculator Hex Calculator LCM Calculator Log Calculator Long Division Calculator Matrix Calculator Mean, Median, Mode & Range Calculator Number Sequence Calculator P-Value Calculator Percent Error Calculator Percent Off Calculator Permutation & Combination Calculator Prime Factorization Calculator Probability Calculator Pythagorean Theorem Calculator Quadratic Formula Calculator Ratio Calculator Right Triangle Calculator Root Calculator Rounding Calculator Sample Size Calculator Scientific Notation Calculator Slope Calculator Statistics Calculator Surface Area Calculator Volume Calculator Z-Score Calculator Big Number Calculator Graphing Calculator Integral Calculator Derivative Calculator Algebra Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

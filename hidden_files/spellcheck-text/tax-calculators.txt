@@ -1,0 +1,26 @@
+Tax & S-Corp Strategy Calculators — FigureQuick
+Home All Calculators About Media Kit Disclosure
+CPA? Embed all 7 calculators on your site → $29/mo.
+← All calculators
+Tax & S-Corp Strategy Calculators
+7 free calculators. Click any one to open it.
+Our tax and S-corp strategy calculators answer tax questions with an estimate you can see before the deadline arrives. Our tax calculators cover the situations business owners, freelancers, and investors ask about most — choosing between an LLC and an S-Corp, estimating self-employment and quarterly taxes, comparing short-term and long-term capital gains, and working out estate tax and VAT. They are built for freelancers and independent contractors, small business owners weighing a business structure, and investors planning a sale. Every calculator is free, runs entirely in your browser, and needs no account or sign-up, so you can test different income and sale figures before you file or decide. Start with the tax question in front of you. The LLC vs S-Corp calculator compares the self-employment tax on each structure, the self-employment tax calculator estimates what you owe and your quarterly payments, and the capital gains calculator compares the tax on short-term and long-term gains. The estate tax calculator covers what an estate could owe, and the VAT calculator works out value-added tax on a price. If you earn income as a contractor, the self-employment tax calculator is the place to start.
+For the full picture, read The Complete Guide to Taxes: Income Tax, Capital Gains, and Self-Employment Tax — definitions, formulas, worked examples, and every calculator in this cluster.
+LLC vs S-Corp Self-Employment Tax Savings Calculator (2026) See how much 15.3% FICA tax you save each year by splitting business profit into a reasonable W-2 S-Corp salary and K-1 distributions.
+1099 Self-Employment & Quarterly Estimated Tax Calculator (2026) Calculate Schedule C net profit, 15.3% SE tax, 50% SE tax deduction, 20% QBI deduction, and exact IRS 1040-ES quarterly payments.
+Short-Term vs Long-Term Capital Gains Tax Calculator (2026) Calculate federal (0%, 15%, 20% + 3.8% NIIT) and state capital gains taxes on stocks, crypto, or real estate—and see savings from holding >1 year.
+Estate Tax Calculator Estimate the tax on an estate from its total value, the exemption you enter, and the tax rate you enter.
+VAT Calculator Work out the VAT on a price, or pull the VAT out of a price that already includes it, at the rate you enter.
+GST Calculator Add GST to a price or pull it out of a GST-inclusive price.
+PAYE Calculator Work out UK take-home pay for 2026-27 — income tax, National Insurance, and pension — from gross pay, tax code, and pay period.
+Frequently asked questions
+Which calculator compares an LLC with an S-Corp? Use the LLC vs S-Corp tax calculator. It compares the self-employment tax savings of each structure based on the income figures you enter.
+How do I estimate my quarterly tax payments? Use the self-employment tax calculator. It estimates your self-employment tax and your quarterly estimated tax payments from the income you enter.
+What is the difference between short-term and long-term capital gains? The capital gains tax calculator compares the two. Enter the purchase and sale figures, and it shows the tax on each, so you can see how the holding period changes the result.
+← Back to all calculators
+Home About Contact FTC Affiliate Disclosure Privacy Policy Terms White-Label Calculators
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

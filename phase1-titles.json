@@ -1,0 +1,578 @@
+{
+  "1099-self-employment-tax-on-110k": {
+    "type": "spec",
+    "new_seo_title": "1099 Self-Employment Tax on $110,000 (2026)"
+  },
+  "1099-self-employment-tax-on-140k": {
+    "type": "spec",
+    "new_seo_title": "1099 Self-Employment Tax on $140,000 (2026)"
+  },
+  "1099-self-employment-tax-on-200k": {
+    "type": "spec",
+    "new_seo_title": "1099 Self-Employment Tax on $200,000 (2026)"
+  },
+  "1099-self-employment-tax-on-40k": {
+    "type": "spec",
+    "new_seo_title": "1099 Self-Employment Tax on $40,000 (2026)"
+  },
+  "1099-self-employment-tax-on-50k": {
+    "type": "spec",
+    "new_seo_title": "1099 Self-Employment Tax on $50,000 (2026)"
+  },
+  "1099-self-employment-tax-on-60k": {
+    "type": "spec",
+    "new_seo_title": "1099 Self-Employment Tax on $60,000 (2026)"
+  },
+  "1099-self-employment-tax-on-75k": {
+    "type": "spec",
+    "new_seo_title": "1099 Self-Employment Tax on $75,000 (2026)"
+  },
+  "1099-self-employment-tax-on-90k": {
+    "type": "spec",
+    "new_seo_title": "1099 Self-Employment Tax on $90,000 (2026)"
+  },
+  "1099-vs-w2-calculator": {
+    "type": "spec",
+    "new_seo_title": "1099 vs W-2 Salary Calculator (2026)"
+  },
+  "401k-calculator": {
+    "type": "spec",
+    "new_seo_title": "401(k) Retirement Calculator (2026)"
+  },
+  "age-calculator": {
+    "type": "spec",
+    "new_seo_title": "Age Calculator — How Old Am I? (2026)"
+  },
+  "amazon-fba-fee-calculator": {
+    "type": "spec",
+    "new_seo_title": "Amazon Seller Fee Calculator (2026)"
+  },
+  "amazon-vs-ebay-calculator": {
+    "type": "spec",
+    "new_seo_title": "Amazon vs eBay Fee Calculator (2026)"
+  },
+  "apr-calculator": {
+    "type": "spec",
+    "new_seo_title": "APR Calculator — Annual Percentage Rate"
+  },
+  "area-calculator": {
+    "type": "spec",
+    "new_seo_title": "Area Calculator — Square Footage & More"
+  },
+  "auto-lease-vs-buy-calculator": {
+    "type": "spec",
+    "new_seo_title": "Car Lease vs Buy Calculator (2026)"
+  },
+  "auto-loan-calculator": {
+    "type": "spec",
+    "new_seo_title": "Auto Loan Payment Calculator (2026)"
+  },
+  "auto-loan-payment-on-15k-car": {
+    "type": "spec",
+    "new_seo_title": "Car Payment on a $15,000 Auto Loan (2026)"
+  },
+  "auto-loan-payment-on-20k-car": {
+    "type": "spec",
+    "new_seo_title": "Car Payment on a $20,000 Auto Loan (2026)"
+  },
+  "auto-loan-payment-on-25k-car": {
+    "type": "spec",
+    "new_seo_title": "Car Payment on a $25,000 Auto Loan (2026)"
+  },
+  "auto-loan-payment-on-30k-car": {
+    "type": "spec",
+    "new_seo_title": "Car Payment on a $30,000 Auto Loan (2026)"
+  },
+  "auto-loan-payment-on-35k-car": {
+    "type": "spec",
+    "new_seo_title": "Car Payment on a $35,000 Auto Loan (2026)"
+  },
+  "auto-loan-payment-on-45k-car": {
+    "type": "spec",
+    "new_seo_title": "Car Payment on a $45,000 Auto Loan (2026)"
+  },
+  "auto-loan-payment-on-55k-car": {
+    "type": "spec",
+    "new_seo_title": "Car Payment on a $55,000 Auto Loan (2026)"
+  },
+  "auto-loan-payment-on-65k-car": {
+    "type": "spec",
+    "new_seo_title": "Car Payment on a $65,000 Auto Loan (2026)"
+  },
+  "auto-refinance-calculator": {
+    "type": "spec",
+    "new_seo_title": "Auto Loan Refinance Calculator (2026)"
+  },
+  "bac-calculator": {
+    "type": "spec",
+    "new_seo_title": "BAC Calculator — Blood Alcohol Content"
+  },
+  "bmi-calculator": {
+    "type": "spec",
+    "new_seo_title": "BMI Calculator — Body Mass Index"
+  },
+  "bmr-calculator": {
+    "type": "spec",
+    "new_seo_title": "BMR Calculator — Basal Metabolic Rate"
+  },
+  "bond-calculator": {
+    "type": "spec",
+    "new_seo_title": "Bond Calculator — Price, Yield & Coupon"
+  },
+  "btu-calculator": {
+    "type": "spec",
+    "new_seo_title": "BTU Calculator — Heating & Cooling Load"
+  },
+  "business-breakeven-calculator": {
+    "type": "spec",
+    "new_seo_title": "Business Break-Even Calculator (2026)"
+  },
+  "business-valuation-calculator": {
+    "type": "spec",
+    "new_seo_title": "Small Business Valuation Calculator (2026)"
+  },
+  "cagr-investment-calculator": {
+    "type": "spec",
+    "new_seo_title": "Investment CAGR Calculator (2026)"
+  },
+  "capital-gains-tax-calculator": {
+    "type": "spec",
+    "new_seo_title": "Capital Gains Tax Calculator (2026)"
+  },
+  "cd-calculator": {
+    "type": "spec",
+    "new_seo_title": "CD Calculator — Certificate of Deposit"
+  },
+  "compound-interest-calculator": {
+    "type": "spec",
+    "new_seo_title": "Compound Interest Calculator (2026)"
+  },
+  "concrete-calculator-10x10-slab": {
+    "type": "spec",
+    "new_seo_title": "Concrete Calculator for 10' × 10' Slab (2026)"
+  },
+  "concrete-calculator-12x12-slab": {
+    "type": "spec",
+    "new_seo_title": "Concrete Calculator for 12' × 12' Slab (2026)"
+  },
+  "concrete-calculator-16x20-slab": {
+    "type": "spec",
+    "new_seo_title": "Concrete Calculator for 16' × 20' Slab (2026)"
+  },
+  "concrete-calculator-20x20-slab": {
+    "type": "spec",
+    "new_seo_title": "Concrete Calculator for 20' × 20' Slab (2026)"
+  },
+  "concrete-calculator-24x24-slab": {
+    "type": "spec",
+    "new_seo_title": "Concrete Calculator for 24' × 24' Slab (2026)"
+  },
+  "concrete-calculator-24x30-slab": {
+    "type": "spec",
+    "new_seo_title": "Concrete Calculator for 24' × 30' Slab (2026)"
+  },
+  "concrete-calculator-30x40-slab": {
+    "type": "spec",
+    "new_seo_title": "Concrete Calculator for 30' × 40' Slab (2026)"
+  },
+  "concrete-calculator-40x60-slab": {
+    "type": "spec",
+    "new_seo_title": "Concrete Calculator for 40' × 60' Slab (2026)"
+  },
+  "concrete-calculator": {
+    "type": "spec",
+    "new_seo_title": "Concrete Slab Calculator (2026)"
+  },
+  "date-calculator": {
+    "type": "spec",
+    "new_seo_title": "Date Calculator — Days Between Dates"
+  },
+  "debt-payoff-calculator": {
+    "type": "spec",
+    "new_seo_title": "Debt Snowball & Avalanche Calculator (2026)"
+  },
+  "digital-product-profit-calculator": {
+    "type": "spec",
+    "new_seo_title": "Digital Product Profit Calculator (2026)"
+  },
+  "dividend-drip-calculator": {
+    "type": "spec",
+    "new_seo_title": "Dividend Reinvestment (DRIP) Calculator (2026)"
+  },
+  "ebay-fee-calculator": {
+    "type": "spec",
+    "new_seo_title": "eBay Fee Calculator (2026)"
+  },
+  "ecommerce-profit-margin-calculator": {
+    "type": "spec",
+    "new_seo_title": "E-Commerce Profit Margin Calculator (2026)"
+  },
+  "ecommerce-roas-calculator": {
+    "type": "spec",
+    "new_seo_title": "E-Commerce ROAS Calculator (2026)"
+  },
+  "etsy-fee-calculator": {
+    "type": "spec",
+    "new_seo_title": "Etsy Fee Calculator (2026)"
+  },
+  "etsy-vs-ebay-calculator": {
+    "type": "spec",
+    "new_seo_title": "Etsy vs eBay Fee Calculator (2026)"
+  },
+  "fire-retirement-calculator": {
+    "type": "spec",
+    "new_seo_title": "FIRE Retirement Calculator (2026)"
+  },
+  "flooring-tile-calculator": {
+    "type": "spec",
+    "new_seo_title": "Flooring & Tile Calculator (2026)"
+  },
+  "freelance-hourly-rate-calculator": {
+    "type": "spec",
+    "new_seo_title": "Freelance Hourly Rate Calculator (2026)"
+  },
+  "gcf-calculator": {
+    "type": "spec",
+    "new_seo_title": "GCF Calculator — Greatest Common Factor"
+  },
+  "gdp-calculator": {
+    "type": "spec",
+    "new_seo_title": "GDP Calculator — Gross Domestic Product"
+  },
+  "gig-driver-profit-calculator": {
+    "type": "spec",
+    "new_seo_title": "Gig Driver Profit Calculator (2026)"
+  },
+  "gpa-calculator": {
+    "type": "spec",
+    "new_seo_title": "GPA Calculator — Grade Point Average"
+  },
+  "gumroad-fee-calculator": {
+    "type": "spec",
+    "new_seo_title": "Gumroad Fee Calculator (2026)"
+  },
+  "gumroad-vs-lemonsqueezy-calculator": {
+    "type": "spec",
+    "new_seo_title": "Gumroad vs Lemon Squeezy Fees (2026)"
+  },
+  "gumroad-vs-shopify-calculator": {
+    "type": "spec",
+    "new_seo_title": "Gumroad vs Shopify Fee Calculator (2026)"
+  },
+  "hex-calculator": {
+    "type": "spec",
+    "new_seo_title": "Hex Calculator — Hexadecimal Converter"
+  },
+  "homeowners-insurance-calculator": {
+    "type": "spec",
+    "new_seo_title": "Homeowners Insurance Calculator (2026)"
+  },
+  "house-flipping-calculator": {
+    "type": "spec",
+    "new_seo_title": "House Flipping Calculator (2026)"
+  },
+  "insurance-deductible-calculator": {
+    "type": "spec",
+    "new_seo_title": "Insurance Deductible Calculator (2026)"
+  },
+  "international-payment-fee-calculator": {
+    "type": "spec",
+    "new_seo_title": "International Payment Fee Calculator (2026)"
+  },
+  "ira-calculator": {
+    "type": "spec",
+    "new_seo_title": "IRA Calculator — Retirement Savings Growth"
+  },
+  "irr-calculator": {
+    "type": "spec",
+    "new_seo_title": "IRR Calculator — Internal Rate of Return"
+  },
+  "lcm-calculator": {
+    "type": "spec",
+    "new_seo_title": "LCM Calculator — Least Common Multiple"
+  },
+  "lemonsqueezy-fee-calculator": {
+    "type": "spec",
+    "new_seo_title": "Lemon Squeezy Fee Calculator (2026)"
+  },
+  "life-insurance-calculator": {
+    "type": "spec",
+    "new_seo_title": "Term Life Insurance Calculator (2026)"
+  },
+  "llc-vs-scorp-tax-calculator": {
+    "type": "spec",
+    "new_seo_title": "LLC vs S-Corp Tax Calculator (2026)"
+  },
+  "llc-vs-scorp-tax-on-100k-profit": {
+    "type": "spec",
+    "new_seo_title": "LLC vs S-Corp Tax on $100,000 Profit (2026)"
+  },
+  "llc-vs-scorp-tax-on-120k-profit": {
+    "type": "spec",
+    "new_seo_title": "LLC vs S-Corp Tax on $120,000 Profit (2026)"
+  },
+  "llc-vs-scorp-tax-on-150k-profit": {
+    "type": "spec",
+    "new_seo_title": "LLC vs S-Corp Tax on $150,000 Profit (2026)"
+  },
+  "llc-vs-scorp-tax-on-175k-profit": {
+    "type": "spec",
+    "new_seo_title": "LLC vs S-Corp Tax on $175,000 Profit (2026)"
+  },
+  "llc-vs-scorp-tax-on-200k-profit": {
+    "type": "spec",
+    "new_seo_title": "LLC vs S-Corp Tax on $200,000 Profit (2026)"
+  },
+  "llc-vs-scorp-tax-on-250k-profit": {
+    "type": "spec",
+    "new_seo_title": "LLC vs S-Corp Tax on $250,000 Profit (2026)"
+  },
+  "llc-vs-scorp-tax-on-350k-profit": {
+    "type": "spec",
+    "new_seo_title": "LLC vs S-Corp Tax on $350,000 Profit (2026)"
+  },
+  "llc-vs-scorp-tax-on-80k-profit": {
+    "type": "spec",
+    "new_seo_title": "LLC vs S-Corp Tax on $80,000 Profit (2026)"
+  },
+  "loan-calculator": {
+    "type": "spec",
+    "new_seo_title": "Loan Calculator — Monthly Payments"
+  },
+  "log-calculator": {
+    "type": "spec",
+    "new_seo_title": "Log Calculator — Logarithm Solver"
+  },
+  "macro-calculator": {
+    "type": "spec",
+    "new_seo_title": "Fitness Macro Calculator (2026)"
+  },
+  "mortgage-payment-calculator": {
+    "type": "spec",
+    "new_seo_title": "Mortgage Payment Calculator (2026)"
+  },
+  "mortgage-payment-on-250k-house": {
+    "type": "spec",
+    "new_seo_title": "Mortgage Payment on a $250,000 House (2026)"
+  },
+  "mortgage-payment-on-300k-house": {
+    "type": "spec",
+    "new_seo_title": "Mortgage Payment on a $300,000 House (2026)"
+  },
+  "mortgage-payment-on-350k-house": {
+    "type": "spec",
+    "new_seo_title": "Mortgage Payment on a $350,000 House (2026)"
+  },
+  "mortgage-payment-on-400k-house": {
+    "type": "spec",
+    "new_seo_title": "Mortgage Payment on a $400,000 House (2026)"
+  },
+  "mortgage-payment-on-450k-house": {
+    "type": "spec",
+    "new_seo_title": "Mortgage Payment on a $450,000 House (2026)"
+  },
+  "mortgage-payment-on-500k-house": {
+    "type": "spec",
+    "new_seo_title": "Mortgage Payment on a $500,000 House (2026)"
+  },
+  "mortgage-payment-on-600k-house": {
+    "type": "spec",
+    "new_seo_title": "Mortgage Payment on a $600,000 House (2026)"
+  },
+  "mortgage-payment-on-700k-house": {
+    "type": "spec",
+    "new_seo_title": "Mortgage Payment on a $700,000 House (2026)"
+  },
+  "mortgage-payment-on-800k-house": {
+    "type": "spec",
+    "new_seo_title": "Mortgage Payment on a $800,000 House (2026)"
+  },
+  "mortgage-payment-on-900k-house": {
+    "type": "spec",
+    "new_seo_title": "Mortgage Payment on a $900,000 House (2026)"
+  },
+  "mortgage-refinance-calculator": {
+    "type": "spec",
+    "new_seo_title": "Mortgage Refinance Calculator (2026)"
+  },
+  "one-rep-max-calculator": {
+    "type": "spec",
+    "new_seo_title": "One-Rep Max (1RM) Calculator (2026)"
+  },
+  "pace-calculator": {
+    "type": "spec",
+    "new_seo_title": "Pace Calculator — Running Pace & Speed"
+  },
+  "paypal-fee-calculator": {
+    "type": "spec",
+    "new_seo_title": "PayPal Fee Calculator (2026)"
+  },
+  "rent-calculator": {
+    "type": "spec",
+    "new_seo_title": "Rent Calculator — How Much Rent Can I Afford"
+  },
+  "rental-property-roi-calculator": {
+    "type": "spec",
+    "new_seo_title": "Rental Property ROI Calculator (2026)"
+  },
+  "reverse-invoice-fee-calculator": {
+    "type": "spec",
+    "new_seo_title": "Reverse Invoice Fee Calculator (2026)"
+  },
+  "roi-calculator": {
+    "type": "spec",
+    "new_seo_title": "ROI Calculator — Return on Investment"
+  },
+  "roof-replacement-cost-1500-sq-ft": {
+    "type": "spec",
+    "new_seo_title": "Roof Replacement Cost for 1500 Sq Ft (2026)"
+  },
+  "roof-replacement-cost-1800-sq-ft": {
+    "type": "spec",
+    "new_seo_title": "Roof Replacement Cost for 1800 Sq Ft (2026)"
+  },
+  "roof-replacement-cost-2200-sq-ft": {
+    "type": "spec",
+    "new_seo_title": "Roof Replacement Cost for 2200 Sq Ft (2026)"
+  },
+  "roof-replacement-cost-2800-sq-ft": {
+    "type": "spec",
+    "new_seo_title": "Roof Replacement Cost for 2800 Sq Ft (2026)"
+  },
+  "roof-replacement-cost-3500-sq-ft": {
+    "type": "spec",
+    "new_seo_title": "Roof Replacement Cost for 3500 Sq Ft (2026)"
+  },
+  "roofing-calculator": {
+    "type": "spec",
+    "new_seo_title": "Roofing Squares Calculator (2026)"
+  },
+  "root-calculator": {
+    "type": "spec",
+    "new_seo_title": "Root Calculator — Square & Cube Roots"
+  },
+  "sba-business-loan-calculator": {
+    "type": "spec",
+    "new_seo_title": "SBA Business Loan Calculator (2026)"
+  },
+  "self-employment-tax-calculator": {
+    "type": "spec",
+    "new_seo_title": "Self-Employment Tax Calculator (2026)"
+  },
+  "shopify-vs-etsy-calculator": {
+    "type": "spec",
+    "new_seo_title": "Shopify vs Etsy Fee Calculator (2026)"
+  },
+  "shopify-vs-etsy-fees-on-150-dollar-item": {
+    "type": "spec",
+    "new_seo_title": "Shopify vs Etsy Fees on a $150 Item (2026)"
+  },
+  "shopify-vs-etsy-fees-on-25-dollar-item": {
+    "type": "spec",
+    "new_seo_title": "Shopify vs Etsy Fees on a $25 Item (2026)"
+  },
+  "shopify-vs-etsy-fees-on-300-dollar-item": {
+    "type": "spec",
+    "new_seo_title": "Shopify vs Etsy Fees on a $300 Item (2026)"
+  },
+  "shopify-vs-etsy-fees-on-50-dollar-item": {
+    "type": "spec",
+    "new_seo_title": "Shopify vs Etsy Fees on a $50 Item (2026)"
+  },
+  "shopify-vs-etsy-fees-on-75-dollar-item": {
+    "type": "spec",
+    "new_seo_title": "Shopify vs Etsy Fees on a $75 Item (2026)"
+  },
+  "square-fee-calculator": {
+    "type": "spec",
+    "new_seo_title": "Square Fee Calculator (2026)"
+  },
+  "stripe-fee-calculator": {
+    "type": "spec",
+    "new_seo_title": "Stripe Fee Calculator (2026)"
+  },
+  "stripe-vs-paypal-calculator": {
+    "type": "spec",
+    "new_seo_title": "Stripe vs PayPal Fee Calculator (2026)"
+  },
+  "stripe-vs-square-calculator": {
+    "type": "spec",
+    "new_seo_title": "Stripe vs Square Fee Calculator (2026)"
+  },
+  "tdee-calorie-calculator": {
+    "type": "spec",
+    "new_seo_title": "TDEE Calorie Calculator (2026)"
+  },
+  "tdee-calories-for-140-lb-weight-loss": {
+    "type": "spec",
+    "new_seo_title": "TDEE Calories for 140 lb Weight Loss (2026)"
+  },
+  "tdee-calories-for-160-lb-weight-loss": {
+    "type": "spec",
+    "new_seo_title": "TDEE Calories for 160 lb Weight Loss (2026)"
+  },
+  "tdee-calories-for-180-lb-weight-loss": {
+    "type": "spec",
+    "new_seo_title": "TDEE Calories for 180 lb Weight Loss (2026)"
+  },
+  "tdee-calories-for-200-lb-weight-loss": {
+    "type": "spec",
+    "new_seo_title": "TDEE Calories for 200 lb Weight Loss (2026)"
+  },
+  "tdee-calories-for-220-lb-weight-loss": {
+    "type": "spec",
+    "new_seo_title": "TDEE Calories for 220 lb Weight Loss (2026)"
+  },
+  "tdee-calories-for-240-lb-weight-loss": {
+    "type": "spec",
+    "new_seo_title": "TDEE Calories for 240 lb Weight Loss (2026)"
+  },
+  "tiktok-shop-fee-calculator": {
+    "type": "spec",
+    "new_seo_title": "TikTok Shop Fee Calculator (2026)"
+  },
+  "time-calculator": {
+    "type": "spec",
+    "new_seo_title": "Time Calculator — Add & Subtract Time"
+  },
+  "vat-calculator": {
+    "type": "spec",
+    "new_seo_title": "VAT Calculator — Value Added Tax"
+  },
+  "404.html": {
+    "type": "static",
+    "new_title": "404 Page Not Found — FigureQuick"
+  },
+  "about.html": {
+    "type": "static",
+    "new_title": "About FigureQuick — Free Online Calculators"
+  },
+  "advertise.html": {
+    "type": "static",
+    "new_title": "Advertise on FigureQuick — Sponsor a Calculator"
+  },
+  "affiliate-disclosure.html": {
+    "type": "static",
+    "new_title": "Affiliate Disclosure — FigureQuick"
+  },
+  "all-calculators.html": {
+    "type": "static",
+    "new_title": "All Calculators — 213 Free Online Calculators"
+  },
+  "llc-vs-s-corp.html": {
+    "type": "static",
+    "new_title": "LLC vs S-Corp — Which Is Better?"
+  },
+  "marketplace-fee-comparison-chart.html": {
+    "type": "static",
+    "new_title": "Marketplace Fee Comparison — All 10 Platforms"
+  },
+  "media-kit.html": {
+    "type": "static",
+    "new_title": "FigureQuick Media Kit — Press & Brand Assets"
+  },
+  "terms-of-service.html": {
+    "type": "static",
+    "new_title": "Terms of Service — FigureQuick Calculators"
+  }
+}

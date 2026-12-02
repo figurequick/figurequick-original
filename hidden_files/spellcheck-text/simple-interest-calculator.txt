@@ -1,0 +1,65 @@
+Simple Interest Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Simple Interest Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/simple-interest-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Financial Calculators
+Simple Interest Calculator
+Use this free simple interest calculator to work out interest on a principal amount with no compounding involved. Enter the principal, annual rate, and years in this simple interest formula calculator to see the interest earned and the total amount. Enter your numbers below and the calculator shows your interest earned instantly.
+Principal ($) Annual Interest Rate (%) Time (years)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/simple-interest-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Mortgage Calculator Loan Calculator Auto Loan Calculator Interest Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Financial Calculators The Complete Guide to Personal Finance: Loans, Interest, Debt, and Savings Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Interest Rate Calculator Find the interest rate on a loan from the amount, payment, and term. Open Related Calculator → Loan Calculator Calculate monthly payments, total paid, and total interest on any loan. Open Related Calculator → Interest Calculator Calculate simple interest or compound interest on savings or loans. Open Related Calculator → Mortgage Calculator Calculate your monthly mortgage payment with taxes, PMI, and amortization. Open Related Calculator → Amortization Calculator See the monthly payment and a year-by-year amortization schedule for any loan. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Simple interest is charged only on the original principal, never on interest already earned. The formula is I = P × r × t: principal times the annual rate times the number of years. The Total Amount is the principal plus that interest.
+Because interest never earns interest of its own, simple interest grows in a straight line — $10,000 at 5% earns the same $500 every year, $1,500 after three years and $2,500 after five. Compound interest, by contrast, earns interest on the interest and pulls ahead more each year.
+Simple interest shows up in short-term loans and some savings products. If a loan quotes simple interest, the cost is easy to check by hand, and comparing it with the compound-interest result shows exactly what compounding would have added.
+Example: $10,000 at 5% simple interest for 3 years earns $1,500.00 of interest, for a total of $11,500.00.
+Worked example: With the principal of $10,000, the annual interest rate of 5% and the time (years) of 3, the interest earned is $1,500.00.
+Frequently asked questions
+How do I use a simple interest calculator? Multiply the principal by the annual rate and the number of years: I = P x r x t. A $10,000 principal at 5% for 3 years earns $1,500 of interest.
+What is the difference between simple and compound interest? Simple interest is charged only on the original principal, so it grows in a straight line. Compound interest is charged on the principal plus interest already earned, so it grows faster each year.
+What is the Total Amount? The Total Amount is the principal plus the interest earned. It is what you end up with, or what you owe, after the full period.
+How do I calculate my simple interest loan? Enter the principal, annual interest rate, and time, then click Calculate. The calculator shows your interest earned, and total amount. Simple interest shows up in short-term loans and some savings products.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Financial Calculators Mortgage Calculator Loan Calculator Auto Loan Calculator Interest Calculator Payment Calculator Retirement Calculator Amortization Calculator Investment Calculator Inflation Calculator Finance Calculator Income Tax Calculator Compound Interest Calculator Salary Calculator Interest Rate Calculator Sales Tax Calculator Annuity Calculator Annuity Payout Calculator APR Calculator Budget Calculator College Cost Calculator Credit Card Calculator Credit Card Payoff Calculator Debt Consolidation Calculator Debt-to-Income Ratio Calculator Discount Calculator Future Value Calculator Personal Loan Calculator Present Value Calculator Loan Repayment Calculator Savings Calculator Student Loan Calculator Take-Home Pay Calculator EMI Calculator IBAN Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

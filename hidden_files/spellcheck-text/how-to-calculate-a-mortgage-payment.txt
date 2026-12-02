@@ -1,0 +1,26 @@
+How to Calculate a Mortgage Payment — FigureQuick
+Home All Calculators About Disclosure
+← Financial Calculators
+How to Calculate a Mortgage Payment
+Learning how to calculate a mortgage payment starts with knowing what goes into the monthly total. Here is how the payment is worked out — principal, interest, taxes, insurance, and PMI — and how to check the number before you sign.
+The mortgage payment formula
+A mortgage payment starts with the loan itself. The principal and interest part of the payment comes from three numbers: the amount borrowed, the annual interest rate, and the length of the loan. The formula is M = P × r / (1 − (1 + r) −n ), where P is the amount borrowed, r is the monthly interest rate (the annual rate divided by 12), and n is the total number of monthly payments. The formula is designed so that the loan is paid off in full, in equal monthly payments, over the life of the loan.
+Take a worked example. Borrow $300,000 at 6.5% over 30 years: the monthly rate is 0.065 divided by 12, and there are 360 payments. The formula gives a principal and interest payment of about $1,896 a month. Over 30 years that adds up to about $682,633 paid in total, which means about $382,633 of it is interest. The interest is the real cost of borrowing, and it is larger than most buyers expect before they run the numbers.
+Early in the loan, most of each payment goes to interest because the balance is at its largest. As the balance shrinks, more of each payment goes to principal, and the loan pays down faster near the end. This is why an extra payment toward principal is so powerful: every extra dollar reduces the balance that all future interest is charged on, and it shortens the loan.
+What else goes into the monthly total
+The principal and interest payment is usually only part of what leaves your bank account each month. Most lenders also collect property taxes and homeowners insurance every month and hold them in an escrow account, then pay the bills on your behalf when they come due. If the home is in a homeowners association, monthly HOA dues are added on top. Together, principal, interest, taxes, and insurance are often shortened to PITI.
+If your down payment is under 20% of the home price, the lender will also add private mortgage insurance, or PMI. PMI protects the lender, not you, and it is an extra monthly charge until you build up enough equity in the home. Putting 20% down avoids PMI entirely, which is one reason a bigger down payment lowers the monthly payment twice over: a smaller loan and no PMI charge.
+The loan term changes the payment a lot. That same $300,000 loan at 6.5% over 15 years instead of 30 costs about $2,613 a month — roughly $717 more — but the total interest falls to about $170,398, a saving of more than $212,000. A shorter term is the cheapest way to borrow, if the higher monthly payment fits your budget. Run the numbers both ways before choosing.
+Frequently asked questions
+What is included in a monthly mortgage payment? The total usually covers principal and interest, plus property taxes and homeowners insurance collected monthly into escrow. HOA dues are added if the home is in an association, and private mortgage insurance (PMI) is added when the down payment is under 20%.
+How to calculate a mortgage payment by hand? Use the formula M = P x r / (1 - (1 + r)^-n), where P is the amount borrowed, r is the monthly interest rate, and n is the number of payments. For a $300,000 loan at 6.5% over 30 years, that gives about $1,896 a month in principal and interest.
+Why is my mortgage payment higher than the principal and interest? Because the lender also collects property taxes and homeowners insurance into escrow each month, and may add PMI and HOA dues. Those extras can add several hundred dollars to the principal and interest payment.
+More Financial Calculators Mortgage Calculator Loan Calculator Amortization Calculator Mortgage Refinance Calculator House Affordability Calculator
+← Back to all calculators
+Home About Contact FTC Affiliate Disclosure Privacy Policy Terms White-Label Calculators
+Financial Calculators Fitness & Health Calculators Math Calculators Other Calculators
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

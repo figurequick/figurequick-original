@@ -1,0 +1,66 @@
+Debt Consolidation Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Debt Consolidation Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/debt-consolidation-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Financial Calculators
+Debt Consolidation Calculator
+Use this free debt consolidation calculator to compare your current debt payments with a consolidation loan. Enter the total debt, rates, and terms in this debt consolidation loan savings calculator to see the monthly savings and total interest saved. Enter your numbers below and the calculator shows your current monthly payment instantly.
+Total Debt ($) Current Interest Rate (%) Current Term Remaining (years) New Loan Rate (%) New Loan Term (years)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/debt-consolidation-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Mortgage Calculator Loan Calculator Auto Loan Calculator Interest Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Financial Calculators The Complete Guide to Personal Finance: Loans, Interest, Debt, and Savings Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Loan Calculator Calculate monthly payments, total paid, and total interest on any loan. Open Related Calculator → Mortgage Calculator Calculate your monthly mortgage payment with taxes, PMI, and amortization. Open Related Calculator → Interest Rate Calculator Find the interest rate on a loan from the amount, payment, and term. Open Related Calculator → Credit Card Calculator See how long a card balance takes to clear — and what the interest costs. Open Related Calculator → Interest Calculator Calculate simple interest or compound interest on savings or loans. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Consolidation replaces several debts with one loan, so the comparison is between two level payments. Each payment is PMT = Debt × r / (1 − (1 + r)^−n), using the current rate and remaining term for the old debts and the new rate and term for the consolidation loan. Monthly Savings is the old payment minus the new one, and Total Interest Saved is the difference between the two loans' total interest.
+A lower rate usually saves money, but the term matters just as much: stretching the same debt over more years lowers the monthly payment while adding interest. A bill consolidation that saves $100 a month but adds three years can still cost more in total.
+Check both numbers before deciding. Consolidation wins when the monthly payment drops and the total interest saved is positive — if the total interest saved is negative, the lower payment is being bought with a longer payoff, not a cheaper loan.
+Example: Consolidating $15,000 of debt from 22% to a 10% loan over 5 years drops the monthly payment from $414.28 to $318.71 — saving $95.58 a month and $5,734.68 of interest in total.
+Learn more in our guide: Debt Snowball vs Avalanche .
+Worked example: With the total debt of $15,000, the current interest rate of 22%, the current term remaining (years) of 5, the new loan rate of 10% and the new loan term (years) of 5, the current monthly payment is $414.28.
+Frequently asked questions
+How does a debt consolidation calculator show whether consolidation saves money? Enter the total debt, your current rate and remaining term, and the new loan rate and term. The calculator compares both monthly payments and both total interest amounts.
+Can consolidation lower my payment but cost more overall? Yes. Stretching the same debt over more years lowers the monthly payment while adding interest. Check Total Interest Saved: if it is negative, the lower payment costs more in total.
+What is Monthly Savings on a consolidation loan? Monthly Savings is your current monthly payment minus the new loan payment. It shows how much less you pay each month after consolidating.
+How do I calculate my debt consolidation interest rates? Enter the total debt, current interest rate, current term remaining, new loan rate, and new loan term, then click Calculate. The calculator shows your current monthly payment, new monthly payment, and monthly savings. Compare your current debt payments with a consolidation loan: monthly payment, monthly savings, and total interest saved.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Financial Calculators Mortgage Calculator Loan Calculator Auto Loan Calculator Interest Calculator Payment Calculator Retirement Calculator Amortization Calculator Investment Calculator Inflation Calculator Finance Calculator Income Tax Calculator Compound Interest Calculator Salary Calculator Interest Rate Calculator Sales Tax Calculator Annuity Calculator Annuity Payout Calculator APR Calculator Budget Calculator College Cost Calculator Credit Card Calculator Credit Card Payoff Calculator Debt-to-Income Ratio Calculator Discount Calculator Future Value Calculator Personal Loan Calculator Present Value Calculator Loan Repayment Calculator Savings Calculator Simple Interest Calculator Student Loan Calculator Take-Home Pay Calculator EMI Calculator IBAN Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

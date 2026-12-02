@@ -1,0 +1,31 @@
+Small Business Finance Calculators — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Business owner? Embed all 12 calculators on your site → $29/mo.
+← All calculators
+Small Business Finance Calculators
+12 free calculators. Click any one to open it.
+Our small business finance calculators answer the money questions every small business faces each week: what a loan costs, when the business breaks even, what it is worth, and what payment processing takes from each sale. Our small business calculators cover loans, break-even and valuation, and the fees charged by Stripe, Square, and PayPal, including comparisons between processors and the cost of international payments. They are built for owners, founders, and managers who need a quick, honest number before a decision. Every calculator is free, runs entirely in your browser, and needs no account or sign-up, so you can test different loan terms, prices, and fee options in private. Start with the decision in front of you. The SBA and business loan calculators work out the payment on a loan, the break-even calculator shows the sales needed to cover costs and reach a target profit, and the valuation calculator estimates what the business could be worth. The Stripe, Square, and comparison calculators show what each processor takes from a sale, and the commission and depreciation calculators cover pay and equipment. If you are borrowing to grow, the business loan calculator is the place to start.
+For the full picture, read The Complete Guide to Small Business Finance: Loans, Fees, and Profit — definitions, formulas, worked examples, and every calculator in this cluster.
+SBA 7(a) & Small Business Loan Payment Calculator Calculate monthly commercial loan payments, SBA origination fees, net disbursed capital, and interest saved with extra principal payments.
+Business Break-Even Point & Target Profit Calculator Find the exact monthly unit sales and gross revenue needed to cover fixed overhead and hit your target monthly net profit.
+Small Business Valuation Calculator (SDE & EBITDA Multiples) Estimate your company's fair market sale price using Seller's Discretionary Earnings (SDE), owner add-backs, and industry multiples.
+Stripe Card & Invoice Fee Calculator Calculate exact Stripe processing fees (2.9% + $0.30), international card surcharges, and reverse invoice amounts to net 100% of your payout.
+Square POS & Online Processing Fee Calculator Calculate Square payment processing fees for online orders (2.9% + $0.30), in-person POS taps, and invoices, plus your exact net profit margin.
+Stripe vs PayPal Business Fee Calculator Compare Stripe (2.9% + $0.30) vs PayPal (3.49% + $0.49) side-by-side on your exact order size, volume, and international sales.
+Stripe vs Square Fee Comparison Calculator Side-by-side payment fee calculator comparing Stripe and Square across online checkouts, invoices, and international cards.
+International Card & FX Fee Calculator Calculate hidden cross-border card fees (+1.5%) and currency conversion markups (1%–4%) on Stripe, PayPal, and global gateways.
+Business Loan Calculator Work out the monthly payment, total interest, and total paid on a business loan from the loan amount, annual interest rate, and term.
+Commission Calculator Work out commission earned from total sales and a commission rate, plus total pay when a base salary is included.
+Depreciation Calculator Work out straight-line and double-declining-balance depreciation for an asset from its cost, salvage value, and useful life.
+NPS Calculator Work out your Net Promoter Score from survey responses.
+Frequently asked questions
+Which calculator shows the payment on a business loan? Use the business loan calculator for a general business loan, or the SBA loan calculator for an SBA 7(a) loan. Both work out the payment from the amount, rate, and term.
+How do I work out my break-even point? Use the business break-even calculator. It shows the sales needed to cover your costs, and it can also work out the sales needed to reach a target profit.
+Can these calculators compare payment processors? Yes. The Stripe, Square, and international payment fee calculators show what each processor charges, and the comparison calculators put Stripe vs PayPal and Stripe vs Square side by side.
+← Back to all calculators
+Home About Contact FTC Affiliate Disclosure Privacy Policy Terms White-Label Calculators
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

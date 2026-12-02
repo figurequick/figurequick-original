@@ -1,0 +1,65 @@
+Molarity Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Molarity Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/molarity-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Other Calculators
+Molarity Calculator
+Use this free molarity calculator to work out the concentration of a solution. Enter moles and volume in liters to get molarity in mol/L, or find moles from mass and molar mass - the two steps behind most solution preparation in chemistry. Enter your numbers below and the calculator shows your molarity (mol/l) instantly.
+Moles (mol) Volume (L) Mass (g) Molar mass (g/mol)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/molarity-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Age Calculator Date Calculator Time Calculator Hours Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Other Calculators The Complete Guide to Everyday Numbers: Age, Dates, Time, Grades, and Conversions Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Molecular Weight Calculator Add up element weights to get a compound molecular weight. Open Related Calculator → Age Calculator Calculate your exact age in years, months, and days. Open Related Calculator → Conversion Calculator Convert length, weight, temperature, and volume between common units. Open Related Calculator → Density Calculator Find density from mass and volume, with the formula rearranged both ways. Open Related Calculator → Subnet Calculator Find the network, broadcast, mask, and usable hosts for any IPv4 subnet. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Molarity is the concentration of a solution: how many moles of solute are dissolved in each liter of solution. The formula is molarity equals moles divided by volume in liters, and the result is in moles per liter, written mol/L. A 2 mol/L solution is twice as concentrated as a 1 mol/L one.
+If you know the mass instead of the moles, divide the mass in grams by the molar mass in grams per mole to get the moles first. That is the second line this calculator shows, so you can go straight from a weighed sample to the moles it contains.
+A practical tip is to keep the units straight: volume must be in liters, not milliliters, so divide milliliters by 1,000 before you enter them. Using milliliters by mistake makes the molarity come out a thousand times too large.
+Example: Dissolving 2 moles in 0.5 liters gives a molarity of 4.00 mol/L.
+Worked example: With the moles (mol) of 2, the volume (l) of 0.5, the mass (g) of 58.44 and the molar mass (g/mol) of 58.44, the molarity (mol/l) is 4.00.
+Frequently asked questions
+How do you calculate molarity? Divide the moles of solute by the volume of the solution in liters. The result is in moles per liter, written mol/L. A 2 mol/L solution is twice as concentrated as a 1 mol/L one.
+How do I find moles from mass? Divide the mass in grams by the molar mass in grams per mole. The molarity calculator shows this as a second result, so you can go straight from a weighed sample to the moles it contains.
+Should volume be in liters or milliliters? Liters. Divide milliliters by 1,000 before you enter them, because using milliliters by mistake makes the molarity come out a thousand times too large.
+How do I calculate my molarity concentration? Enter the moles, volume, mass, and molar mass, then click Calculate. The calculator shows your molarity (mol/l), and moles from mass (mol). Molarity is the concentration of a solution: how many moles of solute are dissolved in each liter of solution.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-21 · Built by Jacob Levy, Founder of FigureQuick.com
+More Other Calculators Age Calculator Date Calculator Time Calculator Hours Calculator GPA Calculator Grade Calculator Height Calculator Concrete Calculator IP Subnet Calculator Password Generator Conversion Calculator Day Counter Calculator Day of the Week Calculator Density Calculator Distance Calculator GDP Calculator Molecular Weight Calculator Speed Calculator Time Card Calculator Time Duration Calculator Time Zone Calculator Currency Calculator BAH Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

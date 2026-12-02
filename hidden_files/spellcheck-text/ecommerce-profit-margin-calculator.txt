@@ -1,0 +1,63 @@
+E-Commerce Profit Margin Calculator (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+E-Commerce Net Profit Margin Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/ecommerce-profit-margin-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← E-Commerce & Seller Tools Calculators
+E-Commerce Net Profit Margin Calculator
+Use this free ecommerce profit margin calculator to see what you actually keep per order after platform fees, product cost, and shipping. Compare all 11 major selling platforms on the same sale, per order and per month. Enter your numbers below and the calculator shows your platform fee instantly.
+Sale / Invoice Price ($) Shipping Charged ($) Product Cost (COGS) ($) Shipping Cost to You ($) Estimated Monthly Orders Fee % Override (%) Fixed Fee Override ($) International card? No Yes Currency conversion required? No Yes
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/ecommerce-profit-margin-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. E-Commerce ROAS Calculator Shopify Fee Calculator Etsy Fee Calculator Amazon FBA Fee Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in E-Commerce & Seller Tools Calculators The Complete Guide to E-Commerce Fees: eBay, Amazon, Etsy, and Shopify Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Amazon FBA Fee Calculator See what Amazon takes from every sale before you launch or reprice a product. Open Related Calculator → eBay Fee Calculator See eBay’s Final Value Fee on every sale — and what you actually pocket. Open Related Calculator → Etsy Fee Calculator See your true Etsy take-home after listing, transaction, and payment fees. Open Related Calculator → Gumroad Fee Calculator See exactly how much Gumroad takes from every digital sale. Open Related Calculator → Lemon Squeezy Fee Calculator See Lemon Squeezy’s Merchant of Record fee and your net on every sale. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Your margin is what is left after everyone else takes a cut. The fee on any order is Fee = Gross × Fee% + Fixed Fee, where Gross is the sale price plus any shipping you charged the buyer. Net Payout = Gross − Fee, and Net Profit = Net Payout − Product Cost (COGS) − Shipping Cost. Net Margin is that profit divided by the gross sale. On a $100 sale with a $25 product cost and no shipping, Shopify Payments at 2.9% + $0.30 takes $3.20 and leaves $71.80 per order — a 71.8% margin. The same sale on Amazon (Professional) at a 15% referral fee leaves $60.00, a 60.0% margin.
+The gap between marketplaces and your own store is the referral fee. Amazon (Professional) takes 15% plus $39.99 a month with no per-item fee, eBay 13.6% plus $0.40, Etsy 9.5% plus $0.45, and TikTok Shop 6% with no fixed fee — on top of payment processing that is already included in some of those rates. Selling on your own Shopify store costs only the 2.9% + $0.30 card fee, but you pay a $39 monthly subscription whether you sell or not, and Amazon’s $39.99 monthly plan works the same way: both are subtracted from monthly profit, not from the per-order fee.
+That subscription is why volume matters. At 100 orders a month the $39 Shopify plan costs $0.39 per order; at 10 orders it costs $3.90 per order and can wipe out the rate advantage entirely. Shipping is the other silent margin killer — processors charge their percentage on the shipping you bill the customer, and the shipping you pay the carrier comes straight out of profit. If you want to net an exact amount on an order, bill the reverse invoice amount, (Desired Net + Fixed Fee) ÷ (1 − Fee%): $103.30 on a $100 Shopify sale. Example: Sell an item for $100 with $25 of product cost and 100 orders a month through Shopify: the fee is $3.20, leaving a $96.80 payout and $71.80 profit per order — a 71.8% margin — or $7,141.00 a month after the $39 subscription.
+Worked example: With the sale / invoice price of $100, the shipping charged of $0, the product cost (COGS) of $25, the shipping cost to you of $0, the estimated monthly orders of 100, the fee % override of 2.9% and the fixed fee override of $0.3, the platform fee is $3.20.
+Frequently asked questions
+How is net profit margin worked out? In the ecommerce profit margin calculator, Net Profit equals Net Payout minus Product Cost minus Shipping Cost, and Net Margin is that profit divided by the gross sale. The calculator shows both per order and per month.
+What is the margin gap between Amazon and Shopify? On a $100 sale with a $25 product cost, Shopify Payments at 2.9% plus $0.30 leaves $71.80 per order, a 71.8% margin. The same sale on Amazon (Professional) at a 15% referral fee leaves $60.00, a 60.0% margin.
+Why does sales volume change which platform is cheapest? Shopify's $39 monthly subscription and Amazon's $39.99 monthly plan come off monthly profit, not the per-order fee. At 100 orders a month the $39 Shopify plan costs $0.39 per order, so higher volume spreads the subscription thinner.
+Methodology: uses each platform’s published fee schedule as described in “How it works” above. Platforms change their fees — confirm the current schedule on the platform’s own site.
+Last reviewed 2026-11-21 · Built by Jacob Levy, Founder of FigureQuick.com
+More E-Commerce & Seller Tools Calculators E-Commerce ROAS Calculator Shopify Fee Calculator Etsy Fee Calculator Amazon FBA Fee Calculator eBay Fee Calculator TikTok Shop Fee Calculator Gumroad Fee Calculator Lemon Squeezy Fee Calculator Shopify vs Etsy Fee & Profit Comparison Shopify vs Amazon Profit Margin Calculator Shopify vs TikTok Shop Margin Comparison Etsy vs eBay Fee & Profit Calculator Amazon vs eBay Seller Fee Calculator Gumroad vs Lemon Squeezy Fee Calculator Gumroad vs Shopify Profit Calculator All-in-One Marketplace Fee Comparison Digital Product Fee & Revenue Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

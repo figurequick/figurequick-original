@@ -1,0 +1,66 @@
+BMI Calculator — Body Mass Index — FigureQuick
+Home All Calculators About Media Kit Disclosure
+BMI Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/bmi-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Fitness & Health Calculators
+BMI Calculator
+Use this free BMI calculator to find your body mass index from your weight and height and see which weight category you fall into. This body mass index calculator also shows your healthy weight range, so you can see where you stand at a glance. Enter your numbers below and the calculator shows your BMI instantly.
+Units US Units Metric Units Weight (pounds) Height (feet) Height (inches) Weight (kilograms) Height (centimeters)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/bmi-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Body Fat Calculator Ideal Weight Calculator Bodybuilding & Fitness Macro Split Calculator (Per Day & Per Meal) Calorie Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Fitness & Health Calculators The Complete Guide to Fitness and Health: BMI, Calories, and Training Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Body Fat Calculator Estimate body fat percentage with the U.S. Navy tape-measure method. Open Related Calculator → Ideal Weight Calculator Find your ideal weight and healthy weight range for your height. Open Related Calculator → BMR Calculator Calculate the calories your body burns at rest each day. Open Related Calculator → Protein Calculator Work out your daily protein target in grams from weight and activity. Open Related Calculator → Calorie Calculator Your maintenance calories, resting BMR, daily macro targets, and 12-week weight projection from the Mifflin-St Jeor equation. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Body Mass Index (BMI) is weight divided by height squared: BMI = kg / m². It is a quick screening tool, not a diagnosis. A BMI under 18.5 is considered underweight, 18.5 to 24.9 is the healthy range, 25 to 29.9 is overweight, and 30 or above is obese.
+BMI does not measure body fat directly, so it can mislead for very muscular people, older adults, and children. Athletes with a lot of muscle can have a high BMI while being lean. For a fuller picture, combine BMI with waist size and body fat percentage. BMI is a screening tool, not a verdict on one person's health. Because it only uses weight and height, it cannot tell muscle apart from fat, so pair the result with a waist measurement and how you actually feel and move. Small errors in height matter more than small errors in weight, so measure your height standing straight against a wall rather than guessing it. Worked example: a person weighing 180 pounds at 5 feet 10 inches tall has a BMI of 25.8 , which falls in the Overweight category. For that height, the healthy weight range is 58.5 to 78.7 kg (128.9 to 173.5 lb) . Learn more in our guide: How to Calculate Your BMI .
+Frequently asked questions
+How do I calculate my BMI? Enter your weight and height, in pounds and feet and inches or in kilograms and centimeters, then click Calculate. The calculator divides your weight in kilograms by your height in meters squared and shows your BMI, your weight category, and your healthy weight range.
+What BMI is considered healthy? The calculator uses these ranges: under 18.5 is underweight, 18.5 to 24.9 is the healthy range, 25 to 29.9 is overweight, and 30 or above is obese. BMI is a quick screening tool, not a diagnosis.
+Can my BMI be high even if I am lean? Yes. BMI does not measure body fat directly, so it can mislead for very muscular people, older adults, and children. Athletes with a lot of muscle can have a high BMI while being lean, so combine it with waist size and body fat percentage for a fuller picture.
+Is there a BMI calculator for women? BMI is calculated the same way for women and men — weight divided by height squared — and the healthy range is the same too. This BMI calculator for women works exactly like the standard one: enter your weight and height and it shows your BMI, your weight category, and your healthy weight range.
+Is this a BMI calculator UK users can use? Yes — UK users can use this BMI calculator with metric or imperial units: enter your weight in kilograms or pounds and your height in centimeters or feet and inches. The UK's NHS uses the same BMI ranges: 18.5 to 24.9 is the healthy range.
+How do I calculate my body weight index? Enter the weight and height, then click Calculate. The calculator shows your BMI, and weight category. Calculate your Body Mass Index (BMI) from your weight and height and see which weight category you fall into.
+How do I calculate my adult BMI? Enter the weight and height, then click Calculate. The calculator shows your BMI, and weight category. BMI does not measure body fat directly, so it can mislead for very muscular people, older adults, and children.
+How do I calculate my body mass weight? Enter the weight and height, then click Calculate. The calculator shows your BMI, and weight category. Calculate your Body Mass Index (BMI) from your weight and height and see which weight category you fall into.
+Methodology: uses the standard published formula shown in “How it works” above. The result is an estimate for information only — it is not medical advice.
+Last reviewed 2026-11-21 · Built by Jacob Levy, Founder of FigureQuick.com
+More Fitness & Health Calculators Calorie Calculator Body Fat Calculator BMR Calculator Ideal Weight Calculator Bodybuilding & Fitness Macro Split Calculator (Per Day & Per Meal) One-Rep Max (1RM) Bench, Squat & Deadlift Percentage Calculator Pace Calculator Pregnancy Calculator Pregnancy Conception Calculator Due Date Calculator BAC Calculator Body Surface Area Calculator Calories Burned Calculator Carbohydrate Calculator Fat Intake Calculator Lean Body Mass Calculator Ovulation Calculator Period Calculator Pregnancy Weight Gain Calculator Protein Calculator Sleep Calculator Target Heart Rate Calculator Creatinine Clearance Calculator ASCVD Risk Calculator eGFR Calculator GFR Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

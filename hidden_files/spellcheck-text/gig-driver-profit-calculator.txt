@@ -1,0 +1,64 @@
+Gig Driver Profit Calculator (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Gig Driver Profit Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/gig-driver-profit-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Freelance & Gig Work Calculators
+Gig Driver Profit Calculator
+Use this free gig driver profit calculator to find your real hourly wage after gas, vehicle maintenance and depreciation, and the IRS mileage deduction. Enter your weekly payout, hours online, and miles driven to see your true net pay. Enter your numbers below and the calculator shows your true net hourly wage instantly.
+Weekly Gross App Payout + Tips ($) Total Hours Online Per Week (hrs) Total Business Miles Driven Per Week (mi) Local Gas Price Per Gallon ($) Vehicle Fuel Economy (MPG) Tires, Oil & Depreciation Per Mile ($)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/gig-driver-profit-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Freelance Hourly Rate Calculator 1099 vs W-2 Calculator Reverse Client Invoice Fee Calculator PayPal Fee Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Freelance & Gig Work Calculators The Complete Guide to Freelance Income: Fees, Invoicing, and Getting Paid Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → 1099 vs W-2 Calculator Compare a W-2 salary package against a 1099 hourly rate, after taxes, benefits, and time off. Open Related Calculator → PayPal Fee Calculator Work out PayPal’s cut on every Goods & Services payment or invoice before you send it. Open Related Calculator → Reverse Client Invoice Fee Calculator Enter the amount you want to keep — this works out the gross invoice to charge so the processing fee comes out of your client, not your pocket. Open Related Calculator → PayPal vs Square Invoice Fee Calculator Compare PayPal invoicing fees against Square on the same invoice, including international and currency-conversion costs. Open Related Calculator → Freelance Hourly Rate Calculator Find the hourly and day rate you need to hit your take-home income after taxes and overhead. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+The app's payout is gross pay, not profit — the car is the business expense. The formula is True Net Hourly = [Weekly Gross Payout − ((Miles / MPG) × Gas Price) − (Miles × Wear/Mile)] / Hours Online. Gas is miles divided by fuel economy times the pump price, and wear covers tires, oil, and depreciation at a per-mile rate, typically $0.09–$0.15. Only what is left after both is real earnings.
+On top of that, the IRS standard mileage deduction of $0.67 per mile shields a large share of the gross from income tax — the mileage write-off is a tax deduction, not cash back, but it means only the gross minus the write-off is taxable income. At 850 miles a week that is a $28,475 annual write-off, which is why tracking every business mile matters as much as tracking tips.
+Monthly figures use 4.33 weeks and annual figures use 50 weeks, leaving two weeks for time off and maintenance downtime. If the true net hourly rate lands under your local minimum wage after gas and wear, the fix is fewer dead miles and better hours, not more hours — empty return trips are the biggest leak.
+Example: A driver grossing $1,350 a week over 40 hours online and 850 miles, at $3.45 per gallon, 32 mpg, and $0.12 per mile in wear, spends $193.64 on fuel and wear and nets $1,156.36 a week — a true hourly wage of $28.91.
+Worked example: With the weekly gross app payout + tips of $1,350, the total hours online per week (hrs) of 40, the total business miles driven per week (mi) of 850, the local gas price per gallon of $3.45, the vehicle fuel economy (mpg) of 32 and the tires, oil & depreciation per mile of $0.12, the true net hourly wage is $28.91/hr.
+Frequently asked questions
+How is my true net hourly wage calculated? The gig driver profit calculator finds true net hourly as [weekly gross payout minus ((miles divided by MPG) times gas price) minus (miles times wear per mile)] divided by hours online. Gas is miles divided by fuel economy times the pump price, and wear covers tires, oil, and depreciation.
+What is the IRS mileage tax shield? The IRS standard mileage deduction of $0.67 per mile shields a large share of the gross from income tax. The mileage write-off is a tax deduction, not cash back, but it means only the gross minus the write-off is taxable income. At 850 miles a week that is a $28,475 annual write-off.
+Why do monthly figures use 4.33 weeks and annual figures use 50 weeks? Monthly figures use 4.33 weeks and annual figures use 50 weeks, leaving two weeks for time off and maintenance downtime.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Freelance & Gig Work Calculators Freelance Hourly Rate Calculator 1099 vs W-2 Calculator Reverse Client Invoice Fee Calculator PayPal Fee Calculator PayPal vs Square Invoice Fee Calculator Timesheet Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

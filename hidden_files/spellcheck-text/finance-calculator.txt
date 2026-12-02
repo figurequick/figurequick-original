@@ -1,0 +1,64 @@
+Finance Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Finance Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/finance-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Financial Calculators
+Finance Calculator
+Use this free finance calculator to solve time-value-of-money problems: find the future value, present value, payment, or number of periods for savings and loans. Pick what to solve for, then enter the other values to see the missing one. Enter your numbers below and the calculator shows your future value instantly.
+Solve for Future value Present value Payment Number of years Present value ($) Monthly payment ($) Annual interest rate (%) Number of years Future value ($)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/finance-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Mortgage Calculator Loan Calculator Auto Loan Calculator Interest Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Financial Calculators The Complete Guide to Personal Finance: Loans, Interest, Debt, and Savings Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Loan Calculator Calculate monthly payments, total paid, and total interest on any loan. Open Related Calculator → Mortgage Calculator Calculate your monthly mortgage payment with taxes, PMI, and amortization. Open Related Calculator → Interest Rate Calculator Find the interest rate on a loan from the amount, payment, and term. Open Related Calculator → Interest Calculator Calculate simple interest or compound interest on savings or loans. Open Related Calculator → Payment Calculator Calculate the monthly payment on any loan from amount, rate, and term. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Almost every savings and loan question is a time-value-of-money problem: money today is worth more than the same money later, because it can earn interest in the meantime. Given any four of the five values — present value, future value, payment, interest rate, and time — the fifth can be calculated.
+The core formulas assume monthly compounding with payments at the end of each month. Future value = present value × (1 + r) n + payment × ((1 + r) n − 1) / r, where r is the monthly rate and n is the number of months. Solving for the rate itself needs trial and error, which is what the interest rate calculator does.
+Example: saving $100 a month at 5% annual interest for 10 years grows to $15,528.23 — starting from nothing, the monthly payments alone add up to $12,000, and the other $3,528.23 is compound interest.
+Worked example: With the solve for of Future value, the present value of $0, the monthly payment of $100, the annual interest rate of 5%, the number of years of 10 and the future value of $0, the future value is $15,528.23.
+Frequently asked questions
+What is a time-value-of-money problem? Almost every savings and loan question is a time-value-of-money problem: money today is worth more than the same money later, because it can earn interest in the meantime. Given any four of the five values, present value, future value, payment, interest rate, and time, the fifth can be calculated.
+What can this finance calculator solve for? It can solve for Future Value, Present Value, Payment, or Number of Years. Pick the value to solve for, then enter the present value, monthly payment, annual interest rate, number of years, and future value.
+Can this calculator solve for the interest rate? No. Solving for the rate itself needs trial and error, which is what the interest rate calculator does. This calculator assumes monthly compounding with payments at the end of each month.
+How do I calculate my finance payment? Enter the solve for, present value, monthly payment, annual interest rate, number of years, and future value, then click Calculate. The calculator shows your future value. Solve time-value-of-money problems: find the future value, present value, payment, or number of periods for savings and loans.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Financial Calculators Mortgage Calculator Loan Calculator Auto Loan Calculator Interest Calculator Payment Calculator Retirement Calculator Amortization Calculator Investment Calculator Inflation Calculator Income Tax Calculator Compound Interest Calculator Salary Calculator Interest Rate Calculator Sales Tax Calculator Annuity Calculator Annuity Payout Calculator APR Calculator Budget Calculator College Cost Calculator Credit Card Calculator Credit Card Payoff Calculator Debt Consolidation Calculator Debt-to-Income Ratio Calculator Discount Calculator Future Value Calculator Personal Loan Calculator Present Value Calculator Loan Repayment Calculator Savings Calculator Simple Interest Calculator Student Loan Calculator Take-Home Pay Calculator EMI Calculator IBAN Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

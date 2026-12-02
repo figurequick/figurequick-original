@@ -1,0 +1,64 @@
+Integral Calculator - Definite Integrals (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Integral Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/integral-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Math Calculators
+Integral Calculator
+Use this free definite integral calculator to work out the integral of f(x) between two limits, the area under the curve. It uses Simpson's rule with 1000 intervals, so the answer is accurate to four decimal places. Enter your numbers below and the calculator shows your definite integral instantly.
+Function f(x) Lower limit a Upper limit b
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/integral-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Scientific Calculator Fraction Calculator Percentage Calculator Random Number Generator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Math Calculators The Complete Guide to Everyday Math: Percentages, Algebra, Geometry, and Statistics Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Algebra Calculator Solve linear and quadratic equations — roots, discriminant, and steps. Open Related Calculator → Quadratic Formula Calculator Find the roots of a quadratic equation. Open Related Calculator → Derivative Calculator Find the derivative of f(x) at a point with the central difference method. Open Related Calculator → Log Calculator Find the log of any number to any base you choose. Open Related Calculator → Probability Calculator Find the chance of an event happening, as a decimal and a percent. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+A definite integral measures the area under the curve of f(x) between two limits, a and b — the total accumulation of the function over that stretch. It is written with the integral sign and the limits, and this calculator works it out numerically with Simpson's rule, which fits a parabola through every three neighboring points and adds up the pieces. With 1000 intervals the answer is accurate to four decimal places for the smooth functions people usually integrate.
+Trigonometry here uses radians, which is the standard for calculus: sin(x) completes one full wave from 0 to about 6.28 (2π). Type the function with x as the variable — x^2, sin(x), 1/x — using * for multiplication and ^ for powers. The calculator understands sin, cos, tan, log (base 10), ln (natural log), sqrt, abs, exp, pi, and e.
+An integral can be negative: if the curve sits below the x-axis, the signed area counts against the parts above it, so the integral of sin(x) from 0 to 2π is zero — the two humps cancel exactly. The integral of a rate of change is the total change, which is why integrating a speed curve gives distance traveled, and integrating a marginal-cost curve gives total cost. Worked example: the integral of x^2 from 0 to 1 is 0.3333 — one third, exactly the area under the parabola. The integral of sin(x) from 0 to π is 2.0000 .
+Frequently asked questions
+What is a definite integral? It is the area under the curve of f(x) between two limits, a and b — the total accumulation of the function over that stretch. The integral of a rate of change is the total change, so integrating a speed curve gives distance traveled.
+How does the calculator work it out? The integral calculator uses Simpson's rule with 1000 intervals: it fits a parabola through every three neighboring points and adds up the pieces. That is accurate to four decimal places for the smooth functions people usually integrate.
+Can the integral be negative? Yes. If the curve sits below the x-axis, the signed area counts against the parts above it, so the integral of sin(x) from 0 to 2 pi is zero — the two humps cancel exactly.
+How do I calculate my integral with limits? Enter the function f, lower limit a, and upper limit b, then click Calculate. The calculator shows your definite integral, and method. A definite integral measures the area under the curve of f(x) between two limits, a and b — the total accumulation of the function over that stretch.
+How do I calculate my integral calculus? Enter the function f, lower limit a, and upper limit b, then click Calculate. The calculator shows your definite integral, and method. Trigonometry here uses radians, which is the standard for calculus: sin(x) completes one full wave from 0 to about 6.28 (2π).
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-21 · Built by Jacob Levy, Founder of FigureQuick.com
+More Math Calculators Scientific Calculator Fraction Calculator Percentage Calculator Random Number Generator Triangle Calculator Standard Deviation Calculator Area Calculator Average Calculator Binary Calculator Circle Calculator Common Factor Calculator Confidence Interval Calculator Exponent Calculator Factor Calculator GCF Calculator Half-Life Calculator Hex Calculator LCM Calculator Log Calculator Long Division Calculator Matrix Calculator Mean, Median, Mode & Range Calculator Number Sequence Calculator P-Value Calculator Percent Error Calculator Percent Off Calculator Permutation & Combination Calculator Prime Factorization Calculator Probability Calculator Pythagorean Theorem Calculator Quadratic Formula Calculator Ratio Calculator Right Triangle Calculator Root Calculator Rounding Calculator Sample Size Calculator Scientific Notation Calculator Slope Calculator Statistics Calculator Surface Area Calculator Volume Calculator Z-Score Calculator Big Number Calculator Graphing Calculator Derivative Calculator Algebra Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

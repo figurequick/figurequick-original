@@ -1,0 +1,62 @@
+Salary Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Salary Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/salary-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Financial Calculators
+Salary Calculator
+Use this free salary calculator to convert an hourly wage to annual, monthly, weekly, and daily pay based on hours worked per week. Enter your hourly wage and hours per week to see your annual salary, monthly pay, weekly pay, and daily pay. Enter your numbers below and the calculator shows your annual salary instantly.
+Hourly wage ($) Hours worked per week
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/salary-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Take-Home Pay Calculator Income Tax Calculator Mortgage Calculator Loan Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Financial Calculators The Complete Guide to Personal Finance: Loans, Interest, Debt, and Savings Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Take-Home Pay Calculator Work out take-home pay — gross salary minus taxes and deductions. Open Related Calculator → Inflation Calculator See what money will cost in the future and what it will be worth. Open Related Calculator → Mortgage Calculator Calculate your monthly mortgage payment with taxes, PMI, and amortization. Open Related Calculator → Interest Rate Calculator Find the interest rate on a loan from the amount, payment, and term. Open Related Calculator → Loan Calculator Calculate monthly payments, total paid, and total interest on any loan. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Annual pay from an hourly wage is simply wage × hours per week × 52 weeks. A $25 hourly wage at 40 hours a week is $1,000 a week and $52,000 a year. Monthly pay is the annual figure divided by 12, which is slightly more than four weekly paychecks because most months have more than four weeks.
+This is gross pay before taxes and deductions. Overtime, bonuses, and unpaid time off are not included — if you regularly work overtime at time-and-a-half, your real annual pay will be higher than this estimate. The annual figure assumes 52 paid weeks, so subtract any unpaid time off before you rely on it: two unpaid weeks at $30 an hour and 35 hours a week would cut the year by $2,100. When you compare job offers, weigh the hourly rate against benefits such as health insurance and paid leave, since a slightly lower wage with strong benefits can be worth more overall. If your hours vary week to week, use your average week rather than your busiest one. Worked example: $30 an hour at 35 hours a week is $1,050.00 a week, $54,600.00 a year, $4,550.00 a month, and $240.00 for an 8-hour day.
+Frequently asked questions
+How does the salary calculator convert an hourly wage to an annual salary? Annual pay from an hourly wage is simply wage times hours per week times 52 weeks. A $25 hourly wage at 40 hours a week is $1,000 a week and $52,000 a year.
+How is monthly pay worked out? Monthly pay is the annual figure divided by 12, which is slightly more than four weekly paychecks because most months have more than four weeks. For a $25 wage at 40 hours a week, monthly pay is $4,333.33.
+Is this gross pay or take-home pay? This is gross pay before taxes and deductions. Overtime, bonuses, and unpaid time off are not included, so if you regularly work overtime at time-and-a-half, your real annual pay will be higher than this estimate.
+How do I calculate my annual salary after taxes? Enter the hourly wage and hours worked per week, then click Calculate. The calculator shows your annual salary, monthly pay, and weekly pay. This is gross pay before taxes and deductions.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Financial Calculators Mortgage Calculator Loan Calculator Auto Loan Calculator Interest Calculator Payment Calculator Retirement Calculator Amortization Calculator Investment Calculator Inflation Calculator Finance Calculator Income Tax Calculator Compound Interest Calculator Interest Rate Calculator Sales Tax Calculator Annuity Calculator Annuity Payout Calculator APR Calculator Budget Calculator College Cost Calculator Credit Card Calculator Credit Card Payoff Calculator Debt Consolidation Calculator Debt-to-Income Ratio Calculator Discount Calculator Future Value Calculator Personal Loan Calculator Present Value Calculator Loan Repayment Calculator Savings Calculator Simple Interest Calculator Student Loan Calculator Take-Home Pay Calculator EMI Calculator IBAN Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

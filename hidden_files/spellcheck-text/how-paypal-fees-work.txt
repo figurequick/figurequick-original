@@ -1,0 +1,34 @@
+How PayPal Fees Work — FigureQuick
+Home All Calculators About Media Kit Disclosure
+← Freelance & Gig Work Calculators
+How PayPal Fees Work
+PayPal takes 3.49% of the sale plus $0.49 per payment on Goods & Services, with 1.5% more for international payments and 3.0% for currency conversion. On a $100 sale the fee is $3.98, so you receive $96.02.
+By Jacob Levy, Founder of FigureQuick.com · Last reviewed 2026-11-19
+What PayPal charges
+PayPal charges a fee on every commercial payment it processes. The fee has two parts: a percentage of the gross sale and a fixed amount per payment. The gross sale is the price plus any shipping charged to the buyer — the fee applies to the whole amount the buyer pays, not just the price of the item. For PayPal Goods & Services and invoicing, the rate is 3.49% plus $0.49 per payment, as stated in PayPal's published fee schedule. There is no monthly subscription, so the fee is the whole cost of using PayPal for that sale.
+The reason the fee has two parts is that the percentage covers the cost of moving the money and the risk of the transaction, while the fixed amount covers the cost of processing a single payment. On a small sale, the fixed $0.49 is a large share of the fee; on a large sale, the percentage dominates. That is why the effective fee rate — the total fee divided by the gross sale — is higher on small orders and lower on large ones.
+Goods & Services vs Friends & Family
+PayPal has two ways to send money, and they are for different things. Goods & Services is for selling: the buyer gets purchase protection, and the seller pays the fee. Friends & Family is designed for personal transfers between people who know each other, not for selling. Using Friends & Family for a sale leaves the buyer without purchase protection and can lead to the payment being held or the account being restricted. For business, the fee is part of the cost of the sale, and it should be priced in from the start rather than discovered after the payment lands.
+International payments and currency conversion
+An international payment costs more to collect. PayPal adds 1.5% for an international payment, and if the payment has to be converted into another currency, PayPal's currency conversion adds a further 3.0% — the most expensive conversion spread of any major processor, as the calculator's specification notes. Both surcharges stack on top of the standard 3.49% plus $0.49. On a $250 sale with $12.50 of shipping charged, an international card and currency conversion bring the fee to $21.46, an effective rate of 8.18%, against $9.65 on the same sale domestically.
+Worked example: a $100 sale
+On a $100 domestic Goods & Services sale, the fee is 3.49% of $100 plus $0.49, which is $3.98. The net payout is $96.02. If the product cost $25, the net profit per order is $71.02, and at 100 orders a month the monthly net profit is $7,102.00, with $398.00 a month going to PayPal in fees. The PayPal Fee Calculator reproduces this example exactly, and it also shows the reverse invoice amount: to receive $100 net after fees, charge $104.12.
+Use this calculator with clients → White-label.
+PayPal vs Square
+Square charges 3.3% plus $0.30 for online payments (in-person is 2.6% plus $0.15) and adds nothing for international cards or currency conversion, as stated in Square's published fee schedule. On the same $100 domestic sale, Square takes $3.60 against PayPal's $3.98 — a difference of $0.38 per order, or $38 a month at 100 orders. The gap widens sharply on international sales: on a $450 sale with $10 of shipping charged, an international card, and currency conversion, PayPal takes $37.24 while Square takes $15.48. The PayPal vs Square Invoice Fee Calculator runs the same sale through both platforms so the difference is visible. The choice is not only about the fee — PayPal is what many buyers already have — but the fee difference should be a known number, not a surprise. See also the pillar guide The Complete Guide to Freelance Income: Fees, Invoicing, and Getting Paid .
+Common mistakes
+The most common mistakes with PayPal fees are forgetting that the fee applies to the gross sale including shipping charged, forgetting the international and conversion surcharges on cross-border sales, and invoicing the exact amount you want to keep instead of grossing the invoice up. A second mistake is comparing the percentage only and ignoring the fixed fee, which matters most on small orders. A third is treating the fee as a surprise at payout time instead of pricing it into the sale from the start.
+Frequently asked questions
+How much will I receive after PayPal fees? On a domestic Goods & Services payment, the fee is 3.49% of the gross sale plus $0.49. On a $100 sale that is $3.98, so you receive $96.02. International payments add 1.5%, and currency conversion adds a further 3.0%. The PayPal Fee Calculator works out the exact net payout for any sale size.
+What is the PayPal Goods and Services fee? The Goods and Services fee is 3.49% of the gross amount plus a $0.49 fixed fee per payment. It applies to sales and invoices, and it gives the buyer purchase protection. On a $250 sale with $12.50 of shipping charged, the fee is $9.65.
+Do international PayPal payments cost more? Yes. PayPal adds 1.5% for an international payment and a further 3.0% if the payment has to be converted into another currency, on top of the standard 3.49% plus $0.49. On a $250 sale with $12.50 of shipping charged, that brings the fee from $9.65 to $21.46.
+How do I charge so I receive the full amount after fees? Gross the invoice up: the amount to charge is the net you want plus the fixed fee, divided by one minus the fee percentage. To receive $100 net on PayPal, charge $104.12. The Reverse Client Invoice Fee Calculator works out the gross-up for any target net amount.
+More Freelance & Gig Work Calculators 1099 vs W-2 Calculator Freelance Hourly Rate Calculator Gig Driver Profit Calculator PayPal Fee Calculator PayPal vs Square Invoice Fee Calculator Reverse Client Invoice Fee Calculator Timesheet Calculator
+← Back to all calculators
+Home About Contact FTC Affiliate Disclosure Privacy Policy Terms White-Label Calculators
+Financial Calculators Fitness & Health Calculators Math Calculators Other Calculators
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

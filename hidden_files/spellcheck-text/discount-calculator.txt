@@ -1,0 +1,65 @@
+Discount Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Discount Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/discount-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Financial Calculators
+Discount Calculator
+Use this free discount calculator to work out a discount amount, sale price, and final price with tax before you buy. Enter the original price, discount percent, and sales tax in this sale price calculator to see what you save and what you pay. Enter your numbers below and the calculator shows your you save instantly.
+Original Price ($) Discount (%) Sales Tax (%)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/discount-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Mortgage Calculator Loan Calculator Auto Loan Calculator Interest Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Financial Calculators The Complete Guide to Personal Finance: Loans, Interest, Debt, and Savings Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Sales Tax Calculator Calculate sales tax on a price, or work backward from a tax-included price. Open Related Calculator → Mortgage Calculator Calculate your monthly mortgage payment with taxes, PMI, and amortization. Open Related Calculator → Retirement Calculator Estimate your retirement savings from current savings, contributions, and return. Open Related Calculator → Interest Rate Calculator Find the interest rate on a loan from the amount, payment, and term. Open Related Calculator → Loan Calculator Calculate monthly payments, total paid, and total interest on any loan. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+A discount is a straight percentage of the original price: You Save = Price × Discount%. The Sale Price is the original price minus that saving. Sales tax is charged on the sale price, not the original, so Price with Tax is the sale price times one plus the tax rate.
+That order matters — tax on the discounted price is less than tax on the original price, which is why a 25% discount on a $120 item with 8% tax costs $97.20 at checkout, not $99.60. The calculator applies the discount first, then the tax, the way a register does.
+Use it to check a sale before you buy: a big percentage off a small price is often less saving than a smaller percentage off a big one. Comparing the You Save amounts, not just the percentages, shows which deal actually keeps more money in your pocket.
+Example: A $59.99 item at 15% off saves $9.00, for a sale price of $50.99 — and with 6.5% sales tax the final price is $54.31.
+Worked example: With the original price of $120, the discount of 25% and the sales tax of 8%, the you save is $30.00.
+Frequently asked questions
+How do I use a discount calculator to work out a sale price? Multiply the original price by the discount percent to get the amount saved, then subtract it from the price. A 25% discount on $120 saves $30, so the sale price is $90.
+Is sales tax charged on the original price or the sale price? Tax is charged on the sale price, after the discount. The calculator applies the discount first and then adds tax to the discounted price.
+What does You Save mean? You Save is the discount amount in dollars: the original price times the discount percent. It is the money you keep compared with paying full price.
+How do I calculate my discount percentage? Enter the original price, discount, and sales tax, then click Calculate. The calculator shows your you save, sale price, and price with tax. Work out a discount amount, the sale price, and the final price with sales tax from any original price and discount percent.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Financial Calculators Mortgage Calculator Loan Calculator Auto Loan Calculator Interest Calculator Payment Calculator Retirement Calculator Amortization Calculator Investment Calculator Inflation Calculator Finance Calculator Income Tax Calculator Compound Interest Calculator Salary Calculator Interest Rate Calculator Sales Tax Calculator Annuity Calculator Annuity Payout Calculator APR Calculator Budget Calculator College Cost Calculator Credit Card Calculator Credit Card Payoff Calculator Debt Consolidation Calculator Debt-to-Income Ratio Calculator Future Value Calculator Personal Loan Calculator Present Value Calculator Loan Repayment Calculator Savings Calculator Simple Interest Calculator Student Loan Calculator Take-Home Pay Calculator EMI Calculator IBAN Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

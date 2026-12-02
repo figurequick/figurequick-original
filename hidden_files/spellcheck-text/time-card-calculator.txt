@@ -1,0 +1,69 @@
+Time Card Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Time Card Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/time-card-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Other Calculators
+Time Card Calculator
+Use this free time card calculator to work out hours worked from clock-in and clock-out times. Enter your shift times and unpaid break to see total hours and minutes worked - useful for checking a payslip or adding up a week of shifts. Enter your numbers below and the calculator shows your hours worked instantly.
+Clock-in time (HH:MM) Clock-out time (HH:MM) Unpaid break (minutes)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/time-card-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Age Calculator Date Calculator Time Calculator Hours Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Other Calculators The Complete Guide to Everyday Numbers: Age, Dates, Time, Grades, and Conversions Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Hours Calculator Calculate hours worked from start and end times, minus breaks. Open Related Calculator → Time Duration Calculator Find the time between a start time and an end time. Open Related Calculator → Time Calculator Add or subtract hours and minutes from a time. Open Related Calculator → Date Calculator Add days to a date or find the days between two dates. Open Related Calculator → Time Zone Calculator Convert a time from your time zone to any UTC offset. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+A time card turns a shift into hours worked. Take the clock-out time, subtract the clock-in time, and subtract the unpaid break in minutes. A 09:00 start, a 17:30 finish, and a 30-minute break is 8 hours and 30 minutes minus 30 minutes, which is 8 hours worked.
+Times use the 24-hour clock, so 5:30 in the afternoon is 17:30. If the clock-out time is earlier than the clock-in time, the calculator treats the shift as running overnight and adds 24 hours, so a 22:00 to 06:00 night shift counts as 8 hours before the break is taken off.
+Use it to check a payslip, to add up a week of shifts, or to see what a single shift is worth at your hourly rate. For a full week, work out each day separately and add the hours together.
+Example: Clocking in at 09:00 and out at 17:30 with a 30-minute break is 8.00 hours worked, or 480 minutes.
+Worked example: With the clock-in time (hh:mm) of 09:00, the clock-out time (hh:mm) of 17:30 and the unpaid break (minutes) of 30, the hours worked is 8.00.
+Frequently asked questions
+How does the time card calculator work? Take the clock-out time, subtract the clock-in time, and subtract the unpaid break in minutes. A 09:00 start, a 17:30 finish, and a 30-minute break is 8 hours worked.
+What if my shift runs overnight? If the clock-out time is earlier than the clock-in time, the calculator treats the shift as running overnight and adds 24 hours, so a 22:00 to 06:00 night shift counts as 8 hours before the break is taken off.
+How do I add up a whole week? Work out each day separately with the calculator and add the hours together. Times use the 24-hour clock, so 5:30 in the afternoon is 17:30.
+Is this a timecard calculator? Yes — this timecard calculator, also called a time clock calculator, works out hours worked from clock-in and clock-out times, minus your unpaid break. Enter your shift times to see the total hours and minutes for one shift; add up a whole week with the timesheet calculator.
+How do I calculate my time clock? Enter the clock-in time, clock-out time, and unpaid break, then click Calculate. The calculator shows your hours worked, and minutes worked. Work out total hours worked from clock-in and clock-out times, minus an unpaid break, with this free time card calculator.
+How do I calculate my clock in hours? Enter the clock-in time, clock-out time, and unpaid break, then click Calculate. The calculator shows your hours worked, and minutes worked. Work out total hours worked from clock-in and clock-out times, minus an unpaid break, with this free time card calculator.
+How do I calculate my clock card? Enter the clock-in time, clock-out time, and unpaid break, then click Calculate. The calculator shows your hours worked, and minutes worked. Work out total hours worked from clock-in and clock-out times, minus an unpaid break, with this free time card calculator.
+How do I calculate my clocking? Enter the clock-in time, clock-out time, and unpaid break, then click Calculate. The calculator shows your hours worked, and minutes worked. Example: Clocking in at 09:00 and out at 17:30 with a 30-minute break is 8.00 hours worked, or 480 minutes.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Other Calculators Age Calculator Date Calculator Time Calculator Hours Calculator GPA Calculator Grade Calculator Height Calculator Concrete Calculator IP Subnet Calculator Password Generator Conversion Calculator Day Counter Calculator Day of the Week Calculator Density Calculator Distance Calculator GDP Calculator Molarity Calculator Molecular Weight Calculator Speed Calculator Time Duration Calculator Time Zone Calculator Currency Calculator BAH Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

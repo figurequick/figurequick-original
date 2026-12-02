@@ -1,0 +1,64 @@
+Gratuity Calculator India (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Gratuity Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/gratuity-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Personal Finance & Retirement Calculators
+Gratuity Calculator
+Use this free gratuity calculator for India to work out your gratuity under the Payment of Gratuity Act, 1972, from your last drawn salary and years of service — including the tax-free portion. Eligibility starts after five years of service, and the statutory figure is capped at ₹20 lakh. Enter your numbers below and the calculator shows your gratuity amount instantly.
+Last Drawn Monthly Salary — Basic + DA (₹) Completed Years of Service
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/gratuity-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. FIRE Retirement Calculator 401(k) Calculator Debt Payoff Calculator IRA Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Personal Finance & Retirement Calculators The Complete Guide to Retirement Savings: 401(k)s, IRAs, and Social Security Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → 401(k) Calculator Project your 401(k) nest egg at retirement and see how much free wealth your employer match compounds into. Open Related Calculator → Pension Calculator Work out your yearly and monthly pension from your years of service and final salary. Open Related Calculator → Roth IRA Calculator Project your Roth IRA balance at retirement — contributions and growth come out tax-free. Open Related Calculator → Social Security Calculator Estimate your monthly Social Security benefit at any claiming age, from your full retirement age benefit. Open Related Calculator → IRA Calculator Project your IRA balance at retirement and see what it is worth after tax. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Gratuity is a lump sum an employer in India pays an employee who leaves after long service, under the Payment of Gratuity Act, 1972. The formula is gratuity = last drawn monthly salary (basic pay plus dearness allowance) × 15 / 26 × completed years of service. The 15/26 comes from 15 days' wages for each year, counted on a 26-working-day month.
+You become eligible after five years of continuous service with the same employer, waived where service ends because of death or disablement. A part of a year over six months in the final year counts as a full year. The Act applies to establishments with 10 or more employees, and the statutory figure is capped at ₹20 lakh — an employer can pay more by agreement, but the Act itself does not require it.
+For tax, gratuity received by a non-government employee is exempt from income tax up to ₹20 lakh in a lifetime across all employers, under Section 10(10) of the Income Tax Act. Any amount above that is taxed as salary income. Government employees have their gratuity fully exempt with no ceiling. Worked example: a last drawn monthly salary of ₹50,000 with 10 completed years gives ₹50,000 × 15 / 26 × 10 = ₹288,461.54 . That is below the ₹20 lakh limit, so the whole amount is tax-free .
+Frequently asked questions
+Who is eligible for gratuity in India? Under the Payment of Gratuity Act, 1972, you become eligible after five years of continuous service with the same employer, waived where service ends because of death or disablement. The Act applies to establishments with 10 or more employees.
+Is gratuity tax-free in India? Gratuity received by a non-government employee is exempt from income tax up to ₹20 lakh in a lifetime across all employers, under Section 10(10) of the Income Tax Act. Any amount above that is taxed as salary income. Government employees have their gratuity fully exempt with no ceiling.
+What counts as salary for gratuity? The gratuity calculator uses your last drawn monthly salary: basic pay plus dearness allowance. The formula is salary × 15 / 26 × completed years of service, where 15/26 comes from 15 days' wages for each year on a 26-working-day month.
+How do I calculate my gratuity amount? Enter the last drawn monthly salary — basic + da and completed years of service, then click Calculate. The calculator shows your gratuity amount, tax-free portion, and taxable portion. Any amount above that is taxed as salary income.
+How do I calculate my 10-year gratuity calculation? Enter the last drawn monthly salary — basic + da and completed years of service, then click Calculate. The calculator shows your gratuity amount, tax-free portion, and taxable portion. The Act applies to establishments with 10 or more employees, and the statutory figure is capped at ₹20 lakh — an employer can pay more by agreement, but the Act itself does not require it.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Personal Finance & Retirement Calculators FIRE Retirement Calculator 401(k) Calculator Debt Payoff Calculator IRA Calculator Pension Calculator Required Minimum Distribution (RMD) Calculator Roth IRA Calculator Social Security Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

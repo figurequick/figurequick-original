@@ -1,0 +1,64 @@
+Root Calculator — Square & Cube Roots — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Root Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/root-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Math Calculators
+Root Calculator
+Use this free root calculator to find the square root, cube root, or any nth root of a number. Enter the number and the root degree to get the root to four decimal places, with exact results for perfect powers. Enter your numbers below and the calculator shows your root instantly.
+Number Root degree (n)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/root-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Scientific Calculator Fraction Calculator Percentage Calculator Random Number Generator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Math Calculators The Complete Guide to Everyday Math: Percentages, Algebra, Geometry, and Statistics Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Fraction Calculator Add, subtract, multiply, and divide fractions with simplified answers. Open Related Calculator → Quadratic Formula Calculator Find the roots of a quadratic equation. Open Related Calculator → Algebra Calculator Solve linear and quadratic equations — roots, discriminant, and steps. Open Related Calculator → Scientific Notation Calculator Write any number as a mantissa times a power of 10. Open Related Calculator → Percentage Calculator Find percentages, percent of a number, and percent change. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+The nth root of a number is the value that, multiplied by itself n times, gives back the original number. The square root is the 2nd root, the cube root is the 3rd root, and the pattern continues for any degree. The calculation is a fractional power: the nth root of x is x raised to 1/n.
+Roots of perfect powers come out exact — the cube root of 27 is 3, because 3 x 3 x 3 = 27. Most roots are not exact, so the calculator shows four decimal places; the square root of 2, for example, is about 1.4142. A negative number has an odd root (the cube root of -8 is -2) but no real even root, since no real number squared gives a negative result.
+A practical use is sizing square and cubic things from their area or volume. If a square room covers 144 square feet, its side is the square root of 144, or 12 feet — no measuring tape needed if you already know the area.
+Example: The cube root of 27 is 3.0000.
+Worked example: With the number of 27 and the root degree (n) of 3, the root is 3.0000.
+Frequently asked questions
+What is an nth root? The nth root of a number is the value that, multiplied by itself n times, gives back the original number. The square root is the 2nd root and the cube root is the 3rd root. The calculation is a fractional power: the nth root of x is x raised to 1 over n.
+Can you take the root of a negative number? A negative number has an odd root, since the cube root of -8 is -2, but no real even root, since no real number squared gives a negative result. The root calculator tells you when an even root of a negative number is not a real number.
+How do I calculate my square root? Enter the number and root degree, then click Calculate. The calculator shows your root. Find the nth root of any number: square root, cube root, fourth root, and beyond.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Math Calculators Scientific Calculator Fraction Calculator Percentage Calculator Random Number Generator Triangle Calculator Standard Deviation Calculator Area Calculator Average Calculator Binary Calculator Circle Calculator Common Factor Calculator Confidence Interval Calculator Exponent Calculator Factor Calculator GCF Calculator Half-Life Calculator Hex Calculator LCM Calculator Log Calculator Long Division Calculator Matrix Calculator Mean, Median, Mode & Range Calculator Number Sequence Calculator P-Value Calculator Percent Error Calculator Percent Off Calculator Permutation & Combination Calculator Prime Factorization Calculator Probability Calculator Pythagorean Theorem Calculator Quadratic Formula Calculator Ratio Calculator Right Triangle Calculator Rounding Calculator Sample Size Calculator Scientific Notation Calculator Slope Calculator Statistics Calculator Surface Area Calculator Volume Calculator Z-Score Calculator Big Number Calculator Graphing Calculator Integral Calculator Derivative Calculator Algebra Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

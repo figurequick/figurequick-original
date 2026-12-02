@@ -1,0 +1,31 @@
+How to Convert Currency — FigureQuick
+Home All Calculators About Media Kit Disclosure
+← Other Calculators
+How to Convert Currency
+Converting money is one multiplication: the amount times the exchange rate. At an example rate of 0.92, $100 becomes €92.00, and the inverse rate is 1.0870 — but rates move constantly, so always use the rate shown at the time.
+By Jacob Levy, Founder of FigureQuick.com · Last reviewed 2026-11-19
+The exchange rate
+Converting money is one multiplication: the amount times the exchange rate. The exchange rate tells you how many units of the second currency one unit of the first currency buys. If the rate is 0.92 euros per dollar, then 100 US dollars becomes 92 euros. The rate is quoted as a pair — USD to EUR, GBP to USD — and the direction matters: the rate from dollars to euros is not the same number as the rate from euros to dollars.
+The inverse rate
+The inverse rate is the same exchange quoted the other way round: how many dollars one euro buys, instead of how many euros one dollar buys. It is one divided by the rate. At a rate of 0.92 euros per dollar, the inverse is 1 divided by 0.92, which is 1.0870 dollars per euro. The two rates always describe the same exchange, and checking the inverse is a quick way to catch a rate quoted in the wrong direction: if the inverse looks wrong, the conversion will be too.
+Worked example: $100 to euros
+At an example rate of 0.92, $100 converts to €92.00, and the inverse rate is 1.0870. The other way round, €50 at an example rate of 1.27 converts to $63.50. Those rates are labeled examples, not current market rates — exchange rates move constantly, and a rate from yesterday may not match today's. The Currency Calculator fetches live rates when the page opens, works out the rate between any two of its 20 major currencies, and shows the converted amount, the rate used, and the inverse rate. You can also type a rate in yourself: use your bank's rate, a card rate, or the rate on a receipt to check what a transaction should have cost.
+Fees on top of the rate
+The rate is not the whole cost of converting money. Banks and card networks often add a spread — a slightly worse rate than the mid-market rate — and some add a foreign transaction fee on top, commonly around 3% on card payments abroad. A conversion that looks free at the quoted rate can still cost several percent once the spread and the fee are counted. That is why the converted amount from a calculator should be compared with what actually lands: the difference is the spread and the fees. The Conversion Calculator handles unit conversions — miles to kilometers, pounds to kilograms, Fahrenheit to Celsius — where the ratios are fixed and never move, unlike exchange rates. See also the pillar guide The Complete Guide to Everyday Numbers: Age, Dates, Time, Grades, and Conversions .
+Use this calculator with clients → White-label.
+Common mistakes
+The most common mistakes are multiplying by the rate in the wrong direction, using a stale rate, and forgetting the spread and foreign transaction fees. A second mistake is rounding too early: work with the full rate and round only the final amount. A third is assuming the rate on a search result is the rate a bank will give — the mid-market rate is a reference, not a retail price.
+Frequently asked questions
+How do I convert pounds to dollars? Multiply the amount in pounds by the exchange rate — how many dollars one pound buys. At an example rate of 1.27, £50 becomes $63.50. Rates move constantly, so use the rate shown by the calculator at the time, or type in your bank's rate. The Currency Calculator converts between 20 major currencies.
+What is the exchange rate? The exchange rate is how many units of one currency buy one unit of another. A rate of 0.92 euros per dollar means $100 converts to €92.00. Rates move constantly, and the rate a bank or card gives usually includes a spread, so it differs slightly from the mid-market rate.
+What is the inverse exchange rate? The inverse rate is the same exchange quoted the other way round: one divided by the rate. At 0.92 euros per dollar, the inverse is 1.0870 dollars per euro. Checking the inverse is a quick way to catch a rate quoted in the wrong direction.
+Why does the converted amount keep changing? Exchange rates move constantly as currencies are traded, so the same amount converts to a slightly different figure from one day to the next. The Currency Calculator fetches live rates when the page opens, and you can type in a fixed rate — for example your bank's rate — to lock the calculation to one figure.
+More Other Calculators Age Calculator Date Calculator Day Counter Calculator Time Card Calculator Currency Calculator Conversion Calculator Concrete Calculator
+← Back to all calculators
+Home About Contact FTC Affiliate Disclosure Privacy Policy Terms White-Label Calculators
+Financial Calculators Fitness & Health Calculators Math Calculators Other Calculators
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

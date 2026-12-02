@@ -1,0 +1,68 @@
+Auto Loan Refinance Calculator (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Auto Refinance Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/auto-refinance-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Auto Loan & Lease Calculators
+Auto Refinance Calculator
+Use this free auto refinance calculator to see how much your monthly car payment drops and how much total interest you save by refinancing. Enter your current balance, rate, and remaining months, then compare a new rate and term. Enter your numbers below and the calculator shows your monthly payment drop instantly.
+Current Auto Loan Balance ($) Current Interest Rate (APR) (%) Remaining Months on Current Loan New Refinance APR (%) New Refinance Term (Months) Optional Extra Monthly Principal Payment ($)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/auto-refinance-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Car Lease vs Buy Calculator Auto Lease Payment Calculator Boat Loan Calculator Cash-Back or Low-Interest Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Auto Loan & Lease Calculators The Complete Guide to Auto Loans, Leases, and Car Costs Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Auto Lease Payment Calculator Work out your monthly lease payment and see the depreciation and finance fees behind it. Open Related Calculator → Boat Loan Calculator Work out the monthly payment and total cost of a boat loan. Open Related Calculator → Gas Mileage Calculator Work out your miles per gallon and what that fuel cost. Open Related Calculator → Mileage Calculator Work out a mileage reimbursement from miles driven and a per-mile rate. Open Related Calculator → Fuel Cost Calculator Work out how much fuel a trip needs and what it will cost. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Refinancing a car loan means taking out a new loan at a lower APR to pay off the old one. The monthly saving is the old payment minus the new payment, both calculated with the standard amortization formula on the same remaining balance. Total interest saved is the interest left on the old loan minus the interest on the new loan over its term.
+Unlike a mortgage refinance, an auto refinance usually has no origination or closing fees, so the savings start in the first month — there is no break-even period to wait out. That makes even a modest rate drop worthwhile, as long as you do not stretch the new loan far longer than the old one, which would add back interest.
+Note that the optional extra principal payment field on this page does not change the results: the original calculator's math ignores it, and this conversion keeps that behavior. If you do pay extra each month, your real savings will be larger than shown, because extra payments cut the balance that future interest is charged on.
+Example: Refinancing a $28,500 balance with 54 months left from 9.9% to 6.25% over the same 54 months drops the payment by $49.34 per month and saves $2,664.58 in total interest.
+Worked example: With the current auto loan balance of $28,500, the current interest rate (APR) of 9.9%, the remaining months on current loan of 54, the new refinance APR of 6.25%, the new refinance term (months) of 54 and the optional extra monthly principal payment of $0, the monthly payment drop is $49.34/mo.
+Frequently asked questions
+How much can refinancing my car loan save me? The auto refinance calculator works out the monthly saving as the old payment minus the new payment, both calculated with the standard amortization formula on the same remaining balance. Total interest saved is the interest left on the old loan minus the interest on the new loan over its term.
+Is there a break-even period for an auto refinance? Unlike a mortgage refinance, an auto refinance usually has no origination or closing fees, so the savings start in the first month and there is no break-even period to wait out.
+Does the extra principal payment field change the results? No. The extra principal payment field on this page does not change the results, because the original calculator's math ignores it. If you do pay extra each month, your real savings will be larger than shown.
+How do I calculate my car refinance? Enter the current auto loan balance, current interest rate, remaining months on current loan, new refinance APR, new refinance term, and optional extra monthly principal payment, then click Calculate. The calculator shows your monthly payment drop, total interest saved, and APR rate reduction. See how much your monthly car payment drops and how much total interest you save by refinancing a high-APR dealership loan.
+How do I calculate my auto loan refinance estimator? Enter the current auto loan balance, current interest rate, remaining months on current loan, new refinance APR, new refinance term, and optional extra monthly principal payment, then click Calculate. The calculator shows your monthly payment drop, total interest saved, and APR rate reduction. See how much your monthly car payment drops and how much total interest you save by refinancing a high-APR dealership loan.
+How do I calculate my auto refinance payment? Enter the current auto loan balance, current interest rate, remaining months on current loan, new refinance APR, new refinance term, and optional extra monthly principal payment, then click Calculate. The calculator shows your monthly payment drop, total interest saved, and APR rate reduction. See how much your monthly car payment drops and how much total interest you save by refinancing a high-APR dealership loan.
+How do I calculate my auto refinance rates? Enter the current auto loan balance, current interest rate, remaining months on current loan, new refinance APR, new refinance term, and optional extra monthly principal payment, then click Calculate. The calculator shows your monthly payment drop, total interest saved, and APR rate reduction. That makes even a modest rate drop worthwhile, as long as you do not stretch the new loan far longer than the old one, which would add back interest.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Auto Loan & Lease Calculators Car Lease vs Buy Calculator Auto Lease Payment Calculator Boat Loan Calculator Cash-Back or Low-Interest Calculator Fuel Cost Calculator Gas Mileage Calculator Horsepower Calculator Mileage Calculator Tire Size Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

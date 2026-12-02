@@ -1,0 +1,65 @@
+Ratio Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Ratio Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/ratio-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Math Calculators
+Ratio Calculator
+Use this free ratio calculator to simplify a ratio to lowest terms and scale it to any size. Enter two numbers and a scale factor to get the simplified ratio and the scaled ratio, ready to use in recipes or mixes. Enter your numbers below and the calculator shows your simplified ratio instantly.
+First number Second number Scale factor
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/ratio-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Scientific Calculator Fraction Calculator Percentage Calculator Random Number Generator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Math Calculators The Complete Guide to Everyday Math: Percentages, Algebra, Geometry, and Statistics Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Percentage Calculator Find percentages, percent of a number, and percent change. Open Related Calculator → Probability Calculator Find the chance of an event happening, as a decimal and a percent. Open Related Calculator → Slope Calculator Find the slope and equation of the line through two points. Open Related Calculator → Fraction Calculator Add, subtract, multiply, and divide fractions with simplified answers. Open Related Calculator → Triangle Calculator Solve any triangle: all sides, angles, area, and perimeter. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+A ratio compares two quantities, written as a : b. To simplify it, divide both numbers by their greatest common divisor, the largest whole number that divides both evenly. For 12 : 18, the greatest common divisor is 6, so dividing both sides by 6 gives 2 : 3 — the same comparison in its simplest form.
+Scaling a ratio means multiplying both sides by the same factor, which keeps the comparison unchanged while changing the amounts. A 2 : 3 mix scaled by 5 becomes 10 : 15. This is how recipes, paint mixes, and concrete batches are sized up or down without changing the proportions.
+A practical use is mixing by ratio instead of by fixed amounts. If a fertilizer calls for a 1 : 4 ratio of concentrate to water, any amount works as long as the water is four times the concentrate — one cup to four cups, or one gallon to four gallons.
+Example: The ratio 12 : 18 simplifies to 2 : 3.
+Worked example: With the first number of 12, the second number of 18 and the scale factor of 1, the simplified ratio is 2 : 3.
+Frequently asked questions
+How do I simplify a ratio? Enter two numbers and the ratio calculator divides both by their greatest common divisor, the largest whole number that divides both evenly. For 12 : 18, the greatest common divisor is 6, so dividing both sides by 6 gives 2 : 3.
+How do I scale a ratio up or down? Multiply both sides by the same factor, which keeps the comparison unchanged while changing the amounts. A 2 : 3 mix scaled by 5 becomes 10 : 15.
+How do I calculate my ratio sizes? Enter the first number, second number, and scale factor, then click Calculate. The calculator shows your simplified ratio, and scaled ratio. Simplify a ratio and scale it to any size.
+How do I calculate my number to ratio? Enter the first number, second number, and scale factor, then click Calculate. The calculator shows your simplified ratio, and scaled ratio. To simplify it, divide both numbers by their greatest common divisor, the largest whole number that divides both evenly.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Math Calculators Scientific Calculator Fraction Calculator Percentage Calculator Random Number Generator Triangle Calculator Standard Deviation Calculator Area Calculator Average Calculator Binary Calculator Circle Calculator Common Factor Calculator Confidence Interval Calculator Exponent Calculator Factor Calculator GCF Calculator Half-Life Calculator Hex Calculator LCM Calculator Log Calculator Long Division Calculator Matrix Calculator Mean, Median, Mode & Range Calculator Number Sequence Calculator P-Value Calculator Percent Error Calculator Percent Off Calculator Permutation & Combination Calculator Prime Factorization Calculator Probability Calculator Pythagorean Theorem Calculator Quadratic Formula Calculator Right Triangle Calculator Root Calculator Rounding Calculator Sample Size Calculator Scientific Notation Calculator Slope Calculator Statistics Calculator Surface Area Calculator Volume Calculator Z-Score Calculator Big Number Calculator Graphing Calculator Integral Calculator Derivative Calculator Algebra Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

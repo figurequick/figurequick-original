@@ -1,0 +1,66 @@
+Gravel Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Gravel Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/gravel-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Construction & Home Improvement Calculators
+Gravel Calculator
+Use this free gravel calculator to work out how much gravel a driveway, path, or patio needs. Enter the length, width, and depth to find the volume in cubic feet and cubic yards, and the weight in tons. Enter your numbers below and the calculator shows your volume (cubic feet) instantly.
+Length (ft) Width (ft) Depth (in)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/gravel-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Roofing Calculator Flooring & Tile Calculator BTU Calculator Electricity Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Construction & Home Improvement Calculators The Complete Guide to Construction Costs: Concrete, Roofing, Flooring, and More Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Mulch Calculator Find how much mulch a garden bed needs, in bulk or by the bag. Open Related Calculator → Square Footage Calculator Find the area of a room or plot in square feet, yards, and acres. Open Related Calculator → Flooring & Tile Calculator Net room area, waste allowance, full cartons to buy, and installed cost for flooring or tile. Open Related Calculator → BTU Calculator Work out how many BTUs a room needs to heat or cool it. Open Related Calculator → Stair Calculator Plan a staircase: riser count, riser height, treads, and total run. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Gravel is sold by volume, usually by the cubic yard, and sometimes by weight in tons. Multiply the length by the width to get the area, then multiply by the depth — converted from inches to feet by dividing by 12 — to get cubic feet. Divide by 27 to convert cubic feet to cubic yards, since a cubic yard is 3 feet by 3 feet by 3 feet.
+To estimate the weight, this calculator uses the standard estimate that one cubic yard of gravel weighs about 1.4 tons. The exact weight varies with the type of stone and how wet it is, so treat the tons figure as a planning estimate for ordering and delivery, not an exact scale weight.
+Order a little extra, around 5 to 10 percent more than the calculator shows, to cover uneven ground, compaction, and spreading losses. For a driveway, a depth of 4 inches is a common choice over a prepared base; a thinner layer works for a footpath but will not hold up under vehicle traffic.
+Example: A 10-foot by 10-foot area covered 4 inches deep needs 33.33 cubic feet of gravel, or 1.23 cubic yards weighing 1.73 tons.
+Worked example: With the length (ft) of 10, the width (ft) of 10 and the depth (in) of 4, the volume (cubic feet) is 33.33.
+Frequently asked questions
+How much gravel do I need for a driveway? Enter the driveway's length, width, and depth and the gravel calculator shows the volume in cubic feet and cubic yards, plus the weight in tons. A depth of 4 inches is a common choice for a driveway over a prepared base.
+How many tons is a cubic yard of gravel? This calculator uses the standard estimate of about 1.4 tons per cubic yard of gravel. The exact weight varies with the type of stone and how wet it is, so treat the tons figure as a planning estimate.
+Should I order extra gravel? Yes, order around 5 to 10 percent more than the calculator shows to cover uneven ground, compaction, and spreading losses.
+How do I calculate my cubic feet for gravel? Enter the length, width, and depth, then click Calculate. The calculator shows your volume (cubic feet), volume (cubic yards), and weight (tons). Work out how much gravel you need for a driveway, path, or patio from its length, width, and depth, in cubic feet, cubic yards, and tons.
+How do I calculate my gravel stone? Enter the length, width, and depth, then click Calculate. The calculator shows your volume (cubic feet), volume (cubic yards), and weight (tons). The exact weight varies with the type of stone and how wet it is, so treat the tons figure as a planning estimate for ordering and delivery, not an exact scale weight.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Construction & Home Improvement Calculators Roofing Calculator Flooring & Tile Calculator BTU Calculator Electricity Calculator Mulch Calculator Square Footage Calculator Stair Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

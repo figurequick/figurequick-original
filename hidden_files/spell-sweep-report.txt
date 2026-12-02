@@ -1,0 +1,991 @@
+total distinct unknown words: 990
+ 1210  iframe                       1099-self-employment-tax-on-110k.txt, 1099-self-employment-tax-on-110k.txt, 1099-self-employment-tax-on-110k.txt
+ 1065  white-label                  1099-self-employment-tax-on-110k.txt, 1099-self-employment-tax-on-110k.txt, 1099-self-employment-tax-on-110k.txt
+  794  ftc                          1099-self-employment-tax-on-110k.txt, 1099-self-employment-tax-on-110k.txt, 1099-self-employment-tax-on-140k.txt
+  608  client-ready                 1099-self-employment-tax-on-110k.txt, 1099-self-employment-tax-on-110k.txt, 1099-self-employment-tax-on-140k.txt
+  605  src                          1099-self-employment-tax-on-110k.txt, 1099-self-employment-tax-on-110k.txt, 1099-self-employment-tax-on-140k.txt
+  605  frameborder                  1099-self-employment-tax-on-110k.txt, 1099-self-employment-tax-on-110k.txt, 1099-self-employment-tax-on-140k.txt
+  487  s-corp                       1099-self-employment-tax-on-110k.txt, 1099-self-employment-tax-on-110k.txt, 1099-self-employment-tax-on-110k.txt
+  448  self-employment              1099-self-employment-tax-on-110k.txt, 1099-self-employment-tax-on-110k.txt, 1099-self-employment-tax-on-110k.txt
+  389  cfr                          1099-self-employment-tax-on-110k.txt, 1099-self-employment-tax-on-140k.txt, 1099-self-employment-tax-on-200k.txt
+  332  sign-up                      1099-self-employment-tax-on-110k.txt, 1099-self-employment-tax-on-140k.txt, 1099-self-employment-tax-on-200k.txt
+  312  money-back                   1099-self-employment-tax-on-110k.txt, 1099-self-employment-tax-on-140k.txt, 1099-self-employment-tax-on-200k.txt
+  304  zillow                       1099-self-employment-tax-on-110k.txt, 1099-self-employment-tax-on-140k.txt, 1099-self-employment-tax-on-200k.txt
+  302  what’s                       1099-self-employment-tax-on-110k.txt, 1099-self-employment-tax-on-140k.txt, 1099-self-employment-tax-on-200k.txt
+  220  e-commerce                   all-calculators.txt, all-calculators.txt, all-calculators.txt
+  218  lb                           bmi-calculator.txt, bmr-calculator.txt, concrete-calculator-10x10-slab.txt
+  203  take-home                    1099-self-employment-tax-on-110k.txt, 1099-self-employment-tax-on-110k.txt, 1099-self-employment-tax-on-140k.txt
+  191  gumroad                      all-calculators.txt, all-calculators.txt, all-calculators.txt
+  185  break-even                   1099-vs-w2-calculator.txt, 1099-vs-w2-calculator.txt, 1099-vs-w2-calculator.txt
+  144  kg                           bmi-calculator.txt, bmi-calculator.txt, bmr-calculator.txt
+  138  fica                         1099-self-employment-tax-on-110k.txt, 1099-self-employment-tax-on-140k.txt, 1099-self-employment-tax-on-200k.txt
+  135  trade-in                     auto-loan-calculator.txt, auto-loan-calculator.txt, auto-loan-calculator.txt
+  133  lcm                          all-calculators.txt, all-calculators.txt, fraction-calculator.txt
+  132  squeezy                      all-calculators.txt, all-calculators.txt, amazon-fba-fee-calculator.txt
+  128  gcf                          all-calculators.txt, all-calculators.txt, fraction-calculator.txt
+  115  lbs                          macro-calculator.txt, macro-calculator.txt, macro-calculator.txt
+   93  ready-mix                    concrete-calculator-10x10-slab.txt, concrete-calculator-10x10-slab.txt, concrete-calculator-10x10-slab.txt
+   93  z-score                      all-calculators.txt, fraction-calculator.txt, math-calculators.txt
+   89  p-value                      all-calculators.txt, fraction-calculator.txt, math-calculators.txt
+   89  write-offs                   1099-self-employment-tax-on-110k.txt, 1099-self-employment-tax-on-110k.txt, 1099-self-employment-tax-on-110k.txt
+   86  per-order                    amazon-fba-fee-calculator.txt, amazon-fba-fee-calculator.txt, amazon-vs-ebay-calculator.txt
+   85  platform’s                   amazon-fba-fee-calculator.txt, amazon-fba-fee-calculator.txt, amazon-vs-ebay-calculator.txt
+   82  gst                          all-calculators.txt, capital-gains-tax-calculator.txt, capital-gains-tax-calculator.txt
+   76  favour                       amazon-vs-ebay-calculator.txt, amazon-vs-ebay-calculator.txt, amazon-vs-ebay-calculator.txt
+   75  rmd                          401k-calculator.txt, 401k-calculator.txt, all-calculators.txt
+   74  gdp                          age-calculator.txt, all-calculators.txt, concrete-calculator.txt
+   70  mifflin-st                   bmi-calculator.txt, bmr-calculator.txt, bmr-calculator.txt
+   70  fba                          amazon-fba-fee-calculator.txt, amazon-fba-fee-calculator.txt, amazon-fba-fee-calculator.txt
+   70  long-term                    1099-self-employment-tax-on-110k.txt, 1099-self-employment-tax-on-140k.txt, 1099-self-employment-tax-on-200k.txt
+   69  half-life                    all-calculators.txt, fraction-calculator.txt, math-calculators.txt
+   69  debt-to-income               all-calculators.txt, amortization-calculator.txt, auto-loan-calculator.txt
+   65  bac                          all-calculators.txt, bmi-calculator.txt, bmr-calculator.txt
+   61  iban                         all-calculators.txt, amortization-calculator.txt, auto-loan-calculator.txt
+   60  mpg                          gig-driver-profit-calculator.txt, gig-driver-profit-calculator.txt, gig-driver-profit-calculator.txt
+   59  utc                          hours-calculator.txt, other-calculators.txt, distance-calculator.txt
+   58  subnet                       age-calculator.txt, all-calculators.txt, concrete-calculator.txt
+   55  tax-free                     401k-calculator.txt, debt-payoff-calculator.txt, fire-retirement-calculator.txt
+   54  egfr                         all-calculators.txt, bmi-calculator.txt, bmr-calculator.txt
+   54  rm                           all-calculators.txt, bmi-calculator.txt, bmr-calculator.txt
+   52  carbs                        bmr-calculator.txt, body-fat-calculator.txt, fitness-health-calculators.txt
+   52  one-rep                      all-calculators.txt, bmi-calculator.txt, bmr-calculator.txt
+   52  eps                          all-calculators.txt, index.txt, how-to-calculate-earnings-per-share.txt
+   49  mip                          mortgage-refinance-calculator.txt, mortgage-refinance-calculator.txt, down-payment-calculator.txt
+   49  wk                           tdee-calorie-calculator.txt, tdee-calorie-calculator.txt, tdee-calorie-calculator.txt
+   47  ascvd                        all-calculators.txt, bmi-calculator.txt, bmr-calculator.txt
+   46  short-term                   1099-self-employment-tax-on-110k.txt, 1099-self-employment-tax-on-140k.txt, 1099-self-employment-tax-on-200k.txt
+   42  currency-conversion          1099-vs-w2-calculator.txt, amazon-fba-fee-calculator.txt, amazon-vs-ebay-calculator.txt
+   42  iras                         401k-calculator.txt, all-calculators.txt, debt-payoff-calculator.txt
+   40  yrs                          401k-calculator.txt, 401k-calculator.txt, auto-lease-vs-buy-calculator.txt
+   39  deadlift                     all-calculators.txt, bmi-calculator.txt, bmr-calculator.txt
+   38  nps                          all-calculators.txt, business-breakeven-calculator.txt, business-valuation-calculator.txt
+   38  rebar                        concrete-calculator-10x10-slab.txt, concrete-calculator-10x10-slab.txt, concrete-calculator-10x10-slab.txt
+   37  cash-back                    all-calculators.txt, auto-lease-vs-buy-calculator.txt, auto-lease-vs-buy-calculator.txt
+   37  timesheet                    1099-vs-w2-calculator.txt, 1099-vs-w2-calculator.txt, all-calculators.txt
+   36  km                           conversion-calculator.txt, conversion-calculator.txt, fitness-health-calculators.txt
+   36  year-by-year                 amortization-calculator.txt, amortization-calculator.txt, amortization-calculator.txt
+   36  straight-line                business-breakeven-calculator.txt, business-valuation-calculator.txt, sba-business-loan-calculator.txt
+   35  ip                           age-calculator.txt, all-calculators.txt, concrete-calculator.txt
+   33  ebay’s                       amazon-fba-fee-calculator.txt, amazon-fba-fee-calculator.txt, amazon-vs-ebay-calculator.txt
+   33  paye                         all-calculators.txt, capital-gains-tax-calculator.txt, capital-gains-tax-calculator.txt
+   32  fv                           401k-calculator.txt, 401k-calculator.txt, compound-interest-calculator.txt
+   31  loan-to-value                mortgage-refinance-calculator.txt, rental-property-roi-calculator.txt, down-payment-calculator.txt
+   31  tape-measure                 bmi-calculator.txt, bmr-calculator.txt, body-fat-calculator.txt
+   31  all-in-one                   all-calculators.txt, amazon-fba-fee-calculator.txt, amazon-vs-ebay-calculator.txt
+   30  cash-on-cash                 all-calculators.txt, rental-property-roi-calculator.txt, rental-property-roi-calculator.txt
+   30  fx                           all-calculators.txt, business-breakeven-calculator.txt, business-valuation-calculator.txt
+   30  tear-off                     roof-replacement-cost-1500-sq-ft.txt, roof-replacement-cost-1500-sq-ft.txt, roof-replacement-cost-1500-sq-ft.txt
+   29  mol                          molarity-calculator.txt, molarity-calculator.txt, molarity-calculator.txt
+   29  kilometres                   speed-calculator.txt, speed-calculator.txt, speed-calculator.txt
+   29  clock-out                    concrete-calculator.txt, date-calculator.txt, hours-calculator.txt
+   29  low-interest                 all-calculators.txt, auto-lease-vs-buy-calculator.txt, auto-lease-vs-buy-calculator.txt
+   29  clock-in                     concrete-calculator.txt, date-calculator.txt, hours-calculator.txt
+   29  underlayment                 roof-replacement-cost-1500-sq-ft.txt, roof-replacement-cost-1500-sq-ft.txt, roof-replacement-cost-1500-sq-ft.txt
+   28  ckd-epi                      fitness-health-calculators.txt, fitness-health-calculators.txt, creatinine-clearance-calculator.txt
+   26  self-employed                1099-self-employment-tax-on-110k.txt, 1099-self-employment-tax-on-110k.txt, 1099-self-employment-tax-on-140k.txt
+   26  add-backs                    business-breakeven-calculator.txt, business-valuation-calculator.txt, business-valuation-calculator.txt
+   26  shopify's                    ecommerce-profit-margin-calculator.txt, gumroad-vs-shopify-calculator.txt, gumroad-vs-shopify-calculator.txt
+   25  in-person                    business-breakeven-calculator.txt, international-payment-fee-calculator.txt, paypal-vs-square-calculator.txt
+   25  re-run                       freelance-hourly-rate-calculator.txt, tdee-calorie-calculator.txt, tdee-calorie-calculator.txt
+   25  sdlt                         rental-property-roi-calculator.txt, down-payment-calculator.txt, rent-vs-buy-calculator.txt
+   24  fee-rate                     amazon-vs-ebay-calculator.txt, etsy-vs-ebay-calculator.txt, gumroad-vs-lemonsqueezy-calculator.txt
+   24  squeezy’s                    amazon-fba-fee-calculator.txt, amazon-vs-ebay-calculator.txt, digital-product-profit-calculator.txt
+   23  rpm                          horsepower-calculator.txt, horsepower-calculator.txt, horsepower-calculator.txt
+   23  year-old                     bmr-calculator.txt, tdee-calorie-calculator.txt, tdee-calories-for-140-lb-weight-loss.txt
+   23  cross-border                 international-payment-fee-calculator.txt, international-payment-fee-calculator.txt, international-payment-fee-calculator.txt
+   23  carb                         fitness-health-calculators.txt, macro-calculator.txt, macro-calculator.txt
+   23  shopify’s                    gumroad-vs-shopify-calculator.txt, gumroad-vs-shopify-calculator.txt, shopify-vs-amazon-calculator.txt
+   22  est                          1099-self-employment-tax-on-110k.txt, 1099-self-employment-tax-on-110k.txt, 1099-self-employment-tax-on-140k.txt
+   22  stripe’s                     international-payment-fee-calculator.txt, stripe-vs-paypal-calculator.txt, stripe-vs-paypal-calculator.txt
+   22  mm                           hours-calculator.txt, hours-calculator.txt, hours-calculator.txt
+   22  yr                           1099-vs-w2-calculator.txt, 1099-vs-w2-calculator.txt, 1099-vs-w2-calculator.txt
+   21  claim-free                   insurance-deductible-calculator.txt, insurance-deductible-calculator.txt, insurance-deductible-calculator.txt
+   21  worked-example               personal-finance-guide.txt, mortgage-costs-guide.txt, auto-loan-guide.txt
+   21  wake-up                      fitness-health-calculators.txt, fitness-health-calculators.txt, sleep-calculator.txt
+   20  k-house                      mortgage-payment-on-250k-house.txt, mortgage-payment-on-250k-house.txt, mortgage-payment-on-300k-house.txt
+   20  mortgage-payment-on          mortgage-payment-on-250k-house.txt, mortgage-payment-on-250k-house.txt, mortgage-payment-on-300k-house.txt
+   20  etsy's                       etsy-fee-calculator.txt, etsy-vs-ebay-calculator.txt, etsy-vs-ebay-calculator.txt
+   20  co-insurance                 homeowners-insurance-calculator.txt, homeowners-insurance-calculator.txt, homeowners-insurance-calculator.txt
+   19  dl                           creatinine-clearance-calculator.txt, creatinine-clearance-calculator.txt, creatinine-clearance-calculator.txt
+   19  side-by-side                 404.txt, 404.txt, 404.txt
+   19  pre-pregnancy                fitness-health-calculators.txt, pregnancy-weight-gain-calculator.txt, pregnancy-weight-gain-calculator.txt
+   19  after-tax                    income-tax-calculator.txt, income-tax-calculator.txt, income-tax-calculator.txt
+   18  per-mile                     auto-lease-vs-buy-calculator.txt, auto-refinance-calculator.txt, gig-driver-profit-calculator.txt
+   18  metres                       fitness-health-calculators.txt, body-surface-area-calculator.txt, body-surface-area-calculator.txt
+   18  pre-tax                      freelance-hourly-rate-calculator.txt, freelance-hourly-rate-calculator.txt, sales-tax-calculator.txt
+   18  concrete-calculator          concrete-calculator-10x10-slab.txt, concrete-calculator-10x10-slab.txt, concrete-calculator-12x12-slab.txt
+   18  hh                           hours-calculator.txt, hours-calculator.txt, hours-calculator.txt
+   18  localstorage                 about.txt, about.txt, affiliate-disclosure.txt
+   17  epley                        fitness-health-calculators.txt, one-rep-max-calculator.txt, one-rep-max-calculator.txt
+   17  brzycki                      fitness-health-calculators.txt, one-rep-max-calculator.txt, one-rep-max-calculator.txt
+   17  pmt                          compound-interest-calculator.txt, compound-interest-calculator.txt, annuity-payout-calculator.txt
+   17  two-tailed                   math-calculators.txt, confidence-interval-calculator.txt, mean-median-mode-range-calculator.txt
+   16  cds                          cd-calculator.txt, cd-calculator.txt, investing-guide.txt
+   16  self-employment-tax-on       1099-self-employment-tax-on-110k.txt, 1099-self-employment-tax-on-110k.txt, 1099-self-employment-tax-on-140k.txt
+   16  stripe-vs-paypal-fee-on      stripe-vs-paypal-fee-on-100-dollars.txt, stripe-vs-paypal-fee-on-100-dollars.txt, stripe-vs-paypal-fee-on-1000-dollars.txt
+   16  interest-only                heloc-calculator.txt, heloc-calculator.txt, heloc-calculator.txt
+   16  k-car                        auto-loan-payment-on-15k-car.txt, auto-loan-payment-on-15k-car.txt, auto-loan-payment-on-20k-car.txt
+   16  trade-off                    mortgage-refinance-calculator.txt, down-payment-calculator.txt, fha-loan-calculator.txt
+   16  auto-loan-payment-on         auto-loan-payment-on-15k-car.txt, auto-loan-payment-on-15k-car.txt, auto-loan-payment-on-20k-car.txt
+   16  k-profit                     llc-vs-scorp-tax-on-100k-profit.txt, llc-vs-scorp-tax-on-100k-profit.txt, llc-vs-scorp-tax-on-120k-profit.txt
+   16  mdrd                         fitness-health-calculators.txt, creatinine-clearance-calculator.txt, ascvd-risk-calculator.txt
+   16  llc-vs-scorp-tax-on          llc-vs-scorp-tax-on-100k-profit.txt, llc-vs-scorp-tax-on-100k-profit.txt, llc-vs-scorp-tax-on-120k-profit.txt
+   16  bsa                          body-surface-area-calculator.txt, body-surface-area-calculator.txt, body-surface-area-calculator.txt
+   16  dti                          debt-ratio-calculator.txt, debt-ratio-calculator.txt, debt-ratio-calculator.txt
+   15  month-by-month               fire-retirement-calculator.txt, fire-retirement-number-for-100k-yr.txt, fire-retirement-number-for-100k-yr.txt
+   15  third-party                  404.txt, ecommerce-calculators.txt, marketplace-fee-comparison-chart.txt
+   15  market-rate                  llc-vs-scorp-tax-calculator.txt, llc-vs-scorp-tax-calculator.txt, llc-vs-scorp-tax-on-100k-profit.txt
+   15  bx                           quadratic-formula-calculator.txt, quadratic-formula-calculator.txt, quadratic-formula-calculator.txt
+   14  back-end                     how-much-house-can-i-afford.txt, how-much-house-can-i-afford.txt, how-much-house-can-i-afford.txt
+   14  desk-bound                   tdee-calorie-calculator.txt, tdee-calorie-calculator.txt, tdee-calories-for-140-lb-weight-loss.txt
+   14  first-time                   va-mortgage-calculator.txt, va-mortgage-calculator.txt, va-mortgage-calculator.txt
+   14  admin                        freelance-hourly-rate-calculator.txt, freelance-hourly-rate-calculator.txt, llc-vs-scorp-tax-calculator.txt
+   14  btus                         flooring-tile-calculator.txt, btu-calculator.txt, btu-calculator.txt
+   14  catch-up                     401k-contribution-limits-2026.txt, 401k-contribution-limits-2026.txt, 401k-contribution-limits-2026.txt
+   14  pre-approval                 auto-loan-calculator.txt, auto-loan-calculator.txt, auto-loan-payment-on-15k-car.txt
+   14  pass-through                 llc-vs-scorp-tax-calculator.txt, llc-vs-scorp-tax-on-100k-profit.txt, llc-vs-scorp-tax-on-120k-profit.txt
+   14  time-and-a-half              salary-calculator.txt, salary-calculator.txt, timesheet-calculator.txt
+   13  dca                          all-calculators.txt, cagr-investment-calculator.txt, cagr-investment-calculator.txt
+   13  pv                           annuity-payout-calculator.txt, annuity-payout-calculator.txt, annuity-payout-calculator.txt
+   13  s-corps                      llc-vs-scorp-tax-calculator.txt, llc-vs-scorp-tax-calculator.txt, llc-vs-scorp-tax-on-100k-profit.txt
+   13  rmds                         all-calculators.txt, index.txt, required-minimum-distributions-explained.txt
+   13  children's                   life-insurance-calculator.txt, life-insurance-calculator.txt, life-insurance-calculator.txt
+   13  single-member                llc-vs-scorp-tax-calculator.txt, llc-vs-scorp-tax-calculator.txt, llc-vs-scorp-tax-on-100k-profit.txt
+   13  subgrade                     concrete-calculator-10x10-slab.txt, concrete-calculator-12x12-slab.txt, concrete-calculator-16x20-slab.txt
+   13  dx                           how-to-solve-integrals-step-by-step.txt, how-to-solve-integrals-step-by-step.txt, how-to-solve-integrals-step-by-step.txt
+   13  ckd                          egfr-calculator.txt, egfr-calculator.txt, egfr-calculator.txt
+   13  over-excavation              concrete-calculator-10x10-slab.txt, concrete-calculator-12x12-slab.txt, concrete-calculator-16x20-slab.txt
+   13  squeezy's                    gumroad-vs-lemonsqueezy-calculator.txt, gumroad-vs-lemonsqueezy-calculator.txt, lemonsqueezy-fee-calculator.txt
+   13  double-declining             business-breakeven-calculator.txt, business-valuation-calculator.txt, sba-business-loan-calculator.txt
+   13  centimetres                  bmi-calculator.txt, body-surface-area-calculator.txt, body-surface-area-calculator.txt
+   12  fire-retirement-number-for   fire-retirement-number-for-100k-yr.txt, fire-retirement-number-for-100k-yr.txt, fire-retirement-number-for-150k-yr.txt
+   12  ipv                          conversion-calculator.txt, gpa-calculator.txt, other-calculators.txt
+   12  tdee-calories-for            tdee-calories-for-140-lb-weight-loss.txt, tdee-calories-for-140-lb-weight-loss.txt, tdee-calories-for-160-lb-weight-loss.txt
+   12  one-tailed                   math-calculators.txt, confidence-interval-calculator.txt, mean-median-mode-range-calculator.txt
+   12  cockcroft-gault              fitness-health-calculators.txt, creatinine-clearance-calculator.txt, creatinine-clearance-calculator.txt
+   12  gross-up                     reverse-invoice-fee-calculator.txt, reverse-invoice-fee-calculator.txt, reverse-invoice-fee-calculator.txt
+   12  lb-weight-loss               tdee-calories-for-140-lb-weight-loss.txt, tdee-calories-for-140-lb-weight-loss.txt, tdee-calories-for-160-lb-weight-loss.txt
+   12  finra                        about.txt, affiliate-disclosure.txt, marketplace-fee-comparison-chart.txt
+   12  recomposition                bmr-calculator.txt, body-fat-calculator.txt, fitness-health-calculators.txt
+   12  l-shaped                     square-footage-calculator.txt, square-footage-calculator.txt, construction-costs-guide.txt
+   12  write-off                    gig-driver-profit-calculator.txt, gig-driver-profit-calculator.txt, gig-driver-profit-calculator.txt
+   12  litres                       other-calculators.txt, density-calculator.txt, molarity-calculator.txt
+   12  principal-and-interest       mortgage-refinance-calculator.txt, house-affordability-calculator.txt, mortgage-costs-guide.txt
+   12  k-yr                         fire-retirement-number-for-100k-yr.txt, fire-retirement-number-for-100k-yr.txt, fire-retirement-number-for-150k-yr.txt
+   11  bban                         iban-calculator.txt, iban-calculator.txt, iban-calculator.txt
+   11  aov                          ecommerce-roas-calculator.txt, ecommerce-roas-calculator.txt, ecommerce-roas-calculator.txt
+   11  income-tax                   1099-self-employment-tax-on-110k.txt, 1099-self-employment-tax-on-140k.txt, 1099-self-employment-tax-on-200k.txt
+   11  arv                          all-calculators.txt, house-flipping-calculator.txt, house-flipping-calculator.txt
+   11  lease-end                    auto-lease-vs-buy-calculator.txt, auto-lease-vs-buy-calculator.txt, auto-loan-guide.txt
+   11  bpm                          target-heart-rate-calculator.txt, target-heart-rate-calculator.txt, target-heart-rate-calculator.txt
+   10  post-deduction               1099-self-employment-tax-on-110k.txt, 1099-self-employment-tax-on-140k.txt, 1099-self-employment-tax-on-200k.txt
+   10  do-it-yourself               concrete-calculator-10x10-slab.txt, concrete-calculator-12x12-slab.txt, concrete-calculator-16x20-slab.txt
+   10  prior-year                   gdp-calculator.txt, gdp-calculator.txt, gdp-calculator.txt
+   10  year-end                     capital-gains-tax-calculator.txt, capital-gains-tax-calculator.txt, rmd-calculator.txt
+   10  amazon’s                     amazon-fba-fee-calculator.txt, ebay-fee-calculator.txt, ecommerce-profit-margin-calculator.txt
+   10  tax-return                   llc-vs-scorp-tax-calculator.txt, llc-vs-scorp-tax-on-100k-profit.txt, llc-vs-scorp-tax-on-120k-profit.txt
+   10  sole-prop                    llc-vs-scorp-tax-calculator.txt, llc-vs-scorp-tax-on-100k-profit.txt, llc-vs-scorp-tax-on-120k-profit.txt
+   10  dollar-item                  shopify-vs-etsy-fees-on-150-dollar-item.txt, shopify-vs-etsy-fees-on-150-dollar-item.txt, shopify-vs-etsy-fees-on-25-dollar-item.txt
+   10  roof-replacement-cost        roof-replacement-cost-1500-sq-ft.txt, roof-replacement-cost-1500-sq-ft.txt, roof-replacement-cost-1800-sq-ft.txt
+   10  shopify-vs-etsy-fees-on      shopify-vs-etsy-fees-on-150-dollar-item.txt, shopify-vs-etsy-fees-on-150-dollar-item.txt, shopify-vs-etsy-fees-on-25-dollar-item.txt
+   10  mosteller                    body-surface-area-calculator.txt, body-surface-area-calculator.txt, body-surface-area-calculator.txt
+   10  poshmark                     marketplace-fee-index.txt, marketplace-fee-index.txt, marketplace-fee-index.txt
+   10  sq-ft                        roof-replacement-cost-1500-sq-ft.txt, roof-replacement-cost-1500-sq-ft.txt, roof-replacement-cost-1800-sq-ft.txt
+    9  kilowatt-hours               electricity-calculator.txt, electricity-calculator.txt, electricity-calculator.txt
+    9  offsite                      etsy-fee-calculator.txt, 404.txt, ecommerce-calculators.txt
+    9  yds                          concrete-calculator-10x10-slab.txt, concrete-calculator-12x12-slab.txt, concrete-calculator-16x20-slab.txt
+    9  weight-gain                  fitness-health-calculators.txt, pregnancy-weight-gain-calculator.txt, pregnancy-weight-gain-calculator.txt
+    9  gumroad's                    gumroad-fee-calculator.txt, gumroad-vs-lemonsqueezy-calculator.txt, gumroad-vs-shopify-calculator.txt
+    9  glomerular                   egfr-calculator.txt, egfr-calculator.txt, egfr-calculator.txt
+    9  front-end                    how-much-house-can-i-afford.txt, how-much-house-can-i-afford.txt, personal-finance-guide.txt
+    9  nmls                         about.txt, affiliate-disclosure.txt, marketplace-fee-comparison-chart.txt
+    9  per-meal                     macro-calculator.txt, macro-calculator.txt, macro-calculator.txt
+    9  gst-inclusive                capital-gains-tax-calculator.txt, self-employment-tax-calculator.txt, estate-tax-calculator.txt
+    9  ml                           creatinine-clearance-calculator.txt, creatinine-clearance-calculator.txt, creatinine-clearance-calculator.txt
+    9  one-year                     capital-gains-tax-calculator.txt, cd-calculator.txt, cd-calculator.txt
+    9  half-lives                   math-calculators.txt, half-life-calculator.txt, half-life-calculator.txt
+    9  qtr                          1099-self-employment-tax-on-110k.txt, 1099-self-employment-tax-on-140k.txt, 1099-self-employment-tax-on-200k.txt
+    8  stock-heavy                  fire-retirement-calculator.txt, fire-retirement-number-for-100k-yr.txt, fire-retirement-number-for-150k-yr.txt
+    8  pound-feet                   horsepower-calculator.txt, horsepower-calculator.txt, horsepower-calculator.txt
+    8  millimetres                  tire-size-calculator.txt, tire-size-calculator.txt, tire-size-calculator.txt
+    8  x-axis                       quadratic-formula-calculator.txt, graphing-calculator.txt, graphing-calculator.txt
+    8  karvonen                     target-heart-rate-calculator.txt, target-heart-rate-calculator.txt, target-heart-rate-calculator.txt
+    8  lmp                          due-date-calculator.txt, pregnancy-calculator.txt, pregnancy-calculator.txt
+    8  first-year                   amortization-calculator.txt, college-cost-calculator.txt, college-cost-calculator.txt
+    8  after-inflation              fire-retirement-calculator.txt, fire-retirement-number-for-100k-yr.txt, fire-retirement-number-for-150k-yr.txt
+    8  square’s                     international-payment-fee-calculator.txt, paypal-vs-square-calculator.txt, paypal-vs-square-calculator.txt
+    8  mercari                      marketplace-fee-index.txt, marketplace-fee-index.txt, marketplace-fee-index.txt
+    8  double-declining-balance     depreciation-calculator.txt, depreciation-calculator.txt, depreciation-calculator.txt
+    8  cidr                         subnet-calculator.txt, subnet-calculator.txt, subnet-calculator.txt
+    8  pto                          1099-vs-w2-calculator.txt, 1099-vs-w2-calculator.txt, 404.txt
+    8  hud                          mortgage-costs-guide.txt, mortgage-costs-guide.txt, mortgage-costs-guide.txt
+    8  recomp                       tdee-calorie-calculator.txt, tdee-calories-for-140-lb-weight-loss.txt, tdee-calories-for-160-lb-weight-loss.txt
+    8  after-repair                 house-flipping-calculator.txt, house-flipping-calculator.txt, house-flipping-calculator.txt
+    7  one-time                     business-valuation-calculator.txt, business-valuation-calculator.txt, va-mortgage-calculator.txt
+    7  llms                         about.txt, affiliate-disclosure.txt, marketplace-fee-comparison-chart.txt
+    7  annualised                   paye-calculator.txt, tax-guide.txt, investing-guide.txt
+    7  swr                          fire-retirement-calculator.txt, fire-retirement-number-for-100k-yr.txt, fire-retirement-number-for-150k-yr.txt
+    7  kilometre                    fitness-health-guide.txt, fitness-health-guide.txt, fitness-health-guide.txt
+    7  fill-ups                     fuel-cost-calculator.txt, fuel-cost-calculator.txt, gas-mileage-calculator.txt
+    7  client-side                  about.txt, privacy-policy.txt, privacy-policy.txt
+    7  inflation-adjusted           compound-interest-calculator.txt, compound-interest-calculator.txt, compound-interest-calculator.txt
+    7  lb-ft                        horsepower-calculator.txt, horsepower-calculator.txt, horsepower-calculator.txt
+    7  cost-of-living               401k-contribution-limits-2026.txt, roth-ira-vs-traditional-ira.txt, retirement-savings-guide.txt
+    7  tax-deferred                 roth-ira-vs-traditional-ira.txt, required-minimum-distributions-explained.txt, required-minimum-distributions-explained.txt
+    7  out-of-pocket                insurance-deductible-calculator.txt, insurance-deductible-calculator.txt, insurance-deductible-calculator.txt
+    6  millilitres                  molarity-calculator.txt, molarity-calculator.txt, molarity-calculator.txt
+    6  ainsworth                    fitness-health-guide.txt, fitness-health-guide.txt, how-many-calories-do-i-burn-a-day.txt
+    6  grams-per-kilogram           protein-calculator.txt, protein-calculator.txt, protein-calculator.txt
+    6  whole-number                 exponent-calculator.txt, long-division-calculator.txt, long-division-calculator.txt
+    6  hrs                          freelance-hourly-rate-calculator.txt, freelance-hourly-rate-calculator.txt, freelance-hourly-rate-calculator.txt
+    6  scr                          egfr-calculator.txt, egfr-calculator.txt, egfr-calculator.txt
+    6  aprs                         apr-calculator.txt, terms-of-service.txt, terms-of-service.txt
+    6  widmark                      bac-calculator.txt, bac-calculator.txt, fitness-health-guide.txt
+    6  paypal’s                     1099-vs-w2-calculator.txt, freelance-hourly-rate-calculator.txt, gig-driver-profit-calculator.txt
+    6  centimetre                   density-calculator.txt, density-calculator.txt, density-calculator.txt
+    6  comma-separated              average-calculator.txt, average-calculator.txt, average-calculator.txt
+    6  re-computed                  construction-costs-guide.txt, ecommerce-fees-guide.txt, how-ebay-fees-work.txt
+    6  non-leap                     age-calculator.txt, age-calculator.txt, date-calculator.txt
+    6  buyer’s                      amazon-fba-fee-calculator.txt, ebay-fee-calculator.txt, etsy-fee-calculator.txt
+    6  high-apr                     auto-refinance-calculator.txt, auto-refinance-calculator.txt, auto-refinance-calculator.txt
+    6  per-item                     amazon-fba-fee-calculator.txt, amazon-fba-fee-calculator.txt, amazon-fba-fee-calculator.txt
+    6  non-zero                     exponent-calculator.txt, gcf-calculator.txt, matrix-calculator.txt
+    6  fat-loss                     tdee-calories-for-140-lb-weight-loss.txt, tdee-calories-for-160-lb-weight-loss.txt, tdee-calories-for-180-lb-weight-loss.txt
+    6  vat-inclusive                capital-gains-tax-calculator.txt, self-employment-tax-calculator.txt, estate-tax-calculator.txt
+    5  y-intercept                  slope-calculator.txt, slope-calculator.txt, slope-calculator.txt
+    5  square-foot                  construction-costs-guide.txt, how-to-calculate-square-footage.txt, how-to-calculate-square-footage.txt
+    5  etsy’s                       etsy-fee-calculator.txt, etsy-vs-ebay-calculator.txt, etsy-vs-ebay-calculator.txt
+    5  dscr                         rental-property-roi-calculator.txt, rental-property-roi-calculator.txt, 404.txt
+    5  cdc                          height-calculator.txt, how-to-calculate-your-bmi.txt, fitness-health-guide.txt
+    5  can-spam                     marketplace-fee-comparison-chart.txt, privacy-policy.txt, privacy-policy.txt
+    5  pre-approved                 how-much-house-can-i-afford.txt, how-to-buy-a-house.txt, how-to-buy-a-house.txt
+    5  time-value-of-money          finance-calculator.txt, finance-calculator.txt, finance-calculator.txt
+    5  body-water                   bac-calculator.txt, bac-calculator.txt, bac-calculator.txt
+    5  x-range                      math-calculators.txt, graphing-calculator.txt, graphing-calculator.txt
+    5  fda                          terms-of-service.txt, terms-of-service.txt, terms-of-service.txt
+    5  seq                          privacy-policy.txt, privacy-policy.txt, terms-of-service.txt
+    5  hdl                          ascvd-risk-calculator.txt, ascvd-risk-calculator.txt, ascvd-risk-calculator.txt
+    5  tila                         terms-of-service.txt, terms-of-service.txt, terms-of-service.txt
+    5  acc                          ascvd-risk-calculator.txt, ascvd-risk-calculator.txt, ascvd-risk-calculator.txt
+    5  drawdown                     cagr-investment-calculator.txt, cagr-investment-calculator.txt, cagr-investment-calculator.txt
+    5  gumroad’s                    marketplace-fee-index.txt, marketplace-fee-index.txt, marketplace-fee-index.txt
+    5  year-over-year               business-valuation-calculator.txt, business-valuation-calculator.txt, business-valuation-calculator.txt
+    5  favours                      personal-finance-guide.txt, auto-loan-guide.txt, auto-loan-guide.txt
+    5  crypto                       capital-gains-tax-calculator.txt, 404.txt, marketplace-fee-comparison-chart.txt
+    5  gb                           iban-calculator.txt, iban-calculator.txt, iban-calculator.txt
+    5  hard-money                   house-flipping-calculator.txt, house-flipping-calculator.txt, 404.txt
+    5  post-tax                     how-to-calculate-payroll-deductions.txt, how-to-calculate-payroll-deductions.txt, how-to-calculate-payroll-deductions.txt
+    5  sign-ups                     white-label.txt, marketplace-fee-index.txt, marketplace-fee-index.txt
+    5  iii                          about.txt, about.txt, about.txt
+    5  exp                          ascvd-risk-calculator.txt, graphing-calculator.txt, graphing-calculator.txt
+    5  tax-deductible               1099-vs-w2-calculator.txt, 1099-vs-w2-calculator.txt, how-a-line-of-credit-works.txt
+    4  labour                       fitness-health-guide.txt, how-many-calories-do-i-burn-a-day.txt, how-homeowners-insurance-is-calculated.txt
+    4  front-loads                  depreciation-calculator.txt, depreciation-calculator.txt, small-business-finance-guide.txt
+    4  five-year                    insurance-guide.txt, how-much-does-a-car-really-cost.txt, how-much-does-a-car-really-cost.txt
+    4  doordash                     all-calculators.txt, 404.txt, freelance-calculators.txt
+    4  ecommerce                    ecommerce-profit-margin-calculator.txt, ecommerce-profit-margin-calculator.txt, media-kit.txt
+    4  cubic-foot                   construction-costs-guide.txt, construction-costs-guide.txt, how-much-soil-do-i-need.txt
+    4  crcl                         creatinine-clearance-calculator.txt, creatinine-clearance-calculator.txt, creatinine-clearance-calculator.txt
+    4  itemising                    mortgage-costs-guide.txt, tax-guide.txt, tax-guide.txt
+    4  average-down                 all-calculators.txt, 404.txt, investing-calculators.txt
+    4  ctdpa                        marketplace-fee-comparison-chart.txt, privacy-policy.txt, privacy-policy.txt
+    4  lower-fee                    404.txt, affiliate-disclosure.txt, ecommerce-calculators.txt
+    4  nav                          investing-guide.txt, investing-guide.txt, investing-guide.txt
+    4  tdpsa                        marketplace-fee-comparison-chart.txt, privacy-policy.txt, privacy-policy.txt
+    4  tax-loss                     capital-gains-tax-calculator.txt, capital-gains-tax-calculator.txt, tax-guide.txt
+    4  sqrt                         graphing-calculator.txt, graphing-calculator.txt, integral-calculator.txt
+    4  world-class                  nps-calculator.txt, nps-calculator.txt, small-business-finance-guide.txt
+    4  lump-sum                     home-equity-loan-calculator.txt, home-equity-loan-calculator.txt, personal-finance-guide.txt
+    4  fill-up                      gas-mileage-calculator.txt, gas-mileage-calculator.txt, gas-mileage-calculator.txt
+    4  lvp                          all-calculators.txt, 404.txt, construction-calculators.txt
+    4  uber                         all-calculators.txt, 404.txt, freelance-calculators.txt
+    4  salary-equivalent            freelance-hourly-rate-calculator.txt, freelance-hourly-rate-calculator.txt, freelance-income-guide.txt
+    4  fdic                         what-is-a-cd-and-how-does-it-work.txt, what-is-a-cd-and-how-does-it-work.txt, what-is-a-cd-and-how-does-it-work.txt
+    4  unrealised                   tax-guide.txt, tax-guide.txt, how-to-calculate-capital-gains-tax.txt
+    4  kilowatt-hour                electricity-calculator.txt, electricity-calculator.txt, construction-costs-guide.txt
+    4  built-in                     random-number-generator.txt, ecommerce-fees-guide.txt, how-to-calculate-square-footage.txt
+    4  antiderivative               how-to-solve-integrals-step-by-step.txt, how-to-solve-integrals-step-by-step.txt, how-to-solve-integrals-step-by-step.txt
+    4  non-fatal                    ascvd-risk-calculator.txt, ascvd-risk-calculator.txt, ascvd-risk-calculator.txt
+    4  sitewide                     advertise.txt, advertise.txt, advertise.txt
+    4  lyft                         all-calculators.txt, 404.txt, freelance-calculators.txt
+    4  respa                        terms-of-service.txt, terms-of-service.txt, terms-of-service.txt
+    4  nwbk                         iban-calculator.txt, iban-calculator.txt, iban-calculator.txt
+    4  aa                           about.txt, about.txt, about.txt
+    4  all-in                       gumroad-vs-lemonsqueezy-calculator.txt, gumroad-vs-lemonsqueezy-calculator.txt, ecommerce-fees-guide.txt
+    4  ncua                         what-is-a-cd-and-how-does-it-work.txt, what-is-a-cd-and-how-does-it-work.txt, what-is-a-cd-and-how-does-it-work.txt
+    4  zero-server                  about.txt, privacy-policy.txt, privacy-policy.txt
+    4  hmrc                         stamp-duty-calculator.txt, paye-calculator.txt, tax-guide.txt
+    4  vcdpa                        marketplace-fee-comparison-chart.txt, privacy-policy.txt, privacy-policy.txt
+    4  fueleconomy                  auto-loan-guide.txt, auto-loan-guide.txt, how-much-does-a-car-really-cost.txt
+    4  per-unit                     404.txt, ecommerce-calculators.txt, marketplace-fee-comparison-chart.txt
+    4  merch                        gumroad-vs-shopify-calculator.txt, 404.txt, ecommerce-calculators.txt
+    4  hp                           horsepower-calculator.txt, horsepower-calculator.txt, horsepower-calculator.txt
+    4  inbox                        thank-you.txt, white-label.txt, white-label.txt
+    4  already-reduced              percent-off-calculator.txt, percent-off-calculator.txt, percent-off-calculator.txt
+    4  capex                        rental-property-roi-calculator.txt, rental-property-roi-calculator.txt, rental-property-roi-calculator.txt
+    4  days-between                 date-calculator.txt, date-calculator.txt, date-calculator.txt
+    4  tcpa                         marketplace-fee-comparison-chart.txt, privacy-policy.txt, privacy-policy.txt
+    4  high-cost                    personal-finance-guide.txt, mortgage-costs-guide.txt, mortgage-costs-guide.txt
+    4  hcf                          gcf-vs-lcm.txt, gcf-vs-lcm.txt, gcf-vs-lcm.txt
+    4  factorisation                gcf-vs-lcm.txt, gcf-vs-lcm.txt, gcf-vs-lcm.txt
+    4  financial-planner            life-insurance-calculator.txt, 404.txt, insurance-calculators.txt
+    4  mgmt                         rental-property-roi-calculator.txt, rental-property-roi-calculator.txt, rental-property-roi-calculator.txt
+    4  window-sticker               fuel-cost-calculator.txt, fuel-cost-calculator.txt, auto-loan-guide.txt
+    3  da                           gratuity-calculator.txt, gratuity-calculator.txt, gratuity-calculator.txt
+    3  one-way                      mileage-calculator.txt, mileage-calculator.txt, mileage-calculator.txt
+    3  one-unit                     mortgage-costs-guide.txt, mortgage-costs-guide.txt, mortgage-costs-guide.txt
+    3  second-largest               insurance-guide.txt, how-much-life-insurance-do-i-need.txt, how-much-life-insurance-do-i-need.txt
+    3  brick-and-mortar             business-valuation-calculator.txt, small-business-finance-guide.txt, small-business-finance-guide.txt
+    3  buy-the-dip                  cagr-investment-calculator.txt, cagr-investment-calculator.txt, cagr-investment-calculator.txt
+    3  rent-burdened                rent-calculator.txt, rent-calculator.txt, rent-calculator.txt
+    3  fps                          about.txt, about.txt, marketplace-fee-comparison-chart.txt
+    3  first-trimester              due-date-calculator.txt, due-date-calculator.txt, fitness-health-guide.txt
+    3  present-value                irr-calculator.txt, irr-calculator.txt, investing-guide.txt
+    3  gault                        creatinine-clearance-calculator.txt, fitness-health-guide.txt, fitness-health-guide.txt
+    3  buy-to-let                   stamp-duty-calculator.txt, stamp-duty-calculator.txt, stamp-duty-calculator.txt
+    3  nt                           compound-interest-calculator.txt, personal-finance-guide.txt, personal-finance-guide.txt
+    3  foot-pounds                  horsepower-calculator.txt, horsepower-calculator.txt, auto-loan-guide.txt
+    3  homebuyers                   financial-calculators.txt, advertise.txt, advertise.txt
+    3  pre-mix                      concrete-calculator.txt, concrete-calculator.txt, concrete-calculator.txt
+    3  add-back                     business-valuation-calculator.txt, business-valuation-calculator.txt, small-business-finance-guide.txt
+    3  mid-market                   how-to-convert-currency.txt, how-to-convert-currency.txt, how-to-convert-currency.txt
+    3  boilerplates                 404.txt, ecommerce-calculators.txt, marketplace-fee-comparison-chart.txt
+    3  recurring-revenue            business-valuation-calculator.txt, small-business-finance-guide.txt, small-business-finance-guide.txt
+    3  bankrate                     white-label.txt, white-label.txt, white-label.txt
+    3  dshea                        terms-of-service.txt, terms-of-service.txt, terms-of-service.txt
+    3  micromoles                   creatinine-clearance-calculator.txt, egfr-calculator.txt, gfr-calculator.txt
+    3  fixed-rate                   mortgage-costs-guide.txt, mortgage-costs-guide.txt, auto-loan-guide.txt
+    3  maths                        distance-calculator.txt, distance-calculator.txt, freelance-income-guide.txt
+    3  popup                        advertise.txt, advertise.txt, privacy-policy.txt
+    3  round-trip                   mileage-calculator.txt, mileage-calculator.txt, mileage-calculator.txt
+    3  debt-free                    debt-payoff-calculator.txt, debt-payoff-calculator.txt, debt-snowball-vs-avalanche.txt
+    3  change-of-base               log-calculator.txt, log-calculator.txt, log-calculator.txt
+    3  eea                          privacy-policy.txt, privacy-policy.txt, privacy-policy.txt
+    3  financial-planning           insurance-guide.txt, how-much-life-insurance-do-i-need.txt, how-much-life-insurance-do-i-need.txt
+    3  dofollow                     advertise.txt, advertise.txt, advertise.txt
+    3  underprice                   freelance-hourly-rate-calculator.txt, how-to-price-an-etsy-listing.txt, freelance-income-guide.txt
+    3  lower-rate                   debt-snowball-vs-avalanche.txt, debt-snowball-vs-avalanche.txt, how-to-compare-loan-offers.txt
+    3  under-insured                insurance-guide.txt, how-homeowners-insurance-is-calculated.txt, how-homeowners-insurance-is-calculated.txt
+    3  three-year                   auto-calculators.txt, auto-calculators.txt, auto-loan-guide.txt
+    3  over-insured                 insurance-guide.txt, how-homeowners-insurance-is-calculated.txt, how-homeowners-insurance-is-calculated.txt
+    3  target-profit                business-breakeven-calculator.txt, business-breakeven-calculator.txt, small-business-finance-guide.txt
+    3  cfpb                         how-a-line-of-credit-works.txt, how-a-line-of-credit-works.txt, how-a-line-of-credit-works.txt
+    3  cdf                          p-value-calculator.txt, p-value-calculator.txt, p-value-calculator.txt
+    3  non-billable                 freelance-income-guide.txt, how-to-track-your-hours-as-a-freelancer.txt, how-to-track-your-hours-as-a-freelancer.txt
+    3  tax-included                 financial-calculators.txt, income-tax-calculator.txt, discount-calculator.txt
+    3  hydrogens                    molecular-weight-calculator.txt, molecular-weight-calculator.txt, everyday-calculators-guide.txt
+    3  cost-basis                   404.txt, investing-calculators.txt, marketplace-fee-comparison-chart.txt
+    3  growth-adjusted              business-valuation-calculator.txt, small-business-finance-guide.txt, small-business-finance-guide.txt
+    3  three-fifths                 pension-calculator.txt, pension-calculator.txt, pension-calculator.txt
+    3  sanity-check                 annuity-payout-calculator.txt, payback-period-calculator.txt, payback-period-calculator.txt
+    3  paid-off                     insurance-guide.txt, how-much-life-insurance-do-i-need.txt, how-much-life-insurance-do-i-need.txt
+    3  meta’s                       marketplace-fee-index.txt, marketplace-fee-index.txt, true-cost-of-selling-online.txt
+    3  pre-owned                    tiktok-shop-fee-calculator.txt, marketplace-fee-index.txt, true-cost-of-selling-online.txt
+    3  ebooks                       404.txt, ecommerce-calculators.txt, marketplace-fee-comparison-chart.txt
+    3  per-hour                     calories-burned-calculator.txt, calories-burned-calculator.txt, fitness-health-guide.txt
+    2  personal-loan-calculator     personal-loan-calculator.txt, personal-loan-calculator.txt
+    2  surface-area-calculator      surface-area-calculator.txt, surface-area-calculator.txt
+    2  speed-calculator             speed-calculator.txt, speed-calculator.txt
+    2  ebay-fee-calculator          ebay-fee-calculator.txt, ebay-fee-calculator.txt
+    2  freelance-hourly-rate-calculator freelance-hourly-rate-calculator.txt, freelance-hourly-rate-calculator.txt
+    2  z-score-calculator           z-score-calculator.txt, z-score-calculator.txt
+    2  msrp                         auto-lease-vs-buy-calculator.txt, auto-lease-vs-buy-calculator.txt
+    2  gcf-calculator               gcf-calculator.txt, gcf-calculator.txt
+    2  apr-calculator               apr-calculator.txt, apr-calculator.txt
+    2  etsy-fee-calculator          etsy-fee-calculator.txt, etsy-fee-calculator.txt
+    2  free-shipping                international-payment-fee-calculator.txt, international-payment-fee-calculator.txt
+    2  discount-calculator          discount-calculator.txt, discount-calculator.txt
+    2  probability-calculator       probability-calculator.txt, probability-calculator.txt
+    2  summarising                  math-guide.txt, math-guide.txt
+    2  paypal-fee-calculator        paypal-fee-calculator.txt, paypal-fee-calculator.txt
+    2  auto-loan-calculator         auto-loan-calculator.txt, auto-loan-calculator.txt
+    2  one-inch                     body-fat-calculator.txt, fitness-health-guide.txt
+    2  repayment-period             heloc-calculator.txt, mortgage-costs-guide.txt
+    2  cagr-investment-calculator   cagr-investment-calculator.txt, cagr-investment-calculator.txt
+    2  day-of-the-week-calculator   day-of-the-week-calculator.txt, day-of-the-week-calculator.txt
+    2  time-duration-calculator     time-duration-calculator.txt, time-duration-calculator.txt
+    2  volume-calculator            volume-calculator.txt, volume-calculator.txt
+    2  depreciation-calculator      depreciation-calculator.txt, depreciation-calculator.txt
+    2  income-tax-calculator        income-tax-calculator.txt, income-tax-calculator.txt
+    2  bac-calculator               bac-calculator.txt, bac-calculator.txt
+    2  fuel-cost-calculator         fuel-cost-calculator.txt, fuel-cost-calculator.txt
+    2  payback-period-calculator    payback-period-calculator.txt, payback-period-calculator.txt
+    2  sba-business-loan-calculator sba-business-loan-calculator.txt, sba-business-loan-calculator.txt
+    2  fat-intake-calculator        fat-intake-calculator.txt, fat-intake-calculator.txt
+    2  binary-calculator            binary-calculator.txt, binary-calculator.txt
+    2  rental-property-roi-calculator rental-property-roi-calculator.txt, rental-property-roi-calculator.txt
+    2  amazon-fba-fee-calculator    amazon-fba-fee-calculator.txt, amazon-fba-fee-calculator.txt
+    2  subnet-calculator            subnet-calculator.txt, subnet-calculator.txt
+    2  ff                           hex-calculator.txt, hex-calculator.txt
+    2  pension-calculator           pension-calculator.txt, pension-calculator.txt
+    2  social-security-calculator   social-security-calculator.txt, social-security-calculator.txt
+    2  compound-interest-calculator compound-interest-calculator.txt, compound-interest-calculator.txt
+    2  race-free                    egfr-calculator.txt, fitness-health-guide.txt
+    2  paypal-vs-square-calculator  paypal-vs-square-calculator.txt, paypal-vs-square-calculator.txt
+    2  personal-finance             personal-finance-guide.txt, personal-finance-guide.txt
+    2  ira-calculator               ira-calculator.txt, ira-calculator.txt
+    2  rosca                        advertise.txt, terms-of-service.txt
+    2  mortgage-refinance-calculator mortgage-refinance-calculator.txt, mortgage-refinance-calculator.txt
+    2  debt-ratio-calculator        debt-ratio-calculator.txt, debt-ratio-calculator.txt
+    2  age-calculator               age-calculator.txt, age-calculator.txt
+    2  how-to                       all-calculators.txt, index.txt
+    2  cd-calculator                cd-calculator.txt, cd-calculator.txt
+    2  retired-worker               retirement-savings-guide.txt, retirement-savings-guide.txt
+    2  annualising                  investing-guide.txt, investing-guide.txt
+    2  llc-vs-scorp-tax-calculator  llc-vs-scorp-tax-calculator.txt, llc-vs-scorp-tax-calculator.txt
+    2  homeowners-insurance-calculator homeowners-insurance-calculator.txt, homeowners-insurance-calculator.txt
+    2  stripe-fee-calculator        stripe-fee-calculator.txt, stripe-fee-calculator.txt
+    2  lemonsqueezy                 lemonsqueezy-fee-calculator.txt, marketplace-fee-index.txt
+    2  repeat-purchase              ecommerce-roas-calculator.txt, ecommerce-fees-guide.txt
+    2  payment-calculator           payment-calculator.txt, payment-calculator.txt
+    2  scientific-notation-calculator scientific-notation-calculator.txt, scientific-notation-calculator.txt
+    2  lower-risk                   how-to-evaluate-a-rental-property.txt, how-to-evaluate-a-rental-property.txt
+    2  life-expectancy              required-minimum-distributions-explained.txt, required-minimum-distributions-explained.txt
+    2  working-day                  gratuity-calculator.txt, gratuity-calculator.txt
+    2  phase-outs                   roth-ira-vs-traditional-ira.txt, retirement-savings-guide.txt
+    2  digital-product-profit-calculator digital-product-profit-calculator.txt, digital-product-profit-calculator.txt
+    2  mid-parental                 height-calculator.txt, everyday-calculators-guide.txt
+    2  depreciation-plus-finance    auto-loan-guide.txt, car-loan-vs-lease-how-to-choose.txt
+    2  sleep-calculator             sleep-calculator.txt, sleep-calculator.txt
+    2  self-employment-tax-calculator self-employment-tax-calculator.txt, self-employment-tax-calculator.txt
+    2  annuity-payout-calculator    annuity-payout-calculator.txt, annuity-payout-calculator.txt
+    2  inflation-calculator         inflation-calculator.txt, inflation-calculator.txt
+    2  mutual-fund-calculator       mutual-fund-calculator.txt, mutual-fund-calculator.txt
+    2  date-calculator              date-calculator.txt, date-calculator.txt
+    2  shopify-vs-etsy-calculator   shopify-vs-etsy-calculator.txt, shopify-vs-etsy-calculator.txt
+    2  future-value-calculator      future-value-calculator.txt, future-value-calculator.txt
+    2  auto-lease-payment-calculator auto-lease-payment-calculator.txt, auto-lease-payment-calculator.txt
+    2  log-calculator               log-calculator.txt, log-calculator.txt
+    2  height-calculator            height-calculator.txt, height-calculator.txt
+    2  student-loan-calculator      student-loan-calculator.txt, student-loan-calculator.txt
+    2  pythagorean-theorem-calculator pythagorean-theorem-calculator.txt, pythagorean-theorem-calculator.txt
+    2  standard-deviation-calculator standard-deviation-calculator.txt, standard-deviation-calculator.txt
+    2  uae                          currency-calculator.txt, currency-calculator.txt
+    2  lemonsqueezy-fee-calculator  lemonsqueezy-fee-calculator.txt, lemonsqueezy-fee-calculator.txt
+    2  algebra-calculator           algebra-calculator.txt, algebra-calculator.txt
+    2  vs-w                         1099-vs-w2-calculator.txt, 1099-vs-w2-calculator.txt
+    2  four-year                    college-cost-calculator.txt, college-cost-calculator.txt
+    2  owner-occupied               insurance-guide.txt, how-homeowners-insurance-is-calculated.txt
+    2  hours-calculator             hours-calculator.txt, hours-calculator.txt
+    2  college-cost-calculator      college-cost-calculator.txt, college-cost-calculator.txt
+    2  investment-calculator        investment-calculator.txt, investment-calculator.txt
+    2  boat-loan-calculator         boat-loan-calculator.txt, boat-loan-calculator.txt
+    2  house-flipping-calculator    house-flipping-calculator.txt, house-flipping-calculator.txt
+    2  simple-interest-calculator   simple-interest-calculator.txt, simple-interest-calculator.txt
+    2  normalised                   creatinine-clearance-calculator.txt, egfr-calculator.txt
+    2  house-affordability-calculator house-affordability-calculator.txt, house-affordability-calculator.txt
+    2  doubleclick                  privacy-policy.txt, privacy-policy.txt
+    2  bmi-calculator               bmi-calculator.txt, bmi-calculator.txt
+    2  factor-calculator            factor-calculator.txt, factor-calculator.txt
+    2  sip-calculator               sip-calculator.txt, sip-calculator.txt
+    2  time-calculator              time-calculator.txt, time-calculator.txt
+    2  bmr-calculator               bmr-calculator.txt, bmr-calculator.txt
+    2  fha-loan-calculator          fha-loan-calculator.txt, fha-loan-calculator.txt
+    2  gumroad-vs-shopify-calculator gumroad-vs-shopify-calculator.txt, gumroad-vs-shopify-calculator.txt
+    2  gratuity-calculator          gratuity-calculator.txt, gratuity-calculator.txt
+    2  partnerstack                 affiliate-disclosure.txt, privacy-policy.txt
+    2  tiktok-shop-fee-calculator   tiktok-shop-fee-calculator.txt, tiktok-shop-fee-calculator.txt
+    2  horsepower-calculator        horsepower-calculator.txt, horsepower-calculator.txt
+    2  dividend-drip-calculator     dividend-drip-calculator.txt, dividend-drip-calculator.txt
+    2  servicer                     mortgage-costs-guide.txt, how-to-buy-a-house.txt
+    2  grade-calculator             grade-calculator.txt, grade-calculator.txt
+    2  fraction-calculator          fraction-calculator.txt, fraction-calculator.txt
+    2  flooring-tile-calculator     flooring-tile-calculator.txt, flooring-tile-calculator.txt
+    2  closed-form                  irr-calculator.txt, investing-guide.txt
+    2  hex-calculator               hex-calculator.txt, hex-calculator.txt
+    2  time-zone-calculator         time-zone-calculator.txt, time-zone-calculator.txt
+    2  multi-item                   marketplace-fee-index.txt, true-cost-of-selling-online.txt
+    2  password-generator           password-generator.txt, password-generator.txt
+    2  salary-calculator            salary-calculator.txt, salary-calculator.txt
+    2  part-time                    pension-calculator.txt, pension-calculator.txt
+    2  thb                          currency-calculator.txt, currency-calculator.txt
+    2  auto-renew                   what-is-a-cd-and-how-does-it-work.txt, what-is-a-cd-and-how-does-it-work.txt
+    2  iban-calculator              iban-calculator.txt, iban-calculator.txt
+    2  macro-calculator             macro-calculator.txt, macro-calculator.txt
+    2  cash-back-or-low-interest-calculator cash-back-or-low-interest-calculator.txt, cash-back-or-low-interest-calculator.txt
+    2  over-insuring                insurance-guide.txt, how-homeowners-insurance-is-calculated.txt
+    2  rent-vs-buy-calculator       rent-vs-buy-calculator.txt, rent-vs-buy-calculator.txt
+    2  wks                          freelance-hourly-rate-calculator.txt, freelance-hourly-rate-calculator.txt
+    2  bond-calculator              bond-calculator.txt, bond-calculator.txt
+    2  business-loan-calculator     business-loan-calculator.txt, business-loan-calculator.txt
+    2  ap                           gpa-calculator.txt, everyday-calculators-guide.txt
+    2  statistics-calculator        statistics-calculator.txt, statistics-calculator.txt
+    2  palm-sized                   protein-calculator.txt, fitness-health-guide.txt
+    2  low-rate                     auto-loan-guide.txt, true-cost-of-selling-online.txt
+    2  phase-out                    roth-ira-vs-traditional-ira.txt, retirement-savings-guide.txt
+    2  calories-per-pound           how-many-calories-do-i-burn-a-day.txt, how-to-lose-weight-walking.txt
+    2  fixed-term                   investing-guide.txt, what-is-a-cd-and-how-does-it-work.txt
+    2  mortgage-payoff-calculator   mortgage-payoff-calculator.txt, mortgage-payoff-calculator.txt
+    2  nps-calculator               nps-calculator.txt, nps-calculator.txt
+    2  k-calculator                 401k-calculator.txt, 401k-calculator.txt
+    2  rmd-calculator               rmd-calculator.txt, rmd-calculator.txt
+    2  confidence-interval-calculator confidence-interval-calculator.txt, confidence-interval-calculator.txt
+    2  period-calculator            period-calculator.txt, period-calculator.txt
+    2  ibans                        iban-calculator.txt, iban-calculator.txt
+    2  lean-body-mass-calculator    lean-body-mass-calculator.txt, lean-body-mass-calculator.txt
+    2  emi-calculator               emi-calculator.txt, emi-calculator.txt
+    2  cpas                         about.txt, affiliate-disclosure.txt
+    2  high-mileage                 car-loan-vs-lease-how-to-choose.txt, car-loan-vs-lease-how-to-choose.txt
+    2  billable-hours               freelance-hourly-rate-calculator.txt, freelance-income-guide.txt
+    2  root-calculator              root-calculator.txt, root-calculator.txt
+    2  per-capita                   gdp-calculator.txt, gdp-calculator.txt
+    2  molecular-weight-calculator  molecular-weight-calculator.txt, molecular-weight-calculator.txt
+    2  rent-calculator              rent-calculator.txt, rent-calculator.txt
+    2  pregnancy-conception-calculator pregnancy-conception-calculator.txt, pregnancy-conception-calculator.txt
+    2  time-card-calculator         time-card-calculator.txt, time-card-calculator.txt
+    2  plan’s                       true-cost-of-selling-online.txt, true-cost-of-selling-online.txt
+    2  carbohydrate-calculator      carbohydrate-calculator.txt, carbohydrate-calculator.txt
+    2  exponent-calculator          exponent-calculator.txt, exponent-calculator.txt
+    2  amortization-calculator      amortization-calculator.txt, amortization-calculator.txt
+    2  multi-state                  privacy-policy.txt, privacy-policy.txt
+    2  reverse-invoice-fee-calculator reverse-invoice-fee-calculator.txt, reverse-invoice-fee-calculator.txt
+    2  borrower’s                   how-a-line-of-credit-works.txt, how-to-compare-loan-offers.txt
+    2  y-axis                       slope-calculator.txt, graphing-calculator.txt
+    2  circle-calculator            circle-calculator.txt, circle-calculator.txt
+    2  macronutrient                about.txt, terms-of-service.txt
+    2  present-value-calculator     present-value-calculator.txt, present-value-calculator.txt
+    2  body-surface-area-calculator body-surface-area-calculator.txt, body-surface-area-calculator.txt
+    2  btu-calculator               btu-calculator.txt, btu-calculator.txt
+    2  quadratic-formula-calculator quadratic-formula-calculator.txt, quadratic-formula-calculator.txt
+    2  molarity-calculator          molarity-calculator.txt, molarity-calculator.txt
+    2  integral-calculator          integral-calculator.txt, integral-calculator.txt
+    2  torque-to-horsepower         horsepower-calculator.txt, auto-calculators.txt
+    2  triangle-calculator          triangle-calculator.txt, triangle-calculator.txt
+    2  unlevered                    rental-property-roi-calculator.txt, rental-property-roi-calculator.txt
+    2  same-sized                   density-calculator.txt, density-calculator.txt
+    2  gumroad-vs-lemonsqueezy-calculator gumroad-vs-lemonsqueezy-calculator.txt, gumroad-vs-lemonsqueezy-calculator.txt
+    2  pregnancy-weight-gain-calculator pregnancy-weight-gain-calculator.txt, pregnancy-weight-gain-calculator.txt
+    2  per-bag                      how-much-soil-do-i-need.txt, how-much-soil-do-i-need.txt
+    2  down-payment-calculator      down-payment-calculator.txt, down-payment-calculator.txt
+    2  under-insuring               insurance-guide.txt, how-homeowners-insurance-is-calculated.txt
+    2  employer-paid                1099-vs-w2-calculator.txt, 1099-vs-w2-calculator.txt
+    2  scientific-calculator        scientific-calculator.txt, scientific-calculator.txt
+    2  shopify-vs-tiktok-shop-calculator shopify-vs-tiktok-shop-calculator.txt, shopify-vs-tiktok-shop-calculator.txt
+    2  matrix-calculator            matrix-calculator.txt, matrix-calculator.txt
+    2  common-factor-calculator     common-factor-calculator.txt, common-factor-calculator.txt
+    2  graphing-calculator          graphing-calculator.txt, graphing-calculator.txt
+    2  day-counter-calculator       day-counter-calculator.txt, day-counter-calculator.txt
+    2  dataset                      marketplace-fee-comparison-chart.txt, math-guide.txt
+    2  pregnancy-calculator         pregnancy-calculator.txt, pregnancy-calculator.txt
+    2  tdee-calorie-calculator      tdee-calorie-calculator.txt, tdee-calorie-calculator.txt
+    2  conversion-calculator        conversion-calculator.txt, conversion-calculator.txt
+    2  estate-tax-calculator        estate-tax-calculator.txt, estate-tax-calculator.txt
+    2  commission-calculator        commission-calculator.txt, commission-calculator.txt
+    2  gpa-calculator               gpa-calculator.txt, gpa-calculator.txt
+    2  area-calculator              area-calculator.txt, area-calculator.txt
+    2  ecommerce-profit-margin-calculator ecommerce-profit-margin-calculator.txt, ecommerce-profit-margin-calculator.txt
+    2  random-number-generator      random-number-generator.txt, random-number-generator.txt
+    2  mileage-calculator           mileage-calculator.txt, mileage-calculator.txt
+    2  gst-calculator               gst-calculator.txt, gst-calculator.txt
+    2  home-equity-loan-calculator  home-equity-loan-calculator.txt, home-equity-loan-calculator.txt
+    2  fee'd                        how-ebay-fees-work.txt, how-to-price-a-product-for-profit.txt
+    2  shopify-fee-calculator       shopify-fee-calculator.txt, shopify-fee-calculator.txt
+    2  all-inclusive                digital-product-profit-calculator.txt, marketplace-fee-index.txt
+    2  loan-calculator              loan-calculator.txt, loan-calculator.txt
+    2  stripe-vs-square-calculator  stripe-vs-square-calculator.txt, stripe-vs-square-calculator.txt
+    2  single-item                  marketplace-fee-index.txt, true-cost-of-selling-online.txt
+    2  annuity-calculator           annuity-calculator.txt, annuity-calculator.txt
+    2  total-cost                   personal-finance-guide.txt, how-a-line-of-credit-works.txt
+    2  permutation-combination-calculator permutation-combination-calculator.txt, permutation-combination-calculator.txt
+    2  stair-calculator             stair-calculator.txt, stair-calculator.txt
+    2  prime-factorization-calculator prime-factorization-calculator.txt, prime-factorization-calculator.txt
+    2  shopify-vs-amazon-calculator shopify-vs-amazon-calculator.txt, shopify-vs-amazon-calculator.txt
+    2  percent-error-calculator     percent-error-calculator.txt, percent-error-calculator.txt
+    2  ovulation-calculator         ovulation-calculator.txt, ovulation-calculator.txt
+    2  roth-ira-calculator          roth-ira-calculator.txt, roth-ira-calculator.txt
+    2  finance-calculator           finance-calculator.txt, finance-calculator.txt
+    2  fire-retirement-calculator   fire-retirement-calculator.txt, fire-retirement-calculator.txt
+    2  etsy-vs-ebay-calculator      etsy-vs-ebay-calculator.txt, etsy-vs-ebay-calculator.txt
+    2  fixed-fee                    how-to-price-a-product-for-profit.txt, true-cost-of-selling-online.txt
+    2  savings-calculator           savings-calculator.txt, savings-calculator.txt
+    2  egfr-calculator              egfr-calculator.txt, egfr-calculator.txt
+    2  take-home-pay-calculator     take-home-pay-calculator.txt, take-home-pay-calculator.txt
+    2  heloc-calculator             heloc-calculator.txt, heloc-calculator.txt
+    2  long-division-calculator     long-division-calculator.txt, long-division-calculator.txt
+    2  square-yard                  construction-costs-guide.txt, construction-costs-guide.txt
+    2  ascvd-risk-calculator        ascvd-risk-calculator.txt, ascvd-risk-calculator.txt
+    2  bone-age                     height-calculator.txt, height-calculator.txt
+    2  summarises                   fitness-health-guide.txt, math-guide.txt
+    2  capital-gains-tax-calculator capital-gains-tax-calculator.txt, capital-gains-tax-calculator.txt
+    2  creatinine-clearance-calculator creatinine-clearance-calculator.txt, creatinine-clearance-calculator.txt
+    2  today’s                      personal-finance-guide.txt, how-a-line-of-credit-works.txt
+    2  repayment-calculator         repayment-calculator.txt, repayment-calculator.txt
+    2  mulch-calculator             mulch-calculator.txt, mulch-calculator.txt
+    2  one-line                     white-label.txt, white-label.txt
+    2  one-off                      paye-calculator.txt, mortgage-costs-guide.txt
+    2  cj                           affiliate-disclosure.txt, privacy-policy.txt
+    2  roofing-calculator           roofing-calculator.txt, roofing-calculator.txt
+    2  number-sequence-calculator   number-sequence-calculator.txt, number-sequence-calculator.txt
+    2  pace-calculator              pace-calculator.txt, pace-calculator.txt
+    2  x-ray                        height-calculator.txt, height-calculator.txt
+    2  bah-calculator               bah-calculator.txt, bah-calculator.txt
+    2  gig-driver-profit-calculator gig-driver-profit-calculator.txt, gig-driver-profit-calculator.txt
+    2  due-date-calculator          due-date-calculator.txt, due-date-calculator.txt
+    2  square-footage-calculator    square-footage-calculator.txt, square-footage-calculator.txt
+    2  auto-lease-vs-buy-calculator auto-lease-vs-buy-calculator.txt, auto-lease-vs-buy-calculator.txt
+    2  mean-median-mode-range-calculator mean-median-mode-range-calculator.txt, mean-median-mode-range-calculator.txt
+    2  ratio-calculator             ratio-calculator.txt, ratio-calculator.txt
+    2  aed                          currency-calculator.txt, currency-calculator.txt
+    2  neighbouring                 integral-calculator.txt, integral-calculator.txt
+    2  gravel-calculator            gravel-calculator.txt, gravel-calculator.txt
+    2  lcm-calculator               lcm-calculator.txt, lcm-calculator.txt
+    2  irc                          terms-of-service.txt, terms-of-service.txt
+    2  density-calculator           density-calculator.txt, density-calculator.txt
+    2  interest-rate-calculator     interest-rate-calculator.txt, interest-rate-calculator.txt
+    2  gumroad-fee-calculator       gumroad-fee-calculator.txt, gumroad-fee-calculator.txt
+    2  bmrs                         fitness-health-guide.txt, how-many-calories-do-i-burn-a-day.txt
+    2  non-government               gratuity-calculator.txt, gratuity-calculator.txt
+    2  debt-payoff-calculator       debt-payoff-calculator.txt, debt-payoff-calculator.txt
+    2  insurance-deductible-calculator insurance-deductible-calculator.txt, insurance-deductible-calculator.txt
+    2  percentage-calculator        percentage-calculator.txt, percentage-calculator.txt
+    2  va-mortgage-calculator       va-mortgage-calculator.txt, va-mortgage-calculator.txt
+    2  p-value-calculator           p-value-calculator.txt, p-value-calculator.txt
+    2  credit-card-calculator       credit-card-calculator.txt, credit-card-calculator.txt
+    2  international-payment-fee-calculator international-payment-fee-calculator.txt, international-payment-fee-calculator.txt
+    2  share-price                  dividend-drip-calculator.txt, investing-guide.txt
+    2  big-number-calculator        big-number-calculator.txt, big-number-calculator.txt
+    2  protein-calculator           protein-calculator.txt, protein-calculator.txt
+    2  centre                       marketplace-fee-index.txt, true-cost-of-selling-online.txt
+    2  seca                         about.txt, affiliate-disclosure.txt
+    2  small-looking                mutual-fund-calculator.txt, investing-guide.txt
+    2  krona                        currency-calculator.txt, currency-calculator.txt
+    2  budget-calculator            budget-calculator.txt, budget-calculator.txt
+    2  gdp-calculator               gdp-calculator.txt, gdp-calculator.txt
+    2  inker                        fitness-health-guide.txt, fitness-health-guide.txt
+    2  business-valuation-calculator business-valuation-calculator.txt, business-valuation-calculator.txt
+    2  auto-refinance-calculator    auto-refinance-calculator.txt, auto-refinance-calculator.txt
+    2  mortgage-payment-calculator  mortgage-payment-calculator.txt, mortgage-payment-calculator.txt
+    2  stripe-vs-paypal-calculator  stripe-vs-paypal-calculator.txt, stripe-vs-paypal-calculator.txt
+    2  paye-calculator              paye-calculator.txt, paye-calculator.txt
+    2  untracked                    freelance-income-guide.txt, how-to-track-your-hours-as-a-freelancer.txt
+    2  onboarding                   white-label.txt, white-label.txt
+    2  one-rep-max-calculator       one-rep-max-calculator.txt, one-rep-max-calculator.txt
+    2  derivative-calculator        derivative-calculator.txt, derivative-calculator.txt
+    2  square-fee-calculator        square-fee-calculator.txt, square-fee-calculator.txt
+    2  amazon-vs-ebay-calculator    amazon-vs-ebay-calculator.txt, amazon-vs-ebay-calculator.txt
+    2  margin-calculator            margin-calculator.txt, margin-calculator.txt
+    2  average-return-calculator    average-return-calculator.txt, average-return-calculator.txt
+    2  mid-single-digit             mortgage-costs-guide.txt, how-much-does-a-car-really-cost.txt
+    2  debt-consolidation-calculator debt-consolidation-calculator.txt, debt-consolidation-calculator.txt
+    2  half-life-calculator         half-life-calculator.txt, half-life-calculator.txt
+    2  percent-off-calculator       percent-off-calculator.txt, percent-off-calculator.txt
+    2  sample-size-calculator       sample-size-calculator.txt, sample-size-calculator.txt
+    2  business-breakeven-calculator business-breakeven-calculator.txt, business-breakeven-calculator.txt
+    2  sales-tax-calculator         sales-tax-calculator.txt, sales-tax-calculator.txt
+    2  non-smoker                   life-insurance-calculator.txt, life-insurance-calculator.txt
+    2  tire-size-calculator         tire-size-calculator.txt, tire-size-calculator.txt
+    2  rounding-calculator          rounding-calculator.txt, rounding-calculator.txt
+    2  gfr-calculator               gfr-calculator.txt, gfr-calculator.txt
+    2  calories-burned-calculator   calories-burned-calculator.txt, calories-burned-calculator.txt
+    2  distance-calculator          distance-calculator.txt, distance-calculator.txt
+    2  mmhg                         ascvd-risk-calculator.txt, ascvd-risk-calculator.txt
+    2  ideal-weight-calculator      ideal-weight-calculator.txt, ideal-weight-calculator.txt
+    2  credit-card-payoff-calculator credit-card-payoff-calculator.txt, credit-card-payoff-calculator.txt
+    2  average-calculator           average-calculator.txt, average-calculator.txt
+    2  ecommerce-roas-calculator    ecommerce-roas-calculator.txt, ecommerce-roas-calculator.txt
+    2  gas-mileage-calculator       gas-mileage-calculator.txt, gas-mileage-calculator.txt
+    2  one-cubic-foot               how-much-soil-do-i-need.txt, how-much-soil-do-i-need.txt
+    2  interest-calculator          interest-calculator.txt, interest-calculator.txt
+    2  international-plus-conversion international-payment-fee-calculator.txt, international-payment-fee-calculator.txt
+    2  pre-retirement               retirement-savings-guide.txt, retirement-savings-guide.txt
+    2  stamp-duty-calculator        stamp-duty-calculator.txt, stamp-duty-calculator.txt
+    2  currency-calculator          currency-calculator.txt, currency-calculator.txt
+    2  electricity-calculator       electricity-calculator.txt, electricity-calculator.txt
+    2  excl                         true-cost-of-selling-online.txt, true-cost-of-selling-online.txt
+    2  highest-earning              retirement-savings-guide.txt, retirement-savings-guide.txt
+    2  retirement-calculator        retirement-calculator.txt, retirement-calculator.txt
+    2  life-insurance-calculator    life-insurance-calculator.txt, life-insurance-calculator.txt
+    2  right-triangle-calculator    right-triangle-calculator.txt, right-triangle-calculator.txt
+    2  two-letter                   iban-calculator.txt, iban-calculator.txt
+    2  roi-calculator               roi-calculator.txt, roi-calculator.txt
+    2  body-fat-calculator          body-fat-calculator.txt, body-fat-calculator.txt
+    2  vat-calculator               vat-calculator.txt, vat-calculator.txt
+    2  bureau’s                     personal-finance-guide.txt, how-to-compare-loan-offers.txt
+    2  irr-calculator               irr-calculator.txt, irr-calculator.txt
+    2  target-heart-rate-calculator target-heart-rate-calculator.txt, target-heart-rate-calculator.txt
+    2  slope-calculator             slope-calculator.txt, slope-calculator.txt
+    2  slope-intercept              slope-calculator.txt, slope-calculator.txt
+    2  timesheet-calculator         timesheet-calculator.txt, timesheet-calculator.txt
+    2  cov                          homeowners-insurance-calculator.txt, homeowners-insurance-calculator.txt
+    1  epley-brzycki                one-rep-max-calculator.txt
+    1  nn                           media-kit.txt
+    1  two-month                    terms-of-service.txt
+    1  cltv                         home-equity-loan-calculator.txt
+    1  ach                          about.txt
+    1  capitalisation               how-to-evaluate-a-rental-property.txt
+    1  nerdwallet                   white-label.txt
+    1  asc                          how-to-calculate-earnings-per-share.txt
+    1  cheque                       mortgage-costs-guide.txt
+    1  twenty-eight                 how-much-house-can-i-afford.txt
+    1  dp                           about.txt
+    1  risk-enhancing               ascvd-risk-calculator.txt
+    1  marginal-cost                integral-calculator.txt
+    1  s-corporation                terms-of-service.txt
+    1  early-partner                advertise.txt
+    1  non-exclusive                terms-of-service.txt
+    1  jewellery                    tiktok-shop-fee-calculator.txt
+    1  merchant-of-record           ecommerce-fees-guide.txt
+    1  well-insulated               btu-calculator.txt
+    1  hard-coded                   affiliate-disclosure.txt
+    1  versa                        investing-guide.txt
+    1  working-weight               fitness-health-calculators.txt
+    1  moderate-intensity           fitness-health-guide.txt
+    1  per-share                    how-to-calculate-earnings-per-share.txt
+    1  muscle-strengthening         fitness-health-guide.txt
+    1  cash-flow                    small-business-finance-guide.txt
+    1  hand-mixing                  concrete-calculator-10x10-slab.txt
+    1  cross-multiplication         math-guide.txt
+    1  cross-context                privacy-policy.txt
+    1  per-sq-ft                    homeowners-insurance-calculator.txt
+    1  project-cost                 media-kit.txt
+    1  grossed-up                   freelance-income-guide.txt
+    1  phlaunch                     product-hunt.txt
+    1  ebook                        digital-product-profit-calculator.txt
+    1  truth-in-advertising         affiliate-disclosure.txt
+    1  rideshare                    freelance-calculators.txt
+    1  long-run                     investment-calculator.txt
+    1  already-discounted           math-guide.txt
+    1  cap-rate                     terms-of-service.txt
+    1  figurequick’s                personal-finance-guide.txt
+    1  khamis-roche                 height-calculator.txt
+    1  physician-patient            terms-of-service.txt
+    1  hourly-rate                  media-kit.txt
+    1  ibc                          terms-of-service.txt
+    1  simple-interest              personal-finance-guide.txt
+    1  most-category                tiktok-shop-fee-calculator.txt
+    1  top-ups                      how-much-soil-do-i-need.txt
+    1  paycheque                    how-to-estimate-taxes-as-an-independent-contractor.txt
+    1  per-person                   gdp-calculator.txt
+    1  low-deductible               insurance-guide.txt
+    1  home-affordability           media-kit.txt
+    1  sales-tax                    media-kit.txt
+    1  below-market                 how-to-evaluate-a-rental-property.txt
+    1  ev                           about.txt
+    1  amortizing-loan              cash-back-or-low-interest-calculator.txt
+    1  re-checked                   marketplace-fee-comparison-chart.txt
+    1  higher-deductible            insurance-guide.txt
+    1  non-discrimination           privacy-policy.txt
+    1  tx                           privacy-policy.txt
+    1  squareup                     marketplace-fee-index.txt
+    1  no-pmi                       va-mortgage-calculator.txt
+    1  non-personal                 privacy-policy.txt
+    1  a-z                          password-generator.txt
+    1  favourable                   math-guide.txt
+    1  annualizing                  roi-calculator.txt
+    1  most-used                    math-guide.txt
+    1  underprices                  how-to-track-your-hours-as-a-freelancer.txt
+    1  sms                          privacy-policy.txt
+    1  multi-owner                  llc-vs-s-corp.txt
+    1  active-duty                  mortgage-costs-guide.txt
+    1  lbm                          lean-body-mass-calculator.txt
+    1  single-owner                 llc-vs-s-corp.txt
+    1  highest-return               401k-calculator.txt
+    1  cash-out                     marketplace-fee-index.txt
+    1  broker-dealer                terms-of-service.txt
+    1  compound-interest            simple-interest-calculator.txt
+    1  conflict-of-law              terms-of-service.txt
+    1  home-insurance               media-kit.txt
+    1  dsellers                     ecommerce-fees-guide.txt
+    1  in-browser                   privacy-policy.txt
+    1  band-by-band                 stamp-duty-calculator.txt
+    1  itemise                      tax-guide.txt
+    1  buyer-paid                   marketplace-fee-index.txt
+    1  excess-mileage               car-loan-vs-lease-how-to-choose.txt
+    1  paywall                      product-hunt.txt
+    1  pia                          retirement-savings-guide.txt
+    1  non-essential                privacy-policy.txt
+    1  pci-dss                      privacy-policy.txt
+    1  backend                      privacy-policy.txt
+    1  variable-rate                how-a-line-of-credit-works.txt
+    1  two-percentage-point         personal-finance-guide.txt
+    1  browser-based                terms-of-service.txt
+    1  draw-period                  mortgage-costs-guide.txt
+    1  u-values                     how-to-solve-integrals-step-by-step.txt
+    1  referral-fee                 marketplace-fee-index.txt
+    1  total-income                 capital-gains-tax-calculator.txt
+    1  floating-point               big-number-calculator.txt
+    1  re-pitched                   construction-costs-guide.txt
+    1  retirement-planning          retirement-calculators.txt
+    1  monthly-contribution         personal-finance-guide.txt
+    1  home’s                       how-much-house-can-i-afford.txt
+    1  aboutads                     privacy-policy.txt
+    1  high-contrast                about.txt
+    1  low-income                   roth-ira-vs-traditional-ira.txt
+    1  non-spouse                   required-minimum-distributions-explained.txt
+    1  re-dug                       construction-costs-guide.txt
+    1  noopener                     privacy-policy.txt
+    1  price-to-earnings            how-to-calculate-earnings-per-share.txt
+    1  one-point                    boat-loan-calculator.txt
+    1  sequence-of-returns          terms-of-service.txt
+    1  pre-populated                terms-of-service.txt
+    1  professional’s               true-cost-of-selling-online.txt
+    1  calorie-dense                fat-intake-calculator.txt
+    1  plain-language               z-score-calculator.txt
+    1  non-transferable             terms-of-service.txt
+    1  under-reads                  auto-loan-guide.txt
+    1  priya                        white-label.txt
+    1  lookup                       privacy-policy.txt
+    1  top-three                    media-kit.txt
+    1  roth-versus-traditional      retirement-savings-guide.txt
+    1  level-payment                credit-card-payoff-calculator.txt
+    1  percentage-off               math-guide.txt
+    1  optimising                   retirement-savings-guide.txt
+    1  retirement-savings           media-kit.txt
+    1  subscription-adjusted        ecommerce-fees-guide.txt
+    1  sublicense                   terms-of-service.txt
+    1  nhs                          bmi-calculator.txt
+    1  rent-vs-buy                  media-kit.txt
+    1  last-period                  pregnancy-calculator.txt
+    1  cubic-yard                   how-much-soil-do-i-need.txt
+    1  content-type                 privacy-policy.txt
+    1  mid-year                     401k-contribution-limits-2026.txt
+    1  high-intent                  advertise.txt
+    1  frost-line                   terms-of-service.txt
+    1  radius-versus-diameter       math-guide.txt
+    1  payment-free                 car-loan-vs-lease-how-to-choose.txt
+    1  cut-offs                     how-to-calculate-your-bmi.txt
+    1  do-it-yourselfers            construction-calculators.txt
+    1  rate-verification            affiliate-disclosure.txt
+    1  app's                        gig-driver-profit-calculator.txt
+    1  undrawn                      how-a-line-of-credit-works.txt
+    1  hundred-thousandth           p-value-calculator.txt
+    1  basic’s                      true-cost-of-selling-online.txt
+    1  single-platform              marketplace-fee-index.txt
+    1  year-to-date                 401k-contribution-limits-2026.txt
+    1  browsing-history             privacy-policy.txt
+    1  flat-fee                     media-kit.txt
+    1  india’s                      gst-calculator.txt
+    1  defined-benefit              retirement-savings-guide.txt
+    1  year-one                     small-business-finance-guide.txt
+    1  awin                         affiliate-disclosure.txt
+    1  server-side                  privacy-policy.txt
+    1  claiming-age                 social-security-calculator.txt
+    1  industry-standard            marketplace-fee-comparison-chart.txt
+    1  round-room                   how-to-calculate-square-footage.txt
+    1  per-square-foot              homeowners-insurance-calculator.txt
+    1  high-ticket                  marketplace-fee-comparison-chart.txt
+    1  high-rate                    debt-snowball-vs-avalanche.txt
+    1  mortgage-calculator          white-label.txt
+    1  stay-at-home                 life-insurance-calculator.txt
+    1  no-penalty                   what-is-a-cd-and-how-does-it-work.txt
+    1  yourwebsite                  white-label.txt
+    1  multi-factor                 terms-of-service.txt
+    1  two-withdrawal               required-minimum-distributions-explained.txt
+    1  startup-cost                 media-kit.txt
+    1  reverse-invoice              how-to-price-a-product-for-profit.txt
+    1  cash-flows                   how-to-evaluate-a-rental-property.txt
+    1  total-cost-of-ownership      media-kit.txt
+    1  skip-links                   about.txt
+    1  fhfa                         mortgage-costs-guide.txt
+    1  custom-built                 white-label.txt
+    1  rate-schedule                about.txt
+    1  re-running                   how-to-estimate-taxes-as-an-independent-contractor.txt
+    1  paywalled                    about.txt
+    1  screenshot                   advertise.txt
+    1  gpas                         gpa-calculator.txt
+    1  service-connected            mortgage-costs-guide.txt
+    1  south-facing                 btu-calculator.txt
+    1  most-categories              marketplace-fee-index.txt
+    1  lender’s                     how-much-house-can-i-afford.txt
+    1  civ                          privacy-policy.txt
+    1  lendingtree                  affiliate-disclosure.txt
+    1  patreon                      about.txt
+    1  screen-reader                about.txt
+    1  re-measured                  construction-costs-guide.txt
+    1  revshare                     affiliate-disclosure.txt
+    1  split-into-pieces            how-to-calculate-square-footage.txt
+    1  loan’s                       personal-finance-guide.txt
+    1  reserve’s                    how-a-line-of-credit-works.txt
+    1  agreement’s                  how-a-line-of-credit-works.txt
+    1  a’s                          how-to-compare-loan-offers.txt
+    1  honours                      everyday-calculators-guide.txt
+    1  summarise                    math-guide.txt
+    1  high-satiety                 macro-calculator.txt
+    1  else's                       white-label.txt
+    1  employer-sponsored           retirement-savings-guide.txt
+    1  end-of-draw                  how-a-line-of-credit-works.txt
+    1  ldl                          ascvd-risk-calculator.txt
+    1  us-unit                      how-to-calculate-your-bmi.txt
+    1  fast-growing                 media-kit.txt
+    1  fiverr                       about.txt
+    1  all-calculators              all-calculators.txt
+    1  open-end                     how-a-line-of-credit-works.txt
+    1  attorney-client              terms-of-service.txt
+    1  standard-deviation           z-score-calculator.txt
+    1  year’s                       personal-finance-guide.txt
+    1  next-best                    investing-guide.txt
+    1  re-issue                     white-label.txt
+    1  self-serve                   advertise.txt
+    1  two-week                     timesheet-calculator.txt
+    1  abramowitz-stegun            p-value-calculator.txt
+    1  paywalls                     affiliate-disclosure.txt
+    1  on-brand                     white-label.txt
+    1  freelance-income             media-kit.txt
+    1  ias                          how-to-calculate-earnings-per-share.txt
+    1  your-key                     thank-you.txt
+    1  tyres                        freelance-income-guide.txt
+    1  one-click                    privacy-policy.txt
+    1  then-current                 what-is-a-cd-and-how-does-it-work.txt
+    1  under-prices                 investing-guide.txt
+    1  three-dimensional            math-guide.txt
+    1  gpc                          privacy-policy.txt
+    1  re-entering                  life-insurance-calculator.txt
+    1  zero-database                privacy-policy.txt
+    1  eight-hour                   freelance-income-guide.txt
+    1  value-added                  tax-calculators.txt
+    1  snowball’s                   debt-snowball-vs-avalanche.txt
+    1  mediavine                    affiliate-disclosure.txt
+    1  rise-over-run                slope-calculator.txt
+    1  timesheets                   time-duration-calculator.txt
+    1  itemised                     tax-guide.txt
+    1  avalanche’s                  debt-snowball-vs-avalanche.txt
+    1  payment-by-payment           personal-finance-guide.txt
+    1  marketplace-fee-index        marketplace-fee-index.txt
+    1  payment-account              marketplace-fee-index.txt
+    1  total-gain                   pregnancy-weight-gain-calculator.txt
+    1  like-for-like                how-to-compare-loan-offers.txt
+    1  pay-per-lead                 affiliate-disclosure.txt
+    1  user-entered                 everyday-calculators-guide.txt
+    1  upwork                       about.txt
+    1  capital-gains                capital-gains-tax-calculator.txt
+    1  add-days                     date-calculator.txt
+    1  llc-to-s-corp                about.txt
+    1  neighbourhood                how-to-evaluate-a-rental-property.txt
+    1  keyboard-accessible          about.txt
+    1  shareasale                   affiliate-disclosure.txt
+    1  re-verify                    true-cost-of-selling-online.txt
+    1  two-step                     math-guide.txt
+    1  cost-plus                    ecommerce-fees-guide.txt
+    1  rel                          privacy-policy.txt
+    1  lh                           surface-area-calculator.txt
+    1  b’s                          how-to-compare-loan-offers.txt
+    1  fixed-payment                how-a-line-of-credit-works.txt
+    1  report’s                     true-cost-of-selling-online.txt
+    1  ad-partner                   marketplace-fee-comparison-chart.txt
+    1  accountant-client            terms-of-service.txt
+    1  pre-screened                 marketplace-fee-comparison-chart.txt
+    1  walkthrough                  personal-finance-guide.txt
+    1  privacy-first                privacy-policy.txt
+    1  wl                           thank-you.txt
+    1  still-working                required-minimum-distributions-explained.txt
+    1  shop’s                       marketplace-fee-index.txt
+    1  ad-cluttered                 about.txt
+    1  analytics                    privacy-policy.txt
+    1  head-to-head                 marketplace-fee-comparison-chart.txt
+    1  two-cubic-foot               how-much-soil-do-i-need.txt
+    1  lower-cost                   college-cost-calculator.txt
+    1  sole-proprietor              llc-vs-scorp-tax-calculator.txt
+    1  recognising                  math-guide.txt
+    1  owner’s                      llc-vs-s-corp.txt
+    1  self-insured                 insurance-deductible-calculator.txt
+    1  platform-by-platform         how-to-price-a-product-for-profit.txt
+    1  naegele's                    fitness-health-guide.txt
+    1  calorie-burn                 fitness-health-guide.txt
+    1  e-e-a-t                      about.txt
+    1  exact-scenario               about.txt
+    1  merchantibility              terms-of-service.txt
+    1  non-intrusive                affiliate-disclosure.txt
+    1  broker-client                terms-of-service.txt
+    1  minimum-only                 debt-payoff-calculator.txt
+    1  greulich-pyle                height-calculator.txt
+    1  nosniff                      privacy-policy.txt

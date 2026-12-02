@@ -1,0 +1,65 @@
+Average Return Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Average Return Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/average-return-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Investing & Wealth Calculators
+Average Return Calculator
+Use this free average return calculator to turn a starting value, an ending value, and the years held into a total return, a simple average, and a CAGR. As an average annual return calculator it shows what your investment really earned each year. Enter your numbers below and the calculator shows your total return instantly.
+Starting Value ($) Ending Value ($) Years Held (yrs)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/average-return-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Dividend DRIP Calculator Investment CAGR Calculator Bond Calculator CD Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Investing & Wealth Calculators The Complete Guide to Investing: Returns, Risk, and Growing Your Money Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Mutual Fund Calculator Project how a mutual fund grows from an initial investment and monthly contributions, after the expense ratio. Open Related Calculator → SIP Calculator Estimate what a monthly SIP grows to over time. Open Related Calculator → ROI Calculator Work out return on investment, net profit, and annualized ROI from the amount invested and the amount returned. Open Related Calculator → CD Calculator Work out what a certificate of deposit will be worth at maturity and how much interest it earns. Open Related Calculator → IRR Calculator Find the internal rate of return from the initial outlay and the cash flow in each of the next five years. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+The total return is simply Ending Value minus Starting Value, and the total return percentage is that gain divided by the starting value. The simple average annual return then divides the total percentage by the number of years held, which spreads the gain evenly across every year.
+The compound annual growth rate (CAGR) answers a different question: what steady yearly rate would have grown the starting value into the ending value? It is CAGR = (Ending Value / Starting Value)^(1 / Years) − 1. Because it compounds, CAGR is usually lower than the simple average when returns vary, and it is the fairer figure for comparing investments held for different lengths of time.
+A negative result is a loss, not an error: an ending value below the starting value gives a negative total return, a negative CAGR, and a negative simple average. The calculator treats the whole holding period as one stretch, so it does not show year-by-year ups and downs — only the overall outcome and the two ways of expressing it per year.
+Example: An investment growing from $10,000 to $15,000 over 5 years earned a $5,000.00 total return (50.00%), a CAGR of 8.45%, and a simple average annual return of 10.00%.
+Worked example: With the starting value of $10,000, the ending value of $15,000 and the years held (yrs) of 5, the total return is $5,000.00.
+Frequently asked questions
+How do I use an average return calculator? Enter the starting value, the ending value, and the number of years held, then click Calculate. The calculator shows your total return, your total return as a percentage, and your simple average annual return.
+What is the difference between simple average return and CAGR? The simple average divides the total return percentage by the number of years, spreading the gain evenly. CAGR is the steady yearly rate that would have grown the starting value into the ending value, so it accounts for compounding.
+What does a negative average return mean? A negative result means the ending value was lower than the starting value, so the investment lost money over the period. The total return, CAGR, and simple average will all be negative.
+How do I calculate my total return? Enter the starting value, ending value, and years held, then click Calculate. The calculator shows your total return, total return (%), and compound annual growth rate (CAGR). Work out the total return, simple average annual return, and compound annual growth rate (CAGR) from a starting value, an ending value, and the years held.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Investing & Wealth Calculators Dividend DRIP Calculator Investment CAGR Calculator Bond Calculator CD Calculator IRR Calculator Margin Calculator Mutual Fund Calculator Payback Period Calculator ROI Calculator SIP Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

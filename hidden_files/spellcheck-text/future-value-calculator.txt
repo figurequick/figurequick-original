@@ -1,0 +1,67 @@
+Future Value Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Future Value Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/future-value-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Financial Calculators
+Future Value Calculator
+Use this free future value calculator to project what a lump sum plus monthly contributions grows to. Enter the starting amount, rate, and years in this future value of investment calculator to see the future value, total contributions, and interest earned. Enter your numbers below and the calculator shows your future value instantly.
+Present Value ($) Annual Interest Rate (%) Years to Grow Monthly Contribution ($)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/future-value-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Mortgage Calculator Loan Calculator Auto Loan Calculator Interest Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Financial Calculators The Complete Guide to Personal Finance: Loans, Interest, Debt, and Savings Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Interest Rate Calculator Find the interest rate on a loan from the amount, payment, and term. Open Related Calculator → Compound Interest Calculator See what your money grows to with regular monthly contributions, compounding, and inflation taken into account. Open Related Calculator → Mortgage Calculator Calculate your monthly mortgage payment with taxes, PMI, and amortization. Open Related Calculator → Loan Calculator Calculate monthly payments, total paid, and total interest on any loan. Open Related Calculator → Retirement Calculator Estimate your retirement savings from current savings, contributions, and return. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Future value combines two growing piles: the starting amount compounding on its own, FV = PV × (1 + r)^n, and the monthly contributions compounding as they are added, FV = PMT × [((1 + r)^n − 1) / r]. Here r is the monthly rate and n is the number of months. Total Contributions is the starting amount plus every monthly payment, and Total Interest Earned is the future value minus that total.
+Time does most of the work. At 7%, $10,000 plus $200 a month reaches about $142,000 in 20 years, and more than half of that is interest — money earned on money already earned. The same plan over 10 years instead of 20 ends up closer to $48,000, because compounding needs years to snowball.
+If the future value falls short of a goal, the levers are the monthly contribution, the rate, and the time horizon. Raising the contribution is the one you control directly, and starting even a few years earlier is worth more than a slightly higher rate later on.
+Example: Starting with $5,000 and adding $100 a month at 5% for 10 years grows to $23,763.28 — $17,000.00 of contributions plus $6,763.28 of interest.
+Worked example: With the present value of $10,000, the annual interest rate of 7%, the years to grow of 20 and the monthly contribution of $200, the future value is $144,572.72.
+Frequently asked questions
+How do I use a future value calculator with monthly contributions? Enter the present value, annual interest rate, years, and monthly contribution. The calculator compounds the starting amount and each monthly contribution at the monthly rate for the full period.
+What is the difference between total contributions and interest earned? Total Contributions is the starting amount plus every monthly payment you put in. Total Interest Earned is the future value minus that total, so it shows what compounding added.
+Why does starting earlier matter so much? Compounding builds on itself, so extra years let every dollar earn interest many more times. The same monthly contribution over 20 years grows to far more than twice what it reaches in 10 years.
+How do I calculate my FV value? Enter the present value, annual interest rate, years to grow, and monthly contribution, then click Calculate. The calculator shows your future value, total contributions, and total interest earned. Future value combines two growing piles: the starting amount compounding on its own, FV = PV × (1 + r)^n, and the monthly contributions compounding as they are added, FV = PMT × [((1 + r)^n − 1) / r].
+How do I calculate my future amount? Enter the present value, annual interest rate, years to grow, and monthly contribution, then click Calculate. The calculator shows your future value, total contributions, and total interest earned. Future value combines two growing piles: the starting amount compounding on its own, FV = PV × (1 + r)^n, and the monthly contributions compounding as they are added, FV = PMT × [((1 + r)^n − 1) / r].
+How do I calculate my FV money? Enter the present value, annual interest rate, years to grow, and monthly contribution, then click Calculate. The calculator shows your future value, total contributions, and total interest earned. Future value combines two growing piles: the starting amount compounding on its own, FV = PV × (1 + r)^n, and the monthly contributions compounding as they are added, FV = PMT × [((1 + r)^n − 1) / r].
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Financial Calculators Mortgage Calculator Loan Calculator Auto Loan Calculator Interest Calculator Payment Calculator Retirement Calculator Amortization Calculator Investment Calculator Inflation Calculator Finance Calculator Income Tax Calculator Compound Interest Calculator Salary Calculator Interest Rate Calculator Sales Tax Calculator Annuity Calculator Annuity Payout Calculator APR Calculator Budget Calculator College Cost Calculator Credit Card Calculator Credit Card Payoff Calculator Debt Consolidation Calculator Debt-to-Income Ratio Calculator Discount Calculator Personal Loan Calculator Present Value Calculator Loan Repayment Calculator Savings Calculator Simple Interest Calculator Student Loan Calculator Take-Home Pay Calculator EMI Calculator IBAN Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

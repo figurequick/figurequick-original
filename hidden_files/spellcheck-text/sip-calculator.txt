@@ -1,0 +1,64 @@
+SIP Calculator — Mutual Fund Returns (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+SIP Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/sip-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Investing & Wealth Calculators
+SIP Calculator
+Use this free SIP calculator to estimate the maturity value of a monthly systematic investment plan. Enter your monthly amount, expected annual return, and years to see the amount invested, estimated gains, and maturity value. Enter your numbers below and the calculator shows your amount invested instantly.
+Monthly Investment ($) Expected Annual Return (%) Investment Period (Years)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/sip-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Dividend DRIP Calculator Investment CAGR Calculator Average Return Calculator Bond Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Investing & Wealth Calculators The Complete Guide to Investing: Returns, Risk, and Growing Your Money Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Mutual Fund Calculator Project how a mutual fund grows from an initial investment and monthly contributions, after the expense ratio. Open Related Calculator → CD Calculator Work out what a certificate of deposit will be worth at maturity and how much interest it earns. Open Related Calculator → Average Return Calculator Turn a starting value, an ending value, and the years held into a total return, a simple average, and a CAGR. Open Related Calculator → Investment CAGR Calculator Measure the true annualized return of an investment — and how buying dips lowers your cost basis. Open Related Calculator → ROI Calculator Work out return on investment, net profit, and annualized ROI from the amount invested and the amount returned. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+A SIP (systematic investment plan) is a fixed amount invested every month, usually into a mutual fund. The maturity value grows from two things at once: the money you put in, and the returns compounding on earlier contributions. The formula is FV = P × ((1 + i) n − 1) / i × (1 + i), where P is the monthly amount, i is the monthly return (annual return divided by 12 and by 100), and n is the number of months.
+The extra (1 + i) at the end is there because each installment is assumed to be invested at the start of the month, so it earns a return in its first month too. The amount invested is simply the monthly amount times the number of months, and the estimated gains are the maturity value minus the amount invested.
+The return you enter is an assumption, not a promise: mutual fund returns vary year to year, and a 12% average can hide years well above and well below it. Starting early matters more than the exact rate, because compounding needs time — doubling the years grows the result far more than doubling the monthly amount. Worked example: investing $5,000 a month at an expected 12% annual return for 10 years means $600,000 invested over 120 months. The maturity value is $1,161,695.38 , of which $561,695.38 is estimated gains.
+Frequently asked questions
+What is a SIP? A SIP (systematic investment plan) is a fixed amount invested every month, usually into a mutual fund. The maturity value grows from the money you put in plus the returns compounding on earlier contributions.
+How does the SIP calculator work out the maturity value? Maturity value = P × ((1 + i)^n − 1) / i × (1 + i), where P is the monthly amount, i is the monthly return (annual return divided by 12 and by 100), and n is the number of months. The extra (1 + i) is there because each installment is invested at the start of the month.
+Is the return on a SIP guaranteed? No. The return you enter is an assumption, not a promise: mutual fund returns vary year to year. A 12% average can hide years well above and well below it, so treat the result as an estimate, not a guarantee.
+How do I calculate my grow SIP? Enter the monthly investment, expected annual return, and investment period, then click Calculate. The calculator shows your amount invested, estimated gains, and maturity value. Estimate what a monthly SIP grows to over time.
+How do I calculate my SIP investment return? Enter the monthly investment, expected annual return, and investment period, then click Calculate. The calculator shows your amount invested, estimated gains, and maturity value. Free SIP calculator: estimate the maturity value of a monthly systematic investment plan from your monthly amount, expected return, and years.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-21 · Built by Jacob Levy, Founder of FigureQuick.com
+More Investing & Wealth Calculators Dividend DRIP Calculator Investment CAGR Calculator Average Return Calculator Bond Calculator CD Calculator IRR Calculator Margin Calculator Mutual Fund Calculator Payback Period Calculator ROI Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

@@ -1,0 +1,563 @@
+body { background: #fff; color: #222; font-family: Arial, Helvetica, sans-serif; margin: 0; font-size: 15px; line-height: 1.5; }
+a { color: #059669; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+main.wrap > p a { text-decoration: underline; }
+
+.site-footer p a, .explainer p a, .faq p a, .viral-bar div a:not(.btn) { text-decoration: underline; text-underline-offset: 2px; }
+.wrap { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+
+
+.site-header { border-bottom: 1px solid #ccc; padding: 10px 0; }
+.site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.site-header img { height: 46px; width: auto; }
+.site-header nav a { margin-left: 18px; font-size: 14px; }
+
+
+.search-block { padding: 22px 0 6px; text-align: center; }
+
+:focus-visible { outline: 3px solid #199D17; outline-offset: 2px; }
+.home-intro{font-size:16px;line-height:1.55;color:#333;margin:8px auto 14px;max-width:640px;text-align:center}
+.search-block h1 { font-size: 22px; margin: 0 0 12px; color: #222; }
+.search-row { display: flex; max-width: 560px; margin: 0 auto; }
+
+.search-row input { flex: 1; min-height: 44px; padding: 10px 12px; font-size: 16px; border: 1px solid #999; border-right: none; border-radius: 0; }
+.search-row button { min-height: 44px; padding: 10px 18px; font-size: 15px; background: #059669; color: #fff; border: 1px solid #059669; cursor: pointer; }
+.search-results { max-width: 560px; margin: 0 auto; text-align: left; border: 1px solid #ddd; border-top: none; display: none; }
+.search-results.open { display: block; }
+.search-results a { display: block; padding: 8px 12px; border-bottom: 1px solid #eee; }
+.search-results a:last-child { border-bottom: none; }
+.search-results .none { padding: 10px 12px; color: #666; }
+
+.search-cat-row { max-width: 560px; margin: 8px auto 0; text-align: left; font-size: 14px; color: #444; }
+.search-cat-row select { min-height: 44px; padding: 6px 8px; font-size: 14px; border: 1px solid #999; border-radius: 0; background: #fff; max-width: 100%; }
+.search-hint { padding: 10px 12px; color: #444; border-bottom: 1px solid #eee; }
+.search-hint a, .search-start a { color: #059669; }
+.search-start { padding: 10px 12px; color: #444; }
+
+
+.gen-calc { width: 320px; margin: 26px auto 10px; border: 1px solid #999; background: #f7f7f7; padding: 12px; }
+.gen-calc h2 { font-size: 16px; margin: 0 0 10px; color: #222; }
+.gen-calc .calc-logo { display: block; margin: 2px auto 10px; height: 46px; width: auto; }
+.gen-display { background: #fff; border: 1px solid #999; padding: 10px 12px; font-size: 26px; text-align: right; min-height: 30px; overflow: hidden; white-space: nowrap; }
+.gen-keys { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 10px; }
+.gen-keys button { padding: 13px 0; font-size: 18px; border: 1px solid #999; background: #fff; cursor: pointer; border-radius: 0; }
+.gen-keys button:hover { background: #eee; }
+.gen-keys button.op { background: #e8eef5; }
+.gen-keys button.eq { background: #059669; color: #fff; border-color: #059669; }
+.gen-keys button.wide { grid-column: span 2; }
+.gen-note { text-align: center; color: #666; font-size: 13px; margin: 0 0 8px; }
+
+
+.cat-section { margin: 30px 0; }
+.cat-section img.cat-img { display: block; width: 200px; height: auto; margin: 0 auto 6px; }
+.cat-section h2 { font-size: 20px; margin: 0 0 8px; color: #222; }
+
+.cat-section a:has(picture) + h2 { text-align: center; }
+.cat-section h2 a { color: #222; }
+.cat-bar { background: #0F172A; color: #fff; padding: 6px 10px; font-size: 15px; font-weight: bold; margin: 0 0 10px; }
+.cat-bar a { color: #fff; }
+.calc-list { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 32px; }
+.calc-list li { margin: 0 0 7px; break-inside: avoid; }
+
+
+.niche-head img { display: block; width: 200px; height: auto; margin: 18px auto 6px; }
+.niche-head h1 { font-size: 22px; margin: 0 0 4px; text-align: center; }
+.niche-list { list-style: none; margin: 14px 0 30px; padding: 0; }
+.niche-list li { padding: 9px 0; border-bottom: 1px solid #eee; }
+.niche-list li span { display: block; color: #666; font-size: 13px; }
+.back-link { display: inline-flex; align-items: center; min-height: 44px; margin: 14px 0 0; font-size: 14px; }
+
+
+.site-footer { border-top: 1px solid #ddd; margin-top: 36px; padding: 16px 0 26px; font-size: 13px; color: #666; }
+.site-footer a { margin-right: 14px; padding: 6px 4px; display: inline-flex; align-items: center; min-height: 44px; }
+.site-footer p { margin: 8px 0; }
+
+@media (max-width: 640px) {
+  .calc-list { columns: 1; }
+  .gen-calc { width: 100%; max-width: 320px; box-sizing: border-box; }
+  .cat-section img.cat-img, .niche-head img { width: 160px; }
+}
+
+
+.calc-title { text-align: center; }
+
+.viral-bar { background: #fff; border: 1px solid #ddd; border-radius: 14px; padding: 20px 24px; margin: 28px 0; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+.share-btns { display: flex; gap: 8px; flex-wrap: wrap; }
+
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 44px; min-width: 44px; box-sizing: border-box; padding: 9px 15px; border-radius: 10px; font-weight: 600; font-size: .85rem; cursor: pointer; border: 1px solid transparent; text-decoration: none; }
+.btn-outline { background: #fff; border-color: #cbd5e1; color: #0F172A; }
+.btn-outline:hover { border-color: #059669; }
+.btn-primary { background: #059669; color: #ffffff; }
+.btn-primary:hover { background: #047857; }
+.btn-emerald { background: #059669; color: #ffffff; font-weight: 700; }
+.btn-emerald:hover { filter: brightness(1.06); }
+
+button[id$="ShareBtn"] { background: #157a13; color: #fff; border-radius: 10px; border-style: solid; border-color: #157a13; }
+h1, h2, h3 { text-transform: capitalize; }
+
+
+.fq-related-row a { text-transform: capitalize; }
+.aff-title, .provider-name { text-transform: capitalize; }
+
+.fq-related-row a[href*="ebay"], .fq-related-row a[href*="egfr"] { text-transform: none; }
+
+#openProBtn { background: #157a13; color: #fff; border-color: #157a13; }
+#openProBtn:hover { background: #0f5f0f; border-color: #0f5f0f; }
+.viral-bar .share-btns .btn { background: #fff; color: #157a13; border-color: #157a13; }
+.viral-bar .share-btns .btn:hover { border-color: #157a13; }
+.calc-intro { max-width: 760px; color: #444; }
+.calc-form { width: 100%; max-width: 560px; border-collapse: collapse; margin: 14px 0; }
+.calc-form td { padding: 7px 8px; border-bottom: 1px solid #eee; vertical-align: middle; }
+.calc-form td:first-child { width: 46%; }
+.calc-form input, .calc-form select, .calc-form textarea { width: 100%; padding: 8px 10px; font-size: 15px; border: 1px solid #999; border-radius: 0; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
+.calc-btn { padding: 10px 22px; font-size: 15px; background: #059669; color: #fff; border: 1px solid #059669; cursor: pointer; margin-right: 8px; }
+.calc-btn.secondary { background: #fff; color: #059669; }
+.calc-results { margin: 18px 0; padding: 14px 16px; background: #f7f7f7; border: 1px solid #ddd; max-width: 560px; }
+.calc-results:empty { display: none; }
+.res-line { font-size: 16px; padding: 4px 0; }
+.res-line b { font-size: 18px; }
+.calc-results table { border-collapse: collapse; margin-top: 10px; width: 100%; font-size: 14px; }
+.calc-results td, .calc-results th { border: 1px solid #ddd; padding: 5px 8px; text-align: right; }
+.calc-results th { background: #e8eef5; text-align: center; }
+.calc-results table tr.res-extra { display: none; }
+.calc-results table.expanded tr.res-extra { display: table-row; }
+.res-toggle { margin: 8px 0 4px; }
+.explainer { max-width: 760px; color: #444; }
+.cat-links { margin: 10px 0; font-size: 14px; }
+.cat-links a { margin-right: 14px; }
+.explainer h2 { font-size: 17px; color: #222; }
+.explainer table { border-collapse: collapse; margin: 12px 0; width: 100%; max-width: 760px; font-size: 14px; }
+.explainer td, .explainer th { border: 1px solid #ddd; padding: 7px 10px; text-align: left; }
+.explainer th { background: #e8eef5; }
+.explainer td:first-child { font-weight: 600; }
+
+.cat-desc{font-size:.95rem;color:#334155;margin:6px 0 10px;line-height:1.55}
+.cat-count-table{border-collapse:collapse;margin:12px 0;width:100%;max-width:760px;font-size:14px}
+.cat-count-table td,.cat-count-table th{border:1px solid #ddd;padding:7px 10px;text-align:left}
+.cat-count-table th{background:#e8eef5}
+.cat-count-table td:first-child{font-weight:600}
+.cat-count-table td:last-child{text-align:right}
+.sci-display { background: #fff; border: 1px solid #999; padding: 10px 12px; font-size: 24px; text-align: right; min-height: 30px; overflow: hidden; white-space: nowrap; max-width: 560px; margin: 14px 0 10px; }
+.sci-keys { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; max-width: 560px; margin-bottom: 10px; }
+.sci-keys button { padding: 12px 0; font-size: 16px; border: 1px solid #999; background: #fff; cursor: pointer; border-radius: 0; }
+.sci-keys button:hover { background: #eee; }
+.sci-keys button.fn { background: #e8eef5; }
+.sci-keys button.eq { background: #059669; color: #fff; border-color: #059669; }
+
+.calc-side-by-side { display: block; }
+@media (min-width: 900px) {
+  .calc-side-by-side { display: grid; grid-template-columns: minmax(0, 560px) minmax(0, 1fr); gap: 8px 28px; align-items: start; }
+  .calc-side-by-side .calc-form { max-width: none; }
+  .calc-side-by-side .calc-results { max-width: none; }
+}
+
+.calc-list li.calc-extra { display: none; }
+.cat-section.show-all .calc-list li.calc-extra { display: list-item; }
+.cat-view-all { margin: 10px 0 0; font-size: 14px; }
+.niche-list li.niche-extra { display: none; }
+.niche-list.expanded li.niche-extra { display: list-item; }
+.show-all-btn { margin: 12px 0 4px; }
+
+
+.aff-slot[data-aff-card]{min-height:360px}
+.aff-slot[data-aff-top3]{min-height:820px}
+.aff-slot.zip-reserve{min-height:250px}
+.aff-slot[data-aff-zip]:empty:not(.zip-reserve){display:none}
+@media (min-width:900px){
+.aff-slot[data-aff-card]{min-height:215px}
+.aff-slot[data-aff-top3]{min-height:445px}
+.aff-slot.zip-reserve{min-height:145px}
+}
+
+
+
+.home-all-btn{text-align:center;margin:6px 0 16px}
+.home-all-btn a{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:14px 28px;border-radius:12px;background:#157a13;color:#ffffff;font-weight:800;font-size:1.05rem;text-decoration:none;box-shadow:0 10px 25px -5px rgba(15,23,42,.18)}
+.home-all-btn a:hover{background:#157f13}
+
+.faq{margin:26px 0 8px}
+.faq h2{font-size:19px;margin-bottom:12px}
+.faq-item{margin-bottom:14px}
+.faq-item h3{font-size:15px;margin-bottom:4px}
+.faq-item p{font-size:14.5px;line-height:1.55}
+
+
+body .modal-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.72);display:none;align-items:center;justify-content:center;z-index:1500;padding:20px}
+.modal-backdrop.open{display:flex}
+.modal{background:#fff;border:1px solid #cbd5e1;border-radius:16px;max-width:480px;width:100%;padding:28px;box-shadow:0 10px 25px -5px rgba(15,23,42,.18)}
+.modal input[type=text]{flex:1;min-width:0;padding:10px 12px;border:1px solid #cbd5e1;border-radius:10px;font-size:.93rem;box-sizing:border-box}
+
+
+[data-cta-location="mini_bar"]{display:inline-flex !important;align-items:center;justify-content:center;text-align:center}
+
+
+button, input[type="submit"], input[type="button"], .btn, .calc-btn, a.btn, a[data-cta-location="mini_bar"]{text-transform:capitalize}
+
+#openProBtn, #proCheckoutLink, a[data-cta-location="mini_bar"]{text-transform:none}
+
+
+html[data-embed="white-label"] main.wrap .calc-title,
+html[data-embed="white-label"] main.wrap .calc-intro { text-align: center; }
+html[data-embed="white-label"] main.wrap .calc-intro { margin-left: auto; margin-right: auto; }
+html[data-embed="white-label"] .calc-form,
+html[data-embed="white-label"] .calc-results { margin-left: auto; margin-right: auto; }
+html[data-embed="white-label"] .sci-display,
+html[data-embed="white-label"] .sci-keys { margin-left: auto; margin-right: auto; }
+@media (min-width: 900px) {
+  html[data-embed="white-label"] .calc-side-by-side { display: block; }
+}
+html[data-embed="white-label"] .calc-side-by-side > * { max-width: 560px; margin-left: auto; margin-right: auto; }
+
+
+body[data-calculator-slug="mortgage-payment-calculator"] .calc-title, body[data-calculator-slug="mortgage-payment-on-500k-house"] .calc-title, body[data-calculator-slug="retirement-calculator"] .calc-title, body[data-calculator-slug="compound-interest-calculator"] .calc-title, body[data-calculator-slug="tdee-calorie-calculator"] .calc-title, body[data-calculator-slug="401k-calculator"] .calc-title, body[data-calculator-slug="margin-calculator"] .calc-title, body[data-calculator-slug="sip-calculator"] .calc-title, body[data-calculator-slug="macro-calculator"] .calc-title, body[data-calculator-slug="bmi-calculator"] .calc-title, body[data-calculator-slug="personal-loan-calculator"] .calc-title{ text-align: left; font-size: 32px; line-height: 40px; }
+@media (max-width: 640px) {
+  body[data-calculator-slug="mortgage-payment-calculator"] .calc-title, body[data-calculator-slug="mortgage-payment-on-500k-house"] .calc-title, body[data-calculator-slug="retirement-calculator"] .calc-title, body[data-calculator-slug="compound-interest-calculator"] .calc-title, body[data-calculator-slug="tdee-calorie-calculator"] .calc-title, body[data-calculator-slug="401k-calculator"] .calc-title, body[data-calculator-slug="margin-calculator"] .calc-title, body[data-calculator-slug="sip-calculator"] .calc-title, body[data-calculator-slug="macro-calculator"] .calc-title, body[data-calculator-slug="bmi-calculator"] .calc-title, body[data-calculator-slug="personal-loan-calculator"] .calc-title{ font-size: 26px; line-height: 32px; }
+}
+
+body[data-calculator-slug="mortgage-payment-calculator"] .fq-crumbs, body[data-calculator-slug="mortgage-payment-on-500k-house"] .fq-crumbs, body[data-calculator-slug="retirement-calculator"] .fq-crumbs, body[data-calculator-slug="compound-interest-calculator"] .fq-crumbs, body[data-calculator-slug="tdee-calorie-calculator"] .fq-crumbs, body[data-calculator-slug="401k-calculator"] .fq-crumbs, body[data-calculator-slug="margin-calculator"] .fq-crumbs, body[data-calculator-slug="sip-calculator"] .fq-crumbs, body[data-calculator-slug="macro-calculator"] .fq-crumbs, body[data-calculator-slug="bmi-calculator"] .fq-crumbs, body[data-calculator-slug="personal-loan-calculator"] .fq-crumbs{ font-size: 14px; color: #475569; margin: 14px 0 0; }
+body[data-calculator-slug="mortgage-payment-calculator"] .fq-crumbs ol, body[data-calculator-slug="mortgage-payment-on-500k-house"] .fq-crumbs ol, body[data-calculator-slug="retirement-calculator"] .fq-crumbs ol, body[data-calculator-slug="compound-interest-calculator"] .fq-crumbs ol, body[data-calculator-slug="tdee-calorie-calculator"] .fq-crumbs ol, body[data-calculator-slug="401k-calculator"] .fq-crumbs ol, body[data-calculator-slug="margin-calculator"] .fq-crumbs ol, body[data-calculator-slug="sip-calculator"] .fq-crumbs ol, body[data-calculator-slug="macro-calculator"] .fq-crumbs ol, body[data-calculator-slug="bmi-calculator"] .fq-crumbs ol, body[data-calculator-slug="personal-loan-calculator"] .fq-crumbs ol{ list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 8px; }
+body[data-calculator-slug="mortgage-payment-calculator"] .fq-crumbs li + li::before, body[data-calculator-slug="mortgage-payment-on-500k-house"] .fq-crumbs li + li::before, body[data-calculator-slug="retirement-calculator"] .fq-crumbs li + li::before, body[data-calculator-slug="compound-interest-calculator"] .fq-crumbs li + li::before, body[data-calculator-slug="tdee-calorie-calculator"] .fq-crumbs li + li::before, body[data-calculator-slug="401k-calculator"] .fq-crumbs li + li::before, body[data-calculator-slug="margin-calculator"] .fq-crumbs li + li::before, body[data-calculator-slug="sip-calculator"] .fq-crumbs li + li::before, body[data-calculator-slug="macro-calculator"] .fq-crumbs li + li::before, body[data-calculator-slug="bmi-calculator"] .fq-crumbs li + li::before, body[data-calculator-slug="personal-loan-calculator"] .fq-crumbs li + li::before{ content: "\203A"; margin-right: 8px; color: #64748b; }
+body[data-calculator-slug="mortgage-payment-calculator"] .fq-crumbs a, body[data-calculator-slug="mortgage-payment-on-500k-house"] .fq-crumbs a, body[data-calculator-slug="retirement-calculator"] .fq-crumbs a, body[data-calculator-slug="compound-interest-calculator"] .fq-crumbs a, body[data-calculator-slug="tdee-calorie-calculator"] .fq-crumbs a, body[data-calculator-slug="401k-calculator"] .fq-crumbs a, body[data-calculator-slug="margin-calculator"] .fq-crumbs a, body[data-calculator-slug="sip-calculator"] .fq-crumbs a, body[data-calculator-slug="macro-calculator"] .fq-crumbs a, body[data-calculator-slug="bmi-calculator"] .fq-crumbs a, body[data-calculator-slug="personal-loan-calculator"] .fq-crumbs a{ color: #475569; min-height: 44px; display: inline-flex; align-items: center; }
+
+body[data-calculator-slug="mortgage-payment-calculator"] .calc-form, body[data-calculator-slug="mortgage-payment-on-500k-house"] .calc-form, body[data-calculator-slug="retirement-calculator"] .calc-form, body[data-calculator-slug="compound-interest-calculator"] .calc-form, body[data-calculator-slug="tdee-calorie-calculator"] .calc-form, body[data-calculator-slug="401k-calculator"] .calc-form, body[data-calculator-slug="margin-calculator"] .calc-form, body[data-calculator-slug="sip-calculator"] .calc-form, body[data-calculator-slug="macro-calculator"] .calc-form, body[data-calculator-slug="bmi-calculator"] .calc-form, body[data-calculator-slug="personal-loan-calculator"] .calc-form, body[data-calculator-slug="mortgage-payment-calculator"] .calc-form tbody, body[data-calculator-slug="mortgage-payment-on-500k-house"] .calc-form tbody, body[data-calculator-slug="retirement-calculator"] .calc-form tbody, body[data-calculator-slug="compound-interest-calculator"] .calc-form tbody, body[data-calculator-slug="tdee-calorie-calculator"] .calc-form tbody, body[data-calculator-slug="401k-calculator"] .calc-form tbody, body[data-calculator-slug="margin-calculator"] .calc-form tbody, body[data-calculator-slug="sip-calculator"] .calc-form tbody, body[data-calculator-slug="macro-calculator"] .calc-form tbody, body[data-calculator-slug="bmi-calculator"] .calc-form tbody, body[data-calculator-slug="personal-loan-calculator"] .calc-form tbody, body[data-calculator-slug="mortgage-payment-calculator"] .calc-form tr, body[data-calculator-slug="mortgage-payment-on-500k-house"] .calc-form tr, body[data-calculator-slug="retirement-calculator"] .calc-form tr, body[data-calculator-slug="compound-interest-calculator"] .calc-form tr, body[data-calculator-slug="tdee-calorie-calculator"] .calc-form tr, body[data-calculator-slug="401k-calculator"] .calc-form tr, body[data-calculator-slug="margin-calculator"] .calc-form tr, body[data-calculator-slug="sip-calculator"] .calc-form tr, body[data-calculator-slug="macro-calculator"] .calc-form tr, body[data-calculator-slug="bmi-calculator"] .calc-form tr, body[data-calculator-slug="personal-loan-calculator"] .calc-form tr, body[data-calculator-slug="mortgage-payment-calculator"] .calc-form td, body[data-calculator-slug="mortgage-payment-on-500k-house"] .calc-form td, body[data-calculator-slug="retirement-calculator"] .calc-form td, body[data-calculator-slug="compound-interest-calculator"] .calc-form td, body[data-calculator-slug="tdee-calorie-calculator"] .calc-form td, body[data-calculator-slug="401k-calculator"] .calc-form td, body[data-calculator-slug="margin-calculator"] .calc-form td, body[data-calculator-slug="sip-calculator"] .calc-form td, body[data-calculator-slug="macro-calculator"] .calc-form td, body[data-calculator-slug="bmi-calculator"] .calc-form td, body[data-calculator-slug="personal-loan-calculator"] .calc-form td{ display: block; width: 100%; box-sizing: border-box; }
+body[data-calculator-slug="mortgage-payment-calculator"] .calc-form td, body[data-calculator-slug="mortgage-payment-on-500k-house"] .calc-form td, body[data-calculator-slug="retirement-calculator"] .calc-form td, body[data-calculator-slug="compound-interest-calculator"] .calc-form td, body[data-calculator-slug="tdee-calorie-calculator"] .calc-form td, body[data-calculator-slug="401k-calculator"] .calc-form td, body[data-calculator-slug="margin-calculator"] .calc-form td, body[data-calculator-slug="sip-calculator"] .calc-form td, body[data-calculator-slug="macro-calculator"] .calc-form td, body[data-calculator-slug="bmi-calculator"] .calc-form td, body[data-calculator-slug="personal-loan-calculator"] .calc-form td{ padding: 0; border-bottom: 0; }
+body[data-calculator-slug="mortgage-payment-calculator"] .calc-form td:first-child, body[data-calculator-slug="mortgage-payment-on-500k-house"] .calc-form td:first-child, body[data-calculator-slug="retirement-calculator"] .calc-form td:first-child, body[data-calculator-slug="compound-interest-calculator"] .calc-form td:first-child, body[data-calculator-slug="tdee-calorie-calculator"] .calc-form td:first-child, body[data-calculator-slug="401k-calculator"] .calc-form td:first-child, body[data-calculator-slug="margin-calculator"] .calc-form td:first-child, body[data-calculator-slug="sip-calculator"] .calc-form td:first-child, body[data-calculator-slug="macro-calculator"] .calc-form td:first-child, body[data-calculator-slug="bmi-calculator"] .calc-form td:first-child, body[data-calculator-slug="personal-loan-calculator"] .calc-form td:first-child{ width: 100%; }
+body[data-calculator-slug="mortgage-payment-calculator"] .calc-form label, body[data-calculator-slug="mortgage-payment-on-500k-house"] .calc-form label, body[data-calculator-slug="retirement-calculator"] .calc-form label, body[data-calculator-slug="compound-interest-calculator"] .calc-form label, body[data-calculator-slug="tdee-calorie-calculator"] .calc-form label, body[data-calculator-slug="401k-calculator"] .calc-form label, body[data-calculator-slug="margin-calculator"] .calc-form label, body[data-calculator-slug="sip-calculator"] .calc-form label, body[data-calculator-slug="macro-calculator"] .calc-form label, body[data-calculator-slug="bmi-calculator"] .calc-form label, body[data-calculator-slug="personal-loan-calculator"] .calc-form label{ display: block; font-size: 15px; font-weight: 600; margin: 0 0 4px; }
+body[data-calculator-slug="mortgage-payment-calculator"] .calc-form tr, body[data-calculator-slug="mortgage-payment-on-500k-house"] .calc-form tr, body[data-calculator-slug="retirement-calculator"] .calc-form tr, body[data-calculator-slug="compound-interest-calculator"] .calc-form tr, body[data-calculator-slug="tdee-calorie-calculator"] .calc-form tr, body[data-calculator-slug="401k-calculator"] .calc-form tr, body[data-calculator-slug="margin-calculator"] .calc-form tr, body[data-calculator-slug="sip-calculator"] .calc-form tr, body[data-calculator-slug="macro-calculator"] .calc-form tr, body[data-calculator-slug="bmi-calculator"] .calc-form tr, body[data-calculator-slug="personal-loan-calculator"] .calc-form tr{ margin-bottom: 16px; }
+body[data-calculator-slug="mortgage-payment-calculator"] .calc-form tr:last-child, body[data-calculator-slug="mortgage-payment-on-500k-house"] .calc-form tr:last-child, body[data-calculator-slug="retirement-calculator"] .calc-form tr:last-child, body[data-calculator-slug="compound-interest-calculator"] .calc-form tr:last-child, body[data-calculator-slug="tdee-calorie-calculator"] .calc-form tr:last-child, body[data-calculator-slug="401k-calculator"] .calc-form tr:last-child, body[data-calculator-slug="margin-calculator"] .calc-form tr:last-child, body[data-calculator-slug="sip-calculator"] .calc-form tr:last-child, body[data-calculator-slug="macro-calculator"] .calc-form tr:last-child, body[data-calculator-slug="bmi-calculator"] .calc-form tr:last-child, body[data-calculator-slug="personal-loan-calculator"] .calc-form tr:last-child{ margin-bottom: 8px; }
+
+body[data-calculator-slug="mortgage-payment-calculator"] .calc-form input, body[data-calculator-slug="mortgage-payment-on-500k-house"] .calc-form input, body[data-calculator-slug="retirement-calculator"] .calc-form input, body[data-calculator-slug="compound-interest-calculator"] .calc-form input, body[data-calculator-slug="tdee-calorie-calculator"] .calc-form input, body[data-calculator-slug="401k-calculator"] .calc-form input, body[data-calculator-slug="margin-calculator"] .calc-form input, body[data-calculator-slug="sip-calculator"] .calc-form input, body[data-calculator-slug="macro-calculator"] .calc-form input, body[data-calculator-slug="bmi-calculator"] .calc-form input, body[data-calculator-slug="personal-loan-calculator"] .calc-form input, body[data-calculator-slug="mortgage-payment-calculator"] .calc-form select, body[data-calculator-slug="mortgage-payment-on-500k-house"] .calc-form select, body[data-calculator-slug="retirement-calculator"] .calc-form select, body[data-calculator-slug="compound-interest-calculator"] .calc-form select, body[data-calculator-slug="tdee-calorie-calculator"] .calc-form select, body[data-calculator-slug="401k-calculator"] .calc-form select, body[data-calculator-slug="margin-calculator"] .calc-form select, body[data-calculator-slug="sip-calculator"] .calc-form select, body[data-calculator-slug="macro-calculator"] .calc-form select, body[data-calculator-slug="bmi-calculator"] .calc-form select, body[data-calculator-slug="personal-loan-calculator"] .calc-form select, body[data-calculator-slug="mortgage-payment-calculator"] .calc-form textarea, body[data-calculator-slug="mortgage-payment-on-500k-house"] .calc-form textarea, body[data-calculator-slug="retirement-calculator"] .calc-form textarea, body[data-calculator-slug="compound-interest-calculator"] .calc-form textarea, body[data-calculator-slug="tdee-calorie-calculator"] .calc-form textarea, body[data-calculator-slug="401k-calculator"] .calc-form textarea, body[data-calculator-slug="margin-calculator"] .calc-form textarea, body[data-calculator-slug="sip-calculator"] .calc-form textarea, body[data-calculator-slug="macro-calculator"] .calc-form textarea, body[data-calculator-slug="bmi-calculator"] .calc-form textarea, body[data-calculator-slug="personal-loan-calculator"] .calc-form textarea{ min-height: 48px; padding: 10px 12px; font-size: 16px; border: 1.5px solid #64748b; border-radius: 8px; }
+
+body[data-calculator-slug="mortgage-payment-calculator"] #calcBtn, body[data-calculator-slug="mortgage-payment-on-500k-house"] #calcBtn, body[data-calculator-slug="retirement-calculator"] #calcBtn, body[data-calculator-slug="compound-interest-calculator"] #calcBtn, body[data-calculator-slug="tdee-calorie-calculator"] #calcBtn, body[data-calculator-slug="401k-calculator"] #calcBtn, body[data-calculator-slug="margin-calculator"] #calcBtn, body[data-calculator-slug="sip-calculator"] #calcBtn, body[data-calculator-slug="macro-calculator"] #calcBtn, body[data-calculator-slug="bmi-calculator"] #calcBtn, body[data-calculator-slug="personal-loan-calculator"] #calcBtn{ min-height: 52px; height: 52px; min-width: 220px; padding: 12px 28px; font-size: 17px; font-weight: 700; border-radius: 10px; }
+body[data-calculator-slug="mortgage-payment-calculator"] #clearBtn, body[data-calculator-slug="mortgage-payment-on-500k-house"] #clearBtn, body[data-calculator-slug="retirement-calculator"] #clearBtn, body[data-calculator-slug="compound-interest-calculator"] #clearBtn, body[data-calculator-slug="tdee-calorie-calculator"] #clearBtn, body[data-calculator-slug="401k-calculator"] #clearBtn, body[data-calculator-slug="margin-calculator"] #clearBtn, body[data-calculator-slug="sip-calculator"] #clearBtn, body[data-calculator-slug="macro-calculator"] #clearBtn, body[data-calculator-slug="bmi-calculator"] #clearBtn, body[data-calculator-slug="personal-loan-calculator"] #clearBtn{ background: none; border: none; color: #475569; text-decoration: underline; text-underline-offset: 2px; padding: 10px 12px; min-height: 44px; font-size: 15px; margin-right: 0; }
+@media (max-width: 640px) {
+  body[data-calculator-slug="mortgage-payment-calculator"] #calcBtn, body[data-calculator-slug="mortgage-payment-on-500k-house"] #calcBtn, body[data-calculator-slug="retirement-calculator"] #calcBtn, body[data-calculator-slug="compound-interest-calculator"] #calcBtn, body[data-calculator-slug="tdee-calorie-calculator"] #calcBtn, body[data-calculator-slug="401k-calculator"] #calcBtn, body[data-calculator-slug="margin-calculator"] #calcBtn, body[data-calculator-slug="sip-calculator"] #calcBtn, body[data-calculator-slug="macro-calculator"] #calcBtn, body[data-calculator-slug="bmi-calculator"] #calcBtn, body[data-calculator-slug="personal-loan-calculator"] #calcBtn{ width: 100%; min-width: 0; }
+  body[data-calculator-slug="mortgage-payment-calculator"] #clearBtn, body[data-calculator-slug="mortgage-payment-on-500k-house"] #clearBtn, body[data-calculator-slug="retirement-calculator"] #clearBtn, body[data-calculator-slug="compound-interest-calculator"] #clearBtn, body[data-calculator-slug="tdee-calorie-calculator"] #clearBtn, body[data-calculator-slug="401k-calculator"] #clearBtn, body[data-calculator-slug="margin-calculator"] #clearBtn, body[data-calculator-slug="sip-calculator"] #clearBtn, body[data-calculator-slug="macro-calculator"] #clearBtn, body[data-calculator-slug="bmi-calculator"] #clearBtn, body[data-calculator-slug="personal-loan-calculator"] #clearBtn{ display: block; margin: 4px 0 0; }
+}
+
+body[data-calculator-slug="mortgage-payment-calculator"] #results.calc-results, body[data-calculator-slug="mortgage-payment-on-500k-house"] #results.calc-results, body[data-calculator-slug="retirement-calculator"] #results.calc-results, body[data-calculator-slug="compound-interest-calculator"] #results.calc-results, body[data-calculator-slug="tdee-calorie-calculator"] #results.calc-results, body[data-calculator-slug="401k-calculator"] #results.calc-results, body[data-calculator-slug="margin-calculator"] #results.calc-results, body[data-calculator-slug="sip-calculator"] #results.calc-results, body[data-calculator-slug="macro-calculator"] #results.calc-results, body[data-calculator-slug="bmi-calculator"] #results.calc-results, body[data-calculator-slug="personal-loan-calculator"] #results.calc-results{ background: #fff; border: 2px solid #199D17; border-radius: 12px; padding: 24px; max-width: 640px; }
+body[data-calculator-slug="mortgage-payment-calculator"] #results .res-line:first-child, body[data-calculator-slug="mortgage-payment-on-500k-house"] #results .res-line:first-child, body[data-calculator-slug="retirement-calculator"] #results .res-line:first-child, body[data-calculator-slug="compound-interest-calculator"] #results .res-line:first-child, body[data-calculator-slug="tdee-calorie-calculator"] #results .res-line:first-child, body[data-calculator-slug="401k-calculator"] #results .res-line:first-child, body[data-calculator-slug="macro-calculator"] #results .res-line:first-child{ display: flex; flex-direction: column; gap: 2px; font-size: 15px; font-weight: 600; color: #475569; padding: 0 0 8px; border-bottom: 1px solid #e8eef5; margin-bottom: 8px; }
+body[data-calculator-slug="mortgage-payment-calculator"] #results .res-line:first-child b, body[data-calculator-slug="mortgage-payment-on-500k-house"] #results .res-line:first-child b, body[data-calculator-slug="retirement-calculator"] #results .res-line:first-child b, body[data-calculator-slug="compound-interest-calculator"] #results .res-line:first-child b, body[data-calculator-slug="tdee-calorie-calculator"] #results .res-line:first-child b, body[data-calculator-slug="401k-calculator"] #results .res-line:first-child b, body[data-calculator-slug="macro-calculator"] #results .res-line:first-child b{ font-size: 40px; line-height: 44px; font-weight: 800; color: #121418; }
+
+@media (min-width: 900px) {
+  body[data-calculator-slug="retirement-calculator"] #results .res-line:first-child b{ font-size: 28px; line-height: 32px; overflow-wrap: anywhere; }
+}
+
+@media (min-width: 900px) {
+  body[data-calculator-slug="compound-interest-calculator"] #results .res-line:first-child b{ font-size: 28px; line-height: 32px; overflow-wrap: anywhere; }
+  body[data-calculator-slug="compound-interest-calculator"] #results table{ display: block; overflow-x: auto; font-size: 13px; }
+  body[data-calculator-slug="compound-interest-calculator"] #results table td, body[data-calculator-slug="compound-interest-calculator"] #results table th{ padding: 4px 6px; }
+}
+body[data-calculator-slug="compound-interest-calculator"] #results .res-toggle{ min-height: 44px; }
+body[data-calculator-slug="compound-interest-calculator"] #closeProBtn{ min-width: 44px; }
+
+
+@media (min-width: 900px) {
+  body[data-calculator-slug="tdee-calorie-calculator"] #results .res-line:first-child b{ font-size: 28px; line-height: 32px; overflow-wrap: anywhere; }
+  body[data-calculator-slug="tdee-calorie-calculator"] #results table{ display: block; overflow-x: auto; font-size: 13px; }
+  body[data-calculator-slug="tdee-calorie-calculator"] #results table td, body[data-calculator-slug="tdee-calorie-calculator"] #results table th{ padding: 4px 6px; }
+}
+body[data-calculator-slug="tdee-calorie-calculator"] #closeProBtn{ min-width: 44px; min-height: 44px; }
+body[data-calculator-slug="tdee-calorie-calculator"] #wlCtaBtn{ min-height: 48px; display: inline-flex; align-items: center; }
+
+
+@media (min-width: 900px) and (max-width: 999px) {
+  body[data-calculator-slug="401k-calculator"] #results.calc-results .res-line:first-child b{ font-size: 26px; line-height: 32px; overflow-wrap: anywhere; }
+}
+@media (min-width: 1000px) {
+  body[data-calculator-slug="401k-calculator"] #results.calc-results .res-line:first-child b{ font-size: 32px; line-height: 40px; overflow-wrap: anywhere; }
+}
+@media (max-width: 640px) {
+  body[data-calculator-slug="401k-calculator"] #results.calc-results .res-line:first-child b{ font-size: 28px; line-height: 32px; overflow-wrap: anywhere; }
+}
+@media (min-width: 900px) {
+  body[data-calculator-slug="401k-calculator"] #results table{ display: block; overflow-x: auto; font-size: 13px; }
+  body[data-calculator-slug="401k-calculator"] #results table td, body[data-calculator-slug="401k-calculator"] #results table th{ padding: 4px 6px; }
+}
+body[data-calculator-slug="401k-calculator"] #results .res-toggle{ min-height: 44px; }
+body[data-calculator-slug="401k-calculator"] #closeProBtn{ min-width: 44px; min-height: 44px; }
+body[data-calculator-slug="401k-calculator"] #wlCtaBtn{ min-height: 48px; display: inline-flex; align-items: center; }
+
+
+body[data-calculator-slug="margin-calculator"] #results .res-line.res-hero{ display: flex; flex-direction: column; gap: 2px; font-size: 15px; font-weight: 600; color: #475569; padding: 0 0 8px; border-bottom: 1px solid #e8eef5; margin-bottom: 8px; }
+body[data-calculator-slug="margin-calculator"] #results .res-line.res-hero b{ font-size: 32px; line-height: 36px; font-weight: 800; color: #121418; overflow-wrap: anywhere; }
+@media (min-width: 900px) {
+  body[data-calculator-slug="margin-calculator"] #results .res-line.res-hero b{ font-size: 28px; line-height: 32px; overflow-wrap: anywhere; }
+}
+body[data-calculator-slug="margin-calculator"] #marginShareBtn{ min-height: 44px; padding: 12px 16px; }
+body[data-calculator-slug="margin-calculator"] #closeProBtn{ min-width: 44px; min-height: 44px; }
+body[data-calculator-slug="margin-calculator"] #wlCtaBtn{ min-height: 48px; display: inline-flex; align-items: center; }
+body[data-calculator-slug="margin-calculator"] .ftc-inline-notice a{ min-height: 44px; display: inline-flex; align-items: center; }
+body[data-calculator-slug="margin-calculator"] .sponsor-badge-link{ min-height: 44px; display: inline-flex; align-items: center; }
+body[data-calculator-slug="margin-calculator"] .site-header nav a{ min-height: 44px; display: inline-flex; align-items: center; }
+
+
+body[data-calculator-slug="sip-calculator"] #results .res-line.res-hero{ display: flex; flex-direction: column; gap: 2px; font-size: 15px; font-weight: 600; color: #475569; padding: 0 0 8px; border-bottom: 1px solid #e8eef5; margin-bottom: 8px; }
+body[data-calculator-slug="sip-calculator"] #results .res-line.res-hero b{ font-size: 32px; line-height: 36px; font-weight: 800; color: #121418; overflow-wrap: anywhere; }
+@media (min-width: 900px) {
+  body[data-calculator-slug="sip-calculator"] #results .res-line.res-hero b{ font-size: 28px; line-height: 32px; overflow-wrap: anywhere; }
+}
+body[data-calculator-slug="sip-calculator"] #sipShareBtn{ min-height: 44px; padding: 12px 16px; }
+body[data-calculator-slug="sip-calculator"] #closeProBtn{ min-width: 44px; min-height: 44px; }
+body[data-calculator-slug="sip-calculator"] #wlCtaBtn{ min-height: 44px; display: inline-flex; align-items: center; }
+body[data-calculator-slug="sip-calculator"] .ftc-inline-notice a{ min-height: 44px; display: inline-flex; align-items: center; }
+body[data-calculator-slug="sip-calculator"] .sponsor-badge-link{ min-height: 44px; display: inline-flex; align-items: center; }
+body[data-calculator-slug="sip-calculator"] .site-header nav a{ min-height: 44px; display: inline-flex; align-items: center; }
+
+
+body[data-calculator-slug="macro-calculator"] #results .res-line:first-child b{ overflow-wrap: anywhere; }
+@media (min-width: 900px) {
+  body[data-calculator-slug="macro-calculator"] #results .res-line:first-child b{ font-size: 28px; line-height: 32px; overflow-wrap: anywhere; }
+}
+body[data-calculator-slug="macro-calculator"] #results table{ display: block; overflow-x: auto; font-size: 13px; }
+body[data-calculator-slug="macro-calculator"] #results table td, body[data-calculator-slug="macro-calculator"] #results table th{ padding: 4px 6px; }
+body[data-calculator-slug="macro-calculator"] #macroShareBtn{ min-height: 44px; padding: 12px 16px; }
+body[data-calculator-slug="macro-calculator"] #closeProBtn{ min-width: 44px; min-height: 44px; }
+body[data-calculator-slug="macro-calculator"] #wlCtaBtn{ min-height: 44px; display: inline-flex; align-items: center; }
+body[data-calculator-slug="macro-calculator"] .ftc-inline-notice a{ min-height: 44px; display: inline-flex; align-items: center; }
+body[data-calculator-slug="macro-calculator"] .sponsor-badge-link{ min-height: 44px; display: inline-flex; align-items: center; }
+body[data-calculator-slug="macro-calculator"] .site-header nav a{ min-height: 44px; display: inline-flex; align-items: center; }
+
+
+body[data-calculator-slug="macro-calculator"] #banner728, body[data-calculator-slug="macro-calculator"] #banner728 a{ max-width: 100%; }
+body[data-calculator-slug="macro-calculator"] #banner728 img{ max-width: 100%; height: auto; }
+
+
+body[data-calculator-slug="bmi-calculator"] #results .res-line.res-hero{ display: flex; flex-direction: column; gap: 2px; font-size: 15px; font-weight: 600; color: #475569; padding: 0 0 8px; border-bottom: 1px solid #e8eef5; margin-bottom: 8px; }
+body[data-calculator-slug="bmi-calculator"] #results .res-line.res-hero b{ font-size: 32px; line-height: 36px; font-weight: 800; color: #121418; overflow-wrap: anywhere; }
+body[data-calculator-slug="bmi-calculator"] #closeProBtn{ min-width: 44px; min-height: 44px; }
+body[data-calculator-slug="bmi-calculator"] #wlCtaBtn{ min-height: 44px; display: inline-flex; align-items: center; }
+body[data-calculator-slug="bmi-calculator"] .ftc-inline-notice a{ min-height: 44px; display: inline-flex; align-items: center; }
+body[data-calculator-slug="bmi-calculator"] .sponsor-badge-link{ min-height: 44px; display: inline-flex; align-items: center; }
+body[data-calculator-slug="bmi-calculator"] .back-link{ min-height: 44px; display: inline-flex; align-items: center; }
+body[data-calculator-slug="bmi-calculator"] .site-footer .wrap > a{ min-height: 44px; display: inline-flex; align-items: center; }
+body[data-calculator-slug="bmi-calculator"] .footer-business a{ min-height: 44px; display: inline-flex; align-items: center; }
+body[data-calculator-slug="bmi-calculator"] .social-links a{ min-height: 44px; display: inline-flex; align-items: center; }
+body[data-calculator-slug="bmi-calculator"] .footer-newsletter a{ min-height: 44px; display: inline-flex; align-items: center; }
+body[data-calculator-slug="bmi-calculator"] .footer-climate a{ min-height: 44px; display: inline-flex; align-items: center; }
+body[data-calculator-slug="bmi-calculator"] .site-footer a[href="./affiliate-disclosure.html"]{ min-height: 44px; display: inline-flex; align-items: center; }
+body[data-calculator-slug="bmi-calculator"] .site-header a[href="./affiliate-disclosure.html"]{ min-height: 44px; display: inline-flex; align-items: center; }
+body[data-calculator-slug="bmi-calculator"] .footer-firmsdirectory-badge img{ max-width: 100%; height: auto; }
+body[data-calculator-slug="bmi-calculator"] .footer-firmsdirectory-badge a{ max-width: 100%; min-height: 44px; display: inline-flex; align-items: center; }
+
+
+body[data-calculator-slug="personal-loan-calculator"] #results .res-line.res-hero{ display: flex; flex-direction: column; gap: 2px; font-size: 15px; font-weight: 600; color: #475569; padding: 0 0 8px; border-bottom: 1px solid #e8eef5; margin-bottom: 8px; }
+body[data-calculator-slug="personal-loan-calculator"] #results .res-line.res-hero b{ font-size: 32px; line-height: 36px; font-weight: 800; color: #121418; overflow-wrap: anywhere; }
+@media (min-width: 900px) {
+  body[data-calculator-slug="personal-loan-calculator"] #results .res-line.res-hero b{ font-size: 32px; line-height: 36px; overflow-wrap: anywhere; }
+}
+body[data-calculator-slug="personal-loan-calculator"] #closeProBtn{ min-width: 44px; min-height: 44px; }
+body[data-calculator-slug="personal-loan-calculator"] #wlCtaBtn{ min-height: 44px; display: inline-flex; align-items: center; }
+body[data-calculator-slug="personal-loan-calculator"] .ftc-inline-notice a{ min-height: 44px; display: inline-flex; align-items: center; }
+body[data-calculator-slug="personal-loan-calculator"] .sponsor-badge-link{ min-height: 44px; display: inline-flex; align-items: center; }
+body[data-calculator-slug="personal-loan-calculator"] .back-link{ min-height: 44px; display: inline-flex; align-items: center; }
+body[data-calculator-slug="personal-loan-calculator"] .site-footer .wrap > a{ min-height: 44px; display: inline-flex; align-items: center; }
+body[data-calculator-slug="personal-loan-calculator"] .footer-business a{ min-height: 44px; display: inline-flex; align-items: center; }
+body[data-calculator-slug="personal-loan-calculator"] .social-links a{ min-height: 44px; display: inline-flex; align-items: center; }
+body[data-calculator-slug="personal-loan-calculator"] .footer-newsletter a{ min-height: 44px; display: inline-flex; align-items: center; }
+body[data-calculator-slug="personal-loan-calculator"] .footer-climate a{ min-height: 44px; display: inline-flex; align-items: center; }
+body[data-calculator-slug="personal-loan-calculator"] .site-footer a[href="./affiliate-disclosure.html"]{ min-height: 44px; display: inline-flex; align-items: center; }
+body[data-calculator-slug="personal-loan-calculator"] .site-header a[href="./affiliate-disclosure.html"]{ min-height: 44px; display: inline-flex; align-items: center; }
+body[data-calculator-slug="personal-loan-calculator"] #results table{ display: block; overflow-x: auto; font-size: 13px; }
+body[data-calculator-slug="personal-loan-calculator"] #results table td, body[data-calculator-slug="personal-loan-calculator"] #results table th{ padding: 4px 6px; }
+body[data-calculator-slug="personal-loan-calculator"] .explainer table{ display: block; overflow-x: auto; }
+
+
+.footer-firmsdirectory-badge img{ max-width: 100%; height: auto; }
+.footer-firmsdirectory-badge a{ max-width: 100%; min-height: 44px; display: inline-flex; align-items: center; margin-right: 0; }
+
+
+@media (max-width: 640px) {
+  body[data-calculator-slug="mortgage-payment-calculator"] #results.calc-results, body[data-calculator-slug="mortgage-payment-on-500k-house"] #results.calc-results, body[data-calculator-slug="retirement-calculator"] #results.calc-results, body[data-calculator-slug="compound-interest-calculator"] #results.calc-results, body[data-calculator-slug="tdee-calorie-calculator"] #results.calc-results, body[data-calculator-slug="401k-calculator"] #results.calc-results, body[data-calculator-slug="margin-calculator"] #results.calc-results, body[data-calculator-slug="sip-calculator"] #results.calc-results, body[data-calculator-slug="macro-calculator"] #results.calc-results, body[data-calculator-slug="bmi-calculator"] #results.calc-results, body[data-calculator-slug="personal-loan-calculator"] #results.calc-results{ padding: 16px; }
+  body[data-calculator-slug="mortgage-payment-calculator"] #results .res-line:first-child b, body[data-calculator-slug="mortgage-payment-on-500k-house"] #results .res-line:first-child b, body[data-calculator-slug="retirement-calculator"] #results .res-line:first-child b, body[data-calculator-slug="compound-interest-calculator"] #results .res-line:first-child b, body[data-calculator-slug="tdee-calorie-calculator"] #results .res-line:first-child b, body[data-calculator-slug="401k-calculator"] #results .res-line:first-child b, body[data-calculator-slug="macro-calculator"] #results .res-line:first-child b{ font-size: 32px; line-height: 36px; }
+  body[data-calculator-slug="mortgage-payment-calculator"] #results table, body[data-calculator-slug="mortgage-payment-on-500k-house"] #results table, body[data-calculator-slug="retirement-calculator"] #results table, body[data-calculator-slug="compound-interest-calculator"] #results table, body[data-calculator-slug="tdee-calorie-calculator"] #results table, body[data-calculator-slug="401k-calculator"] #results table, body[data-calculator-slug="margin-calculator"] #results table, body[data-calculator-slug="sip-calculator"] #results table, body[data-calculator-slug="macro-calculator"] #results table, body[data-calculator-slug="bmi-calculator"] #results table, body[data-calculator-slug="personal-loan-calculator"] #results table{ display: block; overflow-x: auto; font-size: 13px; }
+  body[data-calculator-slug="mortgage-payment-calculator"] #results table td, body[data-calculator-slug="mortgage-payment-on-500k-house"] #results table td, body[data-calculator-slug="retirement-calculator"] #results table td, body[data-calculator-slug="compound-interest-calculator"] #results table td, body[data-calculator-slug="tdee-calorie-calculator"] #results table td, body[data-calculator-slug="401k-calculator"] #results table td, body[data-calculator-slug="margin-calculator"] #results table td, body[data-calculator-slug="sip-calculator"] #results table td, body[data-calculator-slug="macro-calculator"] #results table td, body[data-calculator-slug="bmi-calculator"] #results table td, body[data-calculator-slug="personal-loan-calculator"] #results table td, body[data-calculator-slug="mortgage-payment-calculator"] #results table th, body[data-calculator-slug="mortgage-payment-on-500k-house"] #results table th, body[data-calculator-slug="retirement-calculator"] #results table th, body[data-calculator-slug="compound-interest-calculator"] #results table th, body[data-calculator-slug="tdee-calorie-calculator"] #results table th, body[data-calculator-slug="401k-calculator"] #results table th, body[data-calculator-slug="margin-calculator"] #results table th, body[data-calculator-slug="sip-calculator"] #results table th, body[data-calculator-slug="macro-calculator"] #results table th, body[data-calculator-slug="bmi-calculator"] #results table th, body[data-calculator-slug="personal-loan-calculator"] #results table th{ padding: 4px 6px; }
+}
+
+body[data-calculator-slug="mortgage-payment-calculator"] .btn, body[data-calculator-slug="mortgage-payment-on-500k-house"] .btn, body[data-calculator-slug="retirement-calculator"] .btn, body[data-calculator-slug="compound-interest-calculator"] .btn, body[data-calculator-slug="tdee-calorie-calculator"] .btn, body[data-calculator-slug="401k-calculator"] .btn, body[data-calculator-slug="margin-calculator"] .btn, body[data-calculator-slug="sip-calculator"] .btn, body[data-calculator-slug="macro-calculator"] .btn, body[data-calculator-slug="bmi-calculator"] .btn, body[data-calculator-slug="personal-loan-calculator"] .btn{ min-height: 48px; padding: 12px 18px; font-size: 15px; }
+
+body[data-calculator-slug="mortgage-payment-calculator"] #calcBtn, body[data-calculator-slug="mortgage-payment-on-500k-house"] #calcBtn, body[data-calculator-slug="retirement-calculator"] #calcBtn, body[data-calculator-slug="compound-interest-calculator"] #calcBtn, body[data-calculator-slug="tdee-calorie-calculator"] #calcBtn, body[data-calculator-slug="401k-calculator"] #calcBtn, body[data-calculator-slug="margin-calculator"] #calcBtn, body[data-calculator-slug="sip-calculator"] #calcBtn, body[data-calculator-slug="macro-calculator"] #calcBtn, body[data-calculator-slug="bmi-calculator"] #calcBtn, body[data-calculator-slug="personal-loan-calculator"] #calcBtn, body[data-calculator-slug="mortgage-payment-calculator"] #clearBtn, body[data-calculator-slug="mortgage-payment-on-500k-house"] #clearBtn, body[data-calculator-slug="retirement-calculator"] #clearBtn, body[data-calculator-slug="compound-interest-calculator"] #clearBtn, body[data-calculator-slug="tdee-calorie-calculator"] #clearBtn, body[data-calculator-slug="401k-calculator"] #clearBtn, body[data-calculator-slug="margin-calculator"] #clearBtn, body[data-calculator-slug="sip-calculator"] #clearBtn, body[data-calculator-slug="macro-calculator"] #clearBtn, body[data-calculator-slug="bmi-calculator"] #clearBtn, body[data-calculator-slug="personal-loan-calculator"] #clearBtn, body[data-calculator-slug="mortgage-payment-calculator"] .btn, body[data-calculator-slug="mortgage-payment-on-500k-house"] .btn, body[data-calculator-slug="retirement-calculator"] .btn, body[data-calculator-slug="compound-interest-calculator"] .btn, body[data-calculator-slug="tdee-calorie-calculator"] .btn, body[data-calculator-slug="401k-calculator"] .btn, body[data-calculator-slug="margin-calculator"] .btn, body[data-calculator-slug="sip-calculator"] .btn, body[data-calculator-slug="macro-calculator"] .btn, body[data-calculator-slug="bmi-calculator"] .btn, body[data-calculator-slug="personal-loan-calculator"] .btn, body[data-calculator-slug="mortgage-payment-calculator"] button, body[data-calculator-slug="mortgage-payment-on-500k-house"] button, body[data-calculator-slug="retirement-calculator"] button, body[data-calculator-slug="compound-interest-calculator"] button, body[data-calculator-slug="tdee-calorie-calculator"] button, body[data-calculator-slug="401k-calculator"] button, body[data-calculator-slug="margin-calculator"] button, body[data-calculator-slug="sip-calculator"] button, body[data-calculator-slug="macro-calculator"] button, body[data-calculator-slug="bmi-calculator"] button, body[data-calculator-slug="personal-loan-calculator"] button{ text-align: center; justify-content: center; }
+
+
+body[data-calculator-slug="bmi-calculator"] #calcBtn, body[data-calculator-slug="bmi-calculator"] #clearBtn, body[data-calculator-slug="bmi-calculator"] .btn, body[data-calculator-slug="bmi-calculator"] button{ text-align: center; justify-content: center; }
+
+
+body[data-calculator-slug="personal-loan-calculator"] #calcBtn, body[data-calculator-slug="personal-loan-calculator"] #clearBtn, body[data-calculator-slug="personal-loan-calculator"] .btn, body[data-calculator-slug="personal-loan-calculator"] button{ text-align: center; justify-content: center; }
+
+
+body[data-calculator-slug="mortgage-payment-calculator"] [data-cta-location="mini_bar"], body[data-calculator-slug="mortgage-payment-on-500k-house"] [data-cta-location="mini_bar"], body[data-calculator-slug="retirement-calculator"] [data-cta-location="mini_bar"], body[data-calculator-slug="compound-interest-calculator"] [data-cta-location="mini_bar"], body[data-calculator-slug="tdee-calorie-calculator"] [data-cta-location="mini_bar"], body[data-calculator-slug="401k-calculator"] [data-cta-location="mini_bar"], body[data-calculator-slug="margin-calculator"] [data-cta-location="mini_bar"], body[data-calculator-slug="sip-calculator"] [data-cta-location="mini_bar"], body[data-calculator-slug="macro-calculator"] [data-cta-location="mini_bar"], body[data-calculator-slug="bmi-calculator"] [data-cta-location="mini_bar"], body[data-calculator-slug="personal-loan-calculator"] [data-cta-location="mini_bar"]{ min-height: 44px; display: inline-flex; align-items: center; }
+body[data-calculator-slug="mortgage-payment-calculator"] #fqCalcEmbedBtn, body[data-calculator-slug="mortgage-payment-on-500k-house"] #fqCalcEmbedBtn, body[data-calculator-slug="retirement-calculator"] #fqCalcEmbedBtn, body[data-calculator-slug="compound-interest-calculator"] #fqCalcEmbedBtn, body[data-calculator-slug="tdee-calorie-calculator"] #fqCalcEmbedBtn, body[data-calculator-slug="401k-calculator"] #fqCalcEmbedBtn, body[data-calculator-slug="margin-calculator"] #fqCalcEmbedBtn, body[data-calculator-slug="sip-calculator"] #fqCalcEmbedBtn, body[data-calculator-slug="macro-calculator"] #fqCalcEmbedBtn, body[data-calculator-slug="bmi-calculator"] #fqCalcEmbedBtn, body[data-calculator-slug="personal-loan-calculator"] #fqCalcEmbedBtn{ min-height: 48px; display: inline-flex; align-items: center; }
+body[data-calculator-slug="mortgage-payment-calculator"] #fqCalcEmbedCopyBtn, body[data-calculator-slug="mortgage-payment-on-500k-house"] #fqCalcEmbedCopyBtn, body[data-calculator-slug="retirement-calculator"] #fqCalcEmbedCopyBtn, body[data-calculator-slug="compound-interest-calculator"] #fqCalcEmbedCopyBtn, body[data-calculator-slug="tdee-calorie-calculator"] #fqCalcEmbedCopyBtn, body[data-calculator-slug="401k-calculator"] #fqCalcEmbedCopyBtn, body[data-calculator-slug="margin-calculator"] #fqCalcEmbedCopyBtn, body[data-calculator-slug="sip-calculator"] #fqCalcEmbedCopyBtn, body[data-calculator-slug="macro-calculator"] #fqCalcEmbedCopyBtn, body[data-calculator-slug="bmi-calculator"] #fqCalcEmbedCopyBtn, body[data-calculator-slug="personal-loan-calculator"] #fqCalcEmbedCopyBtn{ min-height: 44px; }
+body[data-calculator-slug="mortgage-payment-calculator"] #fqCalcEmbedClose, body[data-calculator-slug="mortgage-payment-on-500k-house"] #fqCalcEmbedClose, body[data-calculator-slug="retirement-calculator"] #fqCalcEmbedClose, body[data-calculator-slug="compound-interest-calculator"] #fqCalcEmbedClose, body[data-calculator-slug="tdee-calorie-calculator"] #fqCalcEmbedClose, body[data-calculator-slug="401k-calculator"] #fqCalcEmbedClose, body[data-calculator-slug="margin-calculator"] #fqCalcEmbedClose, body[data-calculator-slug="sip-calculator"] #fqCalcEmbedClose, body[data-calculator-slug="macro-calculator"] #fqCalcEmbedClose, body[data-calculator-slug="bmi-calculator"] #fqCalcEmbedClose, body[data-calculator-slug="personal-loan-calculator"] #fqCalcEmbedClose{ min-height: 44px; min-width: 44px; }
+body[data-calculator-slug="mortgage-payment-calculator"] .share-btns, body[data-calculator-slug="mortgage-payment-on-500k-house"] .share-btns, body[data-calculator-slug="retirement-calculator"] .share-btns, body[data-calculator-slug="compound-interest-calculator"] .share-btns, body[data-calculator-slug="tdee-calorie-calculator"] .share-btns, body[data-calculator-slug="401k-calculator"] .share-btns, body[data-calculator-slug="margin-calculator"] .share-btns, body[data-calculator-slug="sip-calculator"] .share-btns, body[data-calculator-slug="macro-calculator"] .share-btns, body[data-calculator-slug="bmi-calculator"] .share-btns, body[data-calculator-slug="personal-loan-calculator"] .share-btns{ gap: 12px; }
+
+body[data-calculator-slug="mortgage-payment-calculator"] #fqEmailPdfInput, body[data-calculator-slug="mortgage-payment-on-500k-house"] #fqEmailPdfInput, body[data-calculator-slug="retirement-calculator"] #fqEmailPdfInput, body[data-calculator-slug="compound-interest-calculator"] #fqEmailPdfInput, body[data-calculator-slug="tdee-calorie-calculator"] #fqEmailPdfInput, body[data-calculator-slug="401k-calculator"] #fqEmailPdfInput, body[data-calculator-slug="margin-calculator"] #fqEmailPdfInput, body[data-calculator-slug="sip-calculator"] #fqEmailPdfInput, body[data-calculator-slug="macro-calculator"] #fqEmailPdfInput, body[data-calculator-slug="bmi-calculator"] #fqEmailPdfInput, body[data-calculator-slug="personal-loan-calculator"] #fqEmailPdfInput{ min-height: 44px; border-color: #64748b !important; border-width: 1.5px !important; }
+body[data-calculator-slug="mortgage-payment-calculator"] .modal input[type="text"], body[data-calculator-slug="mortgage-payment-on-500k-house"] .modal input[type="text"], body[data-calculator-slug="retirement-calculator"] .modal input[type="text"], body[data-calculator-slug="compound-interest-calculator"] .modal input[type="text"], body[data-calculator-slug="tdee-calorie-calculator"] .modal input[type="text"], body[data-calculator-slug="401k-calculator"] .modal input[type="text"], body[data-calculator-slug="margin-calculator"] .modal input[type="text"], body[data-calculator-slug="sip-calculator"] .modal input[type="text"], body[data-calculator-slug="macro-calculator"] .modal input[type="text"], body[data-calculator-slug="bmi-calculator"] .modal input[type="text"], body[data-calculator-slug="personal-loan-calculator"] .modal input[type="text"]{ min-height: 44px; border: 1.5px solid #64748b; }
+
+@media (prefers-reduced-motion: reduce) {
+  body[data-calculator-slug="mortgage-payment-calculator"] .fq-minibar, body[data-calculator-slug="mortgage-payment-on-500k-house"] .fq-minibar, body[data-calculator-slug="retirement-calculator"] .fq-minibar, body[data-calculator-slug="compound-interest-calculator"] .fq-minibar, body[data-calculator-slug="tdee-calorie-calculator"] .fq-minibar, body[data-calculator-slug="401k-calculator"] .fq-minibar, body[data-calculator-slug="margin-calculator"] .fq-minibar, body[data-calculator-slug="sip-calculator"] .fq-minibar, body[data-calculator-slug="macro-calculator"] .fq-minibar, body[data-calculator-slug="bmi-calculator"] .fq-minibar, body[data-calculator-slug="personal-loan-calculator"] .fq-minibar{ transition: none; }
+}
+
+body[data-calculator-slug="mortgage-payment-calculator"] .modal, body[data-calculator-slug="mortgage-payment-on-500k-house"] .modal, body[data-calculator-slug="retirement-calculator"] .modal, body[data-calculator-slug="compound-interest-calculator"] .modal, body[data-calculator-slug="tdee-calorie-calculator"] .modal, body[data-calculator-slug="401k-calculator"] .modal, body[data-calculator-slug="margin-calculator"] .modal, body[data-calculator-slug="sip-calculator"] .modal, body[data-calculator-slug="macro-calculator"] .modal, body[data-calculator-slug="bmi-calculator"] .modal, body[data-calculator-slug="personal-loan-calculator"] .modal{ box-sizing: border-box; }
+
+.explainer, .faq, .fq-funnel, .niche-section, .viral-bar, .aff-slot, .site-footer{ content-visibility: auto; contain-intrinsic-size: auto 600px; }
+
+.niche-section{ contain-intrinsic-size: auto 1100px; }
+
+.fq-rate-star:focus-visible{outline:3px solid #157a13;outline-offset:2px;}
+.fq-rate-star:disabled{cursor:default;}
+
+
+.cky-btn-revisit-wrapper{position:fixed !important;bottom:12px !important;left:12px !important;top:auto !important;right:auto !important;width:44px !important;height:44px !important;border-radius:50% !important;background:#0056a7 !important;display:flex !important;align-items:center !important;justify-content:center !important;z-index:999999 !important;cursor:pointer !important;box-shadow:0 2px 10px rgba(0,0,0,.25) !important;overflow:hidden !important}
+.cky-btn-revisit-wrapper.cky-revisit-hide{display:none !important}
+.cky-btn-revisit-wrapper .cky-btn-revisit{display:flex !important;align-items:center !important;justify-content:center !important;width:100% !important;height:100% !important;min-width:0 !important;min-height:0 !important;margin:0 !important;padding:0 !important;background:transparent !important;border:0 !important;cursor:pointer !important}
+.cky-btn-revisit-wrapper .cky-btn-revisit img{display:none !important}
+.cky-btn-revisit-wrapper .cky-btn-revisit::before{content:"";display:block;width:26px;height:26px;background:url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2036%2036%22%3E%3Ccircle%20cx=%2217%22%20cy=%2219%22%20r=%2215%22%20fill=%22#fff%22/%3E%3Ccircle%20cx=%2230%22%20cy=%226%22%20r=%227%22%20fill=%22#0056a7%22/%3E%3Ccircle%20cx=%2212%22%20cy=%2214%22%20r=%222.4%22%20fill=%22#0056a7%22/%3E%3Ccircle%20cx=%2222%22%20cy=%2212%22%20r=%221.9%22%20fill=%22#0056a7%22/%3E%3Ccircle%20cx=%2223%22%20cy=%2223%22%20r=%222.4%22%20fill=%22#0056a7%22/%3E%3Ccircle%20cx=%2212%22%20cy=%2223%22%20r=%221.9%22%20fill=%22#0056a7%22/%3E%3C/svg%3E") center/contain no-repeat}
+
+.cky-hide{display:none !important}
+.cky-consent-container{position:fixed !important;bottom:0 !important;left:0 !important}
+.cky-modal{position:fixed !important;top:50% !important;left:50% !important;transform:translate(-50%,100%) !important;visibility:hidden !important;z-index:999999999 !important;max-width:calc(100% - 16px) !important}
+.cky-modal.cky-modal-open{transform:translate(-50%,-50%) !important;visibility:visible !important}
+
+body[data-calculator-slug="height-calculator"] .calc-form input, body[data-calculator-slug="heloc-calculator"] .calc-form input, body[data-calculator-slug="lcm-calculator"] .calc-form input, body[data-calculator-slug="height-calculator"] .calc-form select, body[data-calculator-slug="heloc-calculator"] .calc-form select, body[data-calculator-slug="lcm-calculator"] .calc-form select{ min-height: 48px; padding: 10px 12px; font-size: 16px; border: 1.5px solid #64748b; border-radius: 8px; }
+body[data-calculator-slug="height-calculator"] .calc-btn, body[data-calculator-slug="heloc-calculator"] .calc-btn, body[data-calculator-slug="lcm-calculator"] .calc-btn{ min-height: 44px; padding: 12px 16px; }
+body[data-calculator-slug="height-calculator"] #fqCalcEmbedBtn, body[data-calculator-slug="heloc-calculator"] #fqCalcEmbedBtn, body[data-calculator-slug="lcm-calculator"] #fqCalcEmbedBtn, body[data-calculator-slug="height-calculator"] #fqEmbedBtn, body[data-calculator-slug="heloc-calculator"] #fqEmbedBtn, body[data-calculator-slug="lcm-calculator"] #fqEmbedBtn{ min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
+
+
+.fq-dir-grid{display:grid;grid-template-columns:1fr;gap:16px}
+@media (min-width:768px){.fq-dir-grid{grid-template-columns:repeat(3,1fr)}}
+.fq-dir-card{background:#fff;border:1px solid #E2E8F0;border-radius:12px;overflow:hidden}
+.fq-dir-card-link{display:block;padding:18px;text-decoration:none;color:inherit;height:100%;box-sizing:border-box}
+.fq-dir-tag{display:inline-block;background:#F1F5F9;color:#475569;font-size:.75rem;font-weight:600;padding:3px 8px;border-radius:9999px;margin-bottom:10px}
+.fq-dir-title{display:block;font-weight:700;color:#0F172A;font-size:1.05rem;margin-bottom:6px}
+.fq-dir-blurb{display:block;color:#475569;font-size:.92rem;line-height:1.5;margin-bottom:12px}
+.fq-dir-open{color:#059669;font-weight:700;font-size:.92rem}
+
+/* simple calculator pages */
+.calc-intro { max-width: 760px; color: #444; }
+.calc-form { width: 100%; max-width: 560px; border-collapse: collapse; margin: 14px 0; }
+.calc-form td { padding: 7px 8px; border-bottom: 1px solid #eee; vertical-align: middle; }
+.calc-form td:first-child { width: 46%; }
+.calc-form input, .calc-form select, .calc-form textarea { width: 100%; padding: 8px 10px; font-size: 15px; border: 1px solid #999; border-radius: 0; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif; }
+
+
+.calc-results { margin: 18px 0; padding: 14px 16px; background: #f7f7f7; border: 1px solid #ddd; max-width: 560px; }
+.calc-results:empty { display: none; }
+.res-line { font-size: 16px; padding: 4px 0; }
+.res-line b { font-size: 18px; }
+.calc-results table { border-collapse: collapse; margin-top: 10px; width: 100%; font-size: 14px; }
+.calc-results td, .calc-results th { border: 1px solid #ddd; padding: 5px 8px; text-align: right; }
+.calc-results th { background: #e8eef5; text-align: center; }
+.calc-results table tr.res-extra { display: none; }
+.calc-results table.expanded tr.res-extra { display: table-row; }
+.res-toggle { margin: 8px 0 4px; }
+.explainer { max-width: 760px; color: #444; }
+.cat-links { margin: 10px 0; font-size: 14px; }
+.cat-links a { margin-right: 14px; }
+.explainer h2 { font-size: 17px; color: #222; }
+.sci-display { background: #fff; border: 1px solid #999; padding: 10px 12px; font-size: 24px; text-align: right; min-height: 30px; overflow: hidden; white-space: nowrap; max-width: 560px; margin: 14px 0 10px; }
+.sci-keys { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; max-width: 560px; margin-bottom: 10px; }
+.sci-keys button { padding: 12px 0; font-size: 16px; border: 1px solid #999; background: #fff; cursor: pointer; border-radius: 0; }
+.sci-keys button:hover { background: #eee; }
+.sci-keys button.fn { background: #e8eef5; }
+
+/* side-by-side calculator layout (Viberank D-i): inputs + results in two
+   columns on wide screens, stacked on mobile. Pure CSS (grid + media
+   query), so no layout shift: results are filled before first paint. */
+.calc-side-by-side { display: block; }
+@media (min-width: 900px) {
+  .calc-side-by-side { display: grid; grid-template-columns: minmax(0, 560px) minmax(0, 1fr); gap: 8px 28px; align-items: start; }
+  .calc-side-by-side .calc-form { max-width: none; }
+  .calc-side-by-side .calc-results { max-width: none; }
+}
+/* progressive disclosure (Viberank B): extras render in the HTML for SEO
+   but stay hidden until the section is expanded / linked through. */
+.calc-list li.calc-extra { display: none; }
+.cat-section.show-all .calc-list li.calc-extra { display: list-item; }
+.cat-view-all { margin: 10px 0 0; font-size: 14px; }
+.niche-list li.niche-extra { display: none; }
+.niche-list.expanded li.niche-extra { display: list-item; }
+.show-all-btn { margin: 12px 0 4px; }
+/* White-label embed: center the calculator content (embed mode only).
+   The embed script sets data-embed="white-label" on <html> after a valid
+   key. Normal (non-embed) pages keep their left-aligned layout.
+   NOTE: at >=900px the form/results sit in a 2-column grid
+   (.calc-side-by-side) where margin auto cannot move them — each item
+   fills its grid area, so there is no free space for auto margins to
+   absorb. Embed mode must collapse the grid to a stacked block first,
+   then center each child (the form incl. its buttons, and the results)
+   as a unit. */
+html[data-embed="white-label"] main.wrap .calc-title,
+html[data-embed="white-label"] main.wrap .calc-intro { text-align: center; }
+html[data-embed="white-label"] main.wrap .calc-intro { margin-left: auto; margin-right: auto; }
+html[data-embed="white-label"] .calc-form,
+html[data-embed="white-label"] .calc-results { margin-left: auto; margin-right: auto; }
+html[data-embed="white-label"] .sci-display,
+html[data-embed="white-label"] .sci-keys { margin-left: auto; margin-right: auto; }
+@media (min-width: 900px) {
+  html[data-embed="white-label"] .calc-side-by-side { display: block; }
+}
+html[data-embed="white-label"] .calc-side-by-side > * { max-width: 560px; margin-left: auto; margin-right: auto; }
+
+/* affiliate cards (simple pages) */
+.aff-slot:empty{display:none}
+.affiliate-card{background:linear-gradient(135deg,#fdf6e3,#fbf3d9);border:1px solid #d9a441;border-radius:14px;padding:18px 20px;margin:22px 0 14px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.aff-badge{display:inline-block;background:#199D17;color:#ffffff;font-size:.7rem;font-weight:800;text-transform:uppercase;padding:3px 9px;border-radius:99px;margin-bottom:5px}
+.aff-title{font-size:1.05rem;font-weight:800;margin-bottom:3px;color:#0F172A}
+.aff-desc{font-size:.85rem;color:#2f3f56;max-width:580px}
+.affiliate-card .btn,.provider-row .btn,.zip-form .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:11px 18px;border-radius:10px;font-weight:700;font-size:.9rem;cursor:pointer;border:1px solid transparent;text-decoration:none;white-space:nowrap}
+.affiliate-card .btn-emerald,.provider-row .btn-emerald{background:#059669;color:#ffffff}
+.affiliate-card .btn-emerald:hover,.provider-row .btn-emerald:hover{background:#047857}
+.ftc-inline-notice{background:#f1f5f9;border:1px solid #cbd5e1;border-left:3px solid #059669;border-radius:9px;padding:8px 13px;margin-bottom:14px;font-size:.76rem;color:#475569;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.ftc-inline-notice a{color:#059669;font-weight:600;text-decoration:underline}
+.provider-matrix-card{background:#fff;border:1px solid #cbd5e1;border-radius:16px;padding:20px 22px;margin:22px 0;box-shadow:0 10px 25px -5px rgba(15,23,42,.08)}
+.matrix-header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.matrix-eyebrow{font-size:.74rem;font-weight:800;color:#059669;text-transform:uppercase}
+.provider-matrix-card h2{font-size:1.08rem;font-weight:800;color:#0F172A}
+.sponsor-badge-link{font-size:.75rem;font-weight:700;color:#059669;background:rgba(242,193,78,.16);border:1px dashed rgba(5,150,105,.45);padding:4px 10px;border-radius:99px;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.provider-list{display:flex;flex-direction:column;gap:10px}
+.provider-row{display:grid;grid-template-columns:165px 1fr auto;align-items:center;gap:14px;padding:13px 15px;background:#f1f5f9;border:1px solid #cbd5e1;border-radius:12px}
+.provider-rank{font-size:.7rem;font-weight:800;text-transform:uppercase;color:#059669;display:block}
+.provider-name{font-weight:800;font-size:.96rem;color:#0F172A}
+.provider-rating{font-size:.78rem;color:#059669;font-weight:700}
+.provider-highlight{font-size:.85rem;color:#2f3f56}
+@media(max-width:720px){.provider-row{grid-template-columns:1fr}}
+.zip-lead-box{background:linear-gradient(135deg,rgba(242,193,78,.16),rgba(242,193,78,.1));border:1px solid #059669;border-radius:13px;padding:15px 18px;margin:14px 0 18px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.zip-lead-title{font-size:.96rem;color:#0F172A}
+.zip-lead-sub{font-size:.8rem;color:#2f3f56}
+.zip-lead-note{font-size:.71rem;color:#475569;margin-top:3px}
+.zip-form{display:flex;gap:8px;align-items:center}
+.zip-lead-input{width:135px;padding:9px 12px;border:1px solid #94a3b8;border-radius:10px;font-size:.93rem;font-weight:600}
+.zip-form .btn-primary{background:#059669;color:#ffffff}
+.zip-form .btn-primary:hover{background:#047857}
+
+/* all-calculators button (homepage) */
+.home-all-btn{text-align:center;margin:6px 0 16px}
+.home-all-btn a{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:14px 28px;border-radius:12px;background:#157a13;color:#ffffff;font-weight:800;font-size:1.05rem;text-decoration:none;box-shadow:0 10px 25px -5px rgba(15,23,42,.18)}
+.home-all-btn a:hover{background:#0f7010}
+/* FAQ section (landing pages) */
+.faq{margin:26px 0 8px}
+.faq h2{font-size:19px;margin-bottom:12px}
+.faq-item{margin-bottom:14px}
+.faq-item h3{font-size:15px;margin-bottom:4px}
+.faq-item p{font-size:14.5px;line-height:1.55}
+
+/* FigureQuick Phase 2 (2026-11-30) - M1 44px touch targets, M2 16px form fields, M3 sticky mobile result bar, M4/M6 wide-table tightening. Palette #0F172A + #059669 only. */
+input,select,textarea{font-size:16px !important}
+#siteHeader a,header.site-header a,#siteFooter nav a,footer.site-footer>.wrap>a,.back-link,.fq-crumbs a,.breadcrumb a,#guideToc a,.legal-toc a{min-height:44px;display:inline-flex;align-items:center}
+details>summary{min-height:44px;padding:10px 0;box-sizing:border-box}
+#fqMobileResultBar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#0F172A;color:#fff;align-items:center;gap:12px;padding:10px 12px;box-shadow:0 -4px 16px rgba(15,23,42,.25)}
+#fqMobileResultBar .fq-bar-text{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.3}
+#fqBarLabel{font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#A7F3D0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#fqBarValue{font-size:17px;font-weight:800;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#fqBarJump{flex:none;min-height:44px;min-width:44px;padding:0 16px;border:0;border-radius:8px;background:#059669;color:#fff;font-weight:700;font-size:14px;cursor:pointer}
+@media (max-width:768px){#fqMobileResultBar.fq-bar-visible{display:flex}}
+body.embed-mode #fqMobileResultBar{display:none !important}
+.fq-table-hint{display:none;font-size:12px;color:#64748b;text-align:right;padding:2px 4px 6px}
+.fq-table-hint.fq-show{display:block}
+@media (max-width:640px){.overflow-x-auto table th,.overflow-x-auto table td,#guideSections table th,#guideSections table td{padding:8px 6px;font-size:14px}}
+
+/* FigureQuick Phase 2 M1 follow-up (2026-11-30) - footer disclaimer inline links ("Methodology") measure >=44px without breaking paragraph flow: inline-block + 15px vertical padding, offset by negative margins. */
+#siteFooter p a,footer.site-footer p a{display:inline-block;padding:15px 2px;margin:-15px 0}

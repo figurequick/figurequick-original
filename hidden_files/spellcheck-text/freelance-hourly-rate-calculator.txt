@@ -1,0 +1,66 @@
+Freelance Hourly Rate Calculator (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Freelance Hourly Rate Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/freelance-hourly-rate-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Freelance & Gig Work Calculators
+Freelance Hourly Rate Calculator
+Use this free freelance hourly rate calculator to find the exact hourly rate and 8-hour day rate you need to hit your target take-home income after taxes, overhead, and unpaid time off. Enter your income goal and billable hours to see your minimum rate. Enter your numbers below and the calculator shows your minimum billable hourly rate instantly.
+Target Annual Take-Home Pay (After Tax) ($) Working Weeks Per Year (wks) True Billable Hours Per Week (hrs) Monthly Business Overhead & Health Ins ($) Combined Self-Employment + Income Tax (%)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/freelance-hourly-rate-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. 1099 vs W-2 Calculator Gig Driver Profit Calculator Reverse Client Invoice Fee Calculator PayPal Fee Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Freelance & Gig Work Calculators The Complete Guide to Freelance Income: Fees, Invoicing, and Getting Paid Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → 1099 vs W-2 Calculator Compare a W-2 salary package against a 1099 hourly rate, after taxes, benefits, and time off. Open Related Calculator → PayPal Fee Calculator Work out PayPal’s cut on every Goods & Services payment or invoice before you send it. Open Related Calculator → Reverse Client Invoice Fee Calculator Enter the amount you want to keep — this works out the gross invoice to charge so the processing fee comes out of your client, not your pocket. Open Related Calculator → Timesheet Calculator Add up weekly hours and work out gross pay with overtime. Open Related Calculator → PayPal vs Square Invoice Fee Calculator Compare PayPal invoicing fees against Square on the same invoice, including international and currency-conversion costs. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+A freelancer's rate has to cover three things the salary never shows: taxes, overhead, and unpaid time. The formula is Minimum Hourly Rate = [(Target Net Income / (1 − Tax Rate)) + Annual Business Overhead] / (Working Weeks × Billable Hours/Week). Dividing by (1 − tax rate) grosses the take-home target up to the pre-tax earnings needed, overhead is added on top, and the total is spread over the hours that are actually billable.
+The billable-hours number is where most people underprice themselves. Only the hours a client pays for count — admin, sales calls, invoicing, and learning do not — so 28 billable hours a week across 48 working weeks is 1,344 hours a year, not 2,080. Charging a salary-equivalent hourly rate against that smaller base guarantees a shortfall.
+Use the day rate for project quotes: it is simply the hourly rate times 8, and it keeps small scope creep from quietly eating the margin. Re-run the numbers whenever the tax rate or overhead changes, and treat the rate as a floor — the minimum that keeps the lights on — not the price for premium work.
+Example: To take home $100,000 a year working 48 weeks at 28 billable hours a week, with $650 a month in overhead and a 28% combined tax rate entered, you need a minimum billable rate of $109.14 per hour — $873.15 per day, or $146,688.89 in gross annual billings.
+Worked example: With the target annual take-home pay (after tax) of $100,000, the working weeks per year (wks) of 48, the true billable hours per week (hrs) of 28, the monthly business overhead & health ins of $650 and the combined self-employment + income tax of 28%, the minimum billable hourly rate is $109.14/hr.
+Frequently asked questions
+How is my minimum hourly rate calculated? The freelance hourly rate calculator finds your minimum hourly rate as [(target net income divided by (1 minus tax rate)) plus annual business overhead] divided by (working weeks times billable hours per week). Dividing by (1 minus tax rate) grosses the take-home target up to the pre-tax earnings needed.
+Why are billable hours lower than a full work week? Only the hours a client pays for count: admin, sales calls, invoicing, and learning do not. 28 billable hours a week across 48 working weeks is 1,344 hours a year, not 2,080, so charging a salary-equivalent rate against that smaller base guarantees a shortfall.
+What is the day rate for? Use the day rate for project quotes: it is simply the hourly rate times 8, and it keeps small scope creep from quietly eating the margin. Treat the rate as a floor, not the price for premium work.
+How do I calculate my freelance hourly rate? Enter the target annual take-home pay, working weeks per year, true billable hours per week, monthly business overhead & health insurance, and combined self-employment + income tax, then click Calculate. The calculator shows your minimum billable hourly rate, full day rate (8 hrs), and gross annual billings needed.
+How do I calculate my self employment hourly rate? Enter the target annual take-home pay, working weeks per year, true billable hours per week, monthly business overhead & health insurance, and combined self-employment + income tax, then click Calculate. The calculator shows your minimum billable hourly rate, full day rate (8 hrs), and gross annual billings needed.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Freelance & Gig Work Calculators 1099 vs W-2 Calculator Gig Driver Profit Calculator Reverse Client Invoice Fee Calculator PayPal Fee Calculator PayPal vs Square Invoice Fee Calculator Timesheet Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

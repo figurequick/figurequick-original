@@ -1,0 +1,68 @@
+Mileage Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Mileage Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/mileage-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Auto Loan & Lease Calculators
+Mileage Calculator
+Use this free mileage calculator to work out a trip mileage reimbursement from the miles driven and your per-mile rate. Enter the rate that applies to your trip and the calculator shows the reimbursement amount. Enter your numbers below and the calculator shows your miles driven instantly.
+Miles Driven Reimbursement Rate ($/mile)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/mileage-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Car Lease vs Buy Calculator Auto Refinance Calculator Auto Lease Payment Calculator Boat Loan Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Auto Loan & Lease Calculators The Complete Guide to Auto Loans, Leases, and Car Costs Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Gas Mileage Calculator Work out your miles per gallon and what that fuel cost. Open Related Calculator → Fuel Cost Calculator Work out how much fuel a trip needs and what it will cost. Open Related Calculator → Tire Size Calculator Compare two tire sizes and see how the change affects your speedometer. Open Related Calculator → Auto Lease Payment Calculator Work out your monthly lease payment and see the depreciation and finance fees behind it. Open Related Calculator → Auto Refinance Calculator See how much refinancing your car loan saves each month and in total interest. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+A mileage reimbursement is miles times the per-mile rate: amount = miles × rate. At a rate of $0.70 per mile, a 100-mile trip reimburses $70.00. The rate is yours to enter — the default of $0.70 is only a starting point, so replace it with the rate your employer, client, or tax situation calls for.
+Count only the miles the trip actually covers, and keep the route consistent: use the odometer readings at the start and end of the trip rather than estimating from a map, since detours and parking add up. Round-trip mileage is the one-way distance doubled, not two separate entries.
+Log each trip as you go — date, purpose, start and end readings, and the rate used — instead of reconstructing it at the end of the month. A short written log is what turns a calculator result into a reimbursement claim you can actually submit.
+Example: Driving 100 miles at a reimbursement rate of $0.70 per mile gives a reimbursement of $70.00.
+Worked example: With the miles driven of 100 and the reimbursement rate ($/mile) of 0.7, the miles driven is 100 miles.
+Frequently asked questions
+How do I calculate a mileage reimbursement? Enter the miles driven and the reimbursement rate per mile, then click Calculate. The reimbursement amount is miles times the rate.
+What per-mile rate should I enter? Enter the rate that applies to your trip, such as the rate your employer or client uses. The calculator's default of $0.70 per mile is only a starting point, so replace it with your own rate.
+Should I count round-trip miles in the mileage calculator? Yes. Count the full distance the trip covers, using the odometer readings at the start and end of the trip. A round trip is the one-way distance doubled.
+How do I calculate my mileage distances? Enter the miles driven and reimbursement rate, then click Calculate. The calculator shows your miles driven, and reimbursement amount. Round-trip mileage is the one-way distance doubled, not two separate entries.
+How do I calculate my driving mileage? Enter the miles driven and reimbursement rate, then click Calculate. The calculator shows your miles driven, and reimbursement amount. Example: Driving 100 miles at a reimbursement rate of $0.70 per mile gives a reimbursement of $70.00.
+How do I calculate my mileage and time? Enter the miles driven and reimbursement rate, then click Calculate. The calculator shows your miles driven, and reimbursement amount. A mileage reimbursement is miles times the per-mile rate: amount = miles × rate.
+How do I calculate my mileage rate? Enter the miles driven and reimbursement rate, then click Calculate. The calculator shows your miles driven, and reimbursement amount. Work out a trip mileage reimbursement from the miles driven and your per-mile rate — enter the rate that applies to your trip.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Auto Loan & Lease Calculators Car Lease vs Buy Calculator Auto Refinance Calculator Auto Lease Payment Calculator Boat Loan Calculator Cash-Back or Low-Interest Calculator Fuel Cost Calculator Gas Mileage Calculator Horsepower Calculator Tire Size Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

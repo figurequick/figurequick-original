@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Consent Mode default v2 (2026-11-26): region-aware. EEA + UK + Switzerland default to denied until the visitor opts in via the CookieYes banner; all other regions (including the US) default analytics_storage to granted so Clarity/GA4 fire without a banner click. Must run BEFORE the CookieYes script and before GTM loads. CookieYes (Support GCM ON) pushes consent updates when the visitor saves a choice. -->
+<script>
+/* __fqNonEeaConsent (2026-11-26): fail-closed default, false (EEA/denied). fq-track.js derives the region-based default from google_tag_data.ics.entries.analytics_storage.default and sets this to true only when analytics_storage defaults to granted (non-EEA/US). */
+window.__fqNonEeaConsent = false;
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  'ad_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied',
+  'analytics_storage': 'denied',
+  'functionality_storage': 'denied',
+  'personalization_storage': 'denied',
+  'security_storage': 'granted',
+  'region': ['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IS', 'IE', 'IT', 'LV', 'LI', 'LT', 'LU', 'MT', 'NL', 'NO', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'GB', 'CH'],
+  'wait_for_update': 500
+});
+gtag('consent', 'default', {
+  'ad_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied',
+  'analytics_storage': 'granted',
+  'functionality_storage': 'denied',
+  'personalization_storage': 'denied',
+  'security_storage': 'granted',
+  'wait_for_update': 500
+});
+</script>
+<!-- CookieYes + GTM + fq-track.js load via the deferred __fq3p loader below (first interaction, idle-after-load, or 2.5s fallback — whichever is first). Do NOT re-add a blocking CookieYes tag here; the consent-mode default above must stay first. -->
+<script>
+gtag('js', new Date());
+/* Deferred third-party loader (2026-11-26, CLS/PSI fix): GTM, AdSense, Impact, fq-track.js and CookieYes load on WHICHEVER happens first — (1) first user interaction (pointerdown, keydown, scroll, touchstart), (2) requestIdleCallback (timeout 2000) or window load + 300ms, or (3) a hard setTimeout(..., 2500) fallback, so analytics + consent still fire on a zero-interaction bounce visit. __fq3pDone guards against double-fire. Early events are not lost: before fq-track.js loads, the wiring pushes them straight to window.dataLayer (see __fqCalcPush / fqPush fallbacks), which GTM reads when it loads. */
+var __fq3pDone=false;
+function __fq3p(){if(__fq3pDone)return;__fq3pDone=true;var d=document;function l(u,c,i){var e=d.createElement('script');e.async=true;if(c){e.crossOrigin='anonymous';}if(i){e.id=i;}e.src=u;d.head.appendChild(e);}l('https://www.googletagmanager.com/gtm.js?id=GTM-57RTCVQ8');(function(i,m,p,a,c,t){c.ire_o=p;c[p]=c[p]||function(){(c[p].a=c[p].a||[]).push(arguments)};t=a.createElement(m);var z=a.getElementsByTagName(m)[0];t.async=1;t.src=i;z.parentNode.insertBefore(t,z)})('https://utt.impactcdn.com/P-A8221146-2dc5-46b4-b42e-a333a88e89c01.js','script','impactStat',document,window);impactStat('transformLinks');impactStat('trackImpression');l('/fq-track.js');l('https://cdn-cookieyes.com/client_data/1d42639e3e13cef549bd6cfd43e3048a/script.js',0,'cookieyes');}
+if(window.addEventListener){['pointerdown','keydown','scroll','touchstart'].forEach(function(ev){window.addEventListener(ev,function(){__fq3p();},{once:true,passive:true});});}
+if('requestIdleCallback' in window){requestIdleCallback(__fq3p,{timeout:2000});}else if(window.addEventListener){window.addEventListener('load',function(){setTimeout(__fq3p,300);});}else{__fq3p();}
+setTimeout(__fq3p,2500);
+</script>
+<!-- FigureQuick funnel tracking (Part 1, 2026-11-26): shared tracker lives at the site root — do NOT create a second copy under js/. -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact FigureQuick — Support, Billing & Embeds | FigureQuick</title>
+<meta name="description" content="Contact FigureQuick for support, Pro billing questions, white-label calculator embeds ($29/mo Professional or $79/mo Agency), or sponsorships.">
+<link rel="canonical" href="https://figurequick.com/contact.html" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Contact Us | FigureQuick" />
+<meta property="og:description" content="Contact FigureQuick with a question, billing issue, business embed inquiry, advertising request, or feedback. We read every message and reply as quickly as we can." />
+<meta property="og:url" content="https://figurequick.com/contact.html" />
+<meta property="og:image" content="https://figurequick.com/og-image.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/styles.min.css?v=20261128">
+<style>
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif; }
+  /* 44px touch-target floor (gate fix 2026-11-26): the Tailwind CDN does
+     not load in the offline verifier, so unstyled controls must still meet
+     Jacob's 44px rule. When Tailwind loads live its classes win (higher
+     specificity), so this is only a floor -- it also lifts designed-small
+     controls (hamburger, star buttons) to 44px, which is correct per the rule. */
+  /* CookieYes revisit-consent widget hardening (2026-11-26, global fix).
+     CookieYes injects this widget as the FIRST child of <body> (before the
+     header) and styles it ONLY via its own injected <style id="cky-style">.
+     If that stylesheet fails to apply, the widget renders as an in-flow block
+     at the top of the page and its <img> falls back to the unstyled alt text
+     "Revisit consent button" above the sticky header (reproduced in a render
+     test 2026-11-26). These first-party rules pin the widget to a subtle
+     bottom-left floating button whatever happens to the third-party CSS or
+     its revisit.svg, and keep it hidden until the visitor has given consent
+     (when CookieYes removes .cky-revisit-hide). The icon is painted from
+     first-party CSS (inline SVG data URI), so a blocked revisit.svg can
+     never leak alt text onto the page. */
+  .cky-btn-revisit-wrapper{position:fixed !important;bottom:12px !important;left:12px !important;top:auto !important;right:auto !important;width:44px !important;height:44px !important;border-radius:50% !important;background:#0056a7 !important;display:flex !important;align-items:center !important;justify-content:center !important;z-index:999999 !important;cursor:pointer !important;box-shadow:0 2px 10px rgba(0,0,0,.25) !important;overflow:hidden !important}
+  .cky-btn-revisit-wrapper.cky-revisit-hide{display:none !important}
+  .cky-btn-revisit-wrapper .cky-btn-revisit{display:flex !important;align-items:center !important;justify-content:center !important;width:100% !important;height:100% !important;min-width:0 !important;min-height:0 !important;margin:0 !important;padding:0 !important;background:transparent !important;border:0 !important;cursor:pointer !important}
+  .cky-btn-revisit-wrapper .cky-btn-revisit img{display:none !important}
+  .cky-btn-revisit-wrapper .cky-btn-revisit::before{content:"";display:block;width:26px;height:26px;background:url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2036%2036%22%3E%3Ccircle%20cx=%2217%22%20cy=%2219%22%20r=%2215%22%20fill=%22#fff%22/%3E%3Ccircle%20cx=%2230%22%20cy=%226%22%20r=%227%22%20fill=%22#0056a7%22/%3E%3Ccircle%20cx=%2212%22%20cy=%2214%22%20r=%222.4%22%20fill=%22#0056a7%22/%3E%3Ccircle%20cx=%2222%22%20cy=%2212%22%20r=%221.9%22%20fill=%22#0056a7%22/%3E%3Ccircle%20cx=%2223%22%20cy=%2223%22%20r=%222.4%22%20fill=%22#0056a7%22/%3E%3Ccircle%20cx=%2212%22%20cy=%2223%22%20r=%221.9%22%20fill=%22#0056a7%22/%3E%3C/svg%3E") center/contain no-repeat}
+  /* If CookieYes's own stylesheet ever fails, keep its hidden parts hidden
+     and its notice bar pinned to the viewport bottom (its own design), so no
+     unstyled banner text can sit above the header either. These mirror
+     CookieYes's own .cky-hide and .cky-box-bottom-left rules and change
+     nothing while its stylesheet loads. */
+  .cky-hide{display:none !important}
+  .cky-consent-container{position:fixed !important;bottom:0 !important;left:0 !important}
+  .cky-modal{position:fixed !important;top:50% !important;left:50% !important;transform:translate(-50%,100%) !important;visibility:hidden !important;z-index:999999999 !important;max-width:calc(100% - 16px) !important}
+  .cky-modal.cky-modal-open{transform:translate(-50%,-50%) !important;visibility:visible !important}
+  button, input:not([type="range"]), select, textarea, [role="button"] { min-height: 44px; min-width: 44px; }
+  /* iOS auto-zoom fix (remediation Phase 1, 2026-11-30): form fields must be >=16px. */
+  #contactName, #contactEmail, #contactTopic, #contactMessage { font-size: 16px; }
+  button, a.btn { text-align: center; justify-content: center; }
+  @keyframes fade-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+  .fade-in { animation: fade-in .35s ease-out; }
+  .modal-hidden { display: none; }
+  /* Hiding guarantee independent of the Tailwind CDN: these states must
+     stay hidden on initial load even if the CDN utility fails to apply. */
+  #mobileMenu.hidden, #contactError.hidden, #contactSuccess.hidden, #contactForm.hidden { display: none; }
+  /* Single-column reading layout (Lane B 2026-11-26): 760px white container on #F8FAFC canvas. */
+  .reading-wrap{max-width:760px;margin-left:auto;margin-right:auto;background:#ffffff;border:1px solid #E2E8F0;border-radius:16px;padding:2rem 1.75rem;}
+  @media (max-width:640px){.reading-wrap{padding:1.5rem 1.25rem;}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ContactPage",
+  "name": "Contact FigureQuick",
+  "url": "https://figurequick.com/contact.html",
+  "mainEntity": {
+    "@type": "Organization",
+    "name": "FigureQuick",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "email": "contact@figurequick.com"
+    }
+  }
+}
+</script>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-57RTCVQ8"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<!-- ============ HEADER ============ -->
+<header id="siteHeader" class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+    <a href="/index.html" class="flex items-center gap-2 shrink-0" aria-label="FigureQuick home">
+      <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg text-white font-extrabold text-lg leading-none" style="background:#059669">F</span>
+      <span class="font-extrabold text-xl tracking-tight text-slate-900">FigureQuick</span>
+    </a>
+    <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600" aria-label="Primary">
+      <a href="/investing-calculators.html" class="hover:text-slate-900">Investing &amp; FIRE</a>
+      <a href="/real-estate-calculators.html" class="hover:text-slate-900">Mortgage &amp; Debt</a>
+      <a href="/small-business-calculators.html" class="hover:text-slate-900">Business &amp; Real Estate</a>
+      <a href="/fitness-health-calculators.html" class="hover:text-slate-900">Health &amp; Macros</a>
+      <a href="/pricing.html" class="hover:text-slate-900">Pricing</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="/pricing.html" class="fq-header-pro hidden sm:inline-flex items-center justify-center rounded-full px-5 py-3 text-sm font-semibold text-white" style="background:#059669">Start 30-Day Pro Trial</a>
+      <button id="mobileMenuBtn" type="button" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg border border-slate-200 text-slate-700" aria-label="Open menu" aria-expanded="false">
+        <svg width="20" height="20" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 bg-white px-4 py-3" aria-hidden="true">
+    <nav class="flex flex-col gap-1 text-sm font-medium text-slate-700" aria-label="Mobile">
+      <a href="/investing-calculators.html" class="py-2">Investing &amp; FIRE</a>
+      <a href="/real-estate-calculators.html" class="py-2">Mortgage &amp; Debt</a>
+      <a href="/small-business-calculators.html" class="py-2">Business &amp; Real Estate</a>
+      <a href="/fitness-health-calculators.html" class="py-2">Health &amp; Macros</a>
+      <a href="/pricing.html" class="py-2">Pricing</a>
+      <a href="/pricing.html" class="py-2 font-semibold text-slate-900">Start 30-Day Pro Trial</a>
+    </nav>
+  </div>
+<script>(function(){var b=document.getElementById('mobileMenuBtn');if(!b){return;}b.addEventListener('click',function(){var m=document.getElementById('mobileMenu');if(!m){return;}var open=m.classList.toggle('hidden')===false;m.setAttribute('aria-hidden',String(!open));b.setAttribute('aria-expanded',String(open));});})();</script>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="pt-10 pb-6 px-4 sm:px-6 lg:px-8">
+  <div class="max-w-3xl mx-auto text-center">
+    <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-slate-900">Contact Us</h1>
+    <p class="mt-3 text-base sm:text-lg text-slate-600">Questions about your account, feedback on a calculator, or a support or partnership inquiry — send us a message and we will get back to you.</p>
+  </div>
+</section>
+
+<!-- ============ CONTACT FORM + EMAIL CARD ============ -->
+<section class="px-4 sm:px-6 lg:px-8 py-6 pb-12">
+  <div class="reading-wrap">
+  <div class="space-y-4">
+    <div class="bg-white rounded-2xl shadow-xl border border-slate-200 p-6 md:p-8">
+      <h2 class="text-lg font-bold text-slate-900">Send Us a Message</h2>
+      <form id="contactForm" class="mt-5" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+        <input type="hidden" name="form-name" value="contact">
+        <p class="hidden"><label>Don&rsquo;t fill this out: <input name="bot-field"></label></p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="contactName" class="block text-sm font-semibold text-slate-700">Name</label>
+            <input id="contactName" name="name" type="text" autocomplete="name" placeholder="Your name"
+              class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 outline-none focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20 placeholder:text-slate-400">
+          </div>
+          <div>
+            <label for="contactEmail" class="block text-sm font-semibold text-slate-700">Email</label>
+            <input id="contactEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com"
+              class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 outline-none focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20 placeholder:text-slate-400">
+          </div>
+        </div>
+        <div class="mt-4">
+          <label for="contactTopic" class="block text-sm font-semibold text-slate-700">Topic</label>
+          <select id="contactTopic" name="topic"
+            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-sm font-medium text-slate-900 outline-none focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20">
+            <option value="General" selected>General</option>
+            <option value="Billing">Billing</option>
+            <option value="Business Embeds">Business Embeds</option>
+            <option value="Advertising">Advertising</option>
+            <option value="Partnership">Partnership</option>
+            <option value="Feedback">Feedback</option>
+          </select>
+        </div>
+        <div class="mt-4">
+          <label for="contactMessage" class="block text-sm font-semibold text-slate-700">Message</label>
+          <textarea id="contactMessage" name="message" rows="5" placeholder="How can we help?"
+            class="mt-1.5 w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 outline-none focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20 placeholder:text-slate-400"></textarea>
+        </div>
+        <p id="contactError" class="hidden mt-3 text-sm font-medium text-red-600" aria-hidden="true">Please fill in all fields with a valid email address.</p>
+        <button type="submit" class="mt-5 w-full rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-base py-3.5 px-6 shadow-md transition-colors">Send Message</button>
+      </form>
+      <div id="contactSuccess" class="hidden text-center py-8 fade-in" aria-hidden="true">
+        <p class="text-2xl text-emerald-600 font-bold">✓</p>
+        <p class="mt-2 text-base font-bold text-slate-900">Thanks — your message is on its way.</p>
+        <p class="mt-1 text-sm text-slate-600">We read every message and reply as quickly as we can.</p>
+      </div>
+    </div>
+
+    <div class="space-y-4">
+      <div class="rounded-2xl bg-slate-50 border border-slate-200 p-6">
+        <h2 class="text-base font-bold text-slate-900">Email Us Directly</h2>
+        <p class="mt-2 text-sm text-slate-600 leading-relaxed">Prefer email? Write to us any time:</p>
+        <p class="mt-2"><a href="mailto:contact@figurequick.com" class="text-sm font-bold text-blue-700 hover:text-blue-800 break-all">contact@figurequick.com</a></p>
+        <p class="mt-3 text-sm text-slate-600 leading-relaxed">We read every message and reply as quickly as we can.</p>
+      </div>
+      <div class="rounded-2xl bg-slate-50 border border-slate-200 p-6">
+        <h2 class="text-base font-bold text-slate-900">Before You Write</h2>
+        <ul class="mt-2 space-y-2 text-sm text-slate-600 leading-relaxed">
+          <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">✓</span> Billing questions: include the email on your account so we can find it.</li>
+          <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">✓</span> Calculator feedback: tell us which calculator and what you entered.</li>
+          <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">✓</span> Business embeds: include your website address.</li>
+        </ul>
+        <p class="mt-3 text-sm text-slate-600 leading-relaxed">Need to update a card, download a receipt, or cancel a subscription? Manage billing directly in the <a href="https://pay.figurequick.com/p/login/6oU7sK1ve5xUfHC4WUfYY00" rel="noopener">Stripe Customer Portal</a>.</p>
+        <p class="mt-3 text-sm text-slate-600 leading-relaxed">Business embeds or sponsorships? Go straight to <a href="/white-label.html" class="font-semibold text-blue-700 hover:text-blue-800">White-Label</a> ($29/mo Professional or $79/mo Agency — annual plans save 2 months) or <a href="/advertise.html" class="font-semibold text-blue-700 hover:text-blue-800">Advertise</a> ($99/mo category or $299/mo sitewide sponsorships).</p>
+      </div>
+    </div>
+  </div>
+  </div>
+</section>
+
+<!-- ============ FAQ + GUIDES (Semrush Batch 4, 2026-12-01: contact-page content — FAQ block, support-hours note, direct guide links) ============ -->
+<section class="px-4 sm:px-6 lg:px-8 py-6 pb-12">
+  <div class="reading-wrap">
+    <h2 class="text-2xl font-extrabold tracking-tight text-slate-900">Frequently Asked Questions</h2>
+    <div class="mt-5 space-y-6">
+      <div>
+        <h3 class="text-base font-bold text-slate-900">How quickly will I hear back?</h3>
+        <p class="mt-1 text-sm text-slate-600 leading-relaxed">We read every message and reply as quickly as we can. The fastest way to reach us is the form above or an email to <a href="mailto:contact@figurequick.com" class="font-semibold text-blue-700 hover:text-blue-800">contact@figurequick.com</a> — both go to the same inbox.</p>
+      </div>
+      <div>
+        <h3 class="text-base font-bold text-slate-900">What should I include in my message?</h3>
+        <p class="mt-1 text-sm text-slate-600 leading-relaxed">Billing questions: the email address on your account, so we can find the subscription. Calculator feedback: which calculator you used and the numbers you entered. Business embeds: your website address. The more detail you include, the faster we can help.</p>
+      </div>
+      <div>
+        <h3 class="text-base font-bold text-slate-900">How do I update my card, download a receipt, or cancel?</h3>
+        <p class="mt-1 text-sm text-slate-600 leading-relaxed">Manage billing yourself in the <a href="https://pay.figurequick.com/p/login/6oU7sK1ve5xUfHC4WUfYY00" rel="noopener" class="font-semibold text-blue-700 hover:text-blue-800">Stripe Customer Portal</a> — it handles card updates, receipts, and cancellations. If the portal does not resolve it, send us a message with the email address on your account.</p>
+      </div>
+      <div>
+        <h3 class="text-base font-bold text-slate-900">I paid for Pro but it is not unlocked. What do I do?</h3>
+        <p class="mt-1 text-sm text-slate-600 leading-relaxed">Send us a message with the email address on your account and which plan you bought (Pro monthly or Pro annual). We will look up the subscription and sort out the unlock.</p>
+      </div>
+      <div>
+        <h3 class="text-base font-bold text-slate-900">Can I put a FigureQuick calculator on my website?</h3>
+        <p class="mt-1 text-sm text-slate-600 leading-relaxed">Yes. See <a href="/white-label.html" class="font-semibold text-blue-700 hover:text-blue-800">White-Label</a> ($29/mo Professional or $79/mo Agency). Include your website address in your message so we can point you at the right plan.</p>
+      </div>
+      <div>
+        <h3 class="text-base font-bold text-slate-900">Where can I learn how the calculators work?</h3>
+        <p class="mt-1 text-sm text-slate-600 leading-relaxed">Start with the FigureQuick guides below — each one explains the topic behind the calculator, with worked examples and sources.</p>
+      </div>
+    </div>
+    <div class="mt-6 rounded-2xl bg-slate-50 border border-slate-200 p-6">
+      <h3 class="text-base font-bold text-slate-900">Support hours</h3>
+      <p class="mt-2 text-sm text-slate-600 leading-relaxed">FigureQuick support is handled by email — the form above or <a href="mailto:contact@figurequick.com" class="font-semibold text-blue-700 hover:text-blue-800">contact@figurequick.com</a>. There are no published office hours: send a message any time and we will reply as quickly as we can.</p>
+    </div>
+    <div class="mt-4 rounded-2xl bg-slate-50 border border-slate-200 p-6">
+      <h3 class="text-base font-bold text-slate-900">FigureQuick guides</h3>
+      <p class="mt-2 text-sm text-slate-600 leading-relaxed">Each guide explains the topic behind the calculator, with worked examples and sources.</p>
+      <ul class="mt-3 space-y-2 text-sm leading-relaxed">
+        <li><a href="/fitness-health-guide.html" class="font-semibold text-blue-700 hover:text-blue-800">The Complete Guide to Fitness and Health: BMI, Calories, and Training</a></li>
+        <li><a href="/mortgage-costs-guide.html" class="font-semibold text-blue-700 hover:text-blue-800">The Complete Guide to Mortgage Costs and Home Buying</a></li>
+        <li><a href="/personal-finance-guide.html" class="font-semibold text-blue-700 hover:text-blue-800">The Complete Guide to Personal Finance: Loans, Interest, Debt, and Savings</a></li>
+        <li><a href="/rental-property-guide.html" class="font-semibold text-blue-700 hover:text-blue-800">The Complete Guide to Rental Property Investing: DSCR, BRRRR, Cash Flow, and Cap Rate</a></li>
+        <li><a href="/retirement-savings-guide.html" class="font-semibold text-blue-700 hover:text-blue-800">The Complete Guide to Retirement Savings: 401(k)s, IRAs, and Social Security</a></li>
+        <li><a href="/small-business-finance-guide.html" class="font-semibold text-blue-700 hover:text-blue-800">The Complete Guide to Small Business Finance: Loans, Fees, and Profit</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<section class="fq-pro-band">
+<p>Unlock FigureQuick Pro — ad-free workspace, unlimited saved scenarios, and instant PDF/CSV exports. 30 days free, then $39/yr (Save 35%) or $4.99/mo.</p>
+<a href="https://buy.stripe.com/8x2cN45Lud0mdzuahefYY0b" target="_blank" rel="noopener">Start 30-Day Pro Trial</a>
+</section>
+<footer id="siteFooter" class="border-t border-slate-200 py-8 px-4 sm:px-6 lg:px-8">
+  <div class="max-w-7xl mx-auto flex flex-col items-center gap-4">
+    <nav class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm font-medium text-slate-600" aria-label="Footer">
+      <a href="/guides.html" class="hover:text-slate-900">Guides</a>
+      <a href="/pricing.html" class="hover:text-slate-900">Pricing</a>
+      <a href="/white-label.html" class="hover:text-slate-900">For Business</a>
+      <a href="/advertise.html" class="hover:text-slate-900">Advertise</a>
+      <a href="/contact.html" class="hover:text-slate-900">Contact</a>      <a href="/about.html" class="hover:text-slate-900">About</a>      <a href="/affiliate-disclosure.html" class="hover:text-slate-900">Affiliate Disclosure</a>
+      <a href="/privacy-policy.html" class="hover:text-slate-900">Privacy</a>
+      <a href="/terms-of-service.html" class="hover:text-slate-900">Terms</a>
+      <a href="/cookie-policy.html" class="hover:text-slate-900">Cookie Policy</a>
+      <a href="#cookie-settings" class="cky-banner-element" onclick="if(window.revisitCkyConsent){window.revisitCkyConsent();}return false;">Cookie Settings</a>
+    </nav>
+    <p class="max-w-3xl text-center text-xs leading-relaxed text-slate-400">FigureQuick calculators are educational tools. Results are estimates for planning purposes only and are not financial, tax, or legal advice. Consult a qualified professional before making financial decisions. <a href="/methodology.html" class="underline hover:text-slate-600">Methodology →</a></p>
+    <p class="text-xs text-slate-400">© 2026 FigureQuick. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="js/modals.min.js" defer></script>
+<script>
+(function () {
+  'use strict';
+  var form = document.getElementById('contactForm');
+  var error = document.getElementById('contactError');
+  var success = document.getElementById('contactSuccess');
+  if (form) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var name = document.getElementById('contactName').value.trim();
+      var email = document.getElementById('contactEmail').value.trim();
+      var message = document.getElementById('contactMessage').value.trim();
+      var emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+      if (!name || !emailOk || !message) {
+        error.textContent = 'Please fill in all fields with a valid email address.';
+        error.classList.remove('hidden');
+        error.setAttribute('aria-hidden', 'false');
+        return;
+      }
+      error.classList.add('hidden');
+      error.setAttribute('aria-hidden', 'true');
+      var submitBtn = form.querySelector('button[type="submit"]');
+      if (submitBtn) { submitBtn.disabled = true; }
+      fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams(new FormData(form)).toString()
+      }).then(function (res) {
+        if (!res.ok) { throw new Error('HTTP ' + res.status); }
+        form.classList.add('hidden');
+        form.setAttribute('aria-hidden', 'true');
+        success.classList.remove('hidden');
+        success.setAttribute('aria-hidden', 'false');
+      }).catch(function () {
+        if (submitBtn) { submitBtn.disabled = false; }
+        error.innerHTML = 'Something went wrong sending your message. Please email us directly at <a href="mailto:contact@figurequick.com" class="underline">contact@figurequick.com</a>.';
+        error.classList.remove('hidden');
+        error.setAttribute('aria-hidden', 'false');
+      });
+    });
+  }
+  document.addEventListener('DOMContentLoaded', function () {
+    var topic = document.getElementById('contactTopic');
+    if (!topic) { return; }
+    var map = { 'embeds': 'Business Embeds', 'advertising': 'Advertising', 'ads': 'Advertising', 'partnership': 'Partnership' };
+    var q = null;
+    try { q = new URLSearchParams(window.location.search).get('topic'); } catch (e) { return; }
+    if (!q) { return; }
+    var target = map[String(q).toLowerCase()];
+    if (!target) { return; }
+    for (var i = 0; i < topic.options.length; i++) {
+      if (topic.options[i].value === target || topic.options[i].text === target) {
+        topic.selectedIndex = i;
+        break;
+      }
+    }
+  });
+})();
+</script>
+<script>if (new URLSearchParams(location.search).get('embed') === '1') { document.querySelectorAll('.fq-pro-band').forEach(el => el.style.display = 'none'); }</script>
+</body>
+</html>

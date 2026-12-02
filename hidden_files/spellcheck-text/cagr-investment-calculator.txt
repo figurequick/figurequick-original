@@ -1,0 +1,65 @@
+Investment CAGR Calculator (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Investment CAGR Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/cagr-investment-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Investing & Wealth Calculators
+Investment CAGR Calculator
+Use this free CAGR calculator to measure the true annualized return of an investment, its total return multiple, and its doubling time. Enter your starting and ending values and years held to see your compound annual growth rate. Enter your numbers below and the calculator shows your compound annual growth (CAGR) instantly.
+Beginning Investment Value ($) Ending / Target Portfolio Value ($) Number of Years Held (yrs) DCA Buy-the-Dip Amount (Optional) ($) Asset Drawdown % for DCA Buy (%)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/cagr-investment-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Dividend DRIP Calculator Average Return Calculator Bond Calculator CD Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Investing & Wealth Calculators The Complete Guide to Investing: Returns, Risk, and Growing Your Money Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → SIP Calculator Estimate what a monthly SIP grows to over time. Open Related Calculator → Mutual Fund Calculator Project how a mutual fund grows from an initial investment and monthly contributions, after the expense ratio. Open Related Calculator → CD Calculator Work out what a certificate of deposit will be worth at maturity and how much interest it earns. Open Related Calculator → Average Return Calculator Turn a starting value, an ending value, and the years held into a total return, a simple average, and a CAGR. Open Related Calculator → ROI Calculator Work out return on investment, net profit, and annualized ROI from the amount invested and the amount returned. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+CAGR is the smoothed annual growth rate that turns a starting value into an ending value: CAGR = (Ending Value / Beginning Value)^(1 / Years) − 1. Unlike a simple average return it accounts for compounding, so $25,000 growing to $65,000 in 10 years is a 10.03% CAGR — the steady yearly rate that produces the same result.
+The total return multiple is just Ending ÷ Beginning (2.60x here), and the Rule of 72 estimates doubling time as 72 ÷ CAGR — about 7.2 years at 10.03%. CAGR hides volatility by design: an investment can swing wildly year to year and still show the same CAGR, so it is a comparison tool, not a promise of steady gains.
+Buying a dip lowers your average cost. If you add $5,000 while the asset is down 20%, the new money buys at a discount and your blended cost basis drops — about 3.3% on a $25,000 position in the example. The bigger the dip buy relative to your existing position, and the deeper the drawdown, the larger the reduction — but only if the asset recovers.
+Example: An investment growing from $25,000 to $65,000 over 10 years has a compound annual growth rate of 10.03% per year, a 2.60x total return, and a $40,000.00 net capital gain.
+Worked example: With the beginning investment value of $25,000, the ending / target portfolio value of $65,000, the number of years held (yrs) of 10, the dca buy-the-dip amount (optional) of $5,000 and the asset drawdown % for dca buy of 20%, the compound annual growth (CAGR) is 10.03% / yr.
+Frequently asked questions
+How is CAGR calculated? The CAGR calculator finds it with CAGR equals (Ending Value divided by Beginning Value) raised to (1 divided by Years), minus 1. Unlike a simple average return it accounts for compounding, so $25,000 growing to $65,000 in 10 years is a 10.03% CAGR.
+What is the Rule of 72 doubling time? Doubling time is estimated as 72 divided by the CAGR, about 7.2 years at 10.03%. CAGR hides volatility by design, so it is a comparison tool, not a promise of steady gains.
+How does buying a dip lower my cost basis? If you add $5,000 while the asset is down 20%, the new money buys at a discount and your blended cost basis drops, about 3.3% on a $25,000 position in the example. The bigger the dip buy and the deeper the drawdown, the larger the reduction, but only if the asset recovers.
+How do I calculate my CAGR investment? Enter the beginning investment value, ending / target portfolio value, number of years held, dca buy-the-dip amount, and asset drawdown % for dca buy, then click Calculate. The calculator shows your compound annual growth (CAGR), total return multiple, and net capital gain.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Investing & Wealth Calculators Dividend DRIP Calculator Average Return Calculator Bond Calculator CD Calculator IRR Calculator Margin Calculator Mutual Fund Calculator Payback Period Calculator ROI Calculator SIP Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

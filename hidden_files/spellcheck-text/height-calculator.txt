@@ -1,0 +1,78 @@
+Height Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Height Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/height-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Other Calculators
+Height Calculator
+Use this free height calculator to predict a child's adult height from the parents' heights, estimate it from a young child's height, and convert between feet and inches and centimeters. Enter the heights and this child height predictor shows the result. Enter your numbers below to see your result instantly.
+Predict Adult Height from Parents' Heights
+Child's gender Boy Girl
+Mother's height (feet)
+Mother's height (inches)
+Father's height (feet)
+Father's height (inches)
+Calculate
+Predict from a Young Child's Height
+For a boy, double the height he reaches at age 2. For a girl, double the height she reaches at 18 months. Enter the height at that age.
+Child's gender Boy Girl
+Height at age 2 (boy) or 18 months (girl), in inches
+Calculate
+Height Converter
+Feet
+Inches
+Centimeters
+Convert
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/height-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Age Calculator Date Calculator Time Calculator Hours Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Other Calculators The Complete Guide to Everyday Numbers: Age, Dates, Time, Grades, and Conversions Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Age Calculator Calculate your exact age in years, months, and days. Open Related Calculator → Conversion Calculator Convert length, weight, temperature, and volume between common units. Open Related Calculator → Distance Calculator Find the distance between two points and the midpoint between them. Open Related Calculator → Date Calculator Add days to a date or find the days between two dates. Open Related Calculator → GPA Calculator Calculate your GPA from letter grades and credit hours. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Height is determined by a combination of genetics and environment. Studies suggest genetics contributes roughly 60 to 80 percent of adult height. A child's height is based on parental heights subject to regression toward the mean: very tall or short parents tend to have a child who is taller or shorter than average, but closer to the average than the parents are.
+The simplest prediction method is the mid-parental height: add 2.5 inches (7.6 cm) to the average of the parents' heights for a boy, and subtract 2.5 inches for a girl. Most children end up within about 2 inches of that prediction. Another simple rule is to double the height a boy reaches at age 2, or a girl reaches at 18 months.
+More accurate methods exist. The Khamis-Roche method uses the child's current height and weight plus the average of the parents' heights, and is considered one of the most accurate methods that does not need a bone-age X-ray. The Greulich-Pyle bone-age method compares a hand and wrist X-ray against a standard atlas. CDC growth charts can also be used: children tend to follow the same growth curve over time, so a child tracking along a percentile curve can be projected forward.
+After the growth spurt of puberty, girls typically stop growing around age 15 and boys around 18. Nutrition, exercise, posture, and sleep all support healthy growth, but no method predicts height exactly — any prediction is an estimate with a range of a few inches either way.
+Example: a boy whose mother is 5 feet 2 inches and whose father is 5 feet 10 inches has a predicted adult height of 5 feet 8.5 inches — the parents' average height is 5 feet 6 inches, plus 2.5 inches for a boy, with a likely range of 5 feet 6.5 inches to 5 feet 10.5 inches.
+Frequently asked questions
+How does the height calculator predict a child's adult height from the parents' heights? Enter the child's gender and the mother's and father's heights in feet and inches, then click Calculate. The calculator uses the parents' heights to predict the child's adult height.
+Can I estimate adult height from a young child's height? Yes. For a boy, double the height he reaches at age 2; for a girl, double the height she reaches at 18 months. Enter the height at that age and the calculator doubles it.
+How do I convert feet and inches to centimeters? Use the Height Converter on this page: enter feet and inches, or centimeters, and click Convert to see the same height in the other unit.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Other Calculators Age Calculator Date Calculator Time Calculator Hours Calculator GPA Calculator Grade Calculator Concrete Calculator IP Subnet Calculator Password Generator Conversion Calculator Day Counter Calculator Day of the Week Calculator Density Calculator Distance Calculator GDP Calculator Molarity Calculator Molecular Weight Calculator Speed Calculator Time Card Calculator Time Duration Calculator Time Zone Calculator Currency Calculator BAH Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

@@ -1,0 +1,1020 @@
+{
+  "btu-calculator": {
+    "faq": [
+      {
+        "a": "Multiply the room's floor area by 20 BTU per square foot, then adjust for ceiling height by dividing the height by 8. Enter the length, width, and ceiling height and the BTU calculator applies that rule of thumb.",
+        "q": "How many BTU do I need for a room?"
+      },
+      {
+        "a": "The 20 BTU per square foot rule assumes a standard 8-foot ceiling. A taller room holds more air to heat or cool, so the calculator scales the result up by the ceiling height divided by 8.",
+        "q": "Why does ceiling height change the BTU estimate?"
+      },
+      {
+        "a": "No, it is an estimate for a standard room with average insulation and a normal amount of windows. Rooms with large windows, poor insulation, or a lot of sun may need more capacity.",
+        "q": "Is the BTU result exact?"
+      },
+      {
+        "q": "How do I calculate my air conditioner btu?",
+        "a": "Enter the room length, room width, and ceiling height, then click Calculate. The calculator shows your room area (sq ft), and estimated heating / cooling (btu). The result is a starting point for choosing a heater or air conditioner, not a substitute for a professional load calculation."
+      },
+      {
+        "q": "How do I calculate my btu for heating?",
+        "a": "Enter the room length, room width, and ceiling height, then click Calculate. The calculator shows your room area (sq ft), and estimated heating / cooling (btu). Estimate the heating or cooling a room needs in BTUs from its length, width, and ceiling height, using the standard 20 BTU per square foot rule of thumb."
+      }
+    ],
+    "intro": "Use this free BTU calculator to estimate how many BTUs a room needs for heating or cooling. Enter the length, width, and ceiling height to work out the room BTU for your space in seconds, using the 20 BTU per square foot rule of thumb.",
+    "meta": "Free BTU calculator: estimate how many BTU you need for a room. Try the BTU calculator for room size — no sign-up.",
+    "primary": "btu calculator",
+    "variants": [
+      "ac btu",
+      "air conditioner btu",
+      "btu for heating",
+      "ac cooling btu"
+    ]
+  },
+  "electricity-calculator": {
+    "faq": [
+      {
+        "a": "Multiply the appliance's watts by the hours it runs each day and divide by 1,000 to get kilowatt-hours per day. Multiply by 30 for the month, then by your price per kWh to get the cost.",
+        "q": "How do I calculate how much electricity an appliance uses?"
+      },
+      {
+        "a": "Divide the watts by the voltage of the circuit. Enter the watts and the voltage and the electricity calculator shows the current in amps.",
+        "q": "How do I find the amps an appliance draws?"
+      },
+      {
+        "a": "The calculator assumes the appliance draws its full rated watts for every hour you enter. Devices that cycle on and off, like refrigerators and heaters, use less than their full wattage in practice.",
+        "q": "Why is my electricity cost lower than the calculator shows?"
+      },
+      {
+        "q": "How do I calculate my energy cost?",
+        "a": "Enter the power, hours used per day, price per kWh, and voltage, then click Calculate. The calculator shows your daily energy use (kWh), monthly energy use (kWh), and daily cost. Work out how much electricity an appliance uses in kilowatt-hours per day and month, what it costs at your price per kWh, and the current it draws in amps."
+      },
+      {
+        "q": "How do I calculate my kilowatt hour?",
+        "a": "Enter the power, hours used per day, price per kWh, and voltage, then click Calculate. The calculator shows your daily energy use (kWh), monthly energy use (kWh), and daily cost. Work out how much electricity an appliance uses in kilowatt-hours per day and month, what it costs at your price per kWh, and the current it draws in amps."
+      },
+      {
+        "q": "How do I calculate my power?",
+        "a": "Enter the power, hours used per day, price per kWh, and voltage, then click Calculate. The calculator shows your daily energy use (kWh), monthly energy use (kWh), and daily cost."
+      },
+      {
+        "q": "How do I calculate my cost per kWh?",
+        "a": "Enter the power, hours used per day, price per kWh, and voltage, then click Calculate. The calculator shows your daily energy use (kWh), monthly energy use (kWh), and daily cost. Work out how much electricity an appliance uses in kilowatt-hours per day and month, what it costs at your price per kWh, and the current it draws in amps."
+      },
+      {
+        "q": "How do I calculate my kilowatt cost?",
+        "a": "Enter the power, hours used per day, price per kWh, and voltage, then click Calculate. The calculator shows your daily energy use (kWh), monthly energy use (kWh), and daily cost. Work out how much electricity an appliance uses in kilowatt-hours per day and month, what it costs at your price per kWh, and the current it draws in amps."
+      }
+    ],
+    "intro": "Use this free electricity calculator to work out how much energy an appliance uses and what it costs. Enter the watts, hours per day, and price per kWh to find the daily and monthly kWh cost, plus the current in amps.",
+    "meta": "Free electricity calculator: work out an appliance's kWh use and cost. Try the kWh cost calculator — no sign-up.",
+    "primary": "electricity calculator",
+    "variants": [
+      "electricity bill",
+      "electricity usage",
+      "energy cost",
+      "electricity consumption"
+    ]
+  },
+  "gravel-calculator": {
+    "faq": [
+      {
+        "a": "Enter the driveway's length, width, and depth and the gravel calculator shows the volume in cubic feet and cubic yards, plus the weight in tons. A depth of 4 inches is a common choice for a driveway over a prepared base.",
+        "q": "How much gravel do I need for a driveway?"
+      },
+      {
+        "a": "This calculator uses the standard estimate of about 1.4 tons per cubic yard of gravel. The exact weight varies with the type of stone and how wet it is, so treat the tons figure as a planning estimate.",
+        "q": "How many tons is a cubic yard of gravel?"
+      },
+      {
+        "a": "Yes, order around 5 to 10 percent more than the calculator shows to cover uneven ground, compaction, and spreading losses.",
+        "q": "Should I order extra gravel?"
+      },
+      {
+        "q": "How do I calculate my cubic feet for gravel?",
+        "a": "Enter the length, width, and depth, then click Calculate. The calculator shows your volume (cubic feet), volume (cubic yards), and weight (tons). Work out how much gravel you need for a driveway, path, or patio from its length, width, and depth, in cubic feet, cubic yards, and tons."
+      },
+      {
+        "q": "How do I calculate my gravel stone?",
+        "a": "Enter the length, width, and depth, then click Calculate. The calculator shows your volume (cubic feet), volume (cubic yards), and weight (tons). The exact weight varies with the type of stone and how wet it is, so treat the tons figure as a planning estimate for ordering and delivery, not an exact scale weight."
+      }
+    ],
+    "intro": "Use this free gravel calculator to work out how much gravel a driveway, path, or patio needs. Enter the length, width, and depth to find the volume in cubic feet and cubic yards, and the weight in tons.",
+    "meta": "Free gravel calculator: yards of gravel — Find how much gravel a driveway, path, or patio needs. No sign-up.",
+    "primary": "gravel calculator",
+    "variants": [
+      "yards of gravel",
+      "gravel for driveway",
+      "gravel tons",
+      "pea gravel"
+    ]
+  },
+  "mulch-calculator": {
+    "faq": [
+      {
+        "a": "Enter the bed's length, width, and depth and the calculator shows the volume in cubic feet and cubic yards, plus the number of standard 2 cubic foot bags, rounded up.",
+        "q": "How much mulch do I need for a garden bed?"
+      },
+      {
+        "a": "A depth of 2 to 3 inches is enough for most garden beds to hold in moisture and keep weeds down. Keep mulch a few inches away from the stems and trunks of plants.",
+        "q": "How deep should mulch be?"
+      },
+      {
+        "a": "The mulch calculator divides the cubic feet by 2, the size of a standard bag, and rounds up. If your bags are a different size, divide the cubic feet by that bag size instead.",
+        "q": "How many bags of mulch do I need?"
+      },
+      {
+        "q": "How do I calculate the yards of mulch?",
+        "a": "Enter the length, width, and depth, then click Calculate. The calculator shows your volume (cubic feet), volume (cubic yards), and bags needed (2 cu ft bags). Work out how much mulch you need for a garden bed from its length, width, and depth, in cubic feet, cubic yards, and standard 2 cubic foot bags."
+      },
+      {
+        "q": "How do I calculate my cubic feet for mulch?",
+        "a": "Enter the length, width, and depth, then click Calculate. The calculator shows your volume (cubic feet), volume (cubic yards), and bags needed (2 cu ft bags). Work out how much mulch you need for a garden bed from its length, width, and depth, in cubic feet, cubic yards, and standard 2 cubic foot bags."
+      }
+    ],
+    "intro": "Use this free mulch calculator to work out how much mulch a garden bed needs. Enter the length, width, and depth to find the volume in cubic feet and cubic yards, and how many 2 cubic foot bags to buy.",
+    "meta": "Free mulch: Find how much mulch a garden bed needs, in bulk or by the bag. Try the mulch estimator — no sign-up.",
+    "primary": "mulch calculator",
+    "variants": [
+      "mulch estimator",
+      "yards of mulch",
+      "mulch cubic yards",
+      "cubic feet for mulch"
+    ]
+  },
+  "square-footage-calculator": {
+    "faq": [
+      {
+        "a": "Multiply the length by the width, both measured in feet. Enter those two numbers and the square footage calculator shows the area in square feet, square yards, and acres.",
+        "q": "How do I calculate square footage?"
+      },
+      {
+        "a": "Split the room into rectangles, work out the square footage of each piece separately, and add the results together.",
+        "q": "How do I find the square footage of an L-shaped room?"
+      },
+      {
+        "a": "There are 9 square feet in a square yard, so the calculator divides the square footage by 9 to show the area in square yards.",
+        "q": "How many square feet are in a square yard?"
+      },
+      {
+        "q": "How do you measure a square?",
+        "a": "Enter the length and width, then click Calculate. The calculator shows your area (square feet), area (square yards), and area (acres). Measure both sides in feet and the result is in square feet."
+      }
+    ],
+    "intro": "Use this free square footage calculator to work out the area of a room or plot from its dimensions. Enter the length and width to find the square feet, square yards, and acres in seconds, with the conversion shown for each unit.",
+    "meta": "Free square footage calculator: work out the area of a room or plot. Try the square feet calculator — no sign-up.",
+    "primary": "square footage calculator",
+    "variants": [
+      "square feet",
+      "square footage converter",
+      "room square feet",
+      "room square footage"
+    ]
+  },
+  "stair-calculator": {
+    "faq": [
+      {
+        "a": "Divide the total rise by the standard riser height of 7.5 inches and round up. Enter the total rise and tread depth and the calculator shows the number of risers and treads, the riser height, and the total run.",
+        "q": "How do I calculate how many steps I need?"
+      },
+      {
+        "a": "The top step lands on the upper floor itself, so it does not need a tread of its own. The total run is the number of treads multiplied by the tread depth.",
+        "q": "Why does a staircase have one fewer tread than risers?"
+      },
+      {
+        "a": "Even a small difference between steps is a tripping hazard, because people expect each step to feel the same. The stair calculator spreads any unevenness across all the risers instead of leaving one odd step.",
+        "q": "Why should every riser be the same height?"
+      },
+      {
+        "q": "How do I calculate my stair?",
+        "a": "Enter the total rise and tread depth, then click Calculate. The calculator shows your number of risers, riser height (in), and number of treads."
+      },
+      {
+        "q": "How do I calculate my rise and run for stairs?",
+        "a": "Enter the total rise and tread depth, then click Calculate. The calculator shows your number of risers, riser height (in), and number of treads. Work out the number of risers and treads, the riser height, and the total run for a staircase from the total rise and the tread depth."
+      },
+      {
+        "q": "How do I calculate my stair treads?",
+        "a": "Enter the total rise and tread depth, then click Calculate. The calculator shows your number of risers, riser height (in), and number of treads. Work out the number of risers and treads, the riser height, and the total run for a staircase from the total rise and the tread depth."
+      }
+    ],
+    "intro": "Use this free stair calculator to plan a staircase from the total rise and tread depth. Enter the measurements to find the number of risers and treads, the riser height, and the total run, all based on the standard 7.5 inch riser height.",
+    "meta": "Free stair calculator: stair stringers — Plan a staircase: riser count, riser height, treads, and total run. No sign-up.",
+    "primary": "stair calculator",
+    "variants": [
+      "stair stringers",
+      "stringer for steps",
+      "rise and run for stairs",
+      "step rise run"
+    ]
+  },
+  "currency-calculator": {
+    "faq": [
+      {
+        "a": "Enter the amount, choose the from and to currencies, and click Calculate. The page fills in the current exchange rate automatically, and the currency calculator shows the converted amount, the rate used, and the inverse rate.",
+        "q": "How do I convert currency with this calculator?"
+      },
+      {
+        "a": "Type the exchange rate into the rate field yourself and click Calculate. The calculator uses whatever rate is in the field, so it still works without a connection to the rate service.",
+        "q": "What if the live exchange rate does not load?"
+      },
+      {
+        "a": "Exchange rates move during the day, and banks and card providers usually add their own margin or fee on top of the market rate. The result shows what the amount converts to at the rate in the field, before any provider charges.",
+        "q": "Why is the converted amount an estimate?"
+      },
+      {
+        "q": "Is this a currency converter calculator?",
+        "a": "Yes — this currency converter calculator converts money between 20 major currencies with live exchange rates. Enter the amount and the two currencies to see the converted amount, the rate used, and the inverse rate."
+      },
+      {
+        "q": "How do I convert CAD to USD?",
+        "a": "Enter the amount, from currency, to currency, and exchange rate, then click Calculate. The calculator shows your converted amount (EUR), exchange rate (1 USD = ? EUR), and inverse rate (1 EUR = ? USD). Convert any amount between 20 major currencies with live exchange rates, or type in your rate."
+      },
+      {
+        "q": "How do I calculate my CAD exchange rate?",
+        "a": "Enter the amount, from currency, to currency, and exchange rate, then click Calculate. The calculator shows your converted amount (EUR), exchange rate (1 USD = ? EUR), and inverse rate (1 EUR = ? USD). Convert any amount between 20 major currencies with live exchange rates, or type in your rate."
+      },
+      {
+        "q": "How do I calculate my currency exchange rates today?",
+        "a": "Enter the amount, from currency, to currency, and exchange rate, then click Calculate. The calculator shows your converted amount (EUR), exchange rate (1 USD = ? EUR), and inverse rate (1 EUR = ? USD). Convert any amount between 20 major currencies with live exchange rates, or type in your rate."
+      },
+      {
+        "q": "How do I calculate my dollar currency rate today?",
+        "a": "Enter the amount, from currency, to currency, and exchange rate, then click Calculate. The calculator shows your converted amount (EUR), exchange rate (1 USD = ? EUR), and inverse rate (1 EUR = ? USD). Convert any amount between 20 major currencies with live exchange rates, or type in your rate."
+      }
+    ],
+    "intro": "Use this free currency calculator to convert money between 20 major currencies with live exchange rates. Enter the amount, pick the from and to currencies, and the calculator fills in the current rate for you, or type your own rate to convert USD to EUR in seconds.",
+    "meta": "Free currency calculator: pound to dollar — Convert money between 20 major currencies using live exchange rates, or type your own rate. No sign-up.",
+    "primary": "currency calculator",
+    "variants": [
+      "pound to dollar",
+      "pound sterling to dollar",
+      "english pounds to dollars",
+      "english pounds to american dollars"
+    ]
+  },
+  "big-number-calculator": {
+    "faq": [
+      {
+        "a": "Ordinary calculators store numbers as floating point values, which only hold about 15 to 16 exact digits. Past that, the last digits get rounded off, so adding two 20-digit numbers can quietly give a wrong answer.",
+        "q": "Why do normal calculators get big numbers wrong?"
+      },
+      {
+        "a": "It uses exact integer arithmetic, so every digit of the result is correct no matter how large the inputs are. Enter two whole numbers and it returns their sum, their difference, and their product.",
+        "q": "What does this big number calculator do?"
+      },
+      {
+        "q": "How do I calculate my very large numbers?",
+        "a": "Enter the first number and second number, then click Calculate. The calculator shows your sum, difference, and product. Add, subtract, and multiply very large whole numbers exactly, with no rounding or float errors."
+      },
+      {
+        "q": "How do I calculate my huge numbers?",
+        "a": "Enter the first number and second number, then click Calculate. The calculator shows your sum, difference, and product. Add, subtract, and multiply huge whole numbers exactly."
+      }
+    ],
+    "intro": "Use this free big number calculator to add, subtract, and multiply very large whole numbers exactly. Enter two huge numbers to get their sum, difference, and product with no rounding or float errors, digit for digit.",
+    "meta": "Free big number calculator: add, subtract, and multiply very large whole numbers exactly. Try the large number calculator — no sign-up.",
+    "primary": "big number calculator",
+    "variants": [
+      "big for big numbers",
+      "very large numbers",
+      "huge numbers",
+      "massive number"
+    ]
+  },
+  "permutation-combination-calculator": {
+    "faq": [
+      {
+        "a": "A permutation counts ordered arrangements, so picking A then B is different from picking B then A. A combination counts unordered selections, so A and B together is one choice no matter the order.",
+        "q": "What is the difference between a permutation and a combination?"
+      },
+      {
+        "a": "Enter the total number of items n and the number chosen r. The permutation calculator uses P(n, r) = n! / (n - r)!, where n! is n factorial, the product of every whole number from 1 to n.",
+        "q": "How do I calculate P(n, r)?"
+      },
+      {
+        "a": "The calculator tells you that r cannot be greater than n. You cannot choose more items than you have, so enter an r that is equal to or smaller than n.",
+        "q": "What happens if r is bigger than n?"
+      }
+    ],
+    "intro": "Use this free permutation calculator to count ordered arrangements and unordered selections from n items taken r at a time. Enter n and r to get P(n, r) and C(n, r), with the factorial formulas behind each result.",
+    "meta": "Free permutation calculator: work out permutations P(n, r) and combinations C(n, r) from n items taken r at a time. Try the combination calculator — no sign-up.",
+    "primary": "permutation calculator",
+    "variants": [
+      "combinations and permutations",
+      "scientific with combinations and permutations",
+      "probabilities using combinations and permutations",
+      "permutation and combination with solution"
+    ]
+  },
+  "prime-factorization-calculator": {
+    "faq": [
+      {
+        "a": "Prime factorization splits a whole number into prime numbers that multiply together to make it. A prime number has only two divisors, 1 and itself, so it cannot be broken down any further.",
+        "q": "What is prime factorization?"
+      },
+      {
+        "a": "Yes. A prime number like 97 has only one prime factor, itself, so its prime factorization is just 97. The prime factorization calculator shows it as a single factor with a count of 1.",
+        "q": "Is a prime number its own prime factorization?"
+      },
+      {
+        "q": "How do I calculate the product of prime factors?",
+        "a": "Enter the number, then click Calculate. The calculator shows your prime factorization, and number of prime factors. Break a whole number down into its prime factors, shown as a product of prime numbers."
+      }
+    ],
+    "intro": "Use this free prime factorization calculator to break any whole number into its prime factors. Enter a number to see its factors written as a product of primes, plus how many prime factors it has in total.",
+    "meta": "Free prime factorization calculator: break any whole number into its prime factors. Try the prime factors calculator — no sign-up.",
+    "primary": "prime factorization calculator",
+    "variants": [
+      "prime factorization with exponents",
+      "prime factor large numbers",
+      "prime factor with steps",
+      "prime factored form"
+    ]
+  },
+  "probability-calculator": {
+    "faq": [
+      {
+        "a": "Enter the number of favorable outcomes and the total number of possible outcomes, and the probability calculator divides the first by the second. For example, drawing an ace from a deck of 52 cards is 4 favorable outcomes out of 52 total, or about 7.69%.",
+        "q": "How do I calculate probability?"
+      },
+      {
+        "a": "A probability of 0.5 means the event is a coin flip: it happens about half the time. A probability of 0 means it cannot happen, and 1 means it is certain.",
+        "q": "What does a probability of 0.5 mean?"
+      },
+      {
+        "q": "How do I calculate my chances?",
+        "a": "Enter the favorable outcomes and total outcomes, then click Calculate. The calculator shows your probability (decimal), and probability (percent). Find the chance of an event happening, as a decimal and a percent."
+      }
+    ],
+    "intro": "Use this free probability calculator to find the chance of an event happening. Enter the number of favorable outcomes and the total number of outcomes to get the probability as a decimal and a percent.",
+    "meta": "Free probability calculator: equation for probability — Find the chance of an event happening, as a decimal and a percent. No sign-up.",
+    "primary": "probability calculator",
+    "variants": [
+      "equation for probability",
+      "probability value",
+      "probability and statistics",
+      "odds and probability"
+    ]
+  },
+  "pythagorean-theorem-calculator": {
+    "faq": [
+      {
+        "a": "In a right triangle, the square of the hypotenuse equals the sum of the squares of the other two sides: a squared plus b squared equals c squared. The hypotenuse is the side opposite the right angle and is always the longest side.",
+        "q": "What is the Pythagorean theorem?"
+      },
+      {
+        "a": "Choose the leg to solve and enter the hypotenuse and the other leg. The pythagorean theorem calculator subtracts the square of the known leg from the square of the hypotenuse and takes the square root.",
+        "q": "How do I find a missing leg of a right triangle?"
+      },
+      {
+        "q": "How do I calculate my hypotenuse?",
+        "a": "Enter the side to solve, side a, side b, and hypotenuse, then click Calculate. The calculator shows your missing side. In a right triangle, the square of the hypotenuse equals the sum of the squares of the other two sides: a² + b² = c²."
+      }
+    ],
+    "intro": "Use this free pythagorean theorem calculator to find the missing side of a right triangle. Pick the side to solve, enter the two sides you know, and get the answer from a squared plus b squared equals c squared.",
+    "meta": "Free pythagorean theorem calculator: equation for pythagorean theorem — Find the missing side of a right triangle. No sign-up.",
+    "primary": "pythagorean theorem calculator",
+    "variants": [
+      "equation for pythagorean theorem",
+      "pythagorean equation",
+      "pythagoras theorem angle",
+      "pythagorean theorem b"
+    ]
+  },
+  "quadratic-formula-calculator": {
+    "faq": [
+      {
+        "a": "The quadratic formula calculator finds the roots of ax squared plus bx plus c equals zero: x equals negative b plus or minus the square root of b squared minus 4ac, all over 2a. The roots are the values of x that make the equation true.",
+        "q": "What is the quadratic formula?"
+      },
+      {
+        "a": "The discriminant is b squared minus 4ac, the part under the square root. If it is positive there are two different real roots, if it is zero there is one repeated root, and if it is negative there are no real roots.",
+        "q": "What does the discriminant tell me?"
+      },
+      {
+        "q": "How do I calculate my solve quadratic equation?",
+        "a": "Enter the coefficient a, coefficient b, and coefficient c, then click Calculate. The calculator shows your discriminant, root 1, and root 2. Solve a quadratic equation ax squared plus bx plus c equals zero with the quadratic formula, including the discriminant."
+      },
+      {
+        "q": "How do I calculate my quadratic root?",
+        "a": "Enter the coefficient a, coefficient b, and coefficient c, then click Calculate. The calculator shows your discriminant, root 1, and root 2. Find the roots of a quadratic equation."
+      }
+    ],
+    "intro": "Use this free quadratic formula calculator to solve ax squared plus bx plus c equals zero. Enter a, b, and c to get the discriminant and both roots, with the quadratic formula doing the work for you in seconds.",
+    "meta": "Free quadratic formula calculator: solve quadratic equation — Find the roots of a quadratic equation. No sign-up.",
+    "primary": "quadratic formula calculator",
+    "variants": [
+      "solve quadratic equation",
+      "solving quadratic equations",
+      "quadratic root",
+      "quadratic solution"
+    ]
+  },
+  "ratio-calculator": {
+    "faq": [
+      {
+        "a": "Enter two numbers and the ratio calculator divides both by their greatest common divisor, the largest whole number that divides both evenly. For 12 : 18, the greatest common divisor is 6, so dividing both sides by 6 gives 2 : 3.",
+        "q": "How do I simplify a ratio?"
+      },
+      {
+        "a": "Multiply both sides by the same factor, which keeps the comparison unchanged while changing the amounts. A 2 : 3 mix scaled by 5 becomes 10 : 15.",
+        "q": "How do I scale a ratio up or down?"
+      },
+      {
+        "q": "How do I calculate my ratio sizes?",
+        "a": "Enter the first number, second number, and scale factor, then click Calculate. The calculator shows your simplified ratio, and scaled ratio. Simplify a ratio and scale it to any size."
+      },
+      {
+        "q": "How do I calculate my number to ratio?",
+        "a": "Enter the first number, second number, and scale factor, then click Calculate. The calculator shows your simplified ratio, and scaled ratio. To simplify it, divide both numbers by their greatest common divisor, the largest whole number that divides both evenly."
+      }
+    ],
+    "intro": "Use this free ratio calculator to simplify a ratio to lowest terms and scale it to any size. Enter two numbers and a scale factor to get the simplified ratio and the scaled ratio, ready to use in recipes or mixes.",
+    "meta": "Free ratio calculator: ratio finder — Simplify a ratio and scale it to any size. No sign-up.",
+    "primary": "ratio calculator",
+    "variants": [
+      "ratio finder",
+      "aspect ratio",
+      "aspect ratio converter",
+      "aspect ratio finder"
+    ]
+  },
+  "right-triangle-calculator": {
+    "faq": [
+      {
+        "a": "You need any two known values: two legs, or one leg and the hypotenuse. The right triangle calculator finds the missing side with the Pythagorean theorem, then works out both acute angles with inverse trigonometry.",
+        "q": "What do I need to solve a right triangle?"
+      },
+      {
+        "a": "The angles come from the ratios of the sides. The angle opposite side a has a tangent of a over b when both legs are known, or a sine of a over c when the hypotenuse is known. The other acute angle is 90 degrees minus that angle.",
+        "q": "How do you find the angles of a right triangle?"
+      },
+      {
+        "q": "How do I calculate the missing side of a right triangle?",
+        "a": "Enter the known values, side a, side b, and hypotenuse, then click Calculate. The calculator shows your missing side, angle a (°), and angle b (°). Solve a right triangle from two known values: find the missing side and both acute angles."
+      },
+      {
+        "q": "How do I calculate the hypotenuse of right triangle?",
+        "a": "Enter the known values, side a, side b, and hypotenuse, then click Calculate. The calculator shows your missing side, angle a (°), and angle b (°). Give the calculator any two known values — two legs, or one leg and the hypotenuse — and it finds the missing side with the Pythagorean theorem, then works out both acute angles with inverse trigonometry."
+      }
+    ],
+    "intro": "Use this free right triangle calculator to solve a right triangle from two known values. Enter two legs, or a leg and the hypotenuse, to find the missing side and both acute angles in degrees, all in one step.",
+    "meta": "Free right triangle calculator: right triangle finder — Find the missing side and angles of a right triangle. No sign-up.",
+    "primary": "right triangle calculator",
+    "variants": [
+      "right triangle finder",
+      "angle for right triangle",
+      "missing side of a right triangle",
+      "right triangles"
+    ]
+  },
+  "root-calculator": {
+    "faq": [
+      {
+        "a": "The nth root of a number is the value that, multiplied by itself n times, gives back the original number. The square root is the 2nd root and the cube root is the 3rd root. The calculation is a fractional power: the nth root of x is x raised to 1 over n.",
+        "q": "What is an nth root?"
+      },
+      {
+        "a": "A negative number has an odd root, since the cube root of -8 is -2, but no real even root, since no real number squared gives a negative result. The root calculator tells you when an even root of a negative number is not a real number.",
+        "q": "Can you take the root of a negative number?"
+      },
+      {
+        "q": "How do I calculate my square root?",
+        "a": "Enter the number and root degree, then click Calculate. The calculator shows your root. Find the nth root of any number: square root, cube root, fourth root, and beyond."
+      }
+    ],
+    "intro": "Use this free root calculator to find the square root, cube root, or any nth root of a number. Enter the number and the root degree to get the root to four decimal places, with exact results for perfect powers.",
+    "meta": "Free root calculator: find the square root, cube root, or any nth root of a number. Try the nth root calculator — no sign-up.",
+    "primary": "root calculator",
+    "variants": [
+      "square root",
+      "square root value",
+      "square root squared",
+      "square root simplify"
+    ]
+  },
+  "rounding-calculator": {
+    "faq": [
+      {
+        "a": "Look at the first digit you are dropping: if it is 5 or more, the last kept digit rounds up; if it is 4 or less, the last kept digit stays the same. For example, 3.456 rounded to two decimal places is 3.46, because the dropped digit is 6.",
+        "q": "How does rounding half up work?"
+      },
+      {
+        "a": "Enter 0 for the decimal places and the rounding calculator rounds to the nearest whole number, so 7.5 becomes 8.",
+        "q": "How do I round to zero decimal places?"
+      },
+      {
+        "q": "How do I calculate my rounding decimals?",
+        "a": "Enter the number and decimal places, then click Calculate. The calculator shows your rounded number. Round a number to any number of decimal places, rounding half up."
+      },
+      {
+        "q": "How do I calculate my round to nearest whole number?",
+        "a": "Enter the number and decimal places, then click Calculate. The calculator shows your rounded number. Round a number to any number of decimal places, rounding half up."
+      }
+    ],
+    "intro": "Use this free rounding calculator to round any number to the decimal places you need. Enter the number and how many places to keep, and it rounds half up, the rule used in most everyday and schoolbook rounding.",
+    "meta": "Free rounding calculator: round figure — Round any number to the decimal places you need. No sign-up.",
+    "primary": "rounding calculator",
+    "variants": [
+      "round figure",
+      "round to nearest ten",
+      "round to the nearest 10",
+      "round to the nearest thousand"
+    ]
+  },
+  "sample-size-calculator": {
+    "faq": [
+      {
+        "a": "The sample size calculator uses the formula n equals Z squared times p times 1 minus p, over E squared, where Z is the score for your confidence level (1.645 for 90%, 1.96 for 95%, 2.576 for 99%), p is the expected proportion, and E is the margin of error as a decimal.",
+        "q": "How is sample size calculated?"
+      },
+      {
+        "a": "Halving the margin of error quadruples the sample size, because the margin of error is squared in the formula. A higher confidence level also needs more people, since a wider safety net costs extra responses.",
+        "q": "Why does a smaller margin of error need a bigger sample?"
+      },
+      {
+        "q": "How do I calculate my sample size for survey?",
+        "a": "Enter the confidence level, margin of error, and population proportion, then click Calculate. The calculator shows your required sample size. Work out how many people to survey for a chosen confidence level and margin of error."
+      },
+      {
+        "q": "How do I calculate my population size?",
+        "a": "Enter the confidence level, margin of error, and population proportion, then click Calculate. The calculator shows your required sample size."
+      }
+    ],
+    "intro": "Use this free sample size calculator to find how many people to survey. Pick a confidence level of 90, 95, or 99 percent, enter your margin of error and expected proportion, and get the required sample size.",
+    "meta": "Free sample size calculator: work out how many people to survey for your confidence level and margin of error. Try the survey sample size calculator.",
+    "primary": "sample size calculator",
+    "variants": [
+      "sample size calculation equation",
+      "effect size calculation",
+      "power analysis",
+      "sample size was calculated"
+    ]
+  },
+  "scientific-notation-calculator": {
+    "faq": [
+      {
+        "a": "Scientific notation writes a number as a mantissa times 10 raised to a power, like 1.2345 times 10 to the 4th for 12,345. The mantissa is a number between 1 and 10, and the exponent counts how many places the decimal point moved.",
+        "q": "What is scientific notation?"
+      },
+      {
+        "a": "Move the decimal point right until one non-zero digit is left before it, then count the moves. Moving the point right gives a negative exponent, so 0.005 becomes 5 times 10 to the power of -3. The scientific notation calculator shows the mantissa and the exponent separately.",
+        "q": "How do I convert a small number to scientific notation?"
+      },
+      {
+        "q": "How do I calculate my power notation?",
+        "a": "Enter the number, then click Calculate. The calculator shows your scientific notation, mantissa, and exponent. Convert any number to scientific notation: a mantissa times 10 to a power."
+      }
+    ],
+    "intro": "Use this free scientific notation calculator to convert any number to scientific notation. Enter a number to see it as a mantissa times 10 to a power, with the mantissa and the exponent shown separately.",
+    "meta": "Free scientific notation calculator: exponential notation — Write any number as a mantissa times a power of 10. No sign-up.",
+    "primary": "scientific notation calculator",
+    "variants": [
+      "exponential notation",
+      "power notation",
+      "scientific expression",
+      "scientific form"
+    ]
+  },
+  "slope-calculator": {
+    "faq": [
+      {
+        "a": "The slope is rise over run: m equals y2 minus y1, over x2 minus x1. A positive slope climbs left to right, a negative slope falls, and zero is flat.",
+        "q": "How do you find the slope between two points?"
+      },
+      {
+        "a": "A vertical line has no defined slope, because the run is zero and you cannot divide by zero. The slope calculator tells you the slope is undefined when both points have the same x value.",
+        "q": "What is the slope of a vertical line?"
+      },
+      {
+        "q": "How do I calculate my equation for slope?",
+        "a": "Enter the x1, y1, x2, and y2, then click Calculate. The calculator shows your slope, y-intercept, and equation. Find the slope between two points and the equation of the line through them."
+      },
+      {
+        "q": "How do I calculate my equation for line?",
+        "a": "Enter the x1, y1, x2, and y2, then click Calculate. The calculator shows your slope, y-intercept, and equation. Find the slope between two points and the equation of the line through them."
+      },
+      {
+        "q": "How do I calculate my slope in a graph?",
+        "a": "Enter the x1, y1, x2, and y2, then click Calculate. The calculator shows your slope, y-intercept, and equation. A practical use is reading a rate from a graph."
+      }
+    ],
+    "intro": "Use this free slope calculator to find the slope between two points and the equation of the line through them. Enter two points to get the slope, the y-intercept, and the line in slope-intercept form.",
+    "meta": "Free slope calculator: equation for slope — Find the slope and equation of the line through two points. No sign-up.",
+    "primary": "slope calculator",
+    "variants": [
+      "equation for slope",
+      "equation for line",
+      "slope in a graph",
+      "slope from two points"
+    ]
+  },
+  "statistics-calculator": {
+    "faq": [
+      {
+        "a": "It shows the count, mean, median, mode, minimum, maximum, range, and both the population and sample standard deviation of your list. The mode is shown as No mode when every value appears only once.",
+        "q": "What does this statistics calculator show?"
+      },
+      {
+        "a": "The population version divides by the full count n, for data that is the whole group. The sample version divides by n minus 1, which corrects the bias when the list is only a sample of a larger group.",
+        "q": "What is the difference between population and sample standard deviation?"
+      },
+      {
+        "q": "How do I calculate my sample statistics?",
+        "a": "Enter the numbers, then click Calculate. The calculator shows your count, mean, and median. The sample version divides by n - 1, which corrects the bias when the list is only a sample of a larger group."
+      }
+    ],
+    "intro": "Use this free statistics calculator to summarize a list of numbers. Enter numbers separated by commas or spaces to get the count, mean, median, mode, range, and both population and sample standard deviation.",
+    "meta": "Free statistics calculator: find the mean, median, mode, range, and standard deviation of a list of numbers. Try the mean median mode calculator — no sign-up.",
+    "primary": "statistics calculator",
+    "variants": [
+      "statistical power analysis",
+      "statistical power and sample size",
+      "statistical power",
+      "statistics math"
+    ]
+  },
+  "surface-area-calculator": {
+    "faq": [
+      {
+        "a": "Surface area is the total area of the outside of a solid shape. A cube has six identical square faces, so its area is 6 times the side squared. A sphere is 4 times pi times r squared, and a cylinder is 2 times pi times r times r plus h.",
+        "q": "What is surface area?"
+      },
+      {
+        "a": "A cube uses just its length, a sphere just its radius, and a box or cylinder uses the rest. Enter the numbers in the same unit, and the surface area calculator gives the answer back in square units of that unit.",
+        "q": "Which dimensions does each shape need?"
+      }
+    ],
+    "intro": "Use this free surface area calculator to find the surface area of a cube, rectangular box, sphere, or cylinder. Pick the shape, enter the dimensions it needs, and get the total outside area in square units.",
+    "meta": "Free surface area calculator: surface area finder — Find the surface area of cubes, boxes, spheres, and cylinders. No sign-up.",
+    "primary": "surface area calculator",
+    "variants": [
+      "surface area finder",
+      "total surface area",
+      "lateral surface area",
+      "surface area measurement"
+    ]
+  },
+  "volume-calculator": {
+    "faq": [
+      {
+        "a": "Volume is the amount of space inside a solid shape. A cube is side cubed, a rectangular box is length times width times height, a sphere is 4 over 3 times pi times r cubed, and a cone is one third of a cylinder with the same base and height.",
+        "q": "What is volume?"
+      },
+      {
+        "a": "A cube uses just its length, a sphere just its radius, and the rest use the radius and height or all three sides. Enter the numbers in the same unit, and the volume calculator gives the answer back in cubic units of that unit.",
+        "q": "Which dimensions does each shape need?"
+      },
+      {
+        "q": "How do I calculate my volume by dimensions?",
+        "a": "Enter the shape, length, width, height, and radius, then click Calculate. The calculator shows your volume. Work out the volume of a cube, rectangular box, sphere, cylinder, or cone from its dimensions."
+      },
+      {
+        "q": "How do I calculate the volume of each shape?",
+        "a": "Enter the shape, length, width, height, and radius, then click Calculate. The calculator shows your volume. Volume is the amount of space inside a solid shape, and each shape has its own formula."
+      }
+    ],
+    "intro": "Use this free volume calculator to find the volume of a cube, rectangular box, sphere, cylinder, or cone. Pick the shape, enter the dimensions it needs, and get the space inside it in cubic units, ready to use.",
+    "meta": "Free volume calculator: volume of concrete — Find the volume of cubes, boxes, spheres, cylinders, and cones. No sign-up.",
+    "primary": "volume calculator",
+    "variants": [
+      "volume of concrete",
+      "total volume",
+      "square volume",
+      "volume finder"
+    ]
+  },
+  "z-score-calculator": {
+    "faq": [
+      {
+        "a": "A z-score says how far a value sits from the mean, measured in standard deviations. The z-score calculator uses the formula z equals x minus the mean, over the standard deviation. A z-score of 1.5 means the value is one and a half standard deviations above the mean.",
+        "q": "What is a z-score?"
+      },
+      {
+        "a": "A negative z-score means the value is below the mean. A z-score of -1 means one standard deviation below the mean, and a z-score of 0 means the value equals the mean exactly.",
+        "q": "What does a negative z-score mean?"
+      }
+    ],
+    "intro": "Use this free z-score calculator to find how many standard deviations a value sits from the mean. Enter the value, the mean, and the standard deviation to get the z-score and a plain-language reading of what it means.",
+    "meta": "Free z-score calculator: z score finder — Find how many standard deviations a value is from the mean. No sign-up.",
+    "primary": "z-score calculator",
+    "variants": [
+      "z score finder",
+      "z stat",
+      "z distribution",
+      "probability from z score"
+    ]
+  },
+  "day-counter-calculator": {
+    "faq": [
+      {
+        "a": "Enter the earlier date as the start date and the later date as the end date, then click Calculate. The day counter calculator shows the number of days between them, plus the same span in weeks.",
+        "q": "How do I count the days between two dates?"
+      },
+      {
+        "a": "No. The start date itself is not counted, so January 1 to January 31 is 30 days, not 31. The count is the number of full days from the start date up to the end date.",
+        "q": "Does the day counter include the start date?"
+      },
+      {
+        "q": "How do I calculate my days?",
+        "a": "Enter the start date and end date, then click Calculate. The calculator shows your days between dates, and weeks. A day counter measures the gap between two calendar dates by counting the full days from the start date up to the end date."
+      }
+    ],
+    "intro": "Use this free day counter calculator to count the days between two dates in seconds. Enter a start date and an end date to see how many days between dates, plus the same span in weeks - perfect for counting down to a trip, a deadline, or an event.",
+    "meta": "Free day counter calculator: day since — Count the days between any two dates, in days and weeks. No sign-up.",
+    "primary": "day counter calculator",
+    "variants": [
+      "day since",
+      "days till",
+      "date day counter",
+      "expected day of delivery"
+    ]
+  },
+  "day-of-the-week-calculator": {
+    "faq": [
+      {
+        "a": "Enter the date and click Calculate. The day of the week calculator returns the weekday name, such as Monday or Thursday, along with the date written out in full.",
+        "q": "How do I find the day of the week for a date?"
+      },
+      {
+        "a": "Yes. You can enter any date, including birthdays, anniversaries, or dates years in the past or future, and the calculator will show which weekday it falls on.",
+        "q": "Can I check a date in the past or the future?"
+      }
+    ],
+    "intro": "Use this free day of the week calculator to find the weekday for any date. Enter a date to see what day of the week it falls on, past, present, or future - handy for birthdays, anniversaries, holidays, and planning around a date before you commit to it.",
+    "meta": "Free day of the week calculator: find the weekday for any date. Enter a date to see what day of the week it was - no sign-up.",
+    "primary": "day of the week calculator",
+    "variants": [
+      "number of days",
+      "pregnant total weeks",
+      "total of payments",
+      "birth week"
+    ]
+  },
+  "density-calculator": {
+    "faq": [
+      {
+        "a": "Divide the mass by the volume. With mass in grams and volume in cubic centimetres, the result is in grams per cubic centimetre. A higher number means the same-sized piece weighs more.",
+        "q": "How do you calculate density?"
+      },
+      {
+        "a": "Multiply the density by the volume to get the mass, or divide a mass by the density to get the volume it would fill. The density calculator shows both rearrangements for a 100-unit sample so you can scale the result to any size.",
+        "q": "How do I find mass from density and volume?"
+      },
+      {
+        "q": "How do I calculate my cubic density?",
+        "a": "Enter the mass and volume, then click Calculate. The calculator shows your density (g/cm³), mass of a 100 cm³ sample (g), and volume of a 100 g sample (cm³). With mass in grams and volume in cubic centimetres, the result is in grams per cubic centimetre."
+      }
+    ],
+    "intro": "Use this free density calculator to work out density from mass and volume. Enter the mass in grams and the volume in cubic centimetres to get density in g/cm3, plus the formula rearranged both ways so you can also find mass or volume.",
+    "meta": "Free density calculator: work out density from mass and volume, or find mass or volume. Try the mass volume density calculator - no sign-up.",
+    "primary": "density calculator",
+    "variants": [
+      "freight density",
+      "density and volume",
+      "density ltl",
+      "density class"
+    ]
+  },
+  "distance-calculator": {
+    "faq": [
+      {
+        "a": "Take the difference in the x coordinates and the difference in the y coordinates, square both, add them, and take the square root. That is the shortest path between the two points.",
+        "q": "How does the distance calculator find the distance between two points?"
+      },
+      {
+        "a": "The midpoint is the point exactly halfway between them, found by averaging the two x values and averaging the two y values. It sits on the line joining the points, half the total distance from each end.",
+        "q": "What is the midpoint between two points?"
+      },
+      {
+        "q": "How do I calculate my straight line distance?",
+        "a": "Enter the point 1 — x, point 1 — y, point 2 — x, and point 2 — y, then click Calculate. The calculator shows your distance, midpoint x, and midpoint y. Find the straight-line distance between two points and their midpoint, with this free distance calculator."
+      }
+    ],
+    "intro": "Use this free distance calculator to find the straight-line distance between two points. Enter two sets of coordinates to see the distance and the midpoint between them - the same maths behind measuring a gap on a map, a drawing, or a floor plan.",
+    "meta": "Free distance calculator: distance between two cities — Find the distance between two points and the midpoint between them. No sign-up.",
+    "primary": "distance calculator",
+    "variants": [
+      "distance between two cities",
+      "distance between two places",
+      "distance between two points driving",
+      "distance between 2 places"
+    ]
+  },
+  "gdp-calculator": {
+    "faq": [
+      {
+        "a": "Divide total GDP by the population. Enter GDP in billions of dollars and the population, and the calculator divides the two to give the average share of output per person.",
+        "q": "How do you calculate GDP per capita?"
+      },
+      {
+        "a": "Subtract the prior-year GDP from the current GDP, divide by the prior-year GDP, and multiply by 100. A positive result means the economy grew; a negative one means it shrank.",
+        "q": "How is the GDP growth rate calculated?"
+      },
+      {
+        "a": "You enter the numbers yourself. The GDP calculator does not look up any country's GDP or population; it simply displays the per-capita figure and growth rate for the values you provide.",
+        "q": "Where does the GDP data come from?"
+      }
+    ],
+    "intro": "Use this free GDP calculator to turn GDP and population into GDP per capita. Enter GDP in billions of dollars and a population to see the per-person figure, plus the growth rate from a prior year - a simple way to compare economies of very different sizes.",
+    "meta": "Free GDP calculator: work out GDP per capita from GDP and population, plus the GDP growth rate. Try the GDP per capita calculator - no sign-up.",
+    "primary": "gdp calculator",
+    "variants": [
+      "gdp per capita calculator",
+      "gdp growth rate calculator",
+      "calculate gdp per capita"
+    ]
+  },
+  "molarity-calculator": {
+    "faq": [
+      {
+        "a": "Divide the moles of solute by the volume of the solution in litres. The result is in moles per litre, written mol/L. A 2 mol/L solution is twice as concentrated as a 1 mol/L one.",
+        "q": "How do you calculate molarity?"
+      },
+      {
+        "a": "Divide the mass in grams by the molar mass in grams per mole. The molarity calculator shows this as a second result, so you can go straight from a weighed sample to the moles it contains.",
+        "q": "How do I find moles from mass?"
+      },
+      {
+        "a": "Litres. Divide millilitres by 1,000 before you enter them, because using millilitres by mistake makes the molarity come out a thousand times too large.",
+        "q": "Should volume be in litres or millilitres?"
+      },
+      {
+        "q": "How do I calculate my molarity concentration?",
+        "a": "Enter the moles, volume, mass, and molar mass, then click Calculate. The calculator shows your molarity (mol/l), and moles from mass (mol). Molarity is the concentration of a solution: how many moles of solute are dissolved in each litre of solution."
+      }
+    ],
+    "intro": "Use this free molarity calculator to work out the concentration of a solution. Enter moles and volume in litres to get molarity in mol/L, or find moles from mass and molar mass - the two steps behind most solution preparation in chemistry.",
+    "meta": "Free molarity calculator: molarity concentration — Find molarity from moles and litres, and moles from mass. No sign-up.",
+    "primary": "molarity calculator",
+    "variants": [
+      "molarity concentration",
+      "molecular concentration",
+      "molarity chemistry",
+      "molarity of a solution"
+    ]
+  },
+  "molecular-weight-calculator": {
+    "faq": [
+      {
+        "a": "Multiply each element's standard atomic weight by how many atoms of it appear in the formula, then add the results together. Water, H2O, is two hydrogens plus one oxygen, which is about 18.02 g/mol.",
+        "q": "How do you calculate molecular weight?"
+      },
+      {
+        "a": "The molecular weight calculator offers twelve common elements: hydrogen, carbon, nitrogen, oxygen, sodium, chlorine, calcium, iron, potassium, sulfur, phosphorus, and magnesium. Leave unused rows at zero atoms.",
+        "q": "Which elements can I use?"
+      },
+      {
+        "a": "It turns a weighed sample into moles: divide the mass in grams by the molecular weight in grams per mole. That is the starting point for most chemistry calculations, from preparing a solution to working out a reaction yield.",
+        "q": "What is molecular weight used for?"
+      },
+      {
+        "q": "How do I calculate my molecular mass?",
+        "a": "Enter the element 1, atoms of element 1, element 2, atoms of element 2, element 3, atoms of element 3, element 4, and atoms of element 4, then click Calculate. The calculator shows your molecular weight (g/mol). Molecular weight is what turns a weighed sample into moles: divide the mass in grams by the molecular weight in grams per mole."
+      }
+    ],
+    "intro": "Use this free molecular weight calculator to work out the weight of a compound. Pick up to four elements and enter their atom counts to get the molecular weight in g/mol, using standard atomic weights for twelve common elements.",
+    "meta": "Free molecular weight calculator: molar weight calculation — Add up element weights to get a compound molecular weight. No sign-up.",
+    "primary": "molecular weight calculator",
+    "variants": [
+      "molar weight calculation",
+      "chemical weight",
+      "molecular weight finder",
+      "molecular weight how to"
+    ]
+  },
+  "speed-calculator": {
+    "faq": [
+      {
+        "a": "Divide the distance by the time. Cover 120 kilometres in 2 hours and the average speed is 60 kilometres per hour. The speed calculator also shows the distance covered in 2 hours and the time for 100 km.",
+        "q": "How do you calculate speed?"
+      },
+      {
+        "a": "Divide the distance by the speed. If the distance is in kilometres and the time in hours, the speed comes out in kilometres per hour, so convert minutes to hours first for a familiar figure.",
+        "q": "How do I find the time for a trip?"
+      },
+      {
+        "q": "How do I calculate my time and distance speed?",
+        "a": "Enter the distance and time, then click Calculate. The calculator shows your speed (km/h), distance covered in 2 hours (km), and time to cover 100 km (hours). Work out speed from distance and time, or rearrange the formula to find distance or time, with this free speed calculator."
+      },
+      {
+        "q": "How do I calculate my mile per minute?",
+        "a": "Enter the distance and time, then click Calculate. The calculator shows your speed (km/h), distance covered in 2 hours (km), and time to cover 100 km (hours). If the distance is in kilometres and the time in hours, the speed comes out in kilometres per hour; if you enter miles and minutes instead, the number still works out, but it is miles per minute, so convert minutes to hours first for a familiar km/h or mph figure."
+      },
+      {
+        "q": "How do I calculate my MPH?",
+        "a": "Enter the distance and time, then click Calculate. The calculator shows your speed (km/h), distance covered in 2 hours (km), and time to cover 100 km (hours). If the distance is in kilometres and the time in hours, the speed comes out in kilometres per hour; if you enter miles and minutes instead, the number still works out, but it is miles per minute, so convert minutes to hours first for a familiar km/h or mph figure."
+      }
+    ],
+    "intro": "Use this free speed calculator to work out speed from distance and time. Enter the distance and the time to see your speed, the distance covered in 2 hours, and how long 100 km would take - all three from the same numbers, so they always agree.",
+    "meta": "Free speed calculator: time and distance speed — Find speed from distance and time, with the formula rearranged both ways. No sign-up.",
+    "primary": "speed calculator",
+    "variants": [
+      "time and distance speed",
+      "speed and time",
+      "mile per minute",
+      "speed measurer"
+    ]
+  },
+  "time-card-calculator": {
+    "faq": [
+      {
+        "a": "Take the clock-out time, subtract the clock-in time, and subtract the unpaid break in minutes. A 09:00 start, a 17:30 finish, and a 30-minute break is 8 hours worked.",
+        "q": "How does the time card calculator work?"
+      },
+      {
+        "a": "If the clock-out time is earlier than the clock-in time, the calculator treats the shift as running overnight and adds 24 hours, so a 22:00 to 06:00 night shift counts as 8 hours before the break is taken off.",
+        "q": "What if my shift runs overnight?"
+      },
+      {
+        "a": "Work out each day separately with the calculator and add the hours together. Times use the 24-hour clock, so 5:30 in the afternoon is 17:30.",
+        "q": "How do I add up a whole week?"
+      },
+      {
+        "q": "Is this a timecard calculator?",
+        "a": "Yes — this timecard calculator, also called a time clock calculator, works out hours worked from clock-in and clock-out times, minus your unpaid break. Enter your shift times to see the total hours and minutes for one shift; add up a whole week with the timesheet calculator."
+      },
+      {
+        "q": "How do I calculate my time clock?",
+        "a": "Enter the clock-in time, clock-out time, and unpaid break, then click Calculate. The calculator shows your hours worked, and minutes worked. Work out total hours worked from clock-in and clock-out times, minus an unpaid break, with this free time card calculator."
+      },
+      {
+        "q": "How do I calculate my clock in hours?",
+        "a": "Enter the clock-in time, clock-out time, and unpaid break, then click Calculate. The calculator shows your hours worked, and minutes worked. Work out total hours worked from clock-in and clock-out times, minus an unpaid break, with this free time card calculator."
+      },
+      {
+        "q": "How do I calculate my clock card?",
+        "a": "Enter the clock-in time, clock-out time, and unpaid break, then click Calculate. The calculator shows your hours worked, and minutes worked. Work out total hours worked from clock-in and clock-out times, minus an unpaid break, with this free time card calculator."
+      },
+      {
+        "q": "How do I calculate my clocking?",
+        "a": "Enter the clock-in time, clock-out time, and unpaid break, then click Calculate. The calculator shows your hours worked, and minutes worked. Example: Clocking in at 09:00 and out at 17:30 with a 30-minute break is 8.00 hours worked, or 480 minutes."
+      }
+    ],
+    "intro": "Use this free time card calculator to work out hours worked from clock-in and clock-out times. Enter your shift times and unpaid break to see total hours and minutes worked - useful for checking a payslip or adding up a week of shifts.",
+    "meta": "Free time card calculator: work out hours worked from clock-in and clock-out times, minus your break. Try the hours worked calculator - no sign-up.",
+    "primary": "time card calculator",
+    "variants": [
+      "out time card",
+      "time clock",
+      "clock in hours",
+      "time punch card"
+    ]
+  },
+  "time-duration-calculator": {
+    "faq": [
+      {
+        "a": "Subtract the start time from the end time. A start of 09:15 and an end of 17:45 is 8 hours and 30 minutes. The calculator shows the result in decimal hours, hours and minutes, and total minutes.",
+        "q": "How does the time duration calculator work?"
+      },
+      {
+        "a": "The calculator assumes the event ran overnight and adds 24 hours. A film that starts at 22:30 and ends at 01:15 lasted 2 hours and 45 minutes.",
+        "q": "What if the end time is earlier than the start time?"
+      },
+      {
+        "q": "How do I calculate my hour duration?",
+        "a": "Enter the start time and end time, then click Calculate. The calculator shows your duration (hours), duration, and total minutes. Find how long something lasts between a start time and an end time, in hours and minutes, with this free time duration calculator."
+      }
+    ],
+    "intro": "Use this free time duration calculator to find how long something lasts. Enter a start time and an end time to see the duration in decimal hours, hours and minutes, and total minutes - ideal for events, shifts, trips, and timesheets.",
+    "meta": "Free time duration calculator: find the time between a start time and an end time. Try the hours and minutes between times calculator - no sign-up.",
+    "primary": "time duration calculator",
+    "variants": [
+      "time and duration",
+      "hour duration",
+      "time difference converter",
+      "time differences"
+    ]
+  },
+  "time-zone-calculator": {
+    "faq": [
+      {
+        "a": "It reads the offset straight from your browser, so there is nothing to set up. Enter a time, pick the target UTC offset from UTC-12 to UTC+14, and it shifts the time by the difference between the two offsets.",
+        "q": "How does the time zone calculator know my time zone?"
+      },
+      {
+        "a": "The calculator tells you the result falls on the next day if the shift pushes the time past midnight, or the previous day if it pushes it before midnight, so a meeting time cannot be read as the wrong day by mistake.",
+        "q": "What if the converted time passes midnight?"
+      },
+      {
+        "a": "No. Fixed UTC offsets do not track daylight saving time, so check whether the place you are converting to is currently on summer time before relying on the result.",
+        "q": "Does it account for daylight saving time?"
+      },
+      {
+        "q": "How do I calculate my local time?",
+        "a": "Enter the local time and target utc offset, then click Calculate. The calculator shows your local time, time at utc+5, and day shift. Convert a time from your local time zone to another UTC offset, with this free time zone calculator - it uses your browser time zone."
+      }
+    ],
+    "intro": "Use this free time zone calculator to convert a time from your time zone to another UTC offset. It reads your local time zone from your browser, so just enter a time and pick the target offset from UTC-12 to UTC+14 to see the converted time.",
+    "meta": "Free time zone calculator: timezone calc — Convert a time from your time zone to any UTC offset. No sign-up.",
+    "primary": "time zone calculator",
+    "variants": [
+      "timezone calc",
+      "time for time zones",
+      "eastern time to pacific time",
+      "different time zone"
+    ]
+  }
+}

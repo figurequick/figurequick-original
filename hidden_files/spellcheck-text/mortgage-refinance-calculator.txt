@@ -1,0 +1,64 @@
+Mortgage Refinance Calculator (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Mortgage Refinance Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/mortgage-refinance-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Real Estate & Mortgages Calculators
+Mortgage Refinance Calculator
+Use this free mortgage refinance calculator to see your exact monthly payment drop, closing cost break-even month, and net lifetime interest savings. Enter your current balance, rate, and years left, then compare a new rate and term. Enter your numbers below and the calculator shows your monthly payment savings instantly.
+Current Remaining Loan Balance ($) Current Interest Rate (%) Years Left on Current Mortgage New Refinance Interest Rate (%) New Refinance Term (years) 30-Year Fixed 20-Year Fixed 15-Year Fixed Total Refinance Closing Costs ($)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/mortgage-refinance-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Rental Property ROI Calculator House Flipping Calculator Down Payment Calculator FHA Loan Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Real Estate & Mortgages Calculators The Complete Guide to Mortgage Costs and Home Buying Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Mortgage Payoff Calculator Find out how much faster your mortgage disappears with extra monthly payments. Open Related Calculator → FHA Loan Calculator Work out your FHA loan payment, including the upfront MIP and monthly MIP. Open Related Calculator → HELOC Calculator See how much you can borrow with a HELOC and what each phase of the loan costs. Open Related Calculator → Home Equity Loan Calculator Work out your home equity loan payment, total interest, and combined loan-to-value. Open Related Calculator → VA Mortgage Calculator Work out your VA loan payment, funding fee, and total loan — no PMI, no down payment needed. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Refinancing replaces your current mortgage with a new loan at a new rate and term. The monthly saving is simply the old principal-and-interest payment minus the new one, using the same amortization formula for both: M = P × r / (1 − (1 + r) −n ). The break-even point is the closing costs divided by that monthly saving, rounded up to whole months.
+A lower rate does not always mean a lower payment. Switching to a 15-year term at a lower rate can raise your monthly payment while still saving a large amount of lifetime interest, because you are paying the loan off much faster. This calculator shows both numbers so you can judge the trade-off.
+The net lifetime saving is the interest saved over the remaining life of both loans, minus the closing costs you pay upfront. If you plan to move before the break-even month, refinancing loses money even at a much lower rate — so compare the break-even timeline against how long you expect to stay in the home. Closing costs can be rolled into the new loan instead of paid upfront, but then you pay interest on them for years, so compare the two options rather than assuming upfront is worse. Also watch the reset: refinancing back to a 30-year term restarts the clock, and a lower payment can still cost more total interest if it stretches the loan out far enough. A rate lock matters too, since the quoted rate can move between application and closing. Worked example: a $300,000 balance at 7% with 25 years left costs $2,120.34 a month. Refinancing to 5.5% over 30 years drops it to $1,703.37 a month, saving $416.97 a month. With $5,000 of closing costs the break-even point is 12 months , and the net lifetime interest saved is $17,889.16 .
+Frequently asked questions
+How do I find the break-even month for refinancing? The mortgage refinance calculator finds the break-even point as the closing costs divided by the monthly saving, rounded up to whole months. If you plan to move before the break-even month, refinancing loses money even at a much lower rate.
+Can a lower refinance rate raise my monthly payment? Yes. Switching to a 15-year term at a lower rate can raise your monthly payment while still saving a large amount of lifetime interest, because you are paying the loan off much faster.
+What is the net lifetime saving from refinancing? The net lifetime saving is the interest saved over the remaining life of both loans, minus the closing costs you pay upfront.
+How do I calculate my refinance mortgage payment? Enter the current remaining loan balance, current interest rate, years left on current mortgage, new refinance interest rate, new refinance term, and total refinance closing costs, then click Calculate. The calculator shows your monthly payment savings, break-even timeline, and net lifetime interest saved. See your exact monthly payment drop, closing cost break-even month, and net lifetime interest savings from refinancing your mortgage.
+How do I calculate my refinance mortgage rates? Enter the current remaining loan balance, current interest rate, years left on current mortgage, new refinance interest rate, new refinance term, and total refinance closing costs, then click Calculate. The calculator shows your monthly payment savings, break-even timeline, and net lifetime interest saved. Refinancing replaces your current mortgage with a new loan at a new rate and term.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Real Estate & Mortgages Calculators Rental Property ROI Calculator House Flipping Calculator Down Payment Calculator FHA Loan Calculator HELOC Calculator Home Equity Loan Calculator House Affordability Calculator Mortgage Payoff Calculator Rent Calculator Rent vs Buy Calculator VA Mortgage Calculator Stamp Duty Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

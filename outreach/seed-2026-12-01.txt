@@ -1,0 +1,50 @@
+# Job 1 seed file — Tue 2026-12-01
+# DDG discovery is blocked from this VM (HTTP 202, verified Nov 30 + Dec 1),
+# so seeds come from (a) the project's own Nov 30 DM-candidate research
+# (dm_candidates_2026-11-30.json, real domains + calcs) and (b) fresh
+# browser-search results Dec 1 for SBA / DSCR / mortgage niches.
+# Every seed still runs all 7 checks; nothing is trusted blindly.
+# Format: domain,calc_key — interleaved to respect the Phase 3 daily mix
+# (sba-loan 40%, tdee-macro 30%, dscr 10%, brrrr 10%, mortgage 5%, coast-fire 5%).
+# No brrrr/coast-fire seeds: Dec 1 searches returned only large publishers
+# (Motley Fool, SoFi, Clark, Moneywise, Kubera) — not independent prospects.
+mymortgagebanker.com,sba-loan
+coachjaytraining.com,tdee-macro
+1stprivatecapital.com,dscr
+jacocorso.com,tdee-macro
+pioneercapitaladvisory.com,sba-loan
+cleartoclosetexas.com,mortgage
+coachmorgains.com,tdee-macro
+businessownershipcoach.com,sba-loan
+drkevinduffy.com,dscr
+refinedphysiquemethod.com,tdee-macro
+clarifycapital.com,sba-loan
+ithinkmtg.com,mortgage
+teamredfitness.com,tdee-macro
+sbachris.com,sba-loan
+slacapital.com,dscr
+meganbohannon.com,tdee-macro
+cavorealty.com,sba-loan
+becomingtessa.com,tdee-macro
+port51.com,sba-loan
+gfshomeloans.com,mortgage
+builtbyaztec.com,tdee-macro
+directedequity.com,sba-loan
+bluefoxcapital.com,dscr
+aestheticslab.net,tdee-macro
+americanbusinesslenders.com,sba-loan
+10xmortgage.com,mortgage
+kaylatheory.com,tdee-macro
+selectcommercial.com,sba-loan
+onemoredoor.com,dscr
+nutritioncoachingwithnicole.com,tdee-macro
+gosbaloans.com,sba-loan
+bluprinthomeloans.com,mortgage
+russellandsonscapitalgroup.com,dscr
+craystraining.netlify.app,tdee-macro
+hillarytheloanlady.com,mortgage
+pinnaclefundingnetwork.com,dscr
+mx-coaching.lovable.app,tdee-macro
+texasmortgagesolutions.com,mortgage
+lendrelationalcapital.com,dscr
+mortgage-inc.com,dscr

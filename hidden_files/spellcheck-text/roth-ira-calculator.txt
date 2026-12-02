@@ -1,0 +1,69 @@
+Roth IRA Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Roth IRA Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/roth-ira-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Personal Finance & Retirement Calculators
+Roth IRA Calculator
+Use this free Roth IRA calculator to project your Roth IRA balance at retirement from your current savings, yearly contributions, and expected return. See your total contributions and the tax-free investment growth your account builds. Enter your numbers below and the calculator shows your roth IRA balance at age 65 instantly.
+Current Age (yrs) Target Retirement Age (yrs) Current Roth IRA Balance ($) Annual Contribution ($) Expected Annual Return (%)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/roth-ira-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. FIRE Retirement Calculator 401(k) Calculator Debt Payoff Calculator IRA Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Personal Finance & Retirement Calculators The Complete Guide to Retirement Savings: 401(k)s, IRAs, and Social Security Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → 401(k) Calculator Project your 401(k) nest egg at retirement and see how much free wealth your employer match compounds into. Open Related Calculator → IRA Calculator Project your IRA balance at retirement and see what it is worth after tax. Open Related Calculator → Social Security Calculator Estimate your monthly Social Security benefit at any claiming age, from your full retirement age benefit. Open Related Calculator → Required Minimum Distribution (RMD) Calculator Work out your required minimum distribution from your account balance and life expectancy factor. Open Related Calculator → Pension Calculator Work out your yearly and monthly pension from your years of service and final salary. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+A Roth IRA grows the same way as any investment account: your current balance compounds and each yearly contribution compounds after it is deposited. The future value is FV = Balance × (1 + r)^n + Contribution × [((1 + r)^n − 1) / r], where r is the annual return and n is the number of years until retirement. Contributions are assumed to be made at the end of each year.
+The difference from a traditional IRA is tax timing. Roth contributions are made with after-tax dollars, so the money — contributions and all the growth — comes out tax-free in retirement. That makes the tax-free growth line the most important number on the page: on a $7,000 yearly contribution started at 30, growth is worth over $1.3 million by 65, and none of it is taxed on withdrawal.
+Starting early matters more than contributing more later. The same $7,000 a year started at 30 instead of 40 is worth roughly $595,000 more at 65, because the extra decade compounds every contribution several times over. Try lowering the return by one point to see how much of the final balance depends on the return assumption.
+Example: Starting at age 30 with a $25,000 balance, contributing $7,000 a year ($583.33 a month) at an 8% return, the Roth IRA reaches $1,575,851.23 by age 65 — $245,000.00 of contributions plus $1,305,851.23 of tax-free growth.
+Worked example: With the current age (yrs) of 30, the target retirement age (yrs) of 65, the current roth IRA balance of $25,000, the annual contribution of $7,000 and the expected annual return of 8%, the roth IRA balance at age 65 is $1,575,851.23.
+Frequently asked questions
+How does this Roth IRA calculator work out my balance at retirement? Enter your current age, retirement age, current balance, annual contribution, and expected return, then click Calculate. The calculator shows your projected balance, total contributions, and tax-free growth.
+What is the difference between a Roth IRA and a traditional IRA? Roth IRA contributions are made with after-tax dollars, so the money — contributions and all the growth — comes out tax-free in retirement. A traditional IRA is funded pre-tax, so the balance is taxed when you withdraw it.
+Does starting a Roth IRA earlier make a big difference? Yes. The same yearly contribution started ten years earlier can be worth hundreds of thousands more at retirement, because the extra years compound every contribution several times over.
+How do I calculate my Roth account? Enter the current age, target retirement age, current Roth IRA balance, annual contribution, and expected annual return, then click Calculate. The calculator shows your Roth IRA balance at age 65, total contributions, and tax-free investment growth. A Roth IRA grows the same way as any investment account: your current balance compounds and each yearly contribution compounds after it is deposited.
+How do I calculate my Roth IRA contribution? Enter the current age, target retirement age, current Roth IRA balance, annual contribution, and expected annual return, then click Calculate. The calculator shows your Roth IRA balance at age 65, total contributions, and tax-free investment growth. Project your Roth IRA balance at retirement from your current savings, yearly contributions, and expected return — growth comes out tax-free.
+How do I calculate my Roth IRA returns? Enter the current age, target retirement age, current Roth IRA balance, annual contribution, and expected annual return, then click Calculate. The calculator shows your Roth IRA balance at age 65, total contributions, and tax-free investment growth. Project your Roth IRA balance at retirement from your current savings, yearly contributions, and expected return — growth comes out tax-free.
+How do I calculate my Roth IRA growth? Enter the current age, target retirement age, current Roth IRA balance, annual contribution, and expected annual return, then click Calculate. The calculator shows your Roth IRA balance at age 65, total contributions, and tax-free investment growth. Project your Roth IRA balance at retirement from your current savings, yearly contributions, and expected return — growth comes out tax-free.
+How do I calculate my Roth IRA investment? Enter the current age, target retirement age, current Roth IRA balance, annual contribution, and expected annual return, then click Calculate. The calculator shows your Roth IRA balance at age 65, total contributions, and tax-free investment growth. A Roth IRA grows the same way as any investment account: your current balance compounds and each yearly contribution compounds after it is deposited.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Personal Finance & Retirement Calculators FIRE Retirement Calculator 401(k) Calculator Debt Payoff Calculator IRA Calculator Pension Calculator Required Minimum Distribution (RMD) Calculator Social Security Calculator Gratuity Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

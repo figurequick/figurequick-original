@@ -1,0 +1,66 @@
+Annuity Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Annuity Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/annuity-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Financial Calculators
+Annuity Calculator
+Use this free annuity calculator to work out what regular annuity payments grow to over time. Enter the payment, interest rate, and years in this annuity future value calculator to see the future value, your total contributions, and the interest earned. Enter your numbers below and the calculator shows your future value instantly.
+Payment Amount ($) Annual Interest Rate (%) Years to Grow Payments Per Year Monthly Quarterly Annually
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/annuity-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Mortgage Calculator Loan Calculator Auto Loan Calculator Interest Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Financial Calculators The Complete Guide to Personal Finance: Loans, Interest, Debt, and Savings Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Loan Calculator Calculate monthly payments, total paid, and total interest on any loan. Open Related Calculator → Interest Rate Calculator Find the interest rate on a loan from the amount, payment, and term. Open Related Calculator → Mortgage Calculator Calculate your monthly mortgage payment with taxes, PMI, and amortization. Open Related Calculator → APR Calculator Find the true APR of a loan from the amount, payment, and term. Open Related Calculator → Interest Calculator Calculate simple interest or compound interest on savings or loans. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+An annuity grows by compounding each payment you put in. The future value is FV = P × [((1 + r)^n − 1) / r], where P is the payment each period, r is the interest rate per period, and n is the total number of payments. With monthly payments, r is the annual rate divided by 12 and n is years times 12.
+Total Contributions is simply the payment times the number of payments, and Total Interest Earned is the future value minus those contributions. The interest share grows fast with time: the same $500 a month at 6% is worth far more after 30 years than after 10, because every payment earns interest on interest for years.
+A practical use is checking whether a planned payment reaches a savings target. If the future value falls short, raising the payment a little beats waiting — an extra $100 a month over 20 years at 6% adds roughly $46,000 to the final value.
+Example: Paying $500 a month at 6% for 20 years grows to $231,020.45 — $120,000.00 of contributions plus $111,020.45 of interest.
+Worked example: With the payment amount of $500, the annual interest rate of 6%, the years to grow of 20 and the payments per year of Monthly, the future value is $231,020.45.
+Frequently asked questions
+How do I use an annuity calculator to find the future value? Enter the payment amount, the annual interest rate, and the number of years. The calculator uses FV = P x [((1 + r)^n - 1) / r], where P is the payment each period and r is the rate per period.
+What is the difference between total contributions and interest earned? Total Contributions is your payment times the number of payments. Total Interest Earned is the future value minus those contributions, so it shows how much of the final value came from compounding.
+Does paying monthly or annually change the result? Yes. Monthly payments start earning interest sooner, so the same yearly amount paid monthly grows to a larger future value than the same amount paid once a year.
+How do I calculate my 30-year annuity? Enter the payment amount, annual interest rate, years to grow, and payments per year, then click Calculate. The calculator shows your future value, total contributions, and total interest earned. The interest share grows fast with time: the same $500 a month at 6% is worth far more after 30 years than after 10, because every payment earns interest on interest for years.
+How do I calculate my annuity monthly payment? Enter the payment amount, annual interest rate, years to grow, and payments per year, then click Calculate. The calculator shows your future value, total contributions, and total interest earned. Work out what regular annuity payments grow to over time with compound interest, and how much of the total is interest.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Financial Calculators Mortgage Calculator Loan Calculator Auto Loan Calculator Interest Calculator Payment Calculator Retirement Calculator Amortization Calculator Investment Calculator Inflation Calculator Finance Calculator Income Tax Calculator Compound Interest Calculator Salary Calculator Interest Rate Calculator Sales Tax Calculator Annuity Payout Calculator APR Calculator Budget Calculator College Cost Calculator Credit Card Calculator Credit Card Payoff Calculator Debt Consolidation Calculator Debt-to-Income Ratio Calculator Discount Calculator Future Value Calculator Personal Loan Calculator Present Value Calculator Loan Repayment Calculator Savings Calculator Simple Interest Calculator Student Loan Calculator Take-Home Pay Calculator EMI Calculator IBAN Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

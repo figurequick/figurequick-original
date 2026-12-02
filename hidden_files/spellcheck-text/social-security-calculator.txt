@@ -1,0 +1,67 @@
+Social Security Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Social Security Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/social-security-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Personal Finance & Retirement Calculators
+Social Security Calculator
+Use this free Social Security calculator to estimate your monthly benefit at any claiming age, starting from your benefit at full retirement age. Compare claiming early with waiting, and see your annual and lifetime benefit totals. Enter your numbers below and the calculator shows your monthly benefit at age 62 instantly.
+Monthly Benefit at Full Retirement Age ($) Full Retirement Age (yrs) Age You Claim Benefits (yrs) Life Expectancy (yrs)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/social-security-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. FIRE Retirement Calculator 401(k) Calculator Debt Payoff Calculator IRA Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Personal Finance & Retirement Calculators The Complete Guide to Retirement Savings: 401(k)s, IRAs, and Social Security Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → 401(k) Calculator Project your 401(k) nest egg at retirement and see how much free wealth your employer match compounds into. Open Related Calculator → Roth IRA Calculator Project your Roth IRA balance at retirement — contributions and growth come out tax-free. Open Related Calculator → Required Minimum Distribution (RMD) Calculator Work out your required minimum distribution from your account balance and life expectancy factor. Open Related Calculator → IRA Calculator Project your IRA balance at retirement and see what it is worth after tax. Open Related Calculator → Pension Calculator Work out your yearly and monthly pension from your years of service and final salary. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Your Social Security benefit depends on when you claim it. This calculator starts from your monthly benefit at full retirement age and adjusts it for your claiming age: claiming early reduces the benefit, and waiting past full retirement age raises it, up to age 70. The adjustment is applied month by month, so claiming even a few months earlier or later changes the monthly check.
+Claiming early costs roughly 5/9 of 1% per month for the first 36 months early, then 5/12 of 1% per month after that — claiming at 62 instead of 67 cuts the benefit by about 30%. Waiting earns about 8% a year in delayed credits, so claiming at 70 instead of 67 raises the same benefit by about 24%. The calculator applies exactly those monthly adjustments to the benefit you enter.
+The lifetime total multiplies the annual benefit by the years from your claiming age to your life expectancy. That trade-off is the heart of the claiming decision: claiming early means smaller checks for more years, while waiting means larger checks for fewer years. Enter the benefit figure from your Social Security statement for the most accurate estimate.
+Example: With a $2,500 monthly benefit at a full retirement age of 67, claiming at 62 gives $1,750.00 a month ($21,000.00 a year), or $483,000.00 over 23 years to age 85.
+Worked example: With the monthly benefit at full retirement age of $2,500, the full retirement age (yrs) of 67, the age you claim benefits (yrs) of 62 and the life expectancy (yrs) of 85, the monthly benefit at age 62 is $1,750.00.
+Frequently asked questions
+How does a Social Security calculator estimate my benefit? Enter your monthly benefit at full retirement age, your full retirement age, and the age you plan to claim. The calculator adjusts the benefit for your claiming age and shows the monthly, annual, and lifetime totals.
+What happens if I claim Social Security early? Claiming early reduces your monthly benefit. The calculator applies the reduction month by month — for example, claiming at 62 instead of 67 cuts the benefit by about 30% — and shows the smaller monthly and lifetime totals.
+What happens if I wait to claim Social Security? Waiting past full retirement age raises your monthly benefit, up to age 70. The calculator applies the increase month by month and shows how much larger your monthly, annual, and lifetime benefits become.
+How do I calculate my social security age? Enter the monthly benefit at full retirement age, full retirement age, age you claim benefits, and life expectancy, then click Calculate. The calculator shows your monthly benefit at age 62, annual benefit, and estimated lifetime benefits. Estimate your monthly Social Security benefit at any claiming age, from your benefit at full retirement age — plus your annual and lifetime totals.
+How do I calculate my SSA retirement age? Enter the monthly benefit at full retirement age, full retirement age, age you claim benefits, and life expectancy, then click Calculate. The calculator shows your monthly benefit at age 62, annual benefit, and estimated lifetime benefits. Estimate your monthly Social Security benefit at any claiming age, from your benefit at full retirement age — plus your annual and lifetime totals.
+How much social security will I get at 67? Enter the monthly benefit at full retirement age, full retirement age, age you claim benefits, and life expectancy, then click Calculate. The calculator shows your monthly benefit at age 62, annual benefit, and estimated lifetime benefits. Claiming early costs roughly 5/9 of 1% per month for the first 36 months early, then 5/12 of 1% per month after that — claiming at 62 instead of 67 cuts the benefit by about 30%.
+Methodology: starts from the monthly benefit at full retirement age you enter and applies the claiming-age adjustment described in “How it works” above.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Personal Finance & Retirement Calculators FIRE Retirement Calculator 401(k) Calculator Debt Payoff Calculator IRA Calculator Pension Calculator Required Minimum Distribution (RMD) Calculator Roth IRA Calculator Gratuity Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

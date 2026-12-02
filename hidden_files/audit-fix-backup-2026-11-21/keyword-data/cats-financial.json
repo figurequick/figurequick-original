@@ -1,0 +1,561 @@
+{
+  "amortization-calculator": {
+    "faq": [
+      {
+        "a": "An amortization schedule shows how each payment on a loan is split between interest and principal over time. In the early years almost all of your payment goes to interest, because the balance is at its largest, and as the balance shrinks, more of each payment goes to principal.",
+        "q": "What is an amortization schedule?"
+      },
+      {
+        "a": "The schedule is built month by month: interest for the month equals the remaining balance times the monthly rate, and the rest of the payment reduces the balance. The calculator shows the monthly payment, first-year interest, and a table of year, interest paid, principal paid, and balance.",
+        "q": "How does the amortization calculator build the schedule?"
+      },
+      {
+        "a": "Yes. Extra payments go straight to principal, which cuts the interest on every following month and shortens the loan.",
+        "q": "Do extra payments shorten the loan?"
+      },
+      {
+        "q": "How do I calculate my amortization mortgage?",
+        "a": "Enter the loan amount, annual interest rate, and loan term, then click Calculate. The calculator shows your monthly payment. Learn more in our guide: How to Calculate a Mortgage Payment."
+      },
+      {
+        "q": "How do I calculate my loan amortization?",
+        "a": "Enter the loan amount, annual interest rate, and loan term, then click Calculate. The calculator shows your monthly payment. Calculate the monthly payment on a loan and see a year-by-year amortization schedule of interest, principal, and remaining balance."
+      },
+      {
+        "q": "How do I calculate my amortization payment?",
+        "a": "Enter the loan amount, annual interest rate, and loan term, then click Calculate. The calculator shows your monthly payment. Calculate the monthly payment on a loan and see a year-by-year amortization schedule of interest, principal, and remaining balance."
+      },
+      {
+        "q": "How do I calculate my mortgage payment and amortization schedule?",
+        "a": "Enter the loan amount, annual interest rate, and loan term, then click Calculate. The calculator shows your monthly payment. Calculate the monthly payment on a loan and see a year-by-year amortization schedule of interest, principal, and remaining balance."
+      }
+    ],
+    "intro": "Use this free amortization calculator to work out the monthly payment on a loan and see a year-by-year amortization schedule of interest, principal, and remaining balance. Enter the loan amount, rate, and term to see how each year of payments is split.",
+    "meta": "Free amortization calculator: see your monthly payment and a year-by-year amortization schedule of interest, principal, and balance.",
+    "primary": "amortization calculator",
+    "variants": [
+      "amortization schedule",
+      "amortization mortgage",
+      "loan amortization",
+      "loan amortization schedule"
+    ]
+  },
+  "auto-loan-calculator": {
+    "faq": [
+      {
+        "a": "The amount financed is the negotiated price plus sales tax, charged on the price after any trade-in credit in most states, minus your cash down payment and any positive equity in the trade-in. If you owe more on the trade-in than it is worth, that negative equity is rolled into the new loan instead.",
+        "q": "How is the amount financed worked out?"
+      },
+      {
+        "a": "A longer term lowers the monthly payment but raises the total interest sharply, and it can leave you owing more than the car is worth for years. A bigger down payment or a trade-in with real equity is the most direct way to cut both the payment and the interest.",
+        "q": "How does the loan term affect my car payment?"
+      },
+      {
+        "a": "Total interest is the monthly payment times the number of months, minus the amount financed. The monthly payment uses the standard loan formula, with the financed amount, the monthly APR, and the number of months.",
+        "q": "How is total loan interest calculated?"
+      },
+      {
+        "q": "Is this a car loan calculator?",
+        "a": "Yes — this auto loan calculator is a car loan calculator: it works out your monthly car payment from the amount actually financed, including trade-in equity and sales tax, not just the sticker price."
+      },
+      {
+        "q": "How do I calculate my auto loan?",
+        "a": "Enter the vehicle negotiated price, cash down payment, trade-in vehicle value, loan payoff owed on trade-in, auto loan APR, loan term, and sales tax & registration fees, then click Calculate. The calculator shows your monthly car payment, total amount financed, and total loan interest."
+      },
+      {
+        "q": "How do I calculate my auto finance rate?",
+        "a": "Enter the vehicle negotiated price, cash down payment, trade-in vehicle value, loan payoff owed on trade-in, auto loan APR, loan term, and sales tax & registration fees, then click Calculate. The calculator shows your monthly car payment, total amount financed, and total loan interest. A pre-approval from your own bank gives you a rate to compare against the dealer's offer."
+      },
+      {
+        "q": "How do I calculate my vehicle loan interest?",
+        "a": "Enter the vehicle negotiated price, cash down payment, trade-in vehicle value, loan payoff owed on trade-in, auto loan APR, loan term, and sales tax & registration fees, then click Calculate. The calculator shows your monthly car payment, total amount financed, and total loan interest. Total interest is the monthly payment times the number of months, minus the amount financed."
+      },
+      {
+        "q": "What is APR?",
+        "a": "At 7% APR over 60 months the payment is $544.53 a month and the total interest is $5,171.98."
+      }
+    ],
+    "intro": "Use this free auto loan calculator to work out your monthly car payment from the amount actually financed, not just the sticker price. Enter the vehicle price, down payment, trade-in, APR, and term, and the car payment calculator shows your monthly payment and total loan interest.",
+    "meta": "Free auto loan calculator: work out your monthly car payment with trade-in equity and sales tax. See the amount financed and total loan interest.",
+    "primary": "auto loan calculator",
+    "variants": [
+      "car payment",
+      "loan car loan",
+      "vehicle payment",
+      "auto payment"
+    ]
+  },
+  "compound-interest-calculator": {
+    "faq": [
+      {
+        "a": "Compound interest means your returns earn returns of their own. The future value combines the starting principal grown at the chosen compounding frequency with every monthly contribution compounded monthly at the monthly rate.",
+        "q": "What is compound interest?"
+      },
+      {
+        "a": "The nominal balance is only half the story. The inflation-adjusted value is the future value divided by (1 + Inflation) to the power of the years, so at 2.5% inflation, $818,116 in 20 years buys what about $499,272 buys today.",
+        "q": "How does inflation change the result?"
+      },
+      {
+        "a": "The compound interest calculator shows that time does more work than the contribution size: on $25,000 plus $1,000 a month at 9%, the first 10 years build about $255,000, but the second 10 years add roughly $563,000, because most of the growth lands late, when the balance is large.",
+        "q": "Why does most of the growth land late?"
+      },
+      {
+        "q": "How do I calculate my compound average growth rate?",
+        "a": "Enter the initial investment principal, monthly contribution, expected annual return, investment horizon, compounding frequency, and expected annual inflation, then click Calculate. The calculator shows your future portfolio value, total compound interest earned, and total principal contributed. Monthly contributions are compounded monthly at the monthly rate, while the starting principal compounds at the frequency you pick."
+      }
+    ],
+    "intro": "Use this free compound interest calculator to see what your money grows to with regular monthly contributions, compounding, and inflation taken into account. Enter your starting principal, monthly contribution, return, and years to see the future portfolio value.",
+    "meta": "Free compound interest calculator: see what your money grows to with monthly contributions, compounding, and inflation.",
+    "primary": "compound interest calculator",
+    "variants": [
+      "compound daily",
+      "compound annual growth",
+      "financial compound",
+      "financial compounding"
+    ]
+  },
+  "finance-calculator": {
+    "faq": [
+      {
+        "a": "Almost every savings and loan question is a time-value-of-money problem: money today is worth more than the same money later, because it can earn interest in the meantime. Given any four of the five values, present value, future value, payment, interest rate, and time, the fifth can be calculated.",
+        "q": "What is a time-value-of-money problem?"
+      },
+      {
+        "a": "It can solve for Future Value, Present Value, Payment, or Number of Years. Pick the value to solve for, then enter the present value, monthly payment, annual interest rate, number of years, and future value.",
+        "q": "What can this finance calculator solve for?"
+      },
+      {
+        "a": "No. Solving for the rate itself needs trial and error, which is what the interest rate calculator does. This calculator assumes monthly compounding with payments at the end of each month.",
+        "q": "Can this calculator solve for the interest rate?"
+      },
+      {
+        "q": "How do I calculate my finance payment?",
+        "a": "Enter the solve for, present value, monthly payment, annual interest rate, number of years, and future value, then click Calculate. The calculator shows your future value. Solve time-value-of-money problems: find the future value, present value, payment, or number of periods for savings and loans."
+      }
+    ],
+    "intro": "Use this free finance calculator to solve time-value-of-money problems: find the future value, present value, payment, or number of periods for savings and loans. Pick what to solve for, then enter the other values to see the missing one.",
+    "meta": "Free finance calculator: finance payment — Solve for future value, present value, payment, or time in any savings or loan plan. No sign-up.",
+    "primary": "finance calculator",
+    "variants": [
+      "finance payment",
+      "used vehicle finance",
+      "vehicle finance loan",
+      "financial planning"
+    ]
+  },
+  "income-tax-calculator": {
+    "faq": [
+      {
+        "a": "Federal income tax uses marginal brackets: only the income inside each bracket is taxed at that bracket's rate. The standard deduction, $16,100 for single filers in 2026 and $32,200 for married couples filing jointly, is subtracted from income before any of it is taxed.",
+        "q": "How does the federal income tax calculator work?"
+      },
+      {
+        "a": "Your marginal rate is the rate on your last dollar of income, and your effective rate is total tax divided by total income. Your effective rate is always lower than your marginal rate. The calculator shows Taxable Income, Federal Income Tax, Effective Tax Rate, and After-Tax Income.",
+        "q": "What is the difference between marginal and effective tax rate?"
+      },
+      {
+        "a": "No. This calculator covers federal income tax only. It does not include state tax, Social Security, Medicare, or credits and deductions beyond the standard deduction.",
+        "q": "Does this calculator include state tax?"
+      },
+      {
+        "q": "How do I calculate my tax bracket?",
+        "a": "Enter the annual income and filing status, then click Calculate. The calculator shows your taxable income, federal income tax, and effective tax rate. Estimate your 2026 federal income tax from your income and filing status, using the 2026 federal tax brackets and standard deduction."
+      },
+      {
+        "q": "How do I calculate my pay and tax?",
+        "a": "Enter the annual income and filing status, then click Calculate. The calculator shows your taxable income, federal income tax, and effective tax rate. For 2026, a single filer pays 10% on taxable income up to $12,400, then 12% up to $50,400, then 22% up to $105,700, then 24% up to $201,775, and so on."
+      },
+      {
+        "q": "How do I calculate my income tax refund?",
+        "a": "Enter the annual income and filing status, then click Calculate. The calculator shows your taxable income, federal income tax, and effective tax rate. What actually decides whether you owe money or get a refund in April is your withholding: this calculator shows the tax bill itself, not what your employer already sent to the IRS."
+      },
+      {
+        "q": "How do I calculate my taxable income?",
+        "a": "Enter the annual income and filing status, then click Calculate. The calculator shows your taxable income, federal income tax, and effective tax rate. For 2026, a single filer pays 10% on taxable income up to $12,400, then 12% up to $50,400, then 22% up to $105,700, then 24% up to $201,775, and so on."
+      },
+      {
+        "q": "How do I calculate my federal tax withholding?",
+        "a": "Enter the annual income and filing status, then click Calculate. The calculator shows your taxable income, federal income tax, and effective tax rate. What actually decides whether you owe money or get a refund in April is your withholding: this calculator shows the tax bill itself, not what your employer already sent to the IRS."
+      }
+    ],
+    "intro": "Use this free income tax calculator to estimate your 2026 federal income tax from your income and filing status, using the 2026 federal tax brackets and standard deduction. Enter your annual income and filing status to see your tax, effective rate, and after-tax income.",
+    "meta": "Free income tax calculator: estimate your 2026 federal income tax from income and filing status, with brackets and standard deduction.",
+    "primary": "income tax calculator",
+    "variants": [
+      "tax bracket",
+      "1099 taxes",
+      "federal tax",
+      "bring home income"
+    ]
+  },
+  "inflation-calculator": {
+    "faq": [
+      {
+        "a": "Inflation shrinks what a dollar buys. If prices rise 3% a year, something that costs $100 today costs about $134 in 10 years, and $100 saved today buys only about $74 worth of goods in 10 years.",
+        "q": "How does inflation change what money buys?"
+      },
+      {
+        "a": "It shows the Future Cost of the Same Goods and the Purchasing Power of Today's Amount. Enter an amount, an annual inflation rate, and a number of years.",
+        "q": "What does this inflation calculator show?"
+      },
+      {
+        "a": "Long-term savings need to earn more than inflation to grow in real terms. A savings account paying 1% while inflation runs 3% loses about 2% of purchasing power every year, even though the balance goes up.",
+        "q": "Why do savings need to beat inflation?"
+      },
+      {
+        "q": "How do I calculate my dollar inflation?",
+        "a": "Enter the amount, annual inflation rate, and years, then click Calculate. The calculator shows your future cost of the same goods, and purchasing power of today's amount. Inflation shrinks what a dollar buys."
+      },
+      {
+        "q": "How do I calculate my dollar devaluation?",
+        "a": "Enter the amount, annual inflation rate, and years, then click Calculate. The calculator shows your future cost of the same goods, and purchasing power of today's amount. Inflation shrinks what a dollar buys."
+      },
+      {
+        "q": "How do I calculate my future inflation?",
+        "a": "Enter the amount, annual inflation rate, and years, then click Calculate. The calculator shows your future cost of the same goods, and purchasing power of today's amount. See what a sum of money will cost in the future at a given inflation rate, and what today's money will be worth then."
+      },
+      {
+        "q": "How do I calculate my money inflation rate?",
+        "a": "Enter the amount, annual inflation rate, and years, then click Calculate. The calculator shows your future cost of the same goods, and purchasing power of today's amount. See what a sum of money will cost in the future at a given inflation rate, and what today's money will be worth then."
+      }
+    ],
+    "intro": "Use this free inflation calculator to see what a sum of money will cost in the future at a given inflation rate, and what today's money will be worth then. Enter the amount, the annual inflation rate, and the years to see the future cost and purchasing power.",
+    "meta": "Free inflation calculator: money inflation — See what money will cost in the future and what it will be worth. No sign-up.",
+    "primary": "inflation calculator",
+    "variants": [
+      "money inflation",
+      "dollar inflation",
+      "currency inflation",
+      "dollar devaluation"
+    ]
+  },
+  "interest-calculator": {
+    "faq": [
+      {
+        "a": "The interest calculator works out simple interest on the original principal only: interest equals principal times rate times time. Compound interest is charged on the principal plus all interest earned so far, so the balance grows faster the longer it runs.",
+        "q": "What is the difference between simple and compound interest?"
+      },
+      {
+        "a": "Yes. For example, $10,000 at 5% for 3 years earns $1,500 in simple interest, but $1,576.25 compounded annually, and slightly more compounded monthly or daily. That is why the annual percentage yield (APY) of a savings account is higher than its stated rate when interest compounds more than once a year.",
+        "q": "Does compounding frequency change the result?"
+      },
+      {
+        "a": "Enter the principal amount, the annual interest rate, and the time in years, then pick simple or compound interest and the compounding frequency. The calculator shows Interest Earned and Total Value.",
+        "q": "What do I need to calculate interest?"
+      },
+      {
+        "q": "How do I calculate my interest amount?",
+        "a": "Enter the principal amount, annual interest rate, time, interest type, and compounding frequency, then click Calculate. The calculator shows your interest earned, and total value."
+      },
+      {
+        "q": "How do I calculate my interest percentage?",
+        "a": "Enter the principal amount, annual interest rate, time, interest type, and compounding frequency, then click Calculate. The calculator shows your interest earned, and total value. That difference is why the annual percentage yield (APY) of a savings account is higher than its stated rate when interest compounds more than once a year."
+      }
+    ],
+    "intro": "Use this free interest calculator to work out simple interest or compound interest on savings or a loan, with annual, monthly, or daily compounding. Enter the principal, rate, and time to see the interest earned and the total value.",
+    "meta": "Free interest calculator: complex interest — Calculate simple interest or compound interest on savings or loans. No sign-up.",
+    "primary": "interest calculator",
+    "variants": [
+      "complex interest",
+      "interest computation",
+      "interest only",
+      "basic interest"
+    ]
+  },
+  "interest-rate-calculator": {
+    "faq": [
+      {
+        "a": "Enter the loan amount, the monthly payment, and the loan term in months. There is no simple formula that solves a loan's interest rate directly from its payment, so this interest rate calculator finds it by trial and error, testing rates until the payment produced by the standard loan formula matches the payment you entered.",
+        "q": "How do I find the interest rate on a loan?"
+      },
+      {
+        "a": "It is useful when you know the loan amount, the monthly payment, and the term, for example when comparing a dealer's financing offer against a bank loan.",
+        "q": "When is this calculator useful?"
+      },
+      {
+        "a": "Enter the payment exactly. A small change in the payment means a noticeable change in the rate, so an exact payment gives a more exact rate.",
+        "q": "How exact should my payment be?"
+      },
+      {
+        "q": "How do I calculate my interest only payment?",
+        "a": "Enter the loan amount, monthly payment, and loan term, then click Calculate. The calculator shows your annual interest rate. Find the annual interest rate on a loan from the loan amount, monthly payment, and loan term."
+      }
+    ],
+    "intro": "Use this free interest rate calculator to find the annual interest rate on a loan from the loan amount, monthly payment, and loan term. Enter the amount, payment, and months to see the annual interest rate behind the deal.",
+    "meta": "Free interest rate calculator: cumulative interest — Find the interest rate on a loan from the amount, payment, and term. No sign-up.",
+    "primary": "interest rate calculator",
+    "variants": [
+      "cumulative interest",
+      "accumulated interest",
+      "interest savings",
+      "interest rate car"
+    ]
+  },
+  "investment-calculator": {
+    "faq": [
+      {
+        "a": "The investment calculator shows growth through compounding: returns are earned not only on the money you put in, but on all the returns earned in earlier years. The future value is the initial deposit grown at the annual return, plus every monthly contribution grown for the time remaining after it was made.",
+        "q": "How does an investment grow over time?"
+      },
+      {
+        "a": "Two things drive the result more than anything else: time and the return rate. Small differences in the return rate compound into large differences over 20 or 30 years, which is why fees matter, since a 1% annual fee can take a large share of the final balance.",
+        "q": "What matters most for the final balance?"
+      },
+      {
+        "a": "No. Returns are never guaranteed, so use a conservative rate when planning. The calculator shows Future Value, Total Contributions, and Investment Growth as estimates.",
+        "q": "Are the returns guaranteed?"
+      },
+      {
+        "q": "How do I calculate my compound investment?",
+        "a": "Enter the initial investment, monthly contribution, expected annual return, and years to invest, then click Calculate. The calculator shows your future value. Small differences in the return rate compound into large differences over 20 or 30 years, which is why fees matter — a 1% annual fee can take a large share of the final balance."
+      },
+      {
+        "q": "How do I calculate my investment account?",
+        "a": "Enter the initial investment, monthly contribution, expected annual return, and years to invest, then click Calculate. The calculator shows your future value. Taxes on gains are not included here, so a taxable account will keep less than the figure shown."
+      },
+      {
+        "q": "How do I calculate my money growth?",
+        "a": "Enter the initial investment, monthly contribution, expected annual return, and years to invest, then click Calculate. The calculator shows your future value. An investment grows through compounding: returns are earned not only on the money you put in, but on all the returns earned in earlier years."
+      }
+    ],
+    "intro": "Use this free investment calculator to estimate how an investment grows from an initial deposit, regular monthly contributions, and an expected annual return. Enter the deposit, monthly contribution, return, and years to see the future value and investment growth.",
+    "meta": "Free investment: Estimate investment growth from an initial deposit, monthly contributions, and return. Try the investment estimator — no sign-up.",
+    "primary": "investment calculator",
+    "variants": [
+      "investment estimator",
+      "return over investment",
+      "investment growth",
+      "grow investment"
+    ]
+  },
+  "loan-calculator": {
+    "faq": [
+      {
+        "a": "Enter the loan amount, the annual interest rate, and the term in years, then click Calculate. The calculator shows your monthly payment, total interest, and total amount paid.",
+        "q": "How do I calculate my monthly loan payment?"
+      },
+      {
+        "a": "Interest is charged on the remaining balance, so you pay the most interest early in the loan and the most principal late in the loan. A $200,000 loan at 6% costs about $232,000 in interest over 30 years, but only about $116,000 over 15 years.",
+        "q": "Why does a shorter loan term save so much interest?"
+      },
+      {
+        "a": "The total cost is your monthly payment times the number of months. The calculator shows it as Total Amount Paid, alongside Total Interest Paid, so you can compare loan options side by side.",
+        "q": "What is the total cost of a loan?"
+      },
+      {
+        "q": "What does a payment calculator show?",
+        "a": "A payment calculator shows the monthly payment on a loan from the amount, interest rate, and term — plus the total interest and the total amount paid. Enter those three numbers and this loan calculator shows all three."
+      },
+      {
+        "q": "How do I calculate my pay down loan?",
+        "a": "Enter the loan amount, annual interest rate, and loan term, then click Calculate. The calculator shows your monthly payment. Because interest is charged on the remaining balance, you pay the most interest early in the loan and the most principal late in the loan."
+      },
+      {
+        "q": "How do I calculate my borrowing rate?",
+        "a": "Enter the loan amount, annual interest rate, and loan term, then click Calculate. The calculator shows your monthly payment. Calculate the monthly payment, total amount paid, and total interest on any loan from the loan amount, interest rate, and term."
+      },
+      {
+        "q": "How do I calculate my loan rate?",
+        "a": "Enter the loan amount, annual interest rate, and loan term, then click Calculate. The calculator shows your monthly payment. Calculate the monthly payment, total amount paid, and total interest on any loan from the loan amount, interest rate, and term."
+      },
+      {
+        "q": "How do I calculate my 15-year loan?",
+        "a": "Enter the loan amount, annual interest rate, and loan term, then click Calculate. The calculator shows your monthly payment. A shorter term raises the monthly payment but cuts the total interest sharply: a $200,000 loan at 6% costs about $232,000 in interest over 30 years, but only about $116,000 over 15 years."
+      }
+    ],
+    "intro": "Use this free loan calculator to work out your monthly payment, total interest, and total cost before you borrow. Enter the loan amount, annual rate, and term to see your monthly loan payment and compare loan options side by side.",
+    "meta": "Free loan calculator: work out your monthly loan payment, total interest, and total cost. Try the monthly loan payment calculator, no sign-up.",
+    "primary": "loan calculator",
+    "variants": [
+      "loan payment",
+      "bank loan payment",
+      "car loan",
+      "lender loan"
+    ]
+  },
+  "mortgage-payment-calculator": {
+    "faq": [
+      {
+        "a": "The total covers principal and interest, plus property taxes and homeowners insurance collected monthly into escrow, and HOA dues if the home is in an association. If your down payment is under 20%, private mortgage insurance (PMI) is added too.",
+        "q": "What does the mortgage calculator include in my total monthly mortgage payment?"
+      },
+      {
+        "a": "PMI is estimated here at 0.65% of the loan amount per year when the down payment is under 20%, and it drops off once you reach 20% equity. Putting 20% down avoids PMI entirely.",
+        "q": "When does PMI drop off?"
+      },
+      {
+        "a": "A 15-year term nearly halves the lifetime interest compared with a 30-year term, but it raises the monthly payment sharply. For example, a $340,000 loan at 6.25% over 30 years costs about $413,638 in interest alone.",
+        "q": "How does the loan term change the total cost?"
+      },
+      {
+        "q": "Is this the same as a home loan calculator?",
+        "a": "Yes — this mortgage payment calculator is a home loan calculator: enter the price, down payment, rate, and term to work out the monthly payment, including taxes, insurance, HOA, and PMI."
+      },
+      {
+        "q": "Does this work as a mortgage repayment calculator?",
+        "a": "Yes. A mortgage repayment calculator shows what you pay each month to repay the loan — principal and interest plus taxes, insurance, HOA, and PMI — and this calculator shows the total monthly payment and the total interest over the life of the loan."
+      },
+      {
+        "q": "How do I calculate my 30-year mortgage rate?",
+        "a": "Enter the home purchase price, down payment, interest rate, loan term, annual property taxes, annual homeowners insurance, and monthly HOA dues, then click Calculate. The calculator shows your total monthly payment, loan principal, and monthly taxes, insurance & HOA. The total lifetime interest is what the loan really costs: a $340,000 loan at 6.25% over 30 years costs about $413,638 in interest alone."
+      },
+      {
+        "q": "How do I calculate my mortgage price?",
+        "a": "Enter the home purchase price, down payment, interest rate, loan term, annual property taxes, annual homeowners insurance, and monthly HOA dues, then click Calculate. The calculator shows your total monthly payment, loan principal, and monthly taxes, insurance & HOA. Before locking in a price, compare the total payment against your take-home pay and check whether a slightly larger down payment would remove PMI."
+      },
+      {
+        "q": "How do I calculate my extra mortgage payment?",
+        "a": "Enter the home purchase price, down payment, interest rate, loan term, annual property taxes, annual homeowners insurance, and monthly HOA dues, then click Calculate. The calculator shows your total monthly payment, loan principal, and monthly taxes, insurance & HOA. Extra principal payments are the cheapest way to cut lifetime interest, because every extra dollar reduces the balance that all future interest is charged on."
+      }
+    ],
+    "intro": "Use this free mortgage calculator to work out your total monthly mortgage payment, including principal and interest, property taxes, homeowners insurance, HOA dues, and PMI. Enter the home price, down payment, rate, and term to see the full payment breakdown.",
+    "meta": "Free mortgage: Calculate your monthly mortgage payment with taxes, PMI, and amortization. Try the mortgage estimator — no sign-up.",
+    "primary": "mortgage calculator",
+    "variants": [
+      "mortgage estimator",
+      "home loan mortgage",
+      "mortgage simulation",
+      "house payment"
+    ]
+  },
+  "payment-calculator": {
+    "faq": [
+      {
+        "a": "The monthly payment is set so the loan is fully paid off in equal payments over the term. The formula is M = P times r divided by (1 minus (1 + r) to the power of minus n), where P is the amount borrowed, r is the monthly interest rate, and n is the number of monthly payments.",
+        "q": "How is the monthly payment on a loan calculated?"
+      },
+      {
+        "a": "Every payment covers the interest charged that month first, and whatever is left reduces the balance. That is why early payments are mostly interest and later payments are mostly principal, and why a lower rate or a shorter term saves so much total interest.",
+        "q": "Why are early loan payments mostly interest?"
+      },
+      {
+        "a": "It shows the Monthly Payment, the Total Amount Paid, and the Total Interest Paid. Enter the loan amount, the annual interest rate, and the loan term in months.",
+        "q": "What does this payment calculator show?"
+      },
+      {
+        "q": "How do I calculate my total payment?",
+        "a": "Enter the loan amount, annual interest rate, and loan term, then click Calculate. The calculator shows your monthly payment. That is why early payments are mostly interest and later payments are mostly principal, and why a lower rate or a shorter term saves so much total interest."
+      },
+      {
+        "q": "How do I calculate my payment term?",
+        "a": "Enter the loan amount, annual interest rate, and loan term, then click Calculate. The calculator shows your monthly payment. Calculate the monthly payment on any loan from amount, rate, and term."
+      }
+    ],
+    "intro": "Use this free payment calculator to work out the monthly payment on a loan from the loan amount, interest rate, and number of months. Enter the amount, rate, and term to see your monthly payment, total amount paid, and total interest paid.",
+    "meta": "Free payment calculator: monthly payment car — Calculate the monthly payment on any loan from amount, rate, and term. No sign-up.",
+    "primary": "payment calculator",
+    "variants": [
+      "monthly payment car",
+      "auto monthly payment",
+      "student debt payment",
+      "tax payment estimator"
+    ]
+  },
+  "retirement-calculator": {
+    "faq": [
+      {
+        "a": "Retirement savings grow in two ways: the money you put in, and the returns on everything already saved. The balance at retirement is the future value of your current savings plus the future value of every monthly contribution, compounded at the expected annual return.",
+        "q": "How does retirement savings grow?"
+      },
+      {
+        "a": "Starting early matters more than contributing a lot late: money saved at 30 has 35 years to compound, while money saved at 50 has only 15. The retirement calculator shows Balance at Retirement, Total Contributions, and Investment Growth.",
+        "q": "Why does starting early matter so much?"
+      },
+      {
+        "a": "No. The expected return is an average, and real returns bounce around year to year, so treat the result as a planning estimate, not a promise. This calculator ignores taxes, inflation, and employer matching.",
+        "q": "Is the result a promise of what I will have?"
+      },
+      {
+        "q": "How do I calculate my retirement money?",
+        "a": "Enter the current age, retirement age, current savings, monthly contribution, and expected annual return, then click Calculate. The calculator shows your balance at retirement. Retirement savings grow in two ways: the money you put in, and the returns on everything already saved."
+      },
+      {
+        "q": "How do I calculate my retirement savings rate?",
+        "a": "Enter the current age, retirement age, current savings, monthly contribution, and expected annual return, then click Calculate. The calculator shows your balance at retirement. Revisit the estimate whenever your salary or your retirement age changes, since both move the answer more than the return rate does."
+      },
+      {
+        "q": "How can I find out my retirement age?",
+        "a": "Enter the current age, retirement age, current savings, monthly contribution, and expected annual return, then click Calculate. The calculator shows your balance at retirement. Revisit the estimate whenever your salary or your retirement age changes, since both move the answer more than the return rate does."
+      },
+      {
+        "q": "How do I calculate my investment retirement?",
+        "a": "Enter the current age, retirement age, current savings, monthly contribution, and expected annual return, then click Calculate. The calculator shows your balance at retirement. Total contributions are $290,000.00 , so investment growth adds $487,643.66."
+      },
+      {
+        "q": "How do I calculate my early retirement?",
+        "a": "Enter the current age, retirement age, current savings, monthly contribution, and expected annual return, then click Calculate. The calculator shows your balance at retirement. Starting early matters more than contributing a lot late: money saved at 30 has 35 years to compound, while money saved at 50 has only 15."
+      }
+    ],
+    "intro": "Use this free retirement calculator to estimate how much your retirement savings will grow from your current savings, monthly contributions, and expected return. Enter your current age, retirement age, savings, contribution, and return to see your balance at retirement.",
+    "meta": "Free retirement calculator: retirement planner — Estimate your retirement savings from current savings, contributions, and return. No sign-up.",
+    "primary": "retirement calculator",
+    "variants": [
+      "retirement planner",
+      "retirement savings",
+      "social security retirement",
+      "retirement planning"
+    ]
+  },
+  "salary-calculator": {
+    "faq": [
+      {
+        "a": "Annual pay from an hourly wage is simply wage times hours per week times 52 weeks. A $25 hourly wage at 40 hours a week is $1,000 a week and $52,000 a year.",
+        "q": "How does the salary calculator convert an hourly wage to an annual salary?"
+      },
+      {
+        "a": "Monthly pay is the annual figure divided by 12, which is slightly more than four weekly paychecks because most months have more than four weeks. For a $25 wage at 40 hours a week, monthly pay is $4,333.33.",
+        "q": "How is monthly pay worked out?"
+      },
+      {
+        "a": "This is gross pay before taxes and deductions. Overtime, bonuses, and unpaid time off are not included, so if you regularly work overtime at time-and-a-half, your real annual pay will be higher than this estimate.",
+        "q": "Is this gross pay or take-home pay?"
+      },
+      {
+        "q": "How do I calculate my annual salary after taxes?",
+        "a": "Enter the hourly wage and hours worked per week, then click Calculate. The calculator shows your annual salary, monthly pay, and weekly pay. This is gross pay before taxes and deductions."
+      }
+    ],
+    "intro": "Use this free salary calculator to convert an hourly wage to annual, monthly, weekly, and daily pay based on hours worked per week. Enter your hourly wage and hours per week to see your annual salary, monthly pay, weekly pay, and daily pay.",
+    "meta": "Free salary calculator: salary after tax — Convert an hourly wage to annual, monthly, weekly, and daily pay. No sign-up.",
+    "primary": "salary calculator",
+    "variants": [
+      "salary after tax",
+      "bring home salary",
+      "paycheck from salary",
+      "monthly pay calculation"
+    ]
+  },
+  "sales-tax-calculator": {
+    "faq": [
+      {
+        "a": "Sales tax is a percentage of the selling price: tax equals price times rate, and the total is price plus tax. A $100 item with 8% sales tax costs $108 at the register.",
+        "q": "How does the sales tax calculator work?"
+      },
+      {
+        "a": "Divide by (1 + rate): $108 including 8% tax means the pre-tax price was $108 divided by 1.08, which is $100. The calculator shows Price Before Tax and Sales Tax Included in this mode.",
+        "q": "How do I work backward from a price that already includes tax?"
+      },
+      {
+        "a": "No. Sales tax rates vary by state, county, and city, and some places charge no sales tax at all. Some goods, such as groceries or clothing, are exempt in some states, so always check the rate where the purchase happens.",
+        "q": "Is the sales tax rate the same everywhere?"
+      },
+      {
+        "q": "How do I calculate my add tax to price?",
+        "a": "Enter the price, sales tax rate, and calculation, then click Calculate. The calculator shows your sales tax, and total with tax. Calculate sales tax on a purchase price, or work backward from a price that already includes tax."
+      },
+      {
+        "q": "How do I calculate my tax included in price?",
+        "a": "Enter the price, sales tax rate, and calculation, then click Calculate. The calculator shows your sales tax, and total with tax. Calculate sales tax on a purchase price, or work backward from a price that already includes tax."
+      }
+    ],
+    "intro": "Use this free sales tax calculator to calculate sales tax on a purchase price, or work backward from a price that already includes tax. Enter the price and the sales tax rate to see the sales tax and the total with tax.",
+    "meta": "Free sales tax calculator: calculate sales tax on a purchase price, or work backward from a price that already includes tax.",
+    "primary": "sales tax calculator",
+    "variants": [
+      "tax sales",
+      "retail tax",
+      "wage after tax",
+      "earnings after tax"
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+SBA Loan Calculator (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+SBA Loan Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/sba-business-loan-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Small Business Finance Calculators
+SBA Loan Calculator
+Use this free sba loan calculator to calculate monthly payments on an SBA or small business loan, including fees and extra payments. Enter the loan amount, rate, and term to see your payment, origination fee, and interest saved. Enter your numbers below and the calculator shows your monthly loan payment instantly.
+Business Loan Amount ($) Interest Rate (APR) (%) Loan Term (Years) Origination / SBA Guarantee Fee (%) Extra Monthly Principal Payment ($)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/sba-business-loan-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Business Break-Even Calculator Business Valuation Calculator Stripe Fee Calculator Square Fee Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Small Business Finance Calculators The Complete Guide to Small Business Finance: Loans, Fees, and Profit Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Business Loan Calculator Find the monthly payment and total cost of a business loan. Open Related Calculator → Depreciation Calculator Compare straight-line and double-declining depreciation for an asset. Open Related Calculator → Commission Calculator Find commission earned on sales, plus total pay with a base salary. Open Related Calculator → Business Valuation Calculator Estimate what your business could sell for using SDE, add-backs, and industry multiples. Open Related Calculator → Stripe Fee Calculator See exactly what Stripe takes from every sale — and what lands in your bank. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+An SBA or small business loan payment is calculated with the standard amortization formula: M = P × r / (1 − (1 + r) −n ), where P is the loan amount, r is the monthly rate, and n is the number of monthly payments. The origination or SBA guarantee fee is taken out of the loan upfront, so the cash you actually receive is the loan amount minus that fee.
+Extra principal payments go straight to the balance, which cuts the interest charged in every following month and shortens the loan. This calculator runs the payment month by month with your extra payment included, so the payoff time and total interest shown are the real figures for that payment plan, not an estimate.
+Lenders also look at debt service coverage: your annual loan payments should be covered at least 1.25 times by the business's net operating income. If the payment shown here is more than 80% of your annual operating income, the loan is likely to strain the business.
+Example: A $150,000 loan at 9.25% over 10 years with a 2.5% fee costs $1,920.49 per month, disburses $146,250.00 after the fee, and costs $80,458.90 in total interest over the full 10.0 years.
+Worked example: With the business loan amount of $150,000, the interest rate (APR) of 9.25%, the loan term (years) of 10, the origination / sba guarantee fee of 2.5% and the extra monthly principal payment of $0, the monthly loan payment is $1,920.49.
+Frequently asked questions
+How much cash do I actually receive from an SBA loan? The origination or SBA guarantee fee is taken out of the loan upfront, so the cash you actually receive is the loan amount minus that fee.
+Do extra principal payments save interest on a business loan? Yes. Extra principal payments go straight to the balance, which cuts the interest charged in every following month and shortens the loan. This sba loan calculator runs the payment month by month with your extra payment included.
+What debt service coverage do lenders look for? Lenders look at debt service coverage: annual loan payments should be covered at least 1.25 times by the business's net operating income. If the payment is more than 80% of annual operating income, the loan is likely to strain the business.
+How do I calculate my SBA loan payment? Enter the business loan amount, interest rate, loan term, origination / SBA guarantee fee, and extra monthly principal payment, then click Calculate. The calculator shows your monthly loan payment, net funding disbursed, and total interest cost. Calculate monthly commercial loan payments, SBA origination fees, net disbursed capital, and interest saved with extra principal payments.
+How do I calculate my SBA commercial loan? Enter the business loan amount, interest rate, loan term, origination / SBA guarantee fee, and extra monthly principal payment, then click Calculate. The calculator shows your monthly loan payment, net funding disbursed, and total interest cost. Calculate monthly commercial loan payments, SBA origination fees, net disbursed capital, and interest saved with extra principal payments.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Small Business Finance Calculators Business Break-Even Calculator Business Valuation Calculator Stripe Fee Calculator Square Fee Calculator Stripe vs PayPal Business Fee Calculator Stripe vs Square Fee Comparison Calculator International Card & FX Fee Calculator Business Loan Calculator Commission Calculator Depreciation Calculator NPS Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

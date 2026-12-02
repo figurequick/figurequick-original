@@ -1,0 +1,67 @@
+Small Business Valuation Calculator (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Business Valuation Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/business-valuation-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Small Business Finance Calculators
+Business Valuation Calculator
+Use this free business valuation calculator to estimate your company's fair market sale price using Seller's Discretionary Earnings (SDE), owner add-backs, and industry multiples. Enter your revenue, profit, and add-backs to see what your business could sell for. Enter your numbers below and the calculator shows your estimated market valuation instantly.
+Annual Gross Revenue ($) Annual Net Profit (On Tax Return) ($) Owner Salary & Discretionary Add-Backs ($) Industry Multiple SaaS / Recurring Digital (4.2x SDE) E-Commerce Brand (3.2x SDE) Home Services / Trades (2.8x SDE) Marketing / B2B Agency (2.5x SDE) Brick & Mortar / Retail (2.2x SDE) Year-Over-Year Revenue Growth (%)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/business-valuation-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. SBA Loan Calculator Business Break-Even Calculator Stripe Fee Calculator Square Fee Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Small Business Finance Calculators The Complete Guide to Small Business Finance: Loans, Fees, and Profit Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Business Loan Calculator Find the monthly payment and total cost of a business loan. Open Related Calculator → Depreciation Calculator Compare straight-line and double-declining depreciation for an asset. Open Related Calculator → Commission Calculator Find commission earned on sales, plus total pay with a base salary. Open Related Calculator → SBA Loan Calculator Calculate monthly payments on an SBA or small business loan, including fees and extra payments. Open Related Calculator → NPS Calculator Work out your Net Promoter Score from survey responses. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Small businesses are usually valued on Seller's Discretionary Earnings (SDE), not on revenue or on the profit shown on the tax return. The formula is Valuation = (Annual Net Profit + Owner Salary + Discretionary Add-Backs) × Growth-Adjusted Industry Multiple. SDE is the cash the business truly throws off in a year: reported profit plus the owner's pay and any personal or one-time expenses run through the business, since a buyer would not have to keep paying those.
+The multiple depends on the industry — recurring-revenue software commands more than a brick-and-mortar shop — and this calculator adjusts it for growth: 20% or faster growth earns a 15% premium on the multiple, 10% or faster earns 5%, and shrinking revenue takes a 15% discount. The range rows show the same SDE at 85% of the adjusted multiple (a quick sale) and 118% (a strategic buyer paying for growth).
+The single biggest lever on exit price is SDE itself: every extra dollar of annual SDE is worth the full multiple at sale, so $20,000 more SDE a year is worth roughly $70,000–$95,000 more at closing. Keep clean books and document every add-back — undocumented add-backs are the first thing a buyer discounts.
+Example: A business with $650,000 in revenue, $140,000 in net profit, and $45,000 in owner add-backs has $185,000.00 in seller's discretionary earnings, which at a 3.2x multiple with 20% growth is worth an estimated $680,800.00.
+Worked example: With the annual gross revenue of $650,000, the annual net profit (on tax return) of $140,000, the owner salary & discretionary add-backs of $45,000, the industry multiple of E-Commerce Brand (3.2x SDE) and the year-over-year revenue growth of 20%, the estimated market valuation is $680,800.00.
+Frequently asked questions
+What is SDE? Seller's Discretionary Earnings is the cash the business truly throws off in a year: reported profit plus the owner's pay and any personal or one-time expenses run through the business, since a buyer would not have to keep paying those.
+How does the industry multiple work? The multiple depends on the industry, and the business valuation calculator adjusts it for growth: 20% or faster growth earns a 15% premium on the multiple, 10% or faster earns 5%, and shrinking revenue takes a 15% discount.
+What is the biggest lever on my exit price? SDE itself: every extra dollar of annual SDE is worth the full multiple at sale, so $20,000 more SDE a year is worth roughly $70,000 to $95,000 more at closing. Keep clean books and document every add-back, since undocumented add-backs are the first thing a buyer discounts.
+How to value a business? Enter the annual gross revenue, annual net profit, owner salary & discretionary add-backs, industry multiple, and year-over-year revenue growth, then click Calculate. The calculator shows your estimated market valuation, seller's discretionary earnings, and valuation range (low–high).
+How is a business valuation? Enter the annual gross revenue, annual net profit, owner salary & discretionary add-backs, industry multiple, and year-over-year revenue growth, then click Calculate. The calculator shows your estimated market valuation, seller's discretionary earnings, and valuation range (low–high).
+How to value a company for sale? Enter the annual gross revenue, annual net profit, owner salary & discretionary add-backs, industry multiple, and year-over-year revenue growth, then click Calculate. The calculator shows your estimated market valuation, seller's discretionary earnings, and valuation range (low–high). Estimate your company's fair market sale price using Seller's Discretionary Earnings (SDE), owner add-backs, and industry multiples.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Small Business Finance Calculators SBA Loan Calculator Business Break-Even Calculator Stripe Fee Calculator Square Fee Calculator Stripe vs PayPal Business Fee Calculator Stripe vs Square Fee Comparison Calculator International Card & FX Fee Calculator Business Loan Calculator Commission Calculator Depreciation Calculator NPS Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

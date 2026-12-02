@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Consent Mode default v2 (2026-11-26): region-aware. EEA + UK + Switzerland default to denied until the visitor opts in via the CookieYes banner; all other regions (including the US) default analytics_storage to granted so Clarity/GA4 fire without a banner click. Must run BEFORE the CookieYes script and before GTM loads. CookieYes (Support GCM ON) pushes consent updates when the visitor saves a choice. -->
+<script>
+/* __fqNonEeaConsent (2026-11-26): fail-closed default, false (EEA/denied). fq-track.js derives the region-based default from google_tag_data.ics.entries.analytics_storage.default and sets this to true only when analytics_storage defaults to granted (non-EEA/US). */
+window.__fqNonEeaConsent = false;
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  'ad_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied',
+  'analytics_storage': 'denied',
+  'functionality_storage': 'denied',
+  'personalization_storage': 'denied',
+  'security_storage': 'granted',
+  'region': ['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IS', 'IE', 'IT', 'LV', 'LI', 'LT', 'LU', 'MT', 'NL', 'NO', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'GB', 'CH'],
+  'wait_for_update': 500
+});
+gtag('consent', 'default', {
+  'ad_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied',
+  'analytics_storage': 'granted',
+  'functionality_storage': 'denied',
+  'personalization_storage': 'denied',
+  'security_storage': 'granted',
+  'wait_for_update': 500
+});
+</script>
+<!-- CookieYes + GTM + fq-track.js load via the deferred __fq3p loader below (first interaction, idle-after-load, or 2.5s fallback — whichever is first). Do NOT re-add a blocking CookieYes tag here; the consent-mode default above must stay first. -->
+<script>
+gtag('js', new Date());
+/* Deferred third-party loader (2026-11-26, CLS/PSI fix): GTM, Impact, fq-track.js and CookieYes load on WHICHEVER happens first — (1) first user interaction (pointerdown, keydown, scroll, touchstart), (2) requestIdleCallback (timeout 2000) or window load + 300ms, or (3) a hard setTimeout(..., 2500) fallback, so analytics + consent still fire on a zero-interaction bounce visit. __fq3pDone guards against double-fire. Early events are not lost: before fq-track.js loads, the wiring pushes them straight to window.dataLayer (see __fqCalcPush / fqPush fallbacks), which GTM reads when it loads. */
+var __fq3pDone=false;
+function __fq3p(){if(__fq3pDone)return;__fq3pDone=true;var d=document;function l(u,c,i){var e=d.createElement('script');e.async=true;if(c){e.crossOrigin='anonymous';}if(i){e.id=i;}e.src=u;d.head.appendChild(e);}l('https://www.googletagmanager.com/gtm.js?id=GTM-57RTCVQ8');(function(i,m,p,a,c,t){c.ire_o=p;c[p]=c[p]||function(){(c[p].a=c[p].a||[]).push(arguments)};t=a.createElement(m);var z=a.getElementsByTagName(m)[0];t.async=1;t.src=i;z.parentNode.insertBefore(t,z)})('https://utt.impactcdn.com/P-A8221146-2dc5-46b4-b42e-a333a88e89c01.js','script','impactStat',document,window);impactStat('transformLinks');impactStat('trackImpression');l('/fq-track.js');l('https://cdn-cookieyes.com/client_data/1d42639e3e13cef549bd6cfd43e3048a/script.js',0,'cookieyes');}
+if(window.addEventListener){['pointerdown','keydown','scroll','touchstart'].forEach(function(ev){window.addEventListener(ev,function(){__fq3p();},{once:true,passive:true});});}
+if('requestIdleCallback' in window){requestIdleCallback(__fq3p,{timeout:2000});}else if(window.addEventListener){window.addEventListener('load',function(){setTimeout(__fq3p,300);});}else{__fq3p();}
+setTimeout(__fq3p,2500);
+</script>
+<!-- FigureQuick funnel tracking (Part 1, 2026-11-26): shared tracker lives at the site root — do NOT create a second copy under js/. -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cookie Policy | FigureQuick</title>
+<meta name="description" content="FigureQuick Cookie Policy: how we use essential, analytics, and advertising cookies, plus how to manage CookieYes consent settings anytime.">
+<link rel="canonical" href="https://figurequick.com/cookie-policy.html" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Cookie Policy | FigureQuick" />
+<meta property="og:description" content="FigureQuick Cookie Policy — what cookies are, which cookies we use, and how to control them." />
+<meta property="og:url" content="https://figurequick.com/cookie-policy.html" />
+<meta property="og:image" content="https://figurequick.com/og-image.png" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://figurequick.com/cookie-policy.html",
+      "url": "https://figurequick.com/cookie-policy.html",
+      "name": "Cookie Policy | FigureQuick",
+      "description": "FigureQuick Cookie Policy: how we use essential, analytics, and advertising cookies, plus how to manage CookieYes consent settings anytime.",
+      "isPartOf": {"@type": "WebSite", "name": "FigureQuick", "url": "https://figurequick.com/"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://figurequick.com/"},
+        {"@type": "ListItem", "position": 2, "name": "Cookie Policy", "item": "https://figurequick.com/cookie-policy.html"}
+      ]
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/styles.min.css?v=20261128">
+<style>
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif; }
+  /* 44px touch-target floor (gate fix 2026-11-26): the Tailwind CDN does
+     not load in the offline verifier, so unstyled controls must still meet
+     Jacob's 44px rule. When Tailwind loads live its classes win (higher
+     specificity), so this is only a floor -- it also lifts designed-small
+     controls (hamburger, star buttons) to 44px, which is correct per the rule. */
+  /* CookieYes revisit-consent widget hardening (2026-11-26, global fix).
+     CookieYes injects this widget as the FIRST child of <body> (before the
+     header) and styles it ONLY via its own injected <style id="cky-style">.
+     If that stylesheet fails to apply, the widget renders as an in-flow block
+     at the top of the page and its <img> falls back to the unstyled alt text
+     "Revisit consent button" above the sticky header (reproduced in a render
+     test 2026-11-26). These first-party rules pin the widget to a subtle
+     bottom-left floating button whatever happens to the third-party CSS or
+     its revisit.svg, and keep it hidden until the visitor has given consent
+     (when CookieYes removes .cky-revisit-hide). The icon is painted from
+     first-party CSS (inline SVG data URI), so a blocked revisit.svg can
+     never leak alt text onto the page. */
+  .cky-btn-revisit-wrapper{position:fixed !important;bottom:12px !important;left:12px !important;top:auto !important;right:auto !important;width:44px !important;height:44px !important;border-radius:50% !important;background:#0056a7 !important;display:flex !important;align-items:center !important;justify-content:center !important;z-index:999999 !important;cursor:pointer !important;box-shadow:0 2px 10px rgba(0,0,0,.25) !important;overflow:hidden !important}
+  .cky-btn-revisit-wrapper.cky-revisit-hide{display:none !important}
+  .cky-btn-revisit-wrapper .cky-btn-revisit{display:flex !important;align-items:center !important;justify-content:center !important;width:100% !important;height:100% !important;min-width:0 !important;min-height:0 !important;margin:0 !important;padding:0 !important;background:transparent !important;border:0 !important;cursor:pointer !important}
+  .cky-btn-revisit-wrapper .cky-btn-revisit img{display:none !important}
+  .cky-btn-revisit-wrapper .cky-btn-revisit::before{content:"";display:block;width:26px;height:26px;background:url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2036%2036%22%3E%3Ccircle%20cx=%2217%22%20cy=%2219%22%20r=%2215%22%20fill=%22#fff%22/%3E%3Ccircle%20cx=%2230%22%20cy=%226%22%20r=%227%22%20fill=%22#0056a7%22/%3E%3Ccircle%20cx=%2212%22%20cy=%2214%22%20r=%222.4%22%20fill=%22#0056a7%22/%3E%3Ccircle%20cx=%2222%22%20cy=%2212%22%20r=%221.9%22%20fill=%22#0056a7%22/%3E%3Ccircle%20cx=%2223%22%20cy=%2223%22%20r=%222.4%22%20fill=%22#0056a7%22/%3E%3Ccircle%20cx=%2212%22%20cy=%2223%22%20r=%221.9%22%20fill=%22#0056a7%22/%3E%3C/svg%3E") center/contain no-repeat}
+  /* If CookieYes's own stylesheet ever fails, keep its hidden parts hidden
+     and its notice bar pinned to the viewport bottom (its own design), so no
+     unstyled banner text can sit above the header either. These mirror
+     CookieYes's own .cky-hide and .cky-box-bottom-left rules and change
+     nothing while its stylesheet loads. */
+  .cky-hide{display:none !important}
+  .cky-consent-container{position:fixed !important;bottom:0 !important;left:0 !important}
+  .cky-modal{position:fixed !important;top:50% !important;left:50% !important;transform:translate(-50%,100%) !important;visibility:hidden !important;z-index:999999999 !important;max-width:calc(100% - 16px) !important}
+  .cky-modal.cky-modal-open{transform:translate(-50%,-50%) !important;visibility:visible !important}
+  button, input:not([type="range"]), select, textarea, [role="button"] { min-height: 44px; min-width: 44px; }
+  button, a.btn { text-align: center; justify-content: center; }
+  @keyframes fade-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+  .fade-in { animation: fade-in .35s ease-out; }
+  .modal-hidden { display: none; }
+  /* Hiding guarantee independent of the Tailwind CDN: these states must
+     stay hidden on initial load even if the CDN utility fails to apply. */
+  #mobileMenu.hidden { display: none; }
+</style>
+</head>
+<body class="bg-white text-slate-900 antialiased">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-57RTCVQ8"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<!-- ============ HEADER ============ -->
+<header id="siteHeader" class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+    <a href="/index.html" class="flex items-center gap-2 shrink-0" aria-label="FigureQuick home">
+      <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg text-white font-extrabold text-lg leading-none" style="background:#059669">F</span>
+      <span class="font-extrabold text-xl tracking-tight text-slate-900">FigureQuick</span>
+    </a>
+    <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600" aria-label="Primary">
+      <a href="/investing-calculators.html" class="hover:text-slate-900">Investing &amp; FIRE</a>
+      <a href="/real-estate-calculators.html" class="hover:text-slate-900">Mortgage &amp; Debt</a>
+      <a href="/small-business-calculators.html" class="hover:text-slate-900">Business &amp; Real Estate</a>
+      <a href="/fitness-health-calculators.html" class="hover:text-slate-900">Health &amp; Macros</a>
+      <a href="/pricing.html" class="hover:text-slate-900">Pricing</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="/pricing.html" class="fq-header-pro hidden sm:inline-flex items-center justify-center rounded-full px-5 py-3 text-sm font-semibold text-white" style="background:#059669">Start 30-Day Pro Trial</a>
+      <button id="mobileMenuBtn" type="button" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg border border-slate-200 text-slate-700" aria-label="Open menu" aria-expanded="false">
+        <svg width="20" height="20" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 bg-white px-4 py-3" aria-hidden="true">
+    <nav class="flex flex-col gap-1 text-sm font-medium text-slate-700" aria-label="Mobile">
+      <a href="/investing-calculators.html" class="py-2">Investing &amp; FIRE</a>
+      <a href="/real-estate-calculators.html" class="py-2">Mortgage &amp; Debt</a>
+      <a href="/small-business-calculators.html" class="py-2">Business &amp; Real Estate</a>
+      <a href="/fitness-health-calculators.html" class="py-2">Health &amp; Macros</a>
+      <a href="/pricing.html" class="py-2">Pricing</a>
+      <a href="/pricing.html" class="py-2 font-semibold text-slate-900">Start 30-Day Pro Trial</a>
+    </nav>
+  </div>
+<script>(function(){var b=document.getElementById('mobileMenuBtn');if(!b){return;}b.addEventListener('click',function(){var m=document.getElementById('mobileMenu');if(!m){return;}var open=m.classList.toggle('hidden')===false;m.setAttribute('aria-hidden',String(!open));b.setAttribute('aria-expanded',String(open));});})();</script>
+</header>
+
+<!-- ============ COOKIE POLICY ============ -->
+<main class="px-4 sm:px-6 lg:px-8 py-10">
+  <article class="max-w-3xl mx-auto">
+    <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900">Cookie Policy</h1>
+    <p class="mt-3 text-sm text-slate-500">Last updated: November 2026</p>
+    <p class="mt-4 text-slate-600 leading-relaxed">This Cookie Policy explains how FigureQuick ("we", "us", or "our") uses cookies and similar technologies on our website and calculators (the "Service"). It should be read together with our <a href="privacy-policy.html" class="font-semibold text-blue-700 hover:text-blue-800">Privacy Policy</a>, which explains what personal information we collect and how we use it.</p>
+
+    <h2 class="text-xl font-bold text-slate-900 mt-10">1. What Cookies Are</h2>
+    <p class="mt-3 text-slate-600 leading-relaxed">A cookie is a small text file that a website stores on your device when you visit it. When you return, your browser sends the cookie back, so the site can remember things about your visit — for example, which preferences you chose. Cookies can be "first-party" (set by FigureQuick) or "third-party" (set by a service we use, such as an analytics provider). A cookie can also be a "session" cookie, which is deleted when you close your browser, or a "persistent" cookie, which stays on your device for a set period or until you delete it.</p>
+    <p class="mt-3 text-slate-600 leading-relaxed">We may also use similar technologies, such as local storage in your browser, for the same purposes described here. Where this policy says "cookies", it includes those similar technologies.</p>
+
+    <h2 class="text-xl font-bold text-slate-900 mt-10">2. Cookies We Use</h2>
+    <p class="mt-3 text-slate-600 leading-relaxed">We use four categories of cookies. We keep the list short on purpose: we only use cookies that serve a clear function for the Service.</p>
+    <div class="mt-5 overflow-x-auto">
+      <table class="w-full text-sm border-collapse">
+        <caption class="text-left text-xs font-semibold uppercase tracking-wide text-slate-500 pb-2">Cookies used by FigureQuick</caption>
+        <thead>
+          <tr class="bg-slate-900 text-white">
+            <th class="text-left font-semibold px-4 py-3 rounded-tl-lg">Category</th>
+            <th class="text-left font-semibold px-4 py-3">Purpose</th>
+            <th class="text-left font-semibold px-4 py-3 rounded-tr-lg">Examples</th>
+          </tr>
+        </thead>
+        <tbody class="text-slate-700">
+          <tr class="border-b border-slate-200">
+            <td class="px-4 py-3 font-medium text-slate-900">Strictly Necessary</td>
+            <td class="px-4 py-3 leading-relaxed">Required for the Service to work at all. These cookies remember your consent choices and protect the site against abuse. The Service cannot function properly without them, and they cannot be turned off in our cookie controls.</td>
+            <td class="px-4 py-3 leading-relaxed">Cookie-consent record; security and load-balancing cookies.</td>
+          </tr>
+          <tr class="border-b border-slate-200 bg-slate-50">
+            <td class="px-4 py-3 font-medium text-slate-900">Preferences</td>
+            <td class="px-4 py-3 leading-relaxed">Remember choices you make so the Service works the way you like it — for example, your preferred currency display or the last calculator you used.</td>
+            <td class="px-4 py-3 leading-relaxed">Display and currency preferences; recently used calculator.</td>
+          </tr>
+          <tr>
+            <td class="px-4 py-3 font-medium text-slate-900">Analytics</td>
+            <td class="px-4 py-3 leading-relaxed">Help us understand aggregate usage — which pages are visited, how visitors navigate the site, and where problems occur — so we can improve the Service. Analytics cookies do not include your calculator inputs, which are computed in your browser and never sent to our servers.</td>
+            <td class="px-4 py-3 leading-relaxed">Page-view and session analytics; aggregated usage statistics.</td>
+          </tr>
+          <tr class="bg-slate-50">
+            <td class="px-4 py-3 font-medium text-slate-900">Advertising &amp; Affiliate Measurement</td>
+            <td class="px-4 py-3 leading-relaxed">Measure advertising and affiliate referrals — for example, Google AdSense display advertising and Impact affiliate tracking, which credits a referral when you buy through a partner link. These cookies are set only with your consent through CookieYes; for visitors in the EEA, UK, and Switzerland they stay off until you opt in.</td>
+            <td class="px-4 py-3 leading-relaxed">Google AdSense; Impact affiliate attribution.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="cookie-settings" class="text-xl font-bold text-slate-900 mt-10">3. How to Control Cookies</h2>
+    <p class="mt-3 text-slate-600 leading-relaxed">You can control cookies in several ways:</p>
+    <ul class="mt-3 space-y-2 text-slate-600 leading-relaxed list-disc pl-6">
+      <li><strong class="text-slate-900">Cookie controls on our site.</strong> Where available, use the <a href="#cookie-settings" class="cky-banner-element" onclick="if(window.revisitCkyConsent){window.revisitCkyConsent();}return false;">Cookie Settings</a> to turn analytics and preferences cookies on or off. Strictly necessary cookies cannot be turned off, because the Service will not work without them.</li>
+      <li><strong class="text-slate-900">Browser settings.</strong> Most browsers let you block or delete cookies, including third-party cookies, from their settings or privacy menus. Check your browser's help pages for instructions.</li>
+      <li><strong class="text-slate-900">Do Not Track.</strong> Some browsers send a "Do Not Track" signal. We do not currently respond to that signal, but you can achieve the same result by turning off analytics cookies in our cookie controls or your browser settings.</li>
+    </ul>
+    <p class="mt-3 text-slate-600 leading-relaxed">Blocking or deleting cookies may affect how the Service works — for example, your preferences or consent choices may not be remembered. Calculator pages themselves will still work, because calculations run in your browser and do not depend on cookies.</p>
+
+    <h2 class="text-xl font-bold text-slate-900 mt-10">4. Affiliate Links and Paid Plans</h2>
+    <p class="mt-3 text-slate-600 leading-relaxed"><strong class="text-slate-900">Affiliate disclosure.</strong> Some guides and pages may contain affiliate links to third-party products or services. If you buy through one, we may earn a commission at no extra cost to you. Affiliate links never affect calculator results or recommendations.</p>
+    <p class="mt-3 text-slate-600 leading-relaxed"><strong class="text-slate-900">Stripe subscription cancellation.</strong> Paid plans are billed through Stripe. You can cancel your Stripe subscription at any time in 1 click through the <a href="https://pay.figurequick.com/p/login/6oU7sK1ve5xUfHC4WUfYY00" target="_blank" rel="noopener noreferrer" class="font-semibold text-blue-700 hover:text-blue-800">Stripe Customer Portal</a>; cancellation takes effect at the end of the current billing period, and you keep access until then. Cancelling does not delete cookies already stored in your browser — use the cookie controls described in section 3 to manage them.</p>
+    <p class="mt-3 text-slate-600 leading-relaxed">You can update your cookie preferences at any time through the <a href="#cookie-settings" class="cky-banner-element" onclick="if(window.revisitCkyConsent){window.revisitCkyConsent();}return false;">Cookie Settings</a>. Strictly necessary cookies cannot be turned off, but analytics and preferences cookies can.</p>
+
+    <h2 class="text-xl font-bold text-slate-900 mt-10">5. Changes to This Policy</h2>
+    <p class="mt-3 text-slate-600 leading-relaxed">We may update this Cookie Policy from time to time, for example when we add or remove a cookie category. When we make a material change, we will update the "Last updated" date at the top of this page and, where appropriate, notify you through a notice on the Service or by asking for your consent again.</p>
+
+    <h2 class="text-xl font-bold text-slate-900 mt-10">6. Contact</h2>
+    <p class="mt-3 text-slate-600 leading-relaxed">If you have questions about this Cookie Policy, contact us at <a href="mailto:contact@figurequick.com" class="font-semibold text-blue-700 hover:text-blue-800">contact@figurequick.com</a> or through our <a href="contact.html" class="font-semibold text-blue-700 hover:text-blue-800">contact page</a>.</p>
+  </article>
+<section class="fq-pro-band">
+<p>Unlock FigureQuick Pro — ad-free workspace, unlimited saved scenarios, and instant PDF/CSV exports. 30 days free, then $39/yr (Save 35%) or $4.99/mo.</p>
+<a href="https://buy.stripe.com/8x2cN45Lud0mdzuahefYY0b" target="_blank" rel="noopener">Start 30-Day Pro Trial</a>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer id="siteFooter" class="border-t border-slate-200 py-8 px-4 sm:px-6 lg:px-8">
+  <div class="max-w-7xl mx-auto flex flex-col items-center gap-4">
+    <nav class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm font-medium text-slate-600" aria-label="Footer">
+      <a href="/guides.html" class="hover:text-slate-900">Guides</a>
+      <a href="/pricing.html" class="hover:text-slate-900">Pricing</a>
+      <a href="/white-label.html" class="hover:text-slate-900">For Business</a>
+      <a href="/advertise.html" class="hover:text-slate-900">Advertise</a>
+      <a href="/contact.html" class="hover:text-slate-900">Contact</a>      <a href="/about.html" class="hover:text-slate-900">About</a>      <a href="/affiliate-disclosure.html" class="hover:text-slate-900">Affiliate Disclosure</a>
+      <a href="/privacy-policy.html" class="hover:text-slate-900">Privacy</a>
+      <a href="/terms-of-service.html" class="hover:text-slate-900">Terms</a>
+      <a href="/cookie-policy.html" class="hover:text-slate-900">Cookie Policy</a>
+      <a href="#cookie-settings" class="cky-banner-element" onclick="if(window.revisitCkyConsent){window.revisitCkyConsent();}return false;">Cookie Settings</a>
+    </nav>
+    <p class="max-w-3xl text-center text-xs leading-relaxed text-slate-400">FigureQuick calculators are educational tools. Results are estimates for planning purposes only and are not financial, tax, or legal advice. Consult a qualified professional before making financial decisions. <a href="/methodology.html" class="underline hover:text-slate-600">Methodology →</a></p>
+    <p class="text-xs text-slate-400">© 2026 FigureQuick. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="js/modals.min.js" defer></script>
+<script>if (new URLSearchParams(location.search).get('embed') === '1') { document.querySelectorAll('.fq-pro-band').forEach(el => el.style.display = 'none'); }</script>
+</body>
+</html>

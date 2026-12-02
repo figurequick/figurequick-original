@@ -1,0 +1,98 @@
+About FigureQuick — Free Online Calculators
+Calculator Directory
+About & Methodology
+FTC Disclosure
+Privacy (CCPA/GDPR)
+Terms & Disclaimers
+☀️ Light
+Open Calculators →
+🏠 1. Real Estate
+💼 2. Small Business
+🛡️ 3. Insurance
+🛒 4. E-Commerce & Seller
+💻 5. Freelance & Gig
+🏗️ 6. Construction
+🧾 7. Tax & S-Corp
+🏖️ 8. Retirement & FIRE
+📈 9. Investing
+💪 10. Health & Fitness
+🚗 11. Auto Loan & Lease
+Skip to main content
+Your next step 1 Find a calculator → 2 Enter your numbers → 3 See your result
+Home
+›
+Legal, Trust & Regulatory Compliance
+›
+About FigureQuick — Editorial & Formula Standards
+🛡️ E-E-A-T Verified Methodology
+About FigureQuick — Editorial & Formula Standards
+Learn how FigureQuick verifies its 231 financial, fitness, math, tax, real estate, and construction formulas, plus our ADA/WCAG 2.1 AA Accessibility Statement.
+On This Page
+1. Our Mission & Coverage
+2. 2026 Formula Verification Methodology
+3. 60fps Client-Side Engineering
+4. ADA Title III & WCAG 2.1 AA Accessibility
+5. Publisher Contact & Corrections
+Compliance Center
+Privacy Policy (CCPA/GDPR)
+Terms & Disclaimers
+FTC Affiliate Disclosure
+About & Editorial Policy
+Advertiser Guidelines
+🏛️ Enterprise Financial & Commercial Calculation Suite (231 Precision Tools)
+FigureQuick was engineered to eliminate slow, ad-cluttered, paywalled calculators. Every tool on our platform runs at 60fps in your browser, exposes its exact underlying mathematical equation, and lets you share custom scenarios via a single link.
+1. Our Mission & 11 Core Verticals
+Whether you are comparing Stripe vs. PayPal fees on a $2,500 invoice, modeling an LLC-to-S-Corp election on $150,000 in profit, calculating concrete cubic yards for a 24'×24' garage slab, or verifying a 30-year PITI mortgage payment, small errors in fee or rate assumptions cost thousands of dollars. FigureQuick maintains 58 core interactive calculators and 72 exact-scenario benchmark pages across 11 industries:
+1. Real Estate & Mortgages: PITI + PMI Amortization, Refinance Break-Even, Cap Rate & Cash-on-Cash ROI, Fix & Flip 70% Rule, Rent vs. Buy, HELOC, Home Affordability (28/36 DTI), Down Payment Savings.
+2. Small Business Finance: Stripe vs. PayPal vs. Square vs. ACH, SBA 7(a) Loans, Break-Even Units, SaaS LTV:CAC, Working Capital, Equipment Financing, Merchant Cash Advance (Factor Rate to APR).
+3. Insurance: DIME Term Life Insurance, Business General Liability + E&O, Rental Landlord DP-3, Auto Deductible Break-Even.
+4. E-Commerce & Seller Tools: 10-Platform Side-by-Side Fee Matrix (Shopify, Amazon FBA, Etsy, eBay, TikTok Shop, Walmart, Patreon, Gumroad), plus Break-Even ROAS & Target CPA.
+5. Freelancer & Gig Work: Freelance Hourly Rate, Upwork vs. Fiverr Net Payout, W-2 Salary vs. 1099 Contractor Rate, Agency Retainer Margin.
+6. Construction & Home Improvement: Concrete Slab Yards & Bags, Roofing Squares & Pitch Multiplier, Flooring & Tile Waste Factor, Contractor Markup vs. Gross Margin.
+7. Tax & S-Corp Strategy: LLC vs. S-Corp FICA Tax Savings, 1099 Self-Employment Tax & Quarterly 1040-ES, Capital Gains Tax, Sales Tax Reverse Gross-Up.
+8. Personal Finance & Retirement: FIRE 4% Safe Withdrawal Number, 401(k) Employer Match, Debt Snowball vs. Avalanche, Emergency Fund Runway.
+9. Investing & Wealth: Compound Interest & Monthly Contributions, Dividend Reinvestment (DRIP), S&P 500 Real Inflation-Adjusted Return, Rental Property vs. Stock Market.
+10. Health & Fitness: Mifflin-St Jeor TDEE & Calorie Deficit, Macronutrient Split, BMI & Body Fat %, Epley/Brzycki One-Rep Max (1RM).
+11. Auto Loan & Lease: Auto Loan Payment + Trade-In Equity, Auto Lease Money Factor to APR, EV vs. Gas 5-Year Ownership Cost, Early Car Loan Payoff.
+Own a website? Put these calculators on it.
+FigureQuick is not only a free tool for visitors — it is a way to make your own website more useful. A mortgage broker, financial advisor, gym owner, or auto dealer can embed a calculator that looks like their own tool, keeps visitors on their site instead of sending them to a competitor, and turns a casual visit into a conversation. That is the business case: this saves you time, this gets you leads, and this makes your website better.
+White-label embeds start at $9/mo, work on WordPress, Squarespace, Webflow, and custom websites, and go live in minutes with one line of code — no FigureQuick branding, no coding, instant setup. Pick one calculator, or embed all 231 across 14 categories. See white-label plans →
+2. 2026 Formula Verification & Audit Methodology
+Every calculator page on FigureQuick displays the Verified Mathematical Equation in plain sight inside our methodology section so CPAs, engineers, analysts, and consumers can audit our work:
+Payment & Marketplace Rates: Audited against published 2026 US merchant fee schedules for Stripe, PayPal, Square, Venmo Business, Shopify, Etsy, eBay, Amazon FBA, TikTok Shop, and Walmart Marketplace.
+Tax & Statutory Thresholds: Updated for 2026 federal FICA/SECA thresholds (15.3% self-employment rate on 92.35% of Schedule C net earnings), Section 199A QBI deduction rules, and long-term capital gains brackets.
+Financial & Engineering Equations: Built on standard actuarial amortization formulas, Mifflin-St Jeor metabolic equations, and NRC/ACI construction volume standards.
+3. Zero-Server Privacy & Progressive Web App (PWA) Speed
+All calculators execute 100% locally in your browser with zero external API latency, full offline Service Worker support, and instant Dark/Light theme switching.
+4. ADA Title III & WCAG 2.1 Level AA Accessibility Statement
+In alignment with Title III of the Americans with Disabilities Act (ADA) and the Web Content Accessibility Guidelines (WCAG 2.1 Level AA) , FigureQuick is engineered for universal accessibility:
+Keyboard-accessible skip-links ( Skip to calculator ), semantic HTML5 landmarks, high-contrast Light and Dark themes, synchronized number inputs alongside range sliders, and screen-reader ARIA labels.
+5. Publisher Contact, Licensing & Rate Corrections
+To inquire about calculator sponsorships, report a merchant rate-schedule update, or submit a privacy/accessibility request, visit our Sponsorship & Partner Desk .
+Founder photo — pending upload. (Jacob Levy, Founder of FigureQuick.com)
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+Advertise
+White-label
+FigureQuick — 231 Free Online Calculators.
+Federal & State Compliance Notice: FigureQuick is an independent financial education & software publisher, not a bank, mortgage lender (NMLS), SEC/FINRA registered investment adviser, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations execute 100% locally in your browser.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+Home
+About & Methodology
+Contact
+FTC Affiliate Disclosure
+Privacy Policy (CCPA/GDPR)
+Terms & Disclaimers
+White-Label ($9/mo)
+Advertise ($99/mo)
+Do Not Sell/Share My Info
+AI Index (llms.txt)
+Sitemap (379 Pages)
+LinkedIn
+Facebook
+X
+Reddit
+Stripe
+🔒 Your Privacy, LocalStorage & US State / GDPR Rights: All calculator math runs 100% locally on your device. We use browser LocalStorage to save your Light/Dark theme and Pro license key, and may display contextual partner offers or Google AdSense ads. Read our Privacy Policy & FTC Disclosure .
+Accept All
+Essential Only
+Do Not Sell/Share My Info

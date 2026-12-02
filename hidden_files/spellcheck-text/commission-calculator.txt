@@ -1,0 +1,66 @@
+Commission Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Commission Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/commission-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Small Business Finance Calculators
+Commission Calculator
+Use this free commission calculator to work out commission earned from total sales and a commission rate. Enter your total sales, rate, and base salary to find your commission pay and total pay in seconds. Enter your numbers below and the calculator shows your commission earned instantly.
+Total Sales ($) Commission Rate (%) Base Salary ($)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/commission-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. SBA Loan Calculator Business Break-Even Calculator Business Valuation Calculator Stripe Fee Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Small Business Finance Calculators The Complete Guide to Small Business Finance: Loans, Fees, and Profit Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Depreciation Calculator Compare straight-line and double-declining depreciation for an asset. Open Related Calculator → SBA Loan Calculator Calculate monthly payments on an SBA or small business loan, including fees and extra payments. Open Related Calculator → Business Valuation Calculator Estimate what your business could sell for using SDE, add-backs, and industry multiples. Open Related Calculator → Business Loan Calculator Find the monthly payment and total cost of a business loan. Open Related Calculator → Stripe Fee Calculator See exactly what Stripe takes from every sale — and what lands in your bank. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Commission is a share of the sales a person brings in. The formula is Commission = Total Sales × Commission Rate, with the rate written as a decimal — a 10% rate on $25,000 of sales earns $2,500. Total Pay adds the base salary on top: Base Salary + Commission. With no base salary, total pay is simply the commission itself.
+The rate is the lever that matters most. A small change in the rate moves earnings a lot on large sales: one extra percentage point on $120,000 of sales is $1,200 more commission. That is why it pays to be clear, before a sale closes, whether the rate applies to the full sale value or only to part of it, and whether any sales are excluded.
+Use the calculator to test different sales totals at your rate to see what a good month and a slow month each pay. If the base salary is zero, every dollar of pay depends on sales, so a slow month pays nothing — plan for that uneven income rather than treating a good month as the normal one.
+Example: $25,000 in sales at a 10% commission rate earns $2,500.00 in commission, which plus a $2,000 base salary is $4,500.00 in total pay.
+Worked example: With the total sales of $25,000, the commission rate of 10% and the base salary of $2,000, the commission earned is $2,500.00.
+Frequently asked questions
+How do I calculate commission on sales? Multiply total sales by the commission rate. A 10 percent rate on 25,000 dollars of sales earns 2,500 dollars in commission.
+What is total pay on a commission calculator? Total pay is the base salary plus the commission earned. With no base salary, total pay is simply the commission itself.
+How much does one extra percentage point of commission pay? One extra percentage point on 120,000 dollars of sales is 1,200 dollars more commission, so a small change in the rate moves earnings a lot on large sales.
+How do I calculate my commission rate? Enter the total sales, commission rate, and base salary, then click Calculate. The calculator shows your commission earned, and total pay. Work out commission earned from total sales and a commission rate, plus total pay when a base salary is included.
+How do I calculate my commission and salary? Enter the total sales, commission rate, and base salary, then click Calculate. The calculator shows your commission earned, and total pay. Work out commission earned from total sales and a commission rate, plus total pay when a base salary is included.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Small Business Finance Calculators SBA Loan Calculator Business Break-Even Calculator Business Valuation Calculator Stripe Fee Calculator Square Fee Calculator Stripe vs PayPal Business Fee Calculator Stripe vs Square Fee Comparison Calculator International Card & FX Fee Calculator Business Loan Calculator Depreciation Calculator NPS Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

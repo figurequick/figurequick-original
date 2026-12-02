@@ -1,0 +1,957 @@
+{
+  "area-calculator": {
+    "faq": [
+      {
+        "a": "Multiply the length by the width. Enter the shape as Rectangle, then the length and width, and the area calculator shows the area.",
+        "q": "How do I calculate the area of a rectangle?"
+      },
+      {
+        "a": "The area of a triangle is one half times the base times the height. Enter the base as the length and the height, and the calculator applies that formula.",
+        "q": "What is the formula for the area of a triangle?"
+      },
+      {
+        "a": "Multiply the side by itself. Enter the side length and choose Square, and the calculator returns the area.",
+        "q": "How is the area of a square calculated?"
+      },
+      {
+        "q": "How do you calculate area of a room?",
+        "a": "Enter the shape, length / base, width / side, and height, then click Calculate. The calculator shows your area. Flooring, paint, turf, or tile all sell by area, so measuring the length and width of a room first tells you how many square feet to buy — and adding about 10% extra covers cuts and waste."
+      }
+    ],
+    "intro": "Use this free area calculator to find the area of a rectangle, triangle, square, or parallelogram from its dimensions. Enter the length, width, and height to work out the area of a shape in seconds, with the formula for each shape shown.",
+    "meta": "Free area calculator: area of a room — Find the area of rectangles, triangles, squares, and parallelograms. No sign-up.",
+    "primary": "area calculator",
+    "variants": [
+      "area of a room",
+      "square meter",
+      "total area",
+      "area of a figure"
+    ]
+  },
+  "average-calculator": {
+    "faq": [
+      {
+        "a": "Add the numbers together and divide by how many there are. Enter the numbers separated by commas and the calculator shows the average, the count, and the sum.",
+        "q": "How does the average calculator find the average of a list of numbers?"
+      },
+      {
+        "a": "They are the same thing. The average this calculator shows is the mean: the sum of the numbers divided by the count.",
+        "q": "What is the difference between the average and the mean?"
+      }
+    ],
+    "intro": "Use this free average calculator to find the mean of any set of numbers in seconds. Enter a comma-separated list to work out the average, count, and sum, and see how the average is calculated from your numbers.",
+    "meta": "Free average calculator: find the mean, count, and sum of any list of numbers. Try the mean calculator — no sign-up.",
+    "primary": "average calculator",
+    "variants": [
+      "average stock",
+      "share average",
+      "stock market average",
+      "average price stocks"
+    ]
+  },
+  "bac-calculator": {
+    "faq": [
+      {
+        "a": "The bac calculator uses the Widmark formula. Each standard drink holds about 14 grams of alcohol, and the BAC is the total grams divided by body weight times a body-water factor, minus 0.015 percentage points per hour.",
+        "q": "How is BAC calculated?"
+      },
+      {
+        "a": "A BAC of 0.08% is the legal driving limit in most US states. The calculator shows your estimated BAC as a percentage, so you can compare it with that limit.",
+        "q": "What does a BAC of 0.08% mean?"
+      },
+      {
+        "a": "No. The result is an estimate only, not legal or medical guidance. Food, health, medicines, and individual differences all change how alcohol affects you, and the only safe choice after drinking is not to drive.",
+        "q": "Is the BAC result exact?"
+      },
+      {
+        "q": "How do I calculate my blood alcohol level?",
+        "a": "Enter the standard drinks, body weight, hours since first drink, and sex, then click Calculate. The calculator shows your estimated BAC, alcohol consumed, and time until BAC reaches zero. Estimate your blood alcohol level from drinks, weight, and time."
+      },
+      {
+        "q": "How do I calculate my BAC level?",
+        "a": "Enter the standard drinks, body weight, hours since first drink, and sex, then click Calculate. The calculator shows your estimated BAC, alcohol consumed, and time until BAC reaches zero. Estimate your blood alcohol level from drinks, weight, and time."
+      },
+      {
+        "q": "How do I calculate my alcohol blood percentage?",
+        "a": "Enter the standard drinks, body weight, hours since first drink, and sex, then click Calculate. The calculator shows your estimated BAC, alcohol consumed, and time until BAC reaches zero. Your estimated BAC is then total grams divided by body weight in kilograms times a body-water factor (0.68 for men, 0.55 for women) times 10, minus 0.015 percentage points for each hour since the first drink, because the body clears alcohol at roughly that rate."
+      },
+      {
+        "q": "How do I calculate my estimated BAC?",
+        "a": "Enter the standard drinks, body weight, hours since first drink, and sex, then click Calculate. The calculator shows your estimated BAC, alcohol consumed, and time until BAC reaches zero. Your estimated BAC is then total grams divided by body weight in kilograms times a body-water factor (0.68 for men, 0.55 for women) times 10, minus 0.015 percentage points for each hour since the first drink, because the body clears alcohol at roughly that rate."
+      },
+      {
+        "q": "How do I calculate my BAC over time?",
+        "a": "Enter the standard drinks, body weight, hours since first drink, and sex, then click Calculate. The calculator shows your estimated BAC, alcohol consumed, and time until BAC reaches zero. Estimate your blood alcohol level from drinks, weight, and time."
+      }
+    ],
+    "intro": "Use this free bac calculator to estimate your blood alcohol concentration from drinks, weight, and time. Enter the number of standard drinks, your body weight, and the hours since your first drink to see your estimated BAC and how long until it reaches zero.",
+    "meta": "Free BAC: Estimate your blood alcohol level from drinks, weight, and time. Try the BAC estimate — no sign-up.",
+    "primary": "bac calculator",
+    "variants": [
+      "bac estimate",
+      "blood alcohol",
+      "blood alcohol level",
+      "alcohol level"
+    ]
+  },
+  "binary-calculator": {
+    "faq": [
+      {
+        "a": "Repeatedly divide by 2 and read the remainders backwards. Choose Decimal to Binary, enter the number, and the binary calculator does it for you.",
+        "q": "How do I convert decimal to binary?"
+      },
+      {
+        "a": "The calculator tells you the input is invalid instead of guessing. Binary numbers use only the digits 0 and 1, so any other digit is rejected.",
+        "q": "What happens if I enter a number that is not binary?"
+      },
+      {
+        "q": "How do I calculate my bit binary?",
+        "a": "Enter the number and direction, then click Calculate. The calculator shows your result. To convert binary to decimal, add up the place values of every 1 bit."
+      }
+    ],
+    "intro": "Use this free binary calculator to convert between decimal and binary in either direction. Choose decimal to binary or binary to decimal, enter the number, and get the converted result right away. It also checks binary input, so a digit other than 0 or 1 is flagged.",
+    "meta": "Free binary calculator: convert decimal to binary and binary to decimal. Try the decimal to binary converter — no sign-up.",
+    "primary": "binary calculator",
+    "variants": [
+      "binary to decimal conversion",
+      "binary subnet mask",
+      "4 bit binary",
+      "8 bit binary"
+    ]
+  },
+  "body-surface-area-calculator": {
+    "faq": [
+      {
+        "a": "This body surface area calculator uses the Mosteller formula: BSA is the square root of height in centimetres times weight in kilograms divided by 3600. The result is in square metres.",
+        "q": "How is body surface area calculated?"
+      },
+      {
+        "a": "A typical adult has a BSA of about 1.7 to 1.9 square metres. Taller or heavier people have a larger area, and the calculator also shows the result in square feet.",
+        "q": "What is a typical body surface area?"
+      },
+      {
+        "a": "BSA is used where things scale with surface area rather than weight alone, such as how much heat the body loses and how some medicines are dosed. The calculator gives the area only.",
+        "q": "What is body surface area used for?"
+      },
+      {
+        "q": "How do I calculate my bsa?",
+        "a": "Enter the height and weight, then click Calculate. The calculator shows your body surface area, and body surface area (square feet). Calculate body surface area (BSA) in square metres with the Mosteller formula from height and weight."
+      },
+      {
+        "q": "How do I calculate my bsa mosteller?",
+        "a": "Enter the height and weight, then click Calculate. The calculator shows your body surface area, and body surface area (square feet). Calculate body surface area (BSA) in square metres with the Mosteller formula from height and weight."
+      }
+    ],
+    "intro": "Use this free body surface area calculator to work out your BSA in square metres from your height and weight. Enter your height in centimetres and weight in kilograms in this bsa calculator to see your body surface area in square metres and square feet.",
+    "meta": "Free body surface area calculator: work out your BSA in square metres with the Mosteller formula from height and weight.",
+    "primary": "body surface area calculator",
+    "variants": [
+      "body surface",
+      "bsa mosteller",
+      "bmi and bsa",
+      "body surface area dubois"
+    ]
+  },
+  "calories-burned-calculator": {
+    "faq": [
+      {
+        "a": "The calories burned calculator uses Calories = MET x body weight in kilograms x hours of activity. A MET measures how hard an activity is compared with sitting still, which is 1 MET.",
+        "q": "How are calories burned calculated?"
+      },
+      {
+        "a": "A heavier person burns more calories doing the same activity for the same time, because moving a heavier body takes more energy. Doubling the time doubles the calories burned.",
+        "q": "Why does body weight change the result?"
+      },
+      {
+        "a": "No, it is an estimate. Fitness, terrain, and intensity all shift the real number, so use it to compare workouts or plan a weekly total.",
+        "q": "Is the calorie number exact?"
+      },
+      {
+        "q": "How do I calculate my calories burned walking?",
+        "a": "Enter the activity, body weight, and duration, then click Calculate. The calculator shows your calories burned, and calories burned per hour. Walking is 3.5 MET, yoga is 3.0, swimming and weightlifting are 6.0, cycling is 8.0, and running is 9.8 in this calculator."
+      },
+      {
+        "q": "How do I calculate my walking burn?",
+        "a": "Enter the activity, body weight, and duration, then click Calculate. The calculator shows your calories burned, and calories burned per hour. Estimate the calories you burn per workout from activity, weight, and time."
+      },
+      {
+        "q": "How do I calculate my calories burned during running?",
+        "a": "Enter the activity, body weight, and duration, then click Calculate. The calculator shows your calories burned, and calories burned per hour. Walking is 3.5 MET, yoga is 3.0, swimming and weightlifting are 6.0, cycling is 8.0, and running is 9.8 in this calculator."
+      },
+      {
+        "q": "How do I calculate my calories activity?",
+        "a": "Enter the activity, body weight, and duration, then click Calculate. The calculator shows your calories burned, and calories burned per hour. Estimate calories burned during exercise from your weight, the activity, and how long you did it, using MET values."
+      },
+      {
+        "q": "How do I calculate my calories workout?",
+        "a": "Enter the activity, body weight, and duration, then click Calculate. The calculator shows your calories burned, and calories burned per hour. Estimate the calories you burn per workout from activity, weight, and time."
+      }
+    ],
+    "intro": "Use this free calories burned calculator to estimate the calories you burn during a workout. Pick an activity, enter your weight and how long you exercised in this exercise calorie calculator to see the calories burned and your per-hour burn.",
+    "meta": "Free calories burned: Estimate the calories you burn per workout from activity, weight, and time. Try the calorie burn estimate — no sign-up.",
+    "primary": "calories burned calculator",
+    "variants": [
+      "calorie burn estimate",
+      "calories burned walking",
+      "walking calories",
+      "kcal walking"
+    ]
+  },
+  "carbohydrate-calculator": {
+    "faq": [
+      {
+        "a": "Enter your daily calories and the percentage of calories you want from carbs. The carbohydrate calculator divides the carb calories by 4, because each gram of carbohydrate provides 4 calories.",
+        "q": "How do I calculate my daily carbs in grams?"
+      },
+      {
+        "a": "At 2,000 calories with 50% from carbs, that is 1,000 carb calories, or 250 grams of carbs per day. The calculator shows both the grams and the calories from carbs.",
+        "q": "How many carbs are in 2,000 calories at 50%?"
+      },
+      {
+        "a": "No. The result is an estimate for planning meals, not a medical recommendation. Your ideal carb share depends on your activity, health, and goals.",
+        "q": "Is the carb target a medical recommendation?"
+      },
+      {
+        "q": "How do I calculate my calorie and carb?",
+        "a": "Enter the daily calories and carbs, then click Calculate. The calculator shows your daily carbohydrates, and calories from carbohydrates. Turn a daily calorie target and carb share into grams of carbs per day."
+      },
+      {
+        "q": "How do I calculate my carb meal?",
+        "a": "Enter the daily calories and carbs, then click Calculate. The calculator shows your daily carbohydrates, and calories from carbohydrates. A practical way to use the number is to split it across meals: 250 grams a day is about 80 grams at each of three meals."
+      }
+    ],
+    "intro": "Use this free carbohydrate calculator to turn your daily calories into grams of carbs per day. Enter your daily calories and the share of calories from carbs in this daily carb intake calculator to see your daily carbohydrate grams and the calories they provide.",
+    "meta": "Free carbohydrate calculator: net carbohydrates — Turn a daily calorie target and carb share into grams of carbs per day. No sign-up.",
+    "primary": "carbohydrate calculator",
+    "variants": [
+      "net carbohydrates",
+      "carbs counter",
+      "carbs protein and fat",
+      "carbohydrate intake"
+    ]
+  },
+  "circle-calculator": {
+    "faq": [
+      {
+        "a": "Multiply pi by the radius squared. Enter the radius and the circle calculator shows the area, along with the circumference and diameter.",
+        "q": "How do I find the area of a circle?"
+      },
+      {
+        "a": "The circumference is 2 times pi times the radius. It is the distance around the circle, and the calculator shows it next to the area and diameter.",
+        "q": "What is the circumference of a circle?"
+      }
+    ],
+    "intro": "Use this free circle calculator to find the area, circumference, and diameter of a circle from its radius. Enter the radius once and see all three results, worked out with pi. The diameter is twice the radius, and the area uses pi times the radius squared.",
+    "meta": "Free circle calculator: find the area, circumference, and diameter from the radius. Try the area of a circle calculator — no sign-up.",
+    "primary": "circle calculator",
+    "variants": [
+      "area of a circle",
+      "circumference to diameter converter",
+      "circle diameter",
+      "circle measure"
+    ]
+  },
+  "common-factor-calculator": {
+    "faq": [
+      {
+        "a": "Common factors are numbers that divide both numbers evenly. Enter two numbers and the common factor calculator lists every factor they share, with the count.",
+        "q": "What are common factors?"
+      },
+      {
+        "a": "The common factors are all the factors two numbers share, and the GCF is the largest one in that list. The calculator shows the full list, so the GCF is the last number shown.",
+        "q": "What is the difference between common factors and the GCF?"
+      }
+    ],
+    "intro": "Use this free common factor calculator to list every factor shared by two numbers. Enter both numbers to see the common factors of two numbers and how many there are. The list is never empty, since every pair of whole numbers shares the factor 1.",
+    "meta": "Free common factor calculator: list the factors shared by two numbers. Find common factors of two numbers — no sign-up.",
+    "primary": "common factor calculator",
+    "variants": [
+      "common factor algebra",
+      "common factor equation",
+      "common factor expression",
+      "common factor finder"
+    ]
+  },
+  "confidence-interval-calculator": {
+    "faq": [
+      {
+        "a": "Enter the sample mean, standard deviation, and sample size, then pick a confidence level. The confidence interval calculator shows the margin of error and the lower and upper bounds of the interval.",
+        "q": "How do I calculate a confidence interval?"
+      },
+      {
+        "a": "It is a range built from the sample that is expected to contain the true population mean 95% of the time if the sampling were repeated. The calculator shows that range as the lower and upper bounds.",
+        "q": "What does a 95% confidence interval mean?"
+      },
+      {
+        "a": "The margin of error shrinks with the square root of the sample size, so more data means a smaller margin of error and a tighter interval around the sample mean.",
+        "q": "Why does a bigger sample give a narrower interval?"
+      },
+      {
+        "q": "How do I calculate my confidence level?",
+        "a": "Enter the sample mean, standard deviation, sample size, and confidence level, then click Calculate. The calculator shows your margin of error, lower bound, and upper bound. The margin of error is ME = z × (standard deviation / square root of sample size), where z depends on the confidence level: 1.645 for 90%, 1.96 for 95%, and 2.576 for 99%."
+      }
+    ],
+    "intro": "Use this free confidence interval calculator to turn a sample mean into a range for the true population mean. Enter the mean, standard deviation, and sample size, then pick 90%, 95%, or 99% confidence.",
+    "meta": "Free confidence interval calculator: confidence interval equation — Turn a sample mean into a range for the true population mean. No sign-up.",
+    "primary": "confidence interval calculator",
+    "variants": [
+      "confidence interval equation",
+      "confidence level",
+      "confidence limit",
+      "95 ci"
+    ]
+  },
+  "exponent-calculator": {
+    "faq": [
+      {
+        "a": "Multiply the base by itself as many times as the exponent says. Enter the base and the exponent and the exponent calculator works out the result.",
+        "q": "How do I calculate an exponent?"
+      },
+      {
+        "a": "A negative exponent flips the result into a fraction: a number raised to -2 is 1 divided by that number squared. The calculator handles negative exponents directly.",
+        "q": "What does a negative exponent mean?"
+      },
+      {
+        "q": "How do I calculate my base and exponent?",
+        "a": "Enter the base and exponent, then click Calculate. The calculator shows your result. Raise a base to any exponent, including negative exponents, and see the result."
+      }
+    ],
+    "intro": "Use this free exponent calculator to raise any base to any power, including negative exponents. Enter the base and the exponent to work out the result in seconds. A negative exponent gives a fraction, and an exponent of zero always gives 1.",
+    "meta": "Free exponent calculator: raise any base to any power, including negative exponents. Try the power calculator — no sign-up.",
+    "primary": "exponent calculator",
+    "variants": [
+      "exponent rules",
+      "base and exponent",
+      "exponents and powers",
+      "exponent and variable"
+    ]
+  },
+  "factor-calculator": {
+    "faq": [
+      {
+        "a": "A factor is a whole number that divides the number evenly with no remainder. Enter a number and the factor calculator lists all of its factors.",
+        "q": "What is a factor of a number?"
+      },
+      {
+        "a": "A prime number has only two factors: 1 and itself. If the calculator shows only those two factors, the number is prime.",
+        "q": "How do I know if a number is prime?"
+      }
+    ],
+    "intro": "Use this free factor calculator to list every factor of a number, with the count. Enter a number to see all the whole numbers that divide it evenly, from 1 up to the number itself. Every number has at least two factors, 1 and itself, and primes have only those two.",
+    "meta": "Free factor calculator: factor by gcf — List every number that divides your number evenly. No sign-up.",
+    "primary": "factor calculator",
+    "variants": [
+      "factor by gcf",
+      "factor greatest common factor",
+      "equation by factoring",
+      "factor the common factor"
+    ]
+  },
+  "fat-intake-calculator": {
+    "faq": [
+      {
+        "a": "Enter your daily calories and the percentage of calories you want from fat. The fat intake calculator divides the fat calories by 9, because each gram of fat provides 9 calories.",
+        "q": "How do I calculate my daily fat in grams?"
+      },
+      {
+        "a": "At 2,000 calories with 30% from fat, that is 600 fat calories, or about 67 grams of fat per day. The calculator shows both the grams and the calories from fat.",
+        "q": "How many grams of fat are in 2,000 calories at 30%?"
+      },
+      {
+        "a": "No. The result is an estimate for planning meals, not a medical recommendation. Your ideal fat share depends on your activity, health, and goals.",
+        "q": "Is the fat target a medical recommendation?"
+      },
+      {
+        "q": "How do I calculate my fat intake?",
+        "a": "Enter the daily calories and fat, then click Calculate. The calculator shows your daily fat intake, and calories from fat."
+      }
+    ],
+    "intro": "Use this free fat intake calculator to turn your daily calories into grams of fat per day. Enter your daily calories and the share of calories from fat in this daily fat intake calculator to see your daily fat grams and the calories they provide.",
+    "meta": "Free fat intake calculator: work out daily fat grams from your calories and fat share with this how many grams of fat per day calculator.",
+    "primary": "fat intake calculator",
+    "variants": [
+      "fat needs",
+      "fat requirement",
+      "fat daily intake",
+      "protein carbs and fat intake"
+    ]
+  },
+  "gcf-calculator": {
+    "faq": [
+      {
+        "a": "Enter both numbers and the gcf calculator finds the largest whole number that divides them both evenly, using the Euclidean algorithm.",
+        "q": "How do I find the GCF of two numbers?"
+      },
+      {
+        "a": "The GCF is what you divide by to simplify a fraction to its lowest terms. It also gives the largest equal group size when splitting two totals with nothing left over.",
+        "q": "What is the GCF used for?"
+      },
+      {
+        "q": "How do I calculate my fraction gcf?",
+        "a": "Enter the first number and second number, then click Calculate. The calculator shows your gcf. The GCF is what you divide by to simplify a fraction to its lowest terms: 12/18 divided top and bottom by 6 becomes 2/3."
+      },
+      {
+        "q": "How do I calculate my greatest common factor fractions?",
+        "a": "Enter the first number and second number, then click Calculate. The calculator shows your gcf. The GCF is what you divide by to simplify a fraction to its lowest terms: 12/18 divided top and bottom by 6 becomes 2/3."
+      }
+    ],
+    "intro": "Use this free gcf calculator to find the greatest common factor of two numbers. Enter both numbers and get the largest number that divides them both evenly, worked out with the Euclidean algorithm. The GCF is also what you divide by to simplify a fraction to its lowest terms.",
+    "meta": "Free gcf calculator: greatest common denominator — Find the largest number that divides both numbers evenly. No sign-up.",
+    "primary": "gcf calculator",
+    "variants": [
+      "greatest common denominator",
+      "greatest common factor",
+      "greatest common",
+      "greatest common multiple"
+    ]
+  },
+  "half-life-calculator": {
+    "faq": [
+      {
+        "a": "Multiply the starting amount by 0.5 raised to the number of half-lives elapsed. Enter the initial amount, half-life, and elapsed time and the half-life calculator shows the remaining amount.",
+        "q": "How do I calculate what remains after a half-life?"
+      },
+      {
+        "a": "A half-life is the time it takes for half of a substance to decay or disappear. After one half-life half remains, after two a quarter remains, and after three an eighth remains.",
+        "q": "What is a half-life?"
+      }
+    ],
+    "intro": "Use this free half-life calculator to work out how much of a substance remains after a given time. Enter the starting amount, the half-life, and the elapsed time to see the remaining amount. It also shows how many half-lives have passed, so you can see the decay step by step.",
+    "meta": "Free half-life calculator: find how much remains after a given time. Try the radioactive decay calculator — no sign-up.",
+    "primary": "half-life calculator",
+    "variants": [
+      "carbon half life",
+      "half life with steps",
+      "half life problem",
+      "half life with solutions"
+    ]
+  },
+  "hex-calculator": {
+    "faq": [
+      {
+        "a": "Repeatedly divide by 16 and read the remainders backwards, turning remainders of 10 to 15 into A to F. Choose Decimal to Hex, enter the number, and the hex calculator does it for you.",
+        "q": "How do I convert decimal to hex?"
+      },
+      {
+        "a": "The calculator tells you the input is invalid instead of guessing. Hexadecimal uses only the digits 0 to 9 and the letters A to F, so a letter like G is rejected.",
+        "q": "What happens if I enter a letter past F in hex?"
+      },
+      {
+        "q": "How do I calculate my decimal to hexadecimal?",
+        "a": "Enter the number and direction, then click Calculate. The calculator shows your result. Convert decimal numbers to hexadecimal and hexadecimal numbers back to decimal, with a check for valid hex digits."
+      }
+    ],
+    "intro": "Use this free hex calculator to convert between decimal and hexadecimal in either direction. Choose decimal to hex or hex to decimal, enter the number, and get the converted result right away. Hex is common in computing, where two hex digits hold exactly one byte of data.",
+    "meta": "Free hex calculator: convert decimal to hex and hex to decimal. Try the decimal to hex converter — no sign-up.",
+    "primary": "hex calculator",
+    "variants": [
+      "decimal to hex",
+      "decimal to hexadecimal",
+      "decimal to hexadecimal converter",
+      "hex addition"
+    ]
+  },
+  "lcm-calculator": {
+    "faq": [
+      {
+        "a": "Enter both numbers and the lcm calculator finds the smallest number that both divide into evenly, using the formula LCM equals the product of the numbers divided by their GCF.",
+        "q": "How do I find the LCM of two numbers?"
+      },
+      {
+        "a": "The LCM gives the common denominator when adding fractions with different denominators. It also tells you when two repeating events will next fall on the same day.",
+        "q": "What is the LCM used for?"
+      },
+      {
+        "q": "How do I calculate my least common factor?",
+        "a": "Enter the first number and second number, then click Calculate. The calculator shows your lcm. One way to find it is to list the multiples of each number until a match appears, but a faster way uses the greatest common factor: LCM = (first number × second number) / GCF."
+      },
+      {
+        "q": "How do I calculate my fraction lcm?",
+        "a": "Enter the first number and second number, then click Calculate. The calculator shows your lcm. The LCM is the number you need when adding fractions with different denominators — the common denominator is the LCM of the two denominators."
+      }
+    ],
+    "intro": "Use this free lcm calculator to find the least common multiple of two numbers. Enter both numbers to get the smallest number they both divide into evenly, worked out from the greatest common factor. The LCM is also the common denominator you need when adding fractions together.",
+    "meta": "Free lcm calculator: find the least common multiple of two numbers. Try the least common multiple calculator — no sign-up.",
+    "primary": "lcm calculator",
+    "variants": [
+      "least common multiple",
+      "least common factor",
+      "lowest common multiple",
+      "lcm how to"
+    ]
+  },
+  "lean-body-mass-calculator": {
+    "faq": [
+      {
+        "a": "The lean body mass calculator uses the Boer formula, which combines weight in kilograms and height in centimetres with different numbers for men and women. Body fat mass is total weight minus lean body mass.",
+        "q": "How is lean body mass calculated?"
+      },
+      {
+        "a": "Lean body mass is everything except fat: muscle, bone, water, and organs. Body fat percentage is the fat mass divided by total weight, shown as a percentage.",
+        "q": "What is the difference between lean mass and body fat percentage?"
+      },
+      {
+        "a": "No, it is an estimate. The Boer formula is a population estimate, not a body scan, and it works best for adults of average build.",
+        "q": "Is the lean body mass result exact?"
+      },
+      {
+        "q": "How do I calculate my lean weight?",
+        "a": "Enter the body weight, height, and sex, then click Calculate. The calculator shows your lean body mass, body fat mass, and body fat percentage. Estimate lean body mass in kilograms with the Boer formula from weight, height, and sex, plus body fat mass and percentage."
+      }
+    ],
+    "intro": "Use this free lean body mass calculator to estimate your lean mass in kilograms from weight, height, and sex. Enter your weight and height in this lbm calculator to see your lean body mass, body fat mass, and body fat percentage.",
+    "meta": "Free lean body mass calculator: estimate lean mass with the Boer formula from weight, height, and sex, plus fat mass and percentage.",
+    "primary": "lean body mass calculator",
+    "variants": [
+      "body fat lean mass",
+      "lean body",
+      "lean mass index",
+      "lean mass"
+    ]
+  },
+  "log-calculator": {
+    "faq": [
+      {
+        "a": "A logarithm asks what power the base must be raised to in order to get the number. The log of 100 base 10 is 2, because 10 raised to the 2nd power is 100.",
+        "q": "What is a logarithm?"
+      },
+      {
+        "a": "Enter the number and the base you want, such as 2 or 10. The log calculator uses the change-of-base rule, dividing the natural log of the number by the natural log of the base.",
+        "q": "How do I calculate a log with a different base?"
+      },
+      {
+        "q": "How do I calculate my log x?",
+        "a": "Enter the number and base, then click Calculate. The calculator shows your logarithm. The calculator uses the change-of-base rule, log base b of x = ln(x) / ln(b), so any base works."
+      },
+      {
+        "q": "How do I calculate my log base 2?",
+        "a": "Enter the number and base, then click Calculate. The calculator shows your logarithm. Find the logarithm of any number to any base, with base 10 as the default."
+      }
+    ],
+    "intro": "Use this free log calculator to find the logarithm of any number to any base. Enter the number and the base, with base 10 as the default, to work out the log in seconds. The most common bases are 10, e, and 2, and this calculator works with any of them.",
+    "meta": "Free log calculator: log x — Find the log of any number to any base you choose. No sign-up.",
+    "primary": "log calculator",
+    "variants": [
+      "log x",
+      "log equation",
+      "log base 2",
+      "log 2"
+    ]
+  },
+  "long-division-calculator": {
+    "faq": [
+      {
+        "a": "The quotient is how many whole times the divisor fits into the dividend, and the remainder is what is left over. Enter the dividend and divisor and the long division calculator shows both.",
+        "q": "What is the quotient and remainder in long division?"
+      },
+      {
+        "a": "Add the remainder divided by the divisor to the quotient. The calculator shows this decimal result alongside the quotient and remainder.",
+        "q": "How do I get the decimal answer from a division?"
+      },
+      {
+        "q": "How do I calculate my dividing long division?",
+        "a": "Enter the dividend and divisor, then click Calculate. The calculator shows your quotient, remainder, and decimal result. Example: Dividing 50 by 8 gives a quotient of 6 with a remainder of 2, and a decimal result of 6.25."
+      },
+      {
+        "q": "How do I calculate my long divide?",
+        "a": "Enter the dividend and divisor, then click Calculate. The calculator shows your quotient, remainder, and decimal result. Divide two numbers and see the whole-number quotient, the remainder, and the decimal result."
+      },
+      {
+        "q": "How do I calculate my decimal long division?",
+        "a": "Enter the dividend and divisor, then click Calculate. The calculator shows your quotient, remainder, and decimal result. Divide two numbers and see the whole-number quotient, the remainder, and the decimal result."
+      }
+    ],
+    "intro": "Use this free long division calculator to divide two numbers and see the whole-number quotient, the remainder, and the decimal result. Enter the dividend and divisor to work out the division in seconds.",
+    "meta": "Free long division calculator: long division math — Divide and see the quotient, remainder, and decimal answer. No sign-up.",
+    "primary": "long division calculator",
+    "variants": [
+      "long division math",
+      "dividing long division",
+      "long divide",
+      "long division step by step"
+    ]
+  },
+  "matrix-calculator": {
+    "faq": [
+      {
+        "a": "Multiply a by d and subtract b times c, where a and b are the top row and c and d are the bottom row. Enter the four entries and the matrix calculator works it out.",
+        "q": "How do I find the determinant of a 2 by 2 matrix?"
+      },
+      {
+        "a": "The trace is the sum of the numbers on the main diagonal, from the top left to the bottom right. For a 2 by 2 matrix it is a plus d, and the calculator shows it next to the determinant.",
+        "q": "What is the trace of a matrix?"
+      },
+      {
+        "q": "How do I calculate my 3 by 3 matrix?",
+        "a": "Enter the a, b, c, and d, then click Calculate. The calculator shows your determinant, and trace. For the matrix with rows 3, 2 and 1, 4, the determinant is 3 × 4 − 2 × 1 = 10, and the trace is 3 + 4 = 7."
+      },
+      {
+        "q": "How do I calculate my 1 matrix?",
+        "a": "Enter the a, b, c, and d, then click Calculate. The calculator shows your determinant, and trace. For the matrix with rows 3, 2 and 1, 4, the determinant is 3 × 4 − 2 × 1 = 10, and the trace is 3 + 4 = 7."
+      }
+    ],
+    "intro": "Use this free matrix calculator to find the determinant and trace of a 2 by 2 matrix. Enter the four entries, a, b, c, and d, to work out both results in seconds. A determinant of zero means the matrix cannot be inverted, while a non-zero one can.",
+    "meta": "Free matrix calculator: find the determinant and trace of a 2 by 2 matrix. Try the determinant calculator — no sign-up.",
+    "primary": "matrix calculator",
+    "variants": [
+      "3 by 3 matrix",
+      "solving a matrix",
+      "3 x 3 matrix",
+      "matrix finder"
+    ]
+  },
+  "mean-median-mode-range-calculator": {
+    "faq": [
+      {
+        "a": "Enter the numbers separated by commas and the mean median mode range calculator shows all four: the mean is the sum divided by the count, the median is the middle value, the mode is the most common value, and the range is the largest minus the smallest.",
+        "q": "How do I find the mean, median, mode, and range?"
+      },
+      {
+        "a": "It means every value in the list appears only once, so no value is more common than the others. The calculator shows No mode in that case.",
+        "q": "What does it mean when there is no mode?"
+      },
+      {
+        "a": "When a list has an extreme outlier, the mean moves toward it while the median barely changes. The median is the safer typical value for skewed data like incomes or house prices.",
+        "q": "When is the median better than the mean?"
+      }
+    ],
+    "intro": "Use this free mean median mode range calculator to summarize any list of numbers. Enter a comma-separated list to find the mean, median, mode, and range, with the count shown too. Comparing the mean and the median is a quick way to spot skew in your data.",
+    "meta": "Free mean median mode range calculator: summarize any list of numbers. Try the mean median mode calculator — no sign-up.",
+    "primary": "mean median mode range calculator",
+    "variants": [
+      "mean median and mode",
+      "mean median mode and range",
+      "median mode and range",
+      "mean median mode range with steps"
+    ]
+  },
+  "number-sequence-calculator": {
+    "faq": [
+      {
+        "a": "Use the first term plus the difference times n minus 1. Choose Arithmetic, enter the first term, difference, and term number, and the number sequence calculator shows the nth term and the sum.",
+        "q": "How do I find the nth term of an arithmetic sequence?"
+      },
+      {
+        "a": "An arithmetic sequence adds the same difference each step, while a geometric sequence multiplies by the same ratio each step. Pick the matching type and the calculator uses the right formula.",
+        "q": "What is the difference between an arithmetic and a geometric sequence?"
+      },
+      {
+        "q": "How do I calculate my arithmetic sequence sum?",
+        "a": "Enter the sequence type, first term, difference / ratio, and term number, then click Calculate. The calculator shows your nth term, and sum of first n terms. Find the nth term and the sum of the first n terms of an arithmetic or geometric sequence."
+      },
+      {
+        "q": "How do I calculate my number sequence?",
+        "a": "Enter the sequence type, first term, difference / ratio, and term number, then click Calculate. The calculator shows your nth term, and sum of first n terms."
+      }
+    ],
+    "intro": "Use this free number sequence calculator to find the nth term and the sum of the first n terms of an arithmetic or geometric sequence. Pick the type, then enter the first term, difference or ratio, and n.",
+    "meta": "Free number sequence calculator: find the nth term and sum of arithmetic and geometric sequences. Try the nth term calculator — no sign-up.",
+    "primary": "number sequence calculator",
+    "variants": [
+      "arithmetic sequence",
+      "arithmetic sequence sum",
+      "arithmetic series sum",
+      "next number in sequence"
+    ]
+  },
+  "ovulation-calculator": {
+    "faq": [
+      {
+        "a": "Ovulation usually happens about 14 days before the next period, so the ovulation calculator adds your cycle length minus 14 days to the first day of your last period.",
+        "q": "How is the ovulation date calculated?"
+      },
+      {
+        "a": "The fertile window is the six days ending just after ovulation. It opens five days before ovulation and closes the day after, and the calculator shows both dates.",
+        "q": "What is the fertile window?"
+      },
+      {
+        "a": "No, they are estimates, not medical guidance. Ovulation timing varies from cycle to cycle, and stress, illness, or irregular cycles can shift it by several days.",
+        "q": "Are the ovulation dates exact?"
+      },
+      {
+        "q": "How do I calculate my ovulation cycle?",
+        "a": "Enter the first day of last period and cycle length, then click Calculate. The calculator shows your estimated ovulation date, fertile window, and next period starts. Estimate your ovulation date and fertile window from the first day of your last period and your cycle length."
+      },
+      {
+        "q": "How do I calculate my period cycle?",
+        "a": "Enter the first day of last period and cycle length, then click Calculate. The calculator shows your estimated ovulation date, fertile window, and next period starts. Estimate your ovulation date and fertile window from the first day of your last period and your cycle length."
+      },
+      {
+        "q": "How do I calculate my after period when is ovulation?",
+        "a": "Enter the first day of last period and cycle length, then click Calculate. The calculator shows your estimated ovulation date, fertile window, and next period starts. Estimate your ovulation date and fertile window from the first day of your last period and your cycle length."
+      },
+      {
+        "q": "How do I calculate my fertile period?",
+        "a": "Enter the first day of last period and cycle length, then click Calculate. The calculator shows your estimated ovulation date, fertile window, and next period starts. Estimate your ovulation date and fertile window from the first day of your last period and your cycle length."
+      },
+      {
+        "q": "How do I calculate my fertility?",
+        "a": "Enter the first day of last period and cycle length, then click Calculate. The calculator shows your estimated ovulation date, fertile window, and next period starts. Use the dates as a guide only, and talk to a doctor about fertility or cycle concerns."
+      }
+    ],
+    "intro": "Use this free ovulation calculator to estimate your ovulation date and fertile window. Enter the first day of your last period and your cycle length in this fertile window calculator to see your estimated ovulation date, fertile window, and next period.",
+    "meta": "Free ovulation calculator: estimate your ovulation date and fertile window from your last period and cycle length.",
+    "primary": "ovulation calculator",
+    "variants": [
+      "ovulation date",
+      "ovulation cycle",
+      "period cycle and ovulation",
+      "period cycle"
+    ]
+  },
+  "p-value-calculator": {
+    "faq": [
+      {
+        "a": "Enter the z-score and the p-value calculator finds the tail area under the standard normal curve. It shows both the one-tailed p-value and the two-tailed p-value.",
+        "q": "How do I find a p-value from a z-score?"
+      },
+      {
+        "a": "It means a result at least as extreme would occur about 5% of the time if there were really no effect. A z-score of 1.96 gives a two-tailed p-value of about 0.05.",
+        "q": "What does a p-value of 0.05 mean?"
+      },
+      {
+        "a": "The one-tailed p-value covers the tail on one side of the distribution, while the two-tailed p-value covers both tails and is twice as large. The calculator shows both.",
+        "q": "What is the difference between a one-tailed and a two-tailed p-value?"
+      }
+    ],
+    "intro": "Use this free p-value calculator to turn a z-score into its one-tailed and two-tailed p-value. Enter the z-score to see the probability of a result at least as extreme, from the standard normal distribution.",
+    "meta": "Free p-value calculator: find the one-tailed and two-tailed p-value for a z-score. Try the z-score p-value calculator — no sign-up.",
+    "primary": "p-value calculator",
+    "variants": [
+      "p score",
+      "p value of the test statistic",
+      "p value for t test",
+      "p value from t score"
+    ]
+  },
+  "percent-error-calculator": {
+    "faq": [
+      {
+        "a": "Take the absolute difference between the experimental and theoretical values, divide by the theoretical value, and multiply by 100. Enter both values and the percent error calculator shows the percent error and the absolute error.",
+        "q": "How do I calculate percent error?"
+      },
+      {
+        "a": "The absolute value signs in the formula remove the sign, so a reading that is too high and one that is too low by the same amount give the same percent error.",
+        "q": "Why is percent error always positive?"
+      },
+      {
+        "q": "What is the difference between percent error and percent change?",
+        "a": "Percent error compares a measured value with a known true value, while a percent change calculator compares a new value with an old one. The formulas look alike — both divide a difference by a reference value and multiply by 100 — but percent error divides by the true value, and percent change divides by the starting value."
+      }
+    ],
+    "intro": "Use this free percent error calculator to measure how far a measured value is from the true value. Enter the experimental and theoretical values to see the absolute error and the percent error. Percent error is always positive, whether the measurement came in high or low.",
+    "meta": "Free percent error calculator: find the percent error and absolute error of a measurement. Try the how to calculate percent error guide — no sign-up.",
+    "primary": "percent error calculator",
+    "variants": [
+      "how to calculate percent error",
+      "absolute error calculator",
+      "experimental vs theoretical error calculator"
+    ]
+  },
+  "percent-off-calculator": {
+    "faq": [
+      {
+        "a": "Multiply the original price by the percent off divided by 100 to get the discount, then subtract it from the price. Enter the price and percent off and the percent off calculator shows both.",
+        "q": "How do I calculate a percent off sale price?"
+      },
+      {
+        "a": "The discount is $20 and the sale price is $80. Enter a price of 100 and 20 percent off in the calculator to see it worked out.",
+        "q": "How much is 20 percent off $100?"
+      },
+      {
+        "a": "No, they do not add up the way they look. A second discount applies to the already-reduced price, so 20% off followed by 10% off saves 28% in total, not 30%.",
+        "q": "Do stacked discounts add up?"
+      },
+      {
+        "q": "How to calculate 10 percent off?",
+        "a": "Enter the original price and percent off, then click Calculate. The calculator shows your discount amount, and sale price. A 20% discount followed by another 10% off applies the second discount to the already-reduced price, so the total saving is 28%, not 30% — work each discount out in turn rather than adding the percentages."
+      },
+      {
+        "q": "How do you calculate 25 percent off?",
+        "a": "Enter the original price and percent off, then click Calculate. The calculator shows your discount amount, and sale price. Example: A $250 item at 10% off has a discount of $25.00 and a sale price of $225.00."
+      },
+      {
+        "q": "How do you calculate 30 percent off?",
+        "a": "Enter the original price and percent off, then click Calculate. The calculator shows your discount amount, and sale price. A 20% discount followed by another 10% off applies the second discount to the already-reduced price, so the total saving is 28%, not 30% — work each discount out in turn rather than adding the percentages."
+      }
+    ],
+    "intro": "Use this free percent off calculator to work out the discount amount and the sale price for any percent off. Enter the original price and the percent off to see what you save and what you pay. It also works as a discount calculator, showing the saving and the final price together.",
+    "meta": "Free percent off calculator: find the discount amount and sale price. Try the discount calculator — no sign-up.",
+    "primary": "percent off calculator",
+    "variants": [
+      "off percentage",
+      "percent off price",
+      "take 20 off a price",
+      "20 percent off"
+    ]
+  },
+  "period-calculator": {
+    "faq": [
+      {
+        "a": "Enter the first day of your last period and your usual cycle length. The period calculator adds the cycle length to the start date to find the next period, and adds it twice for the following one.",
+        "q": "How do I predict my next period?"
+      },
+      {
+        "a": "The cycle length is the number of days from the first day of one period to the first day of the next. Your own average from the last three or four cycles is the best number to enter.",
+        "q": "What is a cycle length?"
+      },
+      {
+        "a": "No, they are estimates, not medical guidance. Stress, illness, travel, or a change in routine can shift a period by days, and cycles vary naturally.",
+        "q": "Are the predicted dates exact?"
+      },
+      {
+        "q": "How do I calculate my last period?",
+        "a": "Enter the first day of last period and cycle length, then click Calculate. The calculator shows your next period starts, and following period starts. Predict your next period dates from the first day of your last period and your usual cycle length."
+      }
+    ],
+    "intro": "Use this free period calculator to predict your next period dates. Enter the first day of your last period and your usual cycle length in this next period calculator to see when your next period and the following one should start.",
+    "meta": "Free period calculator: last menstrual period — Predict your next period dates from your last period and cycle length. No sign-up.",
+    "primary": "period calculator",
+    "variants": [
+      "last menstrual period",
+      "menstrual period",
+      "monthly period",
+      "last period"
+    ]
+  },
+  "pregnancy-weight-gain-calculator": {
+    "faq": [
+      {
+        "a": "The pregnancy weight gain calculator works out your pre-pregnancy BMI from weight and height, then shows this calculator's own reference total-gain range for that BMI band, from 11 to 20 lb up to 28 to 40 lb.",
+        "q": "How is the pregnancy weight-gain range chosen?"
+      },
+      {
+        "a": "Weight gained so far is your current weight minus your pre-pregnancy weight, shown in kilograms and pounds. The calculator also shows the week you entered.",
+        "q": "How is weight gained so far calculated?"
+      },
+      {
+        "a": "No. The ranges are this calculator's reference method and the results are estimates, not medical guidance. Your doctor's advice for your situation is what counts.",
+        "q": "Is the weight-gain range medical guidance?"
+      },
+      {
+        "q": "How do I calculate my kg pregnancy weight gain?",
+        "a": "Enter the pre-pregnancy weight, height, current week of pregnancy, and current weight, then click Calculate. The calculator shows your pre-pregnancy BMI, reference total weight-gain range, and weight gained so far. This calculator starts from your pre-pregnancy BMI, which is weight in kilograms divided by height in metres squared."
+      },
+      {
+        "q": "What is BMI?",
+        "a": "This calculator starts from your pre-pregnancy BMI, which is weight in kilograms divided by height in metres squared."
+      }
+    ],
+    "intro": "Use this free pregnancy weight gain calculator to see a reference weight-gain range for your pre-pregnancy BMI. Enter your pre-pregnancy weight, height, current week, and current weight to see your BMI, the reference range, and your gain so far.",
+    "meta": "Free pregnancy weight gain calculator: see a reference gain range from your pre-pregnancy BMI and your gain so far by week.",
+    "primary": "pregnancy weight gain calculator",
+    "variants": [
+      "weight gain during pregnancy",
+      "pregnancy weight",
+      "maternity weight gain",
+      "pregnancy gain"
+    ]
+  },
+  "protein-calculator": {
+    "faq": [
+      {
+        "a": "The protein calculator multiplies your body weight by a grams-per-kilogram rate for your activity level: 0.8 for sedentary, 1.2 for active, 1.6 for athletes, and 2.0 for building muscle.",
+        "q": "How is my daily protein target calculated?"
+      },
+      {
+        "a": "The calculator splits the daily target over three meals. At 70 kg and active, 84 grams a day is 28 grams per meal.",
+        "q": "How much protein is that per meal?"
+      },
+      {
+        "a": "No. These rates are this calculator's own method and the results are estimates, not medical guidance. Your needs shift with age, training, and health.",
+        "q": "Is the protein target a medical recommendation?"
+      },
+      {
+        "q": "How many grams of protein should you consume a day?",
+        "a": "Enter the body weight and activity level, then click Calculate. The calculator shows your daily protein target, and protein per meal (3 meals). Work out your daily protein target in grams from body weight and activity level, plus a per-meal split."
+      },
+      {
+        "q": "How much protein body weight?",
+        "a": "Enter the body weight and activity level, then click Calculate. The calculator shows your daily protein target, and protein per meal (3 meals). Work out your daily protein target in grams from body weight and activity level, plus a per-meal split."
+      },
+      {
+        "q": "How much protein a day for building muscle?",
+        "a": "Enter the body weight and activity level, then click Calculate. The calculator shows your daily protein target, and protein per meal (3 meals). This calculator multiplies your body weight by a grams-per-kilogram rate for your activity level: 0.8 for sedentary, 1.2 for active, 1.6 for athletes, and 2.0 for building muscle."
+      },
+      {
+        "q": "How much protein per kg?",
+        "a": "Enter the body weight and activity level, then click Calculate. The calculator shows your daily protein target, and protein per meal (3 meals). This calculator multiplies your body weight by a grams-per-kilogram rate for your activity level: 0.8 for sedentary, 1.2 for active, 1.6 for athletes, and 2.0 for building muscle."
+      }
+    ],
+    "intro": "Use this free protein calculator to work out your daily protein target in grams. Enter your body weight and activity level in this daily protein intake calculator to see your daily protein grams and a per-meal split over three meals.",
+    "meta": "Free protein calculator: grams of protein — Work out your daily protein target in grams from weight and activity. No sign-up.",
+    "primary": "protein calculator",
+    "variants": [
+      "grams of protein",
+      "intake protein",
+      "protein for weight loss",
+      "protein requirement"
+    ]
+  },
+  "sleep-calculator": {
+    "faq": [
+      {
+        "a": "Sleep runs in cycles of about 90 minutes, and the sleep calculator counts back from your wake-up time in 90-minute steps. Bedtime is the wake-up time minus the number of cycles times 90 minutes.",
+        "q": "How is my bedtime calculated?"
+      },
+      {
+        "a": "Five cycles is 7.5 hours, so the bedtime is 23:30 the previous evening. Six cycles is 9 hours, giving a 21:30 bedtime for the same wake-up time.",
+        "q": "What bedtime does a 7:00 wake-up with 5 cycles give?"
+      },
+      {
+        "a": "Most adults do best with 5 or 6 cycles a night. If you keep waking up groggy, try shifting by one whole cycle, 90 minutes earlier or later, so you still land at the end of a cycle.",
+        "q": "How many sleep cycles should I choose?"
+      },
+      {
+        "q": "How do I calculate my sleep time?",
+        "a": "Enter the wake-up time and sleep cycles, then click Calculate. The calculator shows your bedtime, total sleep, and sleep cycles. Find the best bedtime for your wake-up time using 90-minute sleep cycles, and see your total sleep hours."
+      },
+      {
+        "q": "How do I calculate my sleep bedtime?",
+        "a": "Enter the wake-up time and sleep cycles, then click Calculate. The calculator shows your bedtime, total sleep, and sleep cycles. Find the best bedtime for your wake-up time using 90-minute sleep cycles, and see your total sleep hours."
+      }
+    ],
+    "intro": "Use this free sleep calculator to find the best bedtime for your wake-up time. Enter your wake-up time and the number of 90-minute sleep cycles in this best bedtime calculator to see your bedtime and total sleep hours.",
+    "meta": "Free sleep calculator: sleep time — Find your bedtime from your wake-up time using 90-minute sleep cycles. No sign-up.",
+    "primary": "sleep calculator",
+    "variants": [
+      "sleep time",
+      "rem sleep",
+      "sleep bedtime",
+      "sleepytime bedtime"
+    ]
+  },
+  "target-heart-rate-calculator": {
+    "faq": [
+      {
+        "a": "Maximum heart rate is estimated as 220 minus your age, so a 40-year-old has a maximum of about 180 beats per minute. The target heart rate calculator shows that first.",
+        "q": "How is maximum heart rate calculated?"
+      },
+      {
+        "a": "The calculator uses the Karvonen method. Each zone is your resting heart rate plus a percentage of your heart rate reserve, which is maximum heart rate minus resting heart rate.",
+        "q": "How are the training zones calculated?"
+      },
+      {
+        "a": "No, they are estimates, not medical guidance. Maximum heart rate varies between people of the same age, so a heart rate monitor and how you feel are better guides than the formula alone.",
+        "q": "Are the heart rate zones exact?"
+      },
+      {
+        "q": "How do I calculate my target heart rate?",
+        "a": "Enter the age and resting heart rate, then click Calculate. The calculator shows your maximum heart rate, zone 1 — 50% (light), and zone 2 — 60% (moderate)."
+      },
+      {
+        "q": "How do I calculate my target heart beat?",
+        "a": "Enter the age and resting heart rate, then click Calculate. The calculator shows your maximum heart rate, zone 1 — 50% (light), and zone 2 — 60% (moderate). Maximum heart rate is estimated as 220 minus your age, so a 40-year-old has a maximum of about 180 beats per minute."
+      }
+    ],
+    "intro": "Use this free target heart rate calculator to find your training zones. Enter your age and resting heart rate in this heart rate zone calculator to see your maximum heart rate and Karvonen zones from 50% to 85%.",
+    "meta": "Free target heart rate calculator: find your max heart rate and Karvonen training zones from age and resting heart rate.",
+    "primary": "target heart rate calculator",
+    "variants": [
+      "max heart rate",
+      "target heart range",
+      "target heart rate range",
+      "target hr"
+    ]
+  }
+}

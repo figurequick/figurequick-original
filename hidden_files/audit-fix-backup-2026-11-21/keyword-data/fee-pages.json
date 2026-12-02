@@ -1,0 +1,964 @@
+{
+  "amazon-fba-fee-calculator": {
+    "faq": [
+      {
+        "a": "Amazon charges a 15% referral fee in most categories on the Professional plan, with no per-item fee (the $0.99 per-item fee applies only to the Individual plan, which has no monthly fee). The Amazon FBA fee calculator applies that fee to your sale price plus any shipping you charge the buyer, then shows your net payout and profit per order.",
+        "q": "How much does Amazon take from each sale?"
+      },
+      {
+        "a": "Yes. The Professional selling plan costs $39.99 a month, and that subscription comes off your monthly profit, not the per-order fee.",
+        "q": "Does the calculator include the Professional plan cost?"
+      },
+      {
+        "a": "Use the reverse invoice amount: charge (Desired Net + Fixed Fee) divided by (1 - Fee%). The calculator shows that amount so the fee comes out of the buyer's payment instead of your margin.",
+        "q": "How do I work out what to charge to net a set amount?"
+      },
+      {
+        "q": "How do I calculate my Amazon fba fee?",
+        "a": "Enter the sale price, shipping charged to buyer, product cost / cogs, shipping cost, orders per month, fee rate, fixed fee per order, international card?, and currency conversion?, then click Calculate. The calculator shows your platform fee, net payout, and net profit / order."
+      }
+    ],
+    "intro": "Use this free Amazon FBA fee calculator to work out what Amazon takes from every sale before you launch or reprice a product. Enter your sale price, product cost, and orders per month to see the 15% referral fee, net payout, and profit margin.",
+    "meta": "Free Amazon FBA fee calculator: work out the 15% referral fee, net payout, and profit margin per order. Try the Amazon seller fee calculator now.",
+    "primary": "amazon fba fee calculator",
+    "variants": [
+      "amazon fba revenue",
+      "amazon fba estimator",
+      "fba revenue",
+      "amazon fee calculation"
+    ]
+  },
+  "amazon-vs-ebay-calculator": {
+    "faq": [
+      {
+        "a": "The Amazon vs eBay fees calculator shows that on a $100 domestic sale Amazon takes $15.00 and eBay takes $14.00, a $1.00 gap per order in eBay's favour. Enter your own price to see the gap on your product.",
+        "q": "Which is cheaper, Amazon or eBay?"
+      },
+      {
+        "a": "Amazon charges a 15% referral fee with no per-order fee and a $39.99/month Professional subscription. eBay charges a 13.6% Final Value Fee plus $0.40 per order.",
+        "q": "What fees does each platform charge?"
+      },
+      {
+        "a": "Amazon (Professional) has no international surcharge and no currency-conversion surcharge. eBay adds 1.65% for international cards and 3.25% for currency conversion.",
+        "q": "What do international sales cost on each?"
+      },
+      {
+        "q": "How do I calculate my Amazon vs eBay?",
+        "a": "Enter the sale price, shipping charged to buyer, product cost, shipping cost you pay, orders per month, Amazon fee rate, Amazon fixed fee per order, international card?, and currency conversion?, then click Calculate. The calculator shows your Amazon fee, Amazon net payout, and Amazon net profit / order."
+      }
+    ],
+    "intro": "Use this free Amazon vs eBay fees calculator to compare Amazon's 15% referral fee against eBay's 13.6% Final Value Fee on the same product. Enter your price and costs to see which platform nets more per order.",
+    "meta": "Free Amazon vs eBay fees calculator: compare the 15% referral fee with eBay's 13.6% Final Value Fee. See which platform nets more per order.",
+    "primary": "amazon vs ebay fees",
+    "variants": [
+      "ebay amazon fee"
+    ]
+  },
+  "digital-product-profit-calculator": {
+    "faq": [
+      {
+        "a": "The digital product profit calculator shows that on a $49 course, Lemon Squeezy at 5% plus $0.50 takes $2.95 and you keep $46.05, a 94.0% margin. Gumroad at 12.9% plus $0.80 takes $7.12 on the same sale, or $4.17 more per sale.",
+        "q": "Which platform keeps the most on a digital sale?"
+      },
+      {
+        "a": "Digital products have almost no cost of goods and no shipping, so the platform fee is usually the whole story. With those costs at zero, your margin is simply 100% minus the effective fee rate.",
+        "q": "Why is the platform fee the whole story for digital products?"
+      },
+      {
+        "a": "Stripe is cheapest per transaction at 2.9% plus $0.30, but you build and host the checkout yourself. Shopify adds a $39 monthly subscription to the same 2.9% plus $0.30 rate.",
+        "q": "Does Shopify cost more than Stripe for digital sales?"
+      }
+    ],
+    "intro": "Use this free digital product profit calculator to price your ebook, template, or course after the platform takes its cut. Compare Lemon Squeezy, Gumroad, Shopify, and Stripe on the same sale to see your net revenue.",
+    "meta": "Free digital product profit calculator: compare Lemon Squeezy, Gumroad, Shopify, and Stripe fees on the same sale. See your net revenue per sale.",
+    "primary": "digital product profit calculator",
+    "variants": [
+      "digital product fee calculator",
+      "how much profit from selling digital products",
+      "ebook profit calculator"
+    ]
+  },
+  "ebay-fee-calculator": {
+    "faq": [
+      {
+        "a": "The eBay fee calculator uses eBay's Final Value Fee of 13.6% for most categories plus $0.40 per order. The fee is charged on the gross sale, which is your sale price plus any shipping you charge the buyer.",
+        "q": "What is eBay's Final Value Fee?"
+      },
+      {
+        "a": "An international sale adds another 1.65%, and a currency conversion adds 3.25%. Toggle those options in the calculator to see the higher fee on your order.",
+        "q": "How much extra do international sales cost on eBay?"
+      },
+      {
+        "a": "No. eBay has no monthly subscription, so monthly profit is simply your per-order profit times your orders per month.",
+        "q": "Does eBay charge a monthly subscription?"
+      },
+      {
+        "q": "How do I calculate my eBay rates?",
+        "a": "Enter the sale price, shipping charged to buyer, product cost / cogs, shipping cost, orders per month, fee rate, fixed fee per order, international card?, and currency conversion?, then click Calculate. The calculator shows your platform fee, net payout, and net profit / order. The fee is Fee = Gross × Rate% + Fixed Fee, so the fee grows with the sale price while the fixed amount stays the same."
+      },
+      {
+        "q": "How do I calculate my eBay profit?",
+        "a": "Enter the sale price, shipping charged to buyer, product cost / cogs, shipping cost, orders per month, fee rate, fixed fee per order, international card?, and currency conversion?, then click Calculate. The calculator shows your platform fee, net payout, and net profit / order. Subtract your product cost and what you paid to ship, and you get net profit per order; multiply that by your monthly orders for monthly net profit."
+      },
+      {
+        "q": "How do I calculate my eBay sale fee?",
+        "a": "Enter the sale price, shipping charged to buyer, product cost / cogs, shipping cost, orders per month, fee rate, fixed fee per order, international card?, and currency conversion?, then click Calculate. The calculator shows your platform fee, net payout, and net profit / order. Calculate eBay's 13.6% + $0.40 Final Value Fee, shipping cost impact, and exact net payout per sale."
+      }
+    ],
+    "intro": "Use this free eBay fee calculator to work out eBay's Final Value Fee on every sale and see what you actually pocket. Enter your sale price, product cost, and shipping to see the fee, net payout, and profit per order.",
+    "meta": "Free eBay fee: See eBay’s Final Value Fee on every sale — and what you actually pocket. Try the eBay fee estimator — no sign-up.",
+    "primary": "ebay fee calculator",
+    "variants": [
+      "ebay fee estimator",
+      "ebay charges",
+      "ebay commission",
+      "ebay cost"
+    ]
+  },
+  "ecommerce-profit-margin-calculator": {
+    "faq": [
+      {
+        "a": "In the ecommerce profit margin calculator, Net Profit equals Net Payout minus Product Cost minus Shipping Cost, and Net Margin is that profit divided by the gross sale. The calculator shows both per order and per month.",
+        "q": "How is net profit margin worked out?"
+      },
+      {
+        "a": "On a $100 sale with a $25 product cost, Shopify Payments at 2.9% plus $0.30 leaves $71.80 per order, a 71.8% margin. The same sale on Amazon (Professional) at a 15% referral fee leaves $60.00, a 60.0% margin.",
+        "q": "What is the margin gap between Amazon and Shopify?"
+      },
+      {
+        "a": "Shopify's $39 monthly subscription and Amazon's $39.99 monthly plan come off monthly profit, not the per-order fee. At 100 orders a month the $39 Shopify plan costs $0.39 per order, so higher volume spreads the subscription thinner.",
+        "q": "Why does sales volume change which platform is cheapest?"
+      }
+    ],
+    "intro": "Use this free ecommerce profit margin calculator to see what you actually keep per order after platform fees, product cost, and shipping. Compare all 11 major selling platforms on the same sale, per order and per month.",
+    "meta": "Free ecommerce profit margin calculator: see what you keep per order after fees, COGS, and shipping. Compare all 11 major platforms.",
+    "primary": "ecommerce profit margin calculator",
+    "variants": [
+      "ecommerce net profit calculator",
+      "online store profit margin calculator",
+      "how to calculate ecommerce profit margin"
+    ]
+  },
+  "etsy-fee-calculator": {
+    "faq": [
+      {
+        "a": "The Etsy fee calculator uses Etsy's combined rate of 9.5% plus $0.45: a 6.5% transaction fee, a 3% plus $0.25 Etsy Payments fee, and the $0.20 listing fee rolled into the fixed amount.",
+        "q": "What fees does Etsy charge on a sale?"
+      },
+      {
+        "a": "On a $100 sale with $25 of product cost, Etsy takes $9.95, leaving $65.05 of profit per order. Enter your own price and costs to see your exact numbers.",
+        "q": "How much does Etsy take on a $100 sale?"
+      },
+      {
+        "a": "Etsy adds no separate international surcharge. A currency conversion adds 2.5% when conversion is required. Use the calculator's toggles to include it.",
+        "q": "What do international Etsy sales cost?"
+      },
+      {
+        "q": "How do I calculate my Etsy profit?",
+        "a": "Enter the sale price, shipping charged to buyer, product cost / cogs, shipping cost, orders per month, fee rate, fixed fee per order, international card?, and currency conversion?, then click Calculate. The calculator shows your platform fee, net payout, and net profit / order. See your true Etsy take-home profit after the $0.20 listing fee, 6.5% transaction fee, 3% + $0.25 Etsy Payments fee, and Offsite Ads."
+      },
+      {
+        "q": "How do I calculate my Etsy price?",
+        "a": "Enter the sale price, shipping charged to buyer, product cost / cogs, shipping cost, orders per month, fee rate, fixed fee per order, international card?, and currency conversion?, then click Calculate. The calculator shows your platform fee, net payout, and net profit / order. Every Etsy sale loses two slices to fees: a percentage of the gross sale (sale price plus shipping charged to the buyer) and a fixed amount per order."
+      }
+    ],
+    "intro": "Use this free Etsy fee calculator to see your true take-home after the listing, transaction, and payment fees. Enter your sale price and costs to see the combined 9.5% fee, net payout, and profit per order.",
+    "meta": "Free Etsy fee calculator: see your take-home after the 9.5% combined fee, net payout, and profit. Try the Etsy seller fee calculator now.",
+    "primary": "etsy fee calculator",
+    "variants": [
+      "etsy profit",
+      "etsy price",
+      "etsy and paypal fee",
+      "etsy cost"
+    ]
+  },
+  "etsy-vs-ebay-calculator": {
+    "faq": [
+      {
+        "a": "The Etsy vs eBay calculator shows that on a $100 domestic sale Etsy takes $9.95 and eBay takes $14.00, a $4.05 gap per order in Etsy's favour.",
+        "q": "Which is cheaper, Etsy or eBay?"
+      },
+      {
+        "a": "Etsy combines a 6.5% transaction fee with a 3% plus $0.25 payments fee and a $0.20 listing fee, modelled here as 9.5% plus $0.45.",
+        "q": "What makes up Etsy's 9.5% fee?"
+      },
+      {
+        "a": "Etsy adds no international surcharge and 2.5% for currency conversion. eBay adds 1.65% for international cards and 3.25% for currency conversion.",
+        "q": "What do international sales cost on each?"
+      }
+    ],
+    "intro": "Use this free Etsy vs eBay fees calculator to compare Etsy's 9.5% combined fee against eBay's 13.6% Final Value Fee on the same item. Enter your price and shipping to see which leaves you more per order.",
+    "meta": "Free Etsy vs eBay fee calculator: compare Etsy's 9.5% combined fee with eBay's 13.6% Final Value Fee. See which nets more per order.",
+    "primary": "etsy vs ebay",
+    "variants": [
+      "etsy vs ebay fee calculator",
+      "sell on etsy or ebay",
+      "etsy fees vs ebay final value fee"
+    ]
+  },
+  "gumroad-fee-calculator": {
+    "faq": [
+      {
+        "a": "The Gumroad fee calculator uses Gumroad's 10% plus card processing of 2.9% plus $0.50, plus a $0.30 card fee, which works out to 12.9% plus $0.80 per sale.",
+        "q": "How much does Gumroad charge per sale?"
+      },
+      {
+        "a": "On a $100 sale with $25 of product cost, Gumroad takes $13.70, leaving $61.30 of profit per order. The calculator shows the same breakdown for your own price.",
+        "q": "How much does Gumroad take on a $100 sale?"
+      },
+      {
+        "a": "No. Gumroad has no monthly subscription, so monthly profit is simply your per-order profit times your orders per month.",
+        "q": "Does Gumroad charge a monthly fee?"
+      }
+    ],
+    "intro": "Use this free Gumroad fee calculator to see exactly how much Gumroad takes from every digital sale. Enter your sale price and monthly orders to see the 12.9% fee, net payout, profit per order, and monthly totals.",
+    "meta": "Free Gumroad fee calculator: see how much Gumroad takes from every sale and what you keep. Try the Gumroad seller fees calculator now.",
+    "primary": "gumroad fee calculator",
+    "variants": [
+      "how much does gumroad take",
+      "gumroad seller fees",
+      "gumroad profit calculator"
+    ]
+  },
+  "gumroad-vs-lemonsqueezy-calculator": {
+    "faq": [
+      {
+        "a": "The Gumroad vs Lemon Squeezy calculator shows that on a $100 domestic sale Gumroad takes $13.70 and Lemon Squeezy takes $5.50, a $8.20 gap per order in Lemon Squeezy's favour.",
+        "q": "Which is cheaper, Gumroad or Lemon Squeezy?"
+      },
+      {
+        "a": "Gumroad charges a 10% platform fee plus card processing (2.9% plus $0.30) plus a $0.50 Gumroad fee, modelled here as 12.9% plus $0.80. Lemon Squeezy charges 5% plus $0.50 all-in as merchant of record.",
+        "q": "What does each platform charge?"
+      },
+      {
+        "a": "Lemon Squeezy adds 1.5% for international cards; neither platform adds a currency-conversion surcharge, and Gumroad adds no international surcharge.",
+        "q": "What do international sales cost on each?"
+      }
+    ],
+    "intro": "Use this free Gumroad vs Lemon Squeezy fees calculator to see what Gumroad's 10% plus processing fee costs you versus Lemon Squeezy's 5% flat rate. Enter your sale price to compare the fee and net on every order.",
+    "meta": "Free Gumroad vs Lemon Squeezy fee calculator: compare Gumroad's 12.9% fee with Lemon Squeezy's 5% rate. See which keeps more per sale.",
+    "primary": "gumroad vs lemon squeezy",
+    "variants": [
+      "gumroad vs lemon squeezy fee calculator",
+      "lemon squeezy vs gumroad",
+      "cheapest platform to sell digital products"
+    ]
+  },
+  "gumroad-vs-shopify-calculator": {
+    "faq": [
+      {
+        "a": "The Gumroad vs Shopify calculator shows that on a $100 domestic sale Gumroad takes $13.70 and Shopify takes $3.20, a $10.50 gap per order in Shopify's favour. Enter your own price and volume to see your yearly saving.",
+        "q": "How much do I save switching from Gumroad to Shopify?"
+      },
+      {
+        "a": "Gumroad charges a 10% platform fee plus card processing, modelled here as 12.9% plus $0.80. Shopify (Basic) charges 2.9% plus $0.30 through Shopify Payments, plus a $39/month subscription.",
+        "q": "What does each platform charge?"
+      },
+      {
+        "a": "No. Shopify charges 0% marketplace commission on your own store, while Gumroad's fee applies to every sale.",
+        "q": "Does Shopify charge a marketplace commission?"
+      }
+    ],
+    "intro": "Use this free Gumroad vs Shopify fees calculator to see how much you save moving digital products or merch from Gumroad to Shopify. Enter your sale price to compare Gumroad's 12.9% fee with Shopify's 2.9% rate.",
+    "meta": "Free Gumroad vs Shopify fee calculator: compare Gumroad's 12.9% fee with Shopify's 2.9% rate. See how much you save per sale.",
+    "primary": "gumroad vs shopify",
+    "variants": [
+      "gumroad vs shopify fee calculator",
+      "switch from gumroad to shopify",
+      "shopify vs gumroad for digital products"
+    ]
+  },
+  "international-payment-fee-calculator": {
+    "faq": [
+      {
+        "a": "The international payment fee calculator works out the extra fees on an international sale: a cross-border card adds a surcharge on top of the base rate, with Stripe adding 1.5% and PayPal adding 1.5%. If the payment has to be converted into another currency, a conversion markup is added as well: 1% on Stripe, 3% on PayPal, up to 2.5% on Etsy.",
+        "q": "What extra fees apply to an international sale?"
+      },
+      {
+        "a": "A $100 order that costs you $25 in product looks like a 75% margin before fees, but after a 5.4% international-plus-conversion fee on Stripe it keeps $69.30 per order, not $75.",
+        "q": "How much does an international fee change my margin?"
+      },
+      {
+        "a": "Yes. Processors take their percentage of the whole amount the buyer pays, including shipping charged, so free-shipping offers also cut your fee bill slightly.",
+        "q": "Does the fee apply to shipping I charge the buyer?"
+      }
+    ],
+    "intro": "Use this free international payment fee calculator to see the true cost of getting paid from abroad. Enter your sale amount to add cross-border card surcharges and currency conversion markups on Stripe, PayPal, and other gateways.",
+    "meta": "Free international payment fee calculator: work out cross-border surcharges and currency conversion markups on Stripe, PayPal, and other gateways.",
+    "primary": "international payment fee calculator",
+    "variants": [
+      "cross border payment fee calculator",
+      "international card fee calculator",
+      "currency conversion fee calculator"
+    ]
+  },
+  "lemonsqueezy-fee-calculator": {
+    "faq": [
+      {
+        "a": "The Lemon Squeezy fee calculator uses Lemon Squeezy's 5% plus $0.50 per sale as Merchant of Record, and it handles global VAT and sales tax for you.",
+        "q": "What does Lemon Squeezy charge per sale?"
+      },
+      {
+        "a": "On a $100 sale with $25 of product cost, Lemon Squeezy takes $5.50, leaving $69.50 of profit per order.",
+        "q": "How much does Lemon Squeezy take on a $100 sale?"
+      },
+      {
+        "a": "An international card adds another 1.5%. No separate currency-conversion fee is published, so the calculator adds nothing for conversion. Toggle the international option to see the higher fee.",
+        "q": "What do international sales cost on Lemon Squeezy?"
+      },
+      {
+        "q": "How do I calculate my lemonsqueezy fee?",
+        "a": "Enter the sale price, shipping charged to buyer, product cost / cogs, shipping cost, orders per month, fee rate, fixed fee per order, international card?, and currency conversion?, then click Calculate. The calculator shows your platform fee, net payout, and net profit / order."
+      }
+    ],
+    "intro": "Use this free Lemon Squeezy fee calculator to work out the 5% Merchant of Record fee and your net on every sale. Enter your sale price and costs to see the fee, net payout, profit per order, and monthly profit.",
+    "meta": "Free Lemon Squeezy fee calculator: work out the 5% Merchant of Record fee and your net per sale. Try the Lemon Squeezy fees calculator now.",
+    "primary": "lemon squeezy fee calculator",
+    "variants": [
+      "lemon squeezy fees",
+      "how much does lemon squeezy take",
+      "lemon squeezy vs gumroad fees"
+    ]
+  },
+  "paypal-fee-calculator": {
+    "faq": [
+      {
+        "a": "The PayPal fee calculator uses PayPal's Goods and Services and invoicing rate of 3.49% plus $0.49 per payment.",
+        "q": "How much does PayPal charge for Goods and Services?"
+      },
+      {
+        "a": "On a $100 sale with $25 of product cost, PayPal takes $3.98, leaving $71.02 of profit per order.",
+        "q": "How much does PayPal take on a $100 payment?"
+      },
+      {
+        "a": "An international payment adds another 1.5%, and PayPal's currency conversion adds a further 3.0%. Use the calculator toggles to include both.",
+        "q": "Why are international PayPal payments more expensive?"
+      },
+      {
+        "q": "How do I calculate my PayPal fee?",
+        "a": "Enter the sale price, shipping charged to buyer, product cost / cogs, shipping cost, orders per month, fee rate, fixed fee per order, international card?, and currency conversion?, then click Calculate. The calculator shows your platform fee, net payout, and net profit / order."
+      },
+      {
+        "q": "How do I calculate my PayPal cost?",
+        "a": "Enter the sale price, shipping charged to buyer, product cost / cogs, shipping cost, orders per month, fee rate, fixed fee per order, international card?, and currency conversion?, then click Calculate. The calculator shows your platform fee, net payout, and net profit / order. PayPal Goods & Services and invoicing cost 3.49% plus $0.49 per payment."
+      },
+      {
+        "q": "How do I calculate my PayPal rate?",
+        "a": "Enter the sale price, shipping charged to buyer, product cost / cogs, shipping cost, orders per month, fee rate, fixed fee per order, international card?, and currency conversion?, then click Calculate. The calculator shows your platform fee, net payout, and net profit / order. The fee is Fee = Gross × Rate% + Fixed Fee, so the fee grows with the sale price while the fixed amount stays the same."
+      }
+    ],
+    "intro": "Use this free PayPal fee calculator to work out PayPal's cut on every Goods and Services payment or invoice before you send it. Enter the payment amount to see the 3.49% fee, net payout, and reverse invoice amount.",
+    "meta": "Free PayPal fee calculator: work out the 3.49% Goods and Services fee and your net payout. Try the PayPal invoice fee calculator now.",
+    "primary": "paypal fee calculator",
+    "variants": [
+      "paypal fees",
+      "paypal commission",
+      "pp fees",
+      "paypal charges"
+    ]
+  },
+  "paypal-vs-square-calculator": {
+    "faq": [
+      {
+        "a": "The PayPal vs Square calculator shows that on a $100 domestic sale PayPal takes $3.98 and Square takes $3.60, a $0.38 gap per order in Square's favour.",
+        "q": "Which is cheaper, PayPal or Square?"
+      },
+      {
+        "a": "PayPal charges 3.49% plus $0.49, with 1.5% extra for international cards and 3.0% for currency conversion. Square charges 3.3% plus $0.30 for online payments and adds nothing for international cards or currency conversion.",
+        "q": "What does each charge for invoicing?"
+      },
+      {
+        "a": "No. Neither platform charges a monthly subscription, so monthly profit is simply the per-order profit times your order volume.",
+        "q": "Does either charge a monthly fee?"
+      }
+    ],
+    "intro": "Use this free PayPal vs Square fees calculator to see how much you save switching from PayPal invoicing to Square. Enter your invoice amount to compare PayPal's 3.49% rate with Square's 3.3% invoicing fee.",
+    "meta": "Free PayPal vs Square fee calculator: compare PayPal's 3.49% rate with Square's 3.3% invoicing fee. See the saving on every invoice.",
+    "primary": "paypal vs square",
+    "variants": [
+      "paypal vs square fee calculator",
+      "square vs paypal invoicing fees",
+      "paypal vs square for freelancers"
+    ]
+  },
+  "reverse-invoice-fee-calculator": {
+    "faq": [
+      {
+        "a": "On Stripe's standard 2.9% plus $0.30 rate, receiving $100 net means billing $103.30: the fee on $103.30 is $3.30, leaving exactly $100.00.",
+        "q": "How much do I bill to receive $100 net on Stripe?"
+      },
+      {
+        "a": "On Stripe the gross-up is $515.24, and the fee is $15.24. On PayPal's 3.49% plus $0.49 rate, a $500 net turns into a $518.59 invoice.",
+        "q": "How much do I bill to receive $500 net?"
+      },
+      {
+        "a": "The reverse invoice fee calculator works out the correct gross-up as (Desired Net + Fixed Fee) divided by (1 - Fee%). Simply adding the fee understates it, because the processor also takes its percentage of the extra amount you added.",
+        "q": "Why not just add the fee to my price?"
+      },
+      {
+        "q": "How do I calculate my PayPal price?",
+        "a": "Enter the sale / invoice price, shipping charged, product cost, shipping cost to you, estimated monthly orders, fee % override, fixed fee override, international card?, and currency conversion required?, then click Calculate. The calculator shows your reverse invoice amount, platform fee, and effective fee rate. Need to receive an exact net payout after Stripe or PayPal fees?"
+      }
+    ],
+    "intro": "Use this free reverse invoice fee calculator to work out the exact gross invoice amount to charge so you receive a set net payout after Stripe or PayPal fees. Enter the amount you want to keep and see what to bill.",
+    "meta": "Free reverse client invoice fee calculator: PayPal price — Enter the amount you want to keep — this works out the gross invoice to charge. No sign-up.",
+    "primary": "reverse invoice fee calculator",
+    "variants": [
+      "paypal price",
+      "paypal invoice fee",
+      "invoice paypal",
+      "paypal surcharge"
+    ]
+  },
+  "shopify-fee-calculator": {
+    "faq": [
+      {
+        "a": "The Shopify fee calculator uses Shopify Payments on the Basic plan at 2.9% plus $0.30 per order, with no marketplace referral fee on your own store.",
+        "q": "What does Shopify Payments charge per order?"
+      },
+      {
+        "a": "The Basic plan costs $39 a month, and that subscription comes off your monthly profit, not the per-order fee. The plan only pays for itself once your volume covers it.",
+        "q": "How does the monthly plan affect my profit?"
+      },
+      {
+        "a": "On a $100 sale with $25 of product cost, Shopify (Basic) takes $3.20, leaving $71.80 of profit per order before the monthly plan cost.",
+        "q": "How much does Shopify take on a $100 sale?"
+      },
+      {
+        "q": "How do I calculate my Shopify fee?",
+        "a": "Enter the sale price, shipping charged to buyer, product cost / cogs, shipping cost, orders per month, fee rate, fixed fee per order, international card?, and currency conversion?, then click Calculate. The calculator shows your platform fee, net payout, and net profit / order."
+      }
+    ],
+    "intro": "Use this free Shopify fee calculator to see what Shopify Payments takes per order, including the monthly plan cost. Enter your sale price, costs, and orders per month to see the fee, net payout, and profit margin.",
+    "meta": "Free Shopify fee calculator: work out Shopify Payments fees, the monthly plan cost, and profit per order. Try the Shopify Payments fee calculator now.",
+    "primary": "shopify fee calculator",
+    "variants": [
+      "shopify fees",
+      "shopify transaction fees",
+      "shopify payment fees",
+      "shopify selling fee"
+    ]
+  },
+  "shopify-vs-amazon-calculator": {
+    "faq": [
+      {
+        "a": "The Shopify vs Amazon calculator shows that on a $100 domestic sale Shopify takes $3.20 and Amazon takes $15.00, a $11.80 gap per order in Shopify's favour.",
+        "q": "Which nets more, Shopify or Amazon?"
+      },
+      {
+        "a": "Shopify (Basic) charges 2.9% plus $0.30 through Shopify Payments plus a $39/month subscription. Amazon charges a 15% referral fee with no per-order fee plus a $39.99/month Professional subscription.",
+        "q": "What does each platform charge?"
+      },
+      {
+        "a": "Shopify adds 1.0% for international cards and 1.5% for currency conversion. Amazon (Professional) has no international surcharge and no currency-conversion surcharge.",
+        "q": "What do international sales cost on each?"
+      }
+    ],
+    "intro": "Use this free Shopify vs Amazon fees calculator to compare keeping about 97% of your revenue on Shopify against Amazon's 15% referral fee. Enter your price and volume to see the exact break-even sales volume.",
+    "meta": "Free Shopify vs Amazon fee calculator: compare keeping 97% of revenue on Shopify with Amazon's 15% referral fee. Find your break-even volume.",
+    "primary": "shopify vs amazon",
+    "variants": [
+      "shopify vs amazon fee calculator",
+      "sell on shopify or amazon",
+      "shopify vs amazon profit margin"
+    ]
+  },
+  "shopify-vs-etsy-calculator": {
+    "faq": [
+      {
+        "a": "The Shopify vs Etsy calculator shows that on a $100 domestic sale Shopify takes $3.20 and Etsy takes $9.95, a $6.75 gap per order in Shopify's favour.",
+        "q": "Which is cheaper, Shopify or Etsy?"
+      },
+      {
+        "a": "Shopify (Basic) charges 2.9% plus $0.30 through Shopify Payments plus a $39/month subscription. Etsy combines a 6.5% transaction fee with a 3% plus $0.25 payments fee and a $0.20 listing fee, modelled here as 9.5% plus $0.45.",
+        "q": "What does each platform charge?"
+      },
+      {
+        "a": "Shopify's $39/month subscription comes off your monthly profit, so the plan only pays for itself once your sales volume covers it. Enter your orders per month to see the break-even point.",
+        "q": "Why does volume matter for Shopify?"
+      }
+    ],
+    "intro": "Use this free Shopify vs Etsy fees calculator to find the monthly sales volume where Shopify's 0% commission beats Etsy's transaction and payment fees. Enter your price and orders per month to compare both.",
+    "meta": "Free Shopify vs Etsy fee calculator: find where Shopify's 0% commission beats Etsy's fees. Compare both on your exact sales volume.",
+    "primary": "shopify vs etsy",
+    "variants": [
+      "shopify vs etsy fee calculator",
+      "sell on shopify or etsy",
+      "shopify vs etsy profit calculator"
+    ]
+  },
+  "shopify-vs-etsy-fees-on-150-dollar-item": {
+    "faq": [
+      {
+        "a": "On a $150 item, Etsy takes $14.70 at 9.5% plus $0.45, while Shopify takes $4.65 at 2.9% plus $0.30. That is a $10.05 gap per order in Shopify's favour.",
+        "q": "What are the Shopify vs Etsy fees on a $150 item?"
+      },
+      {
+        "a": "Etsy combines a 6.5% transaction fee with a 3% plus $0.25 payments fee and a $0.20 listing fee, modelled here as 9.5% plus $0.45. Shopify (Basic) charges 2.9% plus $0.30 through Shopify Payments.",
+        "q": "What makes up each platform's fee?"
+      },
+      {
+        "a": "On a $150 item you keep $135.30 on Etsy after the $14.70 fee, and $145.35 on Shopify after the $4.65 fee.",
+        "q": "How much do I keep per order on each platform?"
+      }
+    ],
+    "intro": "Compare the Shopify vs Etsy fees on a $150 item with this free calculator. See what Etsy takes at 9.5% plus $0.45 versus Shopify at 2.9% plus $0.30, and which platform leaves you more per order. Enter your costs to see the exact fee and net payout on each.",
+    "meta": "Shopify vs Etsy fees on a $150 item: compare Etsy's 9.5% fee with Shopify's 2.9% rate. See what each takes and what you keep per order.",
+    "primary": "shopify vs etsy fees on a $150 item",
+    "variants": [
+      "shopify vs etsy fees on $150",
+      "etsy fees on a $150 item",
+      "shopify fees on a $150 item"
+    ]
+  },
+  "shopify-vs-etsy-fees-on-25-dollar-item": {
+    "faq": [
+      {
+        "a": "On a $25 item, Etsy takes $2.83 at 9.5% plus $0.45, while Shopify takes $1.03 at 2.9% plus $0.30. That is a $1.80 gap per order in Shopify's favour.",
+        "q": "What are the Shopify vs Etsy fees on a $25 item?"
+      },
+      {
+        "a": "Etsy combines a 6.5% transaction fee with a 3% plus $0.25 payments fee and a $0.20 listing fee, modelled here as 9.5% plus $0.45. Shopify (Basic) charges 2.9% plus $0.30 through Shopify Payments.",
+        "q": "What fees does each platform charge?"
+      },
+      {
+        "a": "The fixed fee is a bigger share of a small sale: Etsy's $0.45 fixed fee is 1.8% of a $25 item, while Shopify's $0.30 is 1.2%. On a larger item the same fixed fees shrink to a much smaller share of the price.",
+        "q": "Why does the fixed fee matter more on a $25 item?"
+      }
+    ],
+    "intro": "Compare the Shopify vs Etsy fees on a $25 item with this free calculator. See what Etsy takes at 9.5% plus $0.45 versus Shopify at 2.9% plus $0.30, and which platform leaves you more per order. Enter your costs to see the exact fee and net payout on each.",
+    "meta": "Shopify vs Etsy fees on a $25 item: compare Etsy's 9.5% fee with Shopify's 2.9% rate. See what each takes and what you keep per order.",
+    "primary": "shopify vs etsy fees on a $25 item",
+    "variants": [
+      "shopify vs etsy fees on $25",
+      "etsy fees on a $25 item",
+      "shopify fees on a $25 item"
+    ]
+  },
+  "shopify-vs-etsy-fees-on-300-dollar-item": {
+    "faq": [
+      {
+        "a": "On a $300 item, Etsy takes $28.95 at 9.5% plus $0.45, while Shopify takes $9.00 at 2.9% plus $0.30. That is a $19.95 gap per order in Shopify's favour.",
+        "q": "What are the Shopify vs Etsy fees on a $300 item?"
+      },
+      {
+        "a": "Etsy combines a 6.5% transaction fee with a 3% plus $0.25 payments fee and a $0.20 listing fee, modelled here as 9.5% plus $0.45. Shopify (Basic) charges 2.9% plus $0.30 through Shopify Payments.",
+        "q": "What fees does each platform charge?"
+      },
+      {
+        "a": "On a $300 item you keep $271.05 on Etsy after the $28.95 fee, and $291.00 on Shopify after the $9.00 fee.",
+        "q": "How much do I keep per order on each platform?"
+      }
+    ],
+    "intro": "Compare the Shopify vs Etsy fees on a $300 item with this free calculator. See what Etsy takes at 9.5% plus $0.45 versus Shopify at 2.9% plus $0.30, and which platform leaves you more per order. Enter your costs to see the exact fee and net payout on each.",
+    "meta": "Shopify vs Etsy fees on a $300 item: compare Etsy's 9.5% fee with Shopify's 2.9% rate. See what each takes and what you keep per order.",
+    "primary": "shopify vs etsy fees on a $300 item",
+    "variants": [
+      "shopify vs etsy fees on $300",
+      "etsy fees on a $300 item",
+      "shopify fees on a $300 item"
+    ]
+  },
+  "shopify-vs-etsy-fees-on-50-dollar-item": {
+    "faq": [
+      {
+        "a": "On a $50 item, Etsy takes $5.20 at 9.5% plus $0.45, while Shopify takes $1.75 at 2.9% plus $0.30. That is a $3.45 gap per order in Shopify's favour.",
+        "q": "What are the Shopify vs Etsy fees on a $50 item?"
+      },
+      {
+        "a": "Etsy combines a 6.5% transaction fee with a 3% plus $0.25 payments fee and a $0.20 listing fee, modelled here as 9.5% plus $0.45. Shopify (Basic) charges 2.9% plus $0.30 through Shopify Payments.",
+        "q": "What makes up each platform's fee?"
+      },
+      {
+        "a": "Yes. The calculator has a Shopify fee rate override and a fixed fee override, so you can type your own percentage and fixed fee to test a negotiated or different rate.",
+        "q": "Can I test a different fee rate?"
+      }
+    ],
+    "intro": "Compare the Shopify vs Etsy fees on a $50 item with this free calculator. See what Etsy takes at 9.5% plus $0.45 versus Shopify at 2.9% plus $0.30, and which platform leaves you more per order. Enter your costs to see the exact fee and net payout on each.",
+    "meta": "Shopify vs Etsy fees on a $50 item: compare Etsy's 9.5% fee with Shopify's 2.9% rate. See what each takes and what you keep per order.",
+    "primary": "shopify vs etsy fees on a $50 item",
+    "variants": [
+      "shopify vs etsy fees on $50",
+      "etsy fees on a $50 item",
+      "shopify fees on a $50 item"
+    ]
+  },
+  "shopify-vs-etsy-fees-on-75-dollar-item": {
+    "faq": [
+      {
+        "a": "On a $75 item, Etsy takes $7.58 at 9.5% plus $0.45, while Shopify takes $2.48 at 2.9% plus $0.30. That is a $5.10 gap per order in Shopify's favour.",
+        "q": "What are the Shopify vs Etsy fees on a $75 item?"
+      },
+      {
+        "a": "Etsy combines a 6.5% transaction fee with a 3% plus $0.25 payments fee and a $0.20 listing fee, modelled here as 9.5% plus $0.45. Shopify (Basic) charges 2.9% plus $0.30 through Shopify Payments.",
+        "q": "What fees does each platform charge?"
+      },
+      {
+        "a": "The gap is $5.10 per order on a $75 item. At 100 orders a month that is $510 more kept on Shopify. Enter your own orders per month to see your monthly saving.",
+        "q": "How much is the gap worth each month?"
+      }
+    ],
+    "intro": "Compare the Shopify vs Etsy fees on a $75 item with this free calculator. See what Etsy takes at 9.5% plus $0.45 versus Shopify at 2.9% plus $0.30, and which platform leaves you more per order. Enter your costs to see the exact fee and net payout on each.",
+    "meta": "Shopify vs Etsy fees on a $75 item: compare Etsy's 9.5% fee with Shopify's 2.9% rate. See what each takes and what you keep per order.",
+    "primary": "shopify vs etsy fees on a $75 item",
+    "variants": [
+      "shopify vs etsy fees on $75",
+      "etsy fees on a $75 item",
+      "shopify fees on a $75 item"
+    ]
+  },
+  "shopify-vs-tiktok-shop-calculator": {
+    "faq": [
+      {
+        "a": "The Shopify vs TikTok Shop calculator shows that on a $100 domestic sale Shopify takes $3.20 and TikTok Shop takes $6.00, a $2.80 gap per order in Shopify's favour.",
+        "q": "Which is cheaper, Shopify or TikTok Shop?"
+      },
+      {
+        "a": "Shopify (Basic) charges 2.9% plus $0.30 through Shopify Payments plus a $39/month subscription. TikTok Shop charges a 6% referral fee with no fixed fee that already includes payment processing, with no international or conversion surcharge.",
+        "q": "What does each platform charge?"
+      },
+      {
+        "a": "Shopify adds 1.0% for international cards and 1.5% for currency conversion. TikTok Shop adds no international or conversion surcharge.",
+        "q": "What do international sales cost on each?"
+      }
+    ],
+    "intro": "Use this free Shopify vs TikTok Shop fees calculator to compare TikTok Shop's 6% referral fee against Shopify's 2.9% rate on the same sale. Enter your price and costs to work out your blended social commerce margin.",
+    "meta": "Free Shopify vs TikTok Shop fee calculator: compare TikTok Shop's 6% referral fee with Shopify's 2.9% rate. Work out your margin.",
+    "primary": "shopify vs tiktok shop",
+    "variants": [
+      "shopify vs tiktok shop fee calculator",
+      "tiktok shop vs shopify fees",
+      "sell on tiktok shop or shopify"
+    ]
+  },
+  "square-fee-calculator": {
+    "faq": [
+      {
+        "a": "The Square fee calculator uses Square's online payments rate of 3.3% plus $0.30 per order on the Free plan.",
+        "q": "What does Square charge per online payment?"
+      },
+      {
+        "a": "No. Square adds no international or currency-conversion surcharge on top of its standard rate.",
+        "q": "Does Square add fees for international cards?"
+      },
+      {
+        "a": "On a $100 sale with $25 of product cost, Square takes $3.60, leaving $71.40 of profit per order.",
+        "q": "How much does Square take on a $100 sale?"
+      },
+      {
+        "q": "How do I calculate my square processing fee?",
+        "a": "Enter the sale price, shipping charged to buyer, product cost / cogs, shipping cost, orders per month, fee rate, fixed fee per order, international card?, and currency conversion?, then click Calculate. The calculator shows your platform fee, net payout, and net profit / order. Calculate Square payment processing fees for online orders (3.3% + $0.30), in-person POS taps, and invoices, plus your exact net profit margin."
+      },
+      {
+        "q": "How do I calculate my square invoice fee?",
+        "a": "Enter the sale price, shipping charged to buyer, product cost / cogs, shipping cost, orders per month, fee rate, fixed fee per order, international card?, and currency conversion?, then click Calculate. The calculator shows your platform fee, net payout, and net profit / order. Calculate Square payment processing fees for online orders (3.3% + $0.30), in-person POS taps, and invoices, plus your exact net profit margin."
+      }
+    ],
+    "intro": "Use this free Square fee calculator to work out Square's payment processing fees on online orders, in-person taps, and invoices. Enter your sale price and costs to see the fee, net payout, and profit margin per order.",
+    "meta": "Free Square fee calculator: work out Square fees for online, in-person, and invoice payments. Try the Square payment processing fees calculator now.",
+    "primary": "square fee calculator",
+    "variants": [
+      "square charges",
+      "square processing fee",
+      "square card fee",
+      "square card reader fees"
+    ]
+  },
+  "stripe-fee-calculator": {
+    "faq": [
+      {
+        "a": "The Stripe fee calculator uses Stripe's rate of 2.9% plus $0.30 on every US card payment.",
+        "q": "How much does Stripe charge per payment?"
+      },
+      {
+        "a": "An international card adds another 1.5%, and a currency conversion adds 1.0% on top of that.",
+        "q": "What do international Stripe payments cost?"
+      },
+      {
+        "a": "Charge (Desired Net + Fixed Fee) divided by (1 - Fee%). On Stripe's standard rate, receiving $100 net means billing $103.30.",
+        "q": "How do I net exactly $100 after Stripe fees?"
+      },
+      {
+        "q": "How do I calculate my Stripe fee international?",
+        "a": "Enter the sale price, shipping charged to buyer, product cost / cogs, shipping cost, orders per month, fee rate, fixed fee per order, international card?, and currency conversion?, then click Calculate. The calculator shows your platform fee, net payout, and net profit / order. Calculate exact Stripe processing fees (2.9% + $0.30), international card surcharges, and reverse invoice amounts to net 100% of your payout."
+      },
+      {
+        "q": "How do I calculate my Stripe invoice fee?",
+        "a": "Enter the sale price, shipping charged to buyer, product cost / cogs, shipping cost, orders per month, fee rate, fixed fee per order, international card?, and currency conversion?, then click Calculate. The calculator shows your platform fee, net payout, and net profit / order. Calculate exact Stripe processing fees (2.9% + $0.30), international card surcharges, and reverse invoice amounts to net 100% of your payout."
+      }
+    ],
+    "intro": "Use this free Stripe fee calculator to work out exactly what Stripe takes from every sale and what lands in your bank. Enter your sale price and costs to see the 2.9% fee, net payout, and reverse invoice amount.",
+    "meta": "Free Stripe fee calculator: work out the 2.9% processing fee, net payout, and reverse invoice amount. Try the Stripe fees calculator now.",
+    "primary": "stripe fee calculator",
+    "variants": [
+      "stripe fees",
+      "stripe pricing",
+      "stripe charge",
+      "property transfer fee"
+    ]
+  },
+  "stripe-vs-paypal-calculator": {
+    "faq": [
+      {
+        "a": "The Stripe vs PayPal calculator shows that on a $100 domestic sale Stripe takes $3.20 and PayPal takes $3.98, a $0.78 gap per order in Stripe's favour.",
+        "q": "Which is cheaper, Stripe or PayPal?"
+      },
+      {
+        "a": "Stripe charges 2.9% plus $0.30 per domestic card payment. PayPal charges 3.49% plus $0.49.",
+        "q": "What does each charge?"
+      },
+      {
+        "a": "Both add 1.5% for international cards. Stripe adds 1.0% for currency conversion, while PayPal adds 3.0%.",
+        "q": "What do international payments cost on each?"
+      }
+    ],
+    "intro": "Use this free Stripe vs PayPal fees calculator to compare Stripe and PayPal side by side on your exact order size, volume, and international sales. Enter your amount to see each fee, payout, and profit.",
+    "meta": "Free Stripe vs PayPal fee calculator: compare Stripe's 2.9% rate with PayPal's 3.49% rate. See each fee, payout, and profit side by side.",
+    "primary": "stripe vs paypal",
+    "variants": [
+      "stripe vs paypal fee calculator",
+      "stripe vs paypal fees calculator",
+      "is stripe cheaper than paypal"
+    ]
+  },
+  "stripe-vs-paypal-fee-on-100-dollars": {
+    "faq": [
+      {
+        "a": "On a $100 payment, Stripe takes $3.20 at 2.9% plus $0.30, while PayPal takes $3.98 at 3.49% plus $0.49. That is a $0.78 gap per payment in Stripe's favour.",
+        "q": "What is the Stripe vs PayPal fee on $100?"
+      },
+      {
+        "a": "Stripe charges 2.9% plus $0.30 per domestic card payment. PayPal charges 3.49% plus $0.49.",
+        "q": "What does each processor charge?"
+      },
+      {
+        "a": "On Stripe, receiving $100 net means billing $103.30: the fee on $103.30 is $3.30, leaving exactly $100.00. On PayPal the gross-up is $104.12.",
+        "q": "How much do I bill to receive $100 net?"
+      }
+    ],
+    "intro": "See the Stripe vs PayPal fee on $100 with this free calculator. Compare Stripe at 2.9% plus $0.30 with PayPal at 3.49% plus $0.49, and check each deduction, payout, and reverse invoice amount. Enter your costs to see the exact fee, net payout, and monthly totals on each.",
+    "meta": "Stripe vs PayPal fee on $100 payment: compare Stripe's 2.9% fee with PayPal's 3.49% fee. See each deduction, payout, and reverse invoice amount.",
+    "primary": "stripe vs paypal fee on $100",
+    "variants": [
+      "stripe vs paypal fee on $100 payment",
+      "how much does stripe charge on $100",
+      "how much does paypal charge on $100"
+    ]
+  },
+  "stripe-vs-paypal-fee-on-1000-dollars": {
+    "faq": [
+      {
+        "a": "On a $1000 payment, Stripe takes $29.30 at 2.9% plus $0.30, while PayPal takes $35.39 at 3.49% plus $0.49. That is a $6.09 gap per payment in Stripe's favour.",
+        "q": "What is the Stripe vs PayPal fee on $1000?"
+      },
+      {
+        "a": "Stripe charges 2.9% plus $0.30 per domestic card payment. PayPal charges 3.49% plus $0.49.",
+        "q": "What does each processor charge?"
+      },
+      {
+        "a": "The gap is $6.09 per payment on a $1000 payment. At 100 payments a month, Stripe takes $2,930 in fees versus $3,539 on PayPal, a $609 monthly difference.",
+        "q": "How much is the gap worth each month?"
+      }
+    ],
+    "intro": "See the Stripe vs PayPal fee on $1000 with this free calculator. Compare Stripe at 2.9% plus $0.30 with PayPal at 3.49% plus $0.49, and check each deduction, payout, and reverse invoice amount. Enter your costs to see the exact fee, net payout, and monthly totals on each.",
+    "meta": "Stripe vs PayPal fee on $1000 payment: compare Stripe's 2.9% fee with PayPal's 3.49% fee. See each deduction, payout, and reverse invoice amount.",
+    "primary": "stripe vs paypal fee on $1000",
+    "variants": [
+      "stripe vs paypal fee on $1000 payment",
+      "how much does stripe charge on $1000",
+      "how much does paypal charge on $1000"
+    ]
+  },
+  "stripe-vs-paypal-fee-on-10000-dollars": {
+    "faq": [
+      {
+        "a": "On a $10000 payment, Stripe takes $290.30 at 2.9% plus $0.30, while PayPal takes $349.49 at 3.49% plus $0.49. That is a $59.19 gap per payment in Stripe's favour.",
+        "q": "What is the Stripe vs PayPal fee on $10000?"
+      },
+      {
+        "a": "Stripe charges 2.9% plus $0.30 per domestic card payment. PayPal charges 3.49% plus $0.49.",
+        "q": "What does each processor charge?"
+      },
+      {
+        "a": "On a $10000 payment you keep $9,709.70 on Stripe after the $290.30 fee, and $9,650.51 on PayPal after the $349.49 fee.",
+        "q": "How much do I keep from a $10000 payment on each?"
+      }
+    ],
+    "intro": "See the Stripe vs PayPal fee on $10000 with this free calculator. Compare Stripe at 2.9% plus $0.30 with PayPal at 3.49% plus $0.49, and check each deduction, payout, and reverse invoice amount. Enter your costs to see the exact fee, net payout, and monthly totals on each.",
+    "meta": "Stripe vs PayPal fee on $10000 payment: compare Stripe's 2.9% fee with PayPal's 3.49% fee. See each deduction, payout, and reverse invoice amount.",
+    "primary": "stripe vs paypal fee on $10000",
+    "variants": [
+      "stripe vs paypal fee on $10000 payment",
+      "how much does stripe charge on $10000",
+      "how much does paypal charge on $10000"
+    ]
+  },
+  "stripe-vs-paypal-fee-on-250-dollars": {
+    "faq": [
+      {
+        "a": "On a $250 payment, Stripe takes $7.55 at 2.9% plus $0.30, while PayPal takes $9.22 at 3.49% plus $0.49. That is a $1.67 gap per payment in Stripe's favour.",
+        "q": "What is the Stripe vs PayPal fee on $250?"
+      },
+      {
+        "a": "Stripe charges 2.9% plus $0.30 per domestic card payment. PayPal charges 3.49% plus $0.49.",
+        "q": "What does each processor charge?"
+      },
+      {
+        "a": "The gap is $1.67 per payment on a $250 payment. At 100 payments a month, Stripe takes $755 in fees versus $922 on PayPal, a $167 monthly difference.",
+        "q": "How much is the gap worth each month?"
+      }
+    ],
+    "intro": "See the Stripe vs PayPal fee on $250 with this free calculator. Compare Stripe at 2.9% plus $0.30 with PayPal at 3.49% plus $0.49, and check each deduction, payout, and reverse invoice amount. Enter your costs to see the exact fee, net payout, and monthly totals on each.",
+    "meta": "Stripe vs PayPal fee on $250 payment: compare Stripe's 2.9% fee with PayPal's 3.49% fee. See each deduction, payout, and reverse invoice amount.",
+    "primary": "stripe vs paypal fee on $250",
+    "variants": [
+      "stripe vs paypal fee on $250 payment",
+      "how much does stripe charge on $250",
+      "how much does paypal charge on $250"
+    ]
+  },
+  "stripe-vs-paypal-fee-on-2500-dollars": {
+    "faq": [
+      {
+        "a": "On a $2500 payment, Stripe takes $72.80 at 2.9% plus $0.30, while PayPal takes $87.74 at 3.49% plus $0.49. That is a $14.94 gap per payment in Stripe's favour.",
+        "q": "What is the Stripe vs PayPal fee on $2500?"
+      },
+      {
+        "a": "Stripe charges 2.9% plus $0.30 per domestic card payment. PayPal charges 3.49% plus $0.49.",
+        "q": "What does each processor charge?"
+      },
+      {
+        "a": "On a $2500 payment you keep $2,427.20 on Stripe after the $72.80 fee, and $2,412.26 on PayPal after the $87.74 fee.",
+        "q": "How much do I keep from a $2500 payment on each?"
+      }
+    ],
+    "intro": "See the Stripe vs PayPal fee on $2500 with this free calculator. Compare Stripe at 2.9% plus $0.30 with PayPal at 3.49% plus $0.49, and check each deduction, payout, and reverse invoice amount. Enter your costs to see the exact fee, net payout, and monthly totals on each.",
+    "meta": "Stripe vs PayPal fee on $2500 payment: compare Stripe's 2.9% fee with PayPal's 3.49% fee. See each deduction, payout, and reverse invoice amount.",
+    "primary": "stripe vs paypal fee on $2500",
+    "variants": [
+      "stripe vs paypal fee on $2500 payment",
+      "how much does stripe charge on $2500",
+      "how much does paypal charge on $2500"
+    ]
+  },
+  "stripe-vs-paypal-fee-on-50-dollars": {
+    "faq": [
+      {
+        "a": "On a $50 payment, Stripe takes $1.75 at 2.9% plus $0.30, while PayPal takes $2.24 at 3.49% plus $0.49. That is a $0.49 gap per payment in Stripe's favour.",
+        "q": "What is the Stripe vs PayPal fee on $50?"
+      },
+      {
+        "a": "Stripe charges 2.9% plus $0.30 per domestic card payment. PayPal charges 3.49% plus $0.49.",
+        "q": "What does each processor charge?"
+      },
+      {
+        "a": "To receive $50 net, bill $51.80 on Stripe or $52.32 on PayPal. The gross-up is (Desired Net + Fixed Fee) divided by (1 - Fee%), so the fee comes out of the buyer's payment.",
+        "q": "How much do I bill to receive $50 net?"
+      }
+    ],
+    "intro": "See the Stripe vs PayPal fee on $50 with this free calculator. Compare Stripe at 2.9% plus $0.30 with PayPal at 3.49% plus $0.49, and check each deduction, payout, and reverse invoice amount. Enter your costs to see the exact fee, net payout, and monthly totals on each.",
+    "meta": "Stripe vs PayPal fee on $50 payment: compare Stripe's 2.9% fee with PayPal's 3.49% fee. See each deduction, payout, and reverse invoice amount.",
+    "primary": "stripe vs paypal fee on $50",
+    "variants": [
+      "stripe vs paypal fee on $50 payment",
+      "how much does stripe charge on $50",
+      "how much does paypal charge on $50"
+    ]
+  },
+  "stripe-vs-paypal-fee-on-500-dollars": {
+    "faq": [
+      {
+        "a": "On a $500 payment, Stripe takes $14.80 at 2.9% plus $0.30, while PayPal takes $17.94 at 3.49% plus $0.49. That is a $3.14 gap per payment in Stripe's favour.",
+        "q": "What is the Stripe vs PayPal fee on $500?"
+      },
+      {
+        "a": "Stripe charges 2.9% plus $0.30 per domestic card payment. PayPal charges 3.49% plus $0.49.",
+        "q": "What does each processor charge?"
+      },
+      {
+        "a": "On Stripe the gross-up is $515.24, and the fee is $15.24. On PayPal's 3.49% plus $0.49 rate, a $500 net turns into a $518.59 invoice.",
+        "q": "How much do I bill to receive $500 net?"
+      }
+    ],
+    "intro": "See the Stripe vs PayPal fee on $500 with this free calculator. Compare Stripe at 2.9% plus $0.30 with PayPal at 3.49% plus $0.49, and check each deduction, payout, and reverse invoice amount. Enter your costs to see the exact fee, net payout, and monthly totals on each.",
+    "meta": "Stripe vs PayPal fee on $500 payment: compare Stripe's 2.9% fee with PayPal's 3.49% fee. See each deduction, payout, and reverse invoice amount.",
+    "primary": "stripe vs paypal fee on $500",
+    "variants": [
+      "stripe vs paypal fee on $500 payment",
+      "how much does stripe charge on $500",
+      "how much does paypal charge on $500"
+    ]
+  },
+  "stripe-vs-paypal-fee-on-5000-dollars": {
+    "faq": [
+      {
+        "a": "On a $5000 payment, Stripe takes $145.30 at 2.9% plus $0.30, while PayPal takes $174.99 at 3.49% plus $0.49. That is a $29.69 gap per payment in Stripe's favour.",
+        "q": "What is the Stripe vs PayPal fee on $5000?"
+      },
+      {
+        "a": "Stripe charges 2.9% plus $0.30 per domestic card payment. PayPal charges 3.49% plus $0.49.",
+        "q": "What does each processor charge?"
+      },
+      {
+        "a": "The gap is $29.69 per payment on a $5000 payment. At 100 payments a month that is $2,969 more kept on Stripe.",
+        "q": "How much is the gap worth each month?"
+      }
+    ],
+    "intro": "See the Stripe vs PayPal fee on $5000 with this free calculator. Compare Stripe at 2.9% plus $0.30 with PayPal at 3.49% plus $0.49, and check each deduction, payout, and reverse invoice amount. Enter your costs to see the exact fee, net payout, and monthly totals on each.",
+    "meta": "Stripe vs PayPal fee on $5000 payment: compare Stripe's 2.9% fee with PayPal's 3.49% fee. See each deduction, payout, and reverse invoice amount.",
+    "primary": "stripe vs paypal fee on $5000",
+    "variants": [
+      "stripe vs paypal fee on $5000 payment",
+      "how much does stripe charge on $5000",
+      "how much does paypal charge on $5000"
+    ]
+  },
+  "stripe-vs-square-calculator": {
+    "faq": [
+      {
+        "a": "The Stripe vs Square calculator shows that on a $100 domestic sale Stripe takes $3.20 and Square takes $3.60, a $0.40 gap per order in Stripe's favour.",
+        "q": "Do Stripe and Square charge the same fee?"
+      },
+      {
+        "a": "Stripe charges 2.9% plus $0.30 per domestic card payment. Square charges 3.3% plus $0.30 for online payments.",
+        "q": "What does each charge?"
+      },
+      {
+        "a": "Stripe adds 1.5% for international cards and 1.0% for currency conversion. Square adds nothing for international cards or currency conversion.",
+        "q": "How do they differ on international payments?"
+      }
+    ],
+    "intro": "Use this free Stripe vs Square fees calculator to compare Stripe and Square across online checkouts, invoices, and international cards. Enter your amount to see where the two processors actually differ on your orders.",
+    "meta": "Free Stripe vs Square fee calculator: compare Stripe and Square on online checkouts and international cards. See where they differ.",
+    "primary": "stripe vs square",
+    "variants": [
+      "stripe vs square fee calculator",
+      "stripe vs square payment processing",
+      "is stripe or square cheaper"
+    ]
+  },
+  "tiktok-shop-fee-calculator": {
+    "faq": [
+      {
+        "a": "The TikTok Shop fee calculator uses TikTok Shop's 6% referral fee per order with no fixed fee, which already includes payment processing.",
+        "q": "What does TikTok Shop charge per sale?"
+      },
+      {
+        "a": "On a $100 sale with $25 of product cost, TikTok Shop takes $6.00, leaving $69.00 of profit per order.",
+        "q": "How much does TikTok Shop take on a $100 sale?"
+      },
+      {
+        "a": "No. TikTok Shop adds no international or currency-conversion surcharge, though creator affiliate commissions, if you offer them, are a separate cost on top.",
+        "q": "Does TikTok Shop add international or conversion fees?"
+      }
+    ],
+    "intro": "Use this free TikTok Shop fee calculator to see TikTok Shop's referral fee and your net profit on every order. Enter your sale price, product cost, and shipping to see the 6% fee, payout, and profit per order.",
+    "meta": "Free TikTok Shop fee calculator: work out the 6% referral fee and your net profit per order. Try the TikTok Shop seller fees calculator now.",
+    "primary": "tiktok shop fee calculator",
+    "variants": [
+      "tiktok shop seller fees",
+      "how much does tiktok shop take",
+      "tiktok shop referral fee calculator"
+    ]
+  }
+}

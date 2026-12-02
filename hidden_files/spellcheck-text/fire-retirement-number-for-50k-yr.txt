@@ -1,0 +1,62 @@
+FIRE Number to Retire on $50,000/Year (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+FIRE Number to Retire on $50,000/Year (4% Safe Withdrawal Rule)
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/fire-retirement-number-for-50k-yr.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Personal Finance & Retirement Calculators
+FIRE Number to Retire on $50,000/Year (4% Safe Withdrawal Rule)
+Use this free calculator to find your fire number to retire on $50,000 a year: the exact portfolio you need at a 4% safe withdrawal rate, your safe monthly income, and how long saving takes. Enter your portfolio and monthly savings to see it. Enter your numbers below and the calculator shows your exact fire number instantly.
+Target Annual Retirement Spending ($) Current Invested Portfolio Balance ($) Monthly Investment Savings ($) Expected Real Annual Return (After Inflation) (%) Safe Withdrawal Rate (SWR) (%)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/fire-retirement-number-for-50k-yr.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. FIRE Retirement Calculator FIRE Number to Retire on $100,000/Year (4% Safe Withdrawal Rule) FIRE Number to Retire on $150,000/Year (4% Safe Withdrawal Rule) FIRE Number to Retire on $40,000/Year (4% Safe Withdrawal Rule) Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Personal Finance & Retirement Calculators The Complete Guide to Retirement Savings: 401(k)s, IRAs, and Social Security Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Debt Payoff Calculator See how many months and thousands of dollars in interest you save by adding an extra monthly payment to credit cards or loans. Open Related Calculator → 401(k) Calculator Project your 401(k) nest egg at retirement and see how much free wealth your employer match compounds into. Open Related Calculator → FIRE Retirement Calculator Work out the exact portfolio that makes work optional — and how many years of saving it takes to get there. Open Related Calculator → FIRE Number to Retire on $100,000/Year (4% Safe Withdrawal Rule) FIRE number for $100,000 a year in retirement spending — $2,500,000.00 at a 4% safe withdrawal rate. Open Related Calculator → FIRE Number to Retire on $150,000/Year (4% Safe Withdrawal Rule) FIRE number for $150,000 a year in retirement spending — $3,750,000.00 at a 4% safe withdrawal rate. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Your FIRE number is the portfolio size that can fund your spending forever: FIRE Number = Annual Retirement Spending ÷ Safe Withdrawal Rate. At the classic 4% withdrawal rate that is 25 times your annual spending — spend $72,000 a year and you need $1,800,000. A more cautious 3.5% rate means 28.6 times spending, while a 5% rate needs only 20 times.
+The time to reach that number is a month-by-month simulation: your current portfolio grows at the expected real return (after inflation) and each month's savings are added on top, until the balance reaches the target. The Coast FIRE target is the amount that would grow to your full FIRE number on its own in 20 years with no further contributions — if your portfolio is already above it, you could stop saving today and still retire on schedule.
+The two levers that move your date most are how much you save each month and how much you plan to spend in retirement. Cutting planned spending by $500 a month lowers the target by $150,000 at a 4% withdrawal rate, which can shave years off the wait. The return assumption matters too: use a real (after-inflation) rate of 7–8% for a stock-heavy portfolio, and remember the 4% rule assumes a diversified portfolio held for a 30-year retirement. The spending figure is the input that matters most, so track your real spending for a few months before trusting the target: most people underestimate it. Early retirees also need a plan for health coverage before Medicare age, which is a cost that catches many people by surprise. And the 4% rule assumes a diversified portfolio held for about 30 years, so a longer retirement or a heavy cash holding calls for a more cautious withdrawal rate. Worked example: planning to spend $60,000 a year at a 4% withdrawal rate gives a FIRE number of $1,500,000 and safe monthly income of $5,000 . Starting from a $100,000 portfolio and saving $2,000 a month at a 7% real return, that target is reached in 20.5 years . The Coast FIRE target, the amount that would grow to $1,500,000 on its own in 20 years, is $387,628.50 .
+Frequently asked questions
+What is the FIRE number to retire on $50,000 a year? At a 4% safe withdrawal rate, the FIRE number is 25 times annual spending, so $50,000 a year needs a $1,250,000 portfolio. That supports $4,167 a month in safe retirement income.
+How long does it take to reach $1,250,000? With the default settings of a $120,000 portfolio, $2,500 a month in savings, and a 7.5% real return after inflation, it takes about 15.5 years. The time is a month-by-month simulation of your portfolio growing at the real return with each month's savings added on top.
+What if I use a more cautious withdrawal rate than 4%? A more cautious 3.5% rate means 28.6 times spending, while a 5% rate needs only 20 times. At 4%, $50,000 a year needs $1,250,000, and a lower withdrawal rate would raise the target.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Personal Finance & Retirement Calculators FIRE Retirement Calculator FIRE Number to Retire on $100,000/Year (4% Safe Withdrawal Rule) FIRE Number to Retire on $150,000/Year (4% Safe Withdrawal Rule) FIRE Number to Retire on $40,000/Year (4% Safe Withdrawal Rule) FIRE Number to Retire on $60,000/Year (4% Safe Withdrawal Rule) FIRE Number to Retire on $80,000/Year (4% Safe Withdrawal Rule)
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

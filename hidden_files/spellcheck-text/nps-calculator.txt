@@ -1,0 +1,64 @@
+NPS Calculator — Net Promoter Score (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+NPS Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/nps-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Small Business Finance Calculators
+NPS Calculator
+Use this free NPS calculator to work out your Net Promoter Score from promoter, passive, and detractor counts, with the score and what it means. The score is % promoters minus % detractors, running from -100 to +100. Enter your numbers below and the calculator shows your net promoter score instantly.
+Promoters (Scored 9–10) Passives (Scored 7–8) Detractors (Scored 0–6)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/nps-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. SBA Loan Calculator Business Break-Even Calculator Business Valuation Calculator Stripe Fee Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Small Business Finance Calculators The Complete Guide to Small Business Finance: Loans, Fees, and Profit Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Depreciation Calculator Compare straight-line and double-declining depreciation for an asset. Open Related Calculator → Business Valuation Calculator Estimate what your business could sell for using SDE, add-backs, and industry multiples. Open Related Calculator → Stripe Fee Calculator See exactly what Stripe takes from every sale — and what lands in your bank. Open Related Calculator → Commission Calculator Find commission earned on sales, plus total pay with a base salary. Open Related Calculator → Square Fee Calculator See what Square takes on online, in-person, and invoice payments — and what you keep. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+NPS (Net Promoter Score) measures how likely customers are to recommend you, from a single survey question scored 0 to 10. Respondents who score 9 or 10 are promoters, 7 or 8 are passives, and 0 to 6 are detractors. The score is the percentage of promoters minus the percentage of detractors, so it runs from −100 to +100.
+Passives count in the total but not in the score: they dilute it, because every passive respondent is someone who is neither recommending you nor warning people away. That is why the score rewards turning passives into promoters just as much as it punishes detractors.
+As a rough guide, above 70 is world-class, 50 to 69 is excellent, 20 to 49 is good, 0 to 19 needs improvement, and below 0 means you have more detractors than promoters. Averages vary a lot by industry, so the most useful comparison is your own score over time, not a single number in isolation. Worked example: 70 promoters, 20 passives, and 10 detractors out of 100 responses is 70% promoters minus 10% detractors, for an NPS of 60.0 — excellent (50 to 69) .
+Frequently asked questions
+What is a Net Promoter Score? NPS (Net Promoter Score) measures how likely customers are to recommend you, from a single survey question scored 0 to 10. Respondents who score 9 or 10 are promoters, 7 or 8 are passives, and 0 to 6 are detractors.
+How does the NPS calculator work? NPS = % promoters − % detractors. Passives count in the total but not in the score. With 70 promoters, 20 passives, and 10 detractors out of 100 responses, the NPS is 70% − 10% = 60.
+What is a good NPS? As a rough guide, above 70 is world-class, 50 to 69 is excellent, 20 to 49 is good, 0 to 19 needs improvement, and below 0 means you have more detractors than promoters. Averages vary a lot by industry, so the most useful comparison is your own score over time.
+How do I calculate the example of NPS calculation? Enter the promoters, passives, and detractors, then click Calculate. The calculator shows your net promoter score, promoters, and detractors. Worked example: 70 promoters, 20 passives, and 10 detractors out of 100 responses is 70% promoters minus 10% detractors, for an NPS of 60.0 — excellent (50 to 69).
+How do I calculate my NPS percentage? Enter the promoters, passives, and detractors, then click Calculate. The calculator shows your net promoter score, promoters, and detractors. The score is the percentage of promoters minus the percentage of detractors, so it runs from −100 to +100.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Small Business Finance Calculators SBA Loan Calculator Business Break-Even Calculator Business Valuation Calculator Stripe Fee Calculator Square Fee Calculator Stripe vs PayPal Business Fee Calculator Stripe vs Square Fee Comparison Calculator International Card & FX Fee Calculator Business Loan Calculator Commission Calculator Depreciation Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

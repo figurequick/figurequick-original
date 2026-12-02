@@ -1,0 +1,65 @@
+GCF Calculator — Greatest Common Factor — FigureQuick
+Home All Calculators About Media Kit Disclosure
+GCF Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/gcf-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Math Calculators
+GCF Calculator
+Use this free gcf calculator to find the greatest common factor of two numbers. Enter both numbers and get the largest number that divides them both evenly, worked out with the Euclidean algorithm. The GCF is also what you divide by to simplify a fraction to its lowest terms. Enter your numbers below and the calculator shows your gcf instantly.
+First Number Second Number
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/gcf-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Scientific Calculator Fraction Calculator Percentage Calculator Random Number Generator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Math Calculators The Complete Guide to Everyday Math: Percentages, Algebra, Geometry, and Statistics Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Fraction Calculator Add, subtract, multiply, and divide fractions with simplified answers. Open Related Calculator → Factor Calculator List every number that divides your number evenly. Open Related Calculator → LCM Calculator Find the smallest number both numbers divide into evenly. Open Related Calculator → Quadratic Formula Calculator Find the roots of a quadratic equation. Open Related Calculator → Algebra Calculator Solve linear and quadratic equations — roots, discriminant, and steps. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+The greatest common factor (GCF) is the largest whole number that divides two numbers evenly. This calculator finds it with the Euclidean algorithm: divide the larger number by the smaller, replace the larger number with the remainder, and repeat until the remainder is zero. The last non-zero remainder is the GCF.
+For 12 and 18, 18 divided by 12 leaves a remainder of 6, then 12 divided by 6 leaves no remainder, so the GCF is 6. The method works for any pair of whole numbers, however large, because each step shrinks the numbers.
+The GCF is what you divide by to simplify a fraction to its lowest terms: 12/18 divided top and bottom by 6 becomes 2/3. It also tells you the largest equal group size when splitting two totals with nothing left over.
+Example: The greatest common factor of 48 and 36 is 12.
+Worked example: With the first number of 12 and the second number of 18, the gcf is 6.
+Frequently asked questions
+How do I find the GCF of two numbers? Enter both numbers and the gcf calculator finds the largest whole number that divides them both evenly, using the Euclidean algorithm.
+What is the GCF used for? The GCF is what you divide by to simplify a fraction to its lowest terms. It also gives the largest equal group size when splitting two totals with nothing left over.
+How do I calculate my fraction gcf? Enter the first number and second number, then click Calculate. The calculator shows your gcf. The GCF is what you divide by to simplify a fraction to its lowest terms: 12/18 divided top and bottom by 6 becomes 2/3.
+How do I calculate my greatest common factor fractions? Enter the first number and second number, then click Calculate. The calculator shows your gcf. The GCF is what you divide by to simplify a fraction to its lowest terms: 12/18 divided top and bottom by 6 becomes 2/3.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Math Calculators Scientific Calculator Fraction Calculator Percentage Calculator Random Number Generator Triangle Calculator Standard Deviation Calculator Area Calculator Average Calculator Binary Calculator Circle Calculator Common Factor Calculator Confidence Interval Calculator Exponent Calculator Factor Calculator Half-Life Calculator Hex Calculator LCM Calculator Log Calculator Long Division Calculator Matrix Calculator Mean, Median, Mode & Range Calculator Number Sequence Calculator P-Value Calculator Percent Error Calculator Percent Off Calculator Permutation & Combination Calculator Prime Factorization Calculator Probability Calculator Pythagorean Theorem Calculator Quadratic Formula Calculator Ratio Calculator Right Triangle Calculator Root Calculator Rounding Calculator Sample Size Calculator Scientific Notation Calculator Slope Calculator Statistics Calculator Surface Area Calculator Volume Calculator Z-Score Calculator Big Number Calculator Graphing Calculator Integral Calculator Derivative Calculator Algebra Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

@@ -1,0 +1,66 @@
+VA Mortgage Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+VA Mortgage Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/va-mortgage-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Real Estate & Mortgages Calculators
+VA Mortgage Calculator
+Use this free VA mortgage calculator to work out your funding fee, total loan amount, and monthly payment. Enter the home price, rate, and term to see your VA loan payment with no PMI and no down payment required. Enter your numbers below and the calculator shows your down payment instantly.
+Home Purchase Price ($) Down Payment (%) Interest Rate (APR) (%) Loan Term (years) 30-Year Fixed 20-Year Fixed 15-Year Fixed First Time Using VA Loan? Yes — First Use No — Used Before
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/va-mortgage-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Rental Property ROI Calculator Mortgage Refinance Calculator House Flipping Calculator Down Payment Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Real Estate & Mortgages Calculators The Complete Guide to Mortgage Costs and Home Buying Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → FHA Loan Calculator Work out your FHA loan payment, including the upfront MIP and monthly MIP. Open Related Calculator → HELOC Calculator See how much you can borrow with a HELOC and what each phase of the loan costs. Open Related Calculator → Home Equity Loan Calculator Work out your home equity loan payment, total interest, and combined loan-to-value. Open Related Calculator → Mortgage Payoff Calculator Find out how much faster your mortgage disappears with extra monthly payments. Open Related Calculator → Mortgage Refinance Calculator See how much refinancing saves each month and when the closing costs pay for themselves. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+A VA loan is the only major mortgage that needs no down payment and charges no private mortgage insurance. Instead of PMI, it charges a one-time VA funding fee, estimated here at 2.15% of the loan for first-time use and 3.3% for later use. The fee is usually financed into the loan, so the total loan is the price minus your down payment plus the funding fee.
+The monthly payment uses the standard amortization formula M = P × r / (1 − (1 + r) −n ), where P is that total loan including the funding fee. On a $400,000 home with no money down at 6% over 30 years, the funding fee is $8,600, the total loan is $408,600, and the monthly principal and interest is about $2,450.
+The no-PMI part is worth real money. A conventional loan with less than 20% down adds a monthly PMI charge on top of the payment, and a VA loan never does — that alone can save well over $100 a month on a typical home. Putting some money down still helps, because it shrinks the loan, the funding fee, and the monthly payment all at once.
+Example: Buy a $400,000 home with no money down at 6% over 30 years as a first-time VA borrower and the funding fee is $8,600.00 (2.15%), the total loan is $408,600.00, and monthly principal and interest is $2,449.76, with no PMI.
+Worked example: With the home purchase price of $400,000, the down payment of 0%, the interest rate (APR) of 6% and the loan term (years) of 30-Year Fixed, the down payment is $0.00.
+Frequently asked questions
+Do I need a down payment for a VA loan? No. A VA loan needs no down payment, and this VA mortgage calculator defaults to 0%. You can still enter a down payment, and it shrinks the loan, the funding fee, and the monthly payment.
+What is the VA funding fee? The VA funding fee is a one-time charge estimated here at 2.15% of the loan for first-time use and 3.3% for later use. It is usually financed into the loan, and the calculator shows it as a separate line.
+Does a VA loan have PMI? No. A VA loan never charges private mortgage insurance, even with no down payment. The calculator shows PMI as $0.00, and the monthly payment is principal and interest only.
+How do I calculate my VA mortgage payment? Enter the home purchase price, down payment, interest rate, loan term, and first time using VA loan?, then click Calculate. The calculator shows your down payment, VA funding fee (2.15%), and total loan amount. Calculate your VA loan funding fee, total loan amount, and monthly payment — with no down payment required and no PMI.
+How do I calculate my VA home payment? Enter the home purchase price, down payment, interest rate, loan term, and first time using VA loan?, then click Calculate. The calculator shows your down payment, VA funding fee (2.15%), and total loan amount. Calculate your VA loan funding fee, total loan amount, and monthly payment — with no down payment required and no PMI.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-21 · Built by Jacob Levy, Founder of FigureQuick.com
+More Real Estate & Mortgages Calculators Rental Property ROI Calculator Mortgage Refinance Calculator House Flipping Calculator Down Payment Calculator FHA Loan Calculator HELOC Calculator Home Equity Loan Calculator House Affordability Calculator Mortgage Payoff Calculator Rent Calculator Rent vs Buy Calculator Stamp Duty Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

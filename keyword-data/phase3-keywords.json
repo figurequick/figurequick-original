@@ -1,0 +1,485 @@
+{
+ "ascvd-risk-calculator": {
+  "faq": [
+   {
+    "a": "ASCVD is atherosclerotic cardiovascular disease \u2014 the plaque in the arteries that causes heart attacks and strokes. The pooled cohort equations estimate the chance of a first hard ASCVD event (a non-fatal heart attack, death from coronary heart disease, or a fatal or non-fatal stroke) in the next 10 years.",
+    "q": "What is ASCVD risk?"
+   },
+   {
+    "a": "The 2018 cholesterol guideline reads the result in four bands: under 5% is low risk, 5% to 7.4% is borderline, 7.5% to 19.9% is intermediate, and 20% or more is high. The categories start a conversation with a clinician \u2014 they are not a treatment rule on their own.",
+    "q": "What do the ASCVD risk categories mean?"
+   },
+   {
+    "a": "People who already have heart disease, a stroke, or peripheral artery disease; people with LDL cholesterol of 190 mg/dL or more; and people outside ages 40 to 79. The equations were not built for them. This calculator is for information and education only and is not medical advice.",
+    "q": "Who should not use this ASCVD risk calculator?"
+   },
+   {
+    "q": "How do I calculate my AHA risk?",
+    "a": "Enter your age, sex, race, cholesterol, blood pressure, kidney function (eGFR), and BMI, plus whether you smoke, take blood pressure medicine, or have diabetes, then click Calculate. The headline result is your 10-year risk from the PREVENT equations; the 2013 pooled cohort equations are shown below it for comparison."
+   },
+   {
+    "a": "Under 5% on the pooled cohort equations and under 3% on PREVENT \u2014 both are the low-risk band. A score in the low band means the chance of a first heart attack or stroke in the next 10 years is below those thresholds; it is a probability, not a guarantee, and it does not replace a clinician's judgement.",
+    "q": "What is a good ASCVD risk score?"
+   },
+   {
+    "a": "The risk factors you can change are smoking, blood pressure, cholesterol, weight, and activity. Stopping smoking, controlling blood pressure and cholesterol, and staying active all lower the number. Whether a statin is right for you depends on your risk band and your other risk factors \u2014 that decision belongs to a clinician.",
+    "q": "How can I lower my ASCVD risk?"
+   },
+   {
+    "a": "The pooled cohort equations and PREVENT were both built on total cholesterol and HDL cholesterol \u2014 LDL was not an input to either model. LDL is usually estimated from total cholesterol, HDL, and triglycerides (the Friedewald equation) rather than measured directly, so the equations use the numbers that were actually measured.",
+    "q": "Why total cholesterol and not LDL?"
+   },
+   {
+    "a": "No. A low score means a low chance of a first heart attack or stroke in the next 10 years \u2014 not no chance. The equations leave out family history, coronary calcium, and other risk-enhancing factors, and they were fitted on older populations. A low score is reassuring, not a guarantee.",
+    "q": "Does a low ASCVD risk score mean I am safe?"
+   },
+   {
+    "a": "Switch the cholesterol unit on the calculator to mmol/L and enter your numbers as they appear on your lab report. The calculator converts them to mg/dL (multiply by 38.67) before the equations run. A total cholesterol of 5.2 mmol/L is about 200 mg/dL.",
+    "q": "What if my cholesterol is in mmol/L?"
+   }
+  ],
+  "intro": "Use this free ASCVD risk calculator to estimate your 10-year risk of a first heart attack or stroke with the PREVENT equations, with the 2013 pooled cohort equations alongside for comparison, from your age, sex, cholesterol, blood pressure, kidney function, smoking, and diabetes.",
+  "meta": "ASCVD Risk Calculator \u2014 estimate your 10-year risk of a first heart attack or stroke with the PREVENT and pooled cohort equations. Free, no sign-up.",
+  "primary": "ascvd risk calculator",
+  "variants": [
+   "ascvd risk estimator",
+   "10-year ascvd risk",
+   "10-year cvd risk",
+   "ascvd risk score"
+  ]
+ },
+ "creatinine-clearance-calculator": {
+  "faq": [
+   {
+    "a": "Creatinine clearance is an estimate of how much blood the kidneys filter each minute, worked out from the creatinine in a blood test. The Cockcroft-Gault equation is (140 \u2212 age) \u00d7 weight in kg / (72 \u00d7 serum creatinine in mg/dL), multiplied by 0.85 for women.",
+    "q": "What is creatinine clearance?"
+   },
+   {
+    "a": "The creatinine clearance calculator shows a normal result as 90 mL/min or above. Values of 60 to 89 are mildly reduced, 30 to 59 moderately reduced, 15 to 29 severely reduced, and below 15 is kidney failure. Normal clearance falls with age, so an older person can have a lower normal value.",
+    "q": "What is a normal creatinine clearance?"
+   },
+   {
+    "a": "Creatinine clearance from Cockcroft-Gault is an older estimate that uses body weight, while eGFR from the CKD-EPI 2021 equation uses only creatinine, age, and sex and is normalized to a body surface area of 1.73 m\u00b2. Both estimate kidney filtration, and both need a stable creatinine level to be meaningful.",
+    "q": "How is creatinine clearance different from eGFR?"
+   },
+   {
+    "q": "Which weight should I use for creatinine clearance?",
+    "a": "Use actual body weight if it is below your ideal body weight, adjusted body weight if actual is more than 130% of ideal, and ideal body weight otherwise. The calculator states its recommendation in the Weight used row. In obesity, actual weight overestimates clearance, because fat tissue does not produce creatinine the way muscle does."
+   },
+   {
+    "q": "What is ideal body weight?",
+    "a": "Ideal body weight follows Devine: 50 kg for men and 45.5 kg for women, plus 2.3 kg for each inch of height over 5 feet. At 5 ft 6 in that is 63.8 kg for men and 59.3 kg for women. Adjusted body weight is ideal plus 40% of the excess over ideal."
+   },
+   {
+    "q": "Is creatinine clearance the same as GFR?",
+    "a": "No. Creatinine clearance from Cockcroft-Gault is an absolute rate in mL/min, worked out from age, weight, sex, and creatinine, and it is the number drug labels use. eGFR from the CKD-EPI 2021 equation uses only creatinine, age, and sex, is normalised to a body surface area of 1.73 square metres, and is the number used to stage chronic kidney disease."
+   },
+   {
+    "q": "What is a normal creatinine clearance for my age?",
+    "a": "Normal is 90 mL/min or above, and normal clearance falls with age. For men aged 20 to 29 it is 97 to 137 mL/min, and at 70 and over it is 66 to 106. For women aged 20 to 29 it is 88 to 128, and at 70 and over it is 56 to 96. A single low value is not a diagnosis \u2014 kidney disease is only diagnosed when the value stays below 60 for at least three months."
+   },
+   {
+    "q": "Can I use this calculator for drug dosing?",
+    "a": "Yes \u2014 most drug labels were written with creatinine clearance from Cockcroft-Gault, and FDA guidance still accepts it for renal-function classification. But the result is an estimate, not a prescription: check the dose with your doctor or pharmacist, especially if your kidney function is changing."
+   },
+   {
+    "q": "What if my creatinine is in \u00b5mol/L?",
+    "a": "Divide by 88.4 to get mg/dL, or switch the unit on the calculator and it does the conversion for you. For example, 106 \u00b5mol/L is 1.2 mg/dL. The equation itself always runs on mg/dL."
+   }
+  ],
+  "intro": "Use this free creatinine clearance calculator to estimate kidney function with the Cockcroft-Gault equation, from your age, weight, sex, and serum creatinine. Enter your height to see the clearance with actual, ideal, and adjusted body weight, and switch creatinine between mg/dL and \u00b5mol/L. The result is read in mL/min against the usual bands, from 90 or above for normal down to below 15 for kidney failure.",
+  "meta": "Free creatinine clearance calculator: estimate kidney function with the Cockcroft-Gault equation \u2014 no sign-up.",
+  "primary": "creatinine clearance calculator",
+  "variants": [
+   "crcl calculator",
+   "cockcroft gault calculator",
+   "creatinine clearance formula",
+   "kidney function calculator"
+  ]
+ },
+ "egfr-calculator": {
+  "faq": [
+   {
+    "a": "eGFR (estimated glomerular filtration rate) is the standard way to judge how well the kidneys filter blood, worked out from a routine serum creatinine test plus age and sex. It is measured in mL/min/1.73 m\u00b2.",
+    "q": "What is eGFR?"
+   },
+   {
+    "a": "The eGFR calculator shows 90 or above as normal or high (stage G1). Values of 60 to 89 are mildly decreased (G2), 45 to 59 are G3a, 30 to 44 are G3b, 15 to 29 are G4, and below 15 is kidney failure (G5). A single low reading needs repeating before it means anything.",
+    "q": "What is a normal eGFR?"
+   },
+   {
+    "a": "eGFR from the CKD-EPI 2021 equation uses only creatinine, age, and sex and is normalized to a body surface area of 1.73 m\u00b2. Creatinine clearance from Cockcroft-Gault is an older estimate that also uses body weight. Both estimate kidney filtration from the same blood test. See the <a href=\"/creatinine-clearance-calculator\">creatinine clearance calculator</a> for the weight-based estimate.",
+    "q": "What is the difference between eGFR and creatinine clearance?"
+   },
+   {
+    "q": "How is eGFR calculated?",
+    "a": "Enter your serum creatinine, age, and sex, then click Calculate. The calculator applies the CKD-EPI 2021 equation and shows your estimated GFR with the matching CKD stage."
+   },
+   {
+    "q": "Does the eGFR formula use race?",
+    "a": "No. The CKD-EPI 2021 equation removed race entirely \u2014 earlier equations (the 2009 CKD-EPI and MDRD) raised the estimate for Black patients, but the 2021 equation was re-fit without a race term and is more accurate in Black patients and similarly accurate in others. It was adopted by the National Kidney Foundation and the American Society of Nephrology in 2021 and by KDIGO in 2024."
+   },
+   {
+    "q": "What is a good eGFR for my age?",
+    "a": "eGFR falls naturally with age even in healthy people \u2014 average values are about 116 at ages 20\u201329, 107 at 30\u201339, 99 at 40\u201349, 93 at 50\u201359, 85 at 60\u201369, and 75 at 70 and over. An eGFR of 85 is unremarkable at 65 but low at 30, so judge your result against your age, not just the 90 threshold."
+   },
+   {
+    "q": "What is albuminuria, and why does it matter?",
+    "a": "Albuminuria is albumin protein leaking into the urine, graded A1 (under 30 mg/g), A2 (30\u2013300 mg/g), and A3 (over 300 mg/g). KDIGO stages kidney disease by eGFR AND albuminuria together \u2014 a person with an eGFR of 95 but A3 albuminuria still has kidney disease, so the stage alone does not tell the whole story."
+   },
+   {
+    "q": "When is eGFR unreliable?",
+    "a": "When creatinine is changing rapidly, as in acute kidney injury, and in pregnancy, with very low or very high muscle mass, in cirrhosis or nephrotic syndrome, after a kidney transplant, or while taking creatine supplements or medicines such as trimethoprim that block creatinine secretion. In those cases a doctor may order a cystatin C test or a directly measured GFR."
+   },
+   {
+    "q": "Can children use this calculator?",
+    "a": "No. The CKD-EPI 2021 equation applies to adults aged 18 and over. Children\u2019s kidney function is estimated with the bedside Schwartz equation, which uses height instead of age and sex."
+   }
+  ],
+  "intro": "Use this free eGFR calculator to estimate kidney function with the race-free CKD-EPI 2021 equation, from your serum creatinine, age, and sex \u2014 with the matching CKD stage. Results run from stage G1 at 90 or above down to G5 below 15, and a low reading needs repeating before it means anything.",
+  "meta": "Free eGFR calculator: estimate kidney function with the race-free CKD-EPI 2021 equation \u2014 no sign-up.",
+  "primary": "egfr calculator",
+  "variants": [
+   "egfr estimate",
+   "kidney function calculator",
+   "egfr normal range",
+   "ckd-epi 2021 calculator"
+  ]
+ },
+ "emi-calculator": {
+  "faq": [
+   {
+    "a": "EMI is the equated monthly installment: the fixed amount you pay every month until a loan is cleared. Every EMI is part interest and part principal, and the split changes as the balance falls.",
+    "q": "What is EMI?"
+   },
+   {
+    "a": "EMI = P \u00d7 r \u00d7 (1 + r)^n / ((1 + r)^n \u2212 1), where P is the loan amount, r is the monthly interest rate (annual rate divided by 12 and by 100), and n is the number of months.",
+    "q": "How does the EMI calculator work?"
+   },
+   {
+    "a": "Yes, a longer tenure lowers the monthly EMI, but it raises the total interest sharply because interest is charged for more months. A shorter tenure or a larger down payment cuts the total interest.",
+    "q": "Does a longer loan tenure lower my EMI?"
+   },
+   {
+    "q": "How do I calculate my home loan and EMI?",
+    "a": "Enter the loan amount, annual interest rate, and loan tenure, then click Calculate. The calculator shows your monthly EMI, total interest, and total payment. For the full home-loan job, with taxes, insurance, HOA, and PMI on top of the EMI, use the mortgage payment calculator."
+   },
+   {
+    "q": "How much of my first-year payments is interest?",
+    "a": "On a $100,000 loan at 8% for 20 years, the first month's payment is $666.67 of interest and $169.77 of principal. Early in any loan most of the payment is interest, because the balance is at its largest; as the balance falls, more of each payment goes to principal."
+   },
+   {
+    "q": "What happens if I pay extra each month?",
+    "a": "Enter an extra monthly payment above and the calculator shows the payoff time, the months saved, and the interest saved. On a $200,000 loan at 6% for 30 years, $100 extra a month pays it off in 295 months, 65 months early, and saves $49,138.41 of interest."
+   },
+   {
+    "q": "What is the difference between a reducing-balance EMI and a flat-rate EMI?",
+    "a": "A reducing-balance EMI charges interest on the remaining principal each month. A flat-rate EMI charges interest on the original amount for the full term. A $20,000 loan at 8% for 5 years costs $405.53 a month and $4,331.67 of interest on a reducing balance, but $466.67 a month and $8,000.00 of interest on a flat rate."
+   },
+   {
+    "q": "How much EMI can I afford?",
+    "a": "Banks and NBFCs typically cap total EMIs at 40 to 50% of net monthly take-home income, the FOIR rule. Add up every loan payment you already have, add the new EMI, and check the total against half your take-home pay."
+   },
+   {
+    "q": "What is the difference between EMI and a mortgage payment?",
+    "a": "The EMI is the principal-and-interest part of the payment. A mortgage payment adds property taxes, homeowner's insurance, HOA dues, and PMI if the down payment is under 20%. The mortgage payment calculator works out the full amount."
+   }
+  ],
+  "intro": "Use this free loan emi calculator to work out your equated monthly installment on any loan. Enter the loan amount, annual interest rate, and tenure to see the monthly EMI, total interest, and total payment \u2014 and add an extra monthly payment to see how much sooner the loan is cleared.",
+  "meta": "Free EMI calculator: work out your equated monthly installment on any loan \u2014 with total interest, the interest share, and what an extra monthly payment saves you. No sign-up.",
+  "primary": "emi calculator",
+  "variants": [
+   "home loan emi calculator",
+   "car loan emi calculator",
+   "personal loan emi calculator",
+   "loan emi calculator"
+  ]
+ },
+ "gratuity-calculator": {
+  "primary": "tip calculator",
+  "variants": [
+   "gratuity calculator",
+   "tipping calculator",
+   "calculate tip",
+   "how much to tip"
+  ],
+  "intro": "Calculate a tip on any bill with this free tip calculator. Enter the bill, pick a tip percentage, and see the tip, the total, and each person's share \u2014 with tax, pre-tax or post-tax tipping, splitting, and rounding.",
+  "meta": "Tip calculator (2026): calculate a tip on any bill \u2014 the tip, the total, and each person's share, with tax, splitting, and rounding. Free, no sign-up.",
+  "faq": [
+   {
+    "q": "How do I calculate a tip?",
+    "a": "Multiply the bill by the tip percentage as a decimal. For a $50 bill with a 20% tip, the tip is $50 \u00d7 0.20 = $10.00, and the total is $60.00. Enter the bill and the percentage in the calculator above and it does the math, including tax, splitting, and rounding."
+   },
+   {
+    "q": "How much should I tip at a restaurant?",
+    "a": "15\u201320% of the pre-tax bill for sit-down restaurant service, according to the Emily Post Institute's general tipping guide. 18% is a good default for good service, 20% for great service, and 15% for satisfactory service. The average tip at full-service restaurants was 19.4% in early 2025 (Toast)."
+   },
+   {
+    "q": "Should I tip on the pre-tax or post-tax amount?",
+    "a": "Tip on the pre-tax amount \u2014 the food and drink subtotal before sales tax. That is the standard US convention and how the Emily Post guide states its ranges. Tipping on the post-tax total means you tip on the tax too, which makes the effective tip a little higher than the percentage you chose. The calculator above lets you pick either base."
+   },
+   {
+    "q": "What is the no tax on tips deduction?",
+    "a": "The One Big Beautiful Bill Act (signed July 4, 2025) lets eligible workers deduct up to $25,000 a year in qualified voluntary tips from federal taxable income, for tax years 2025\u20132028. It phases out over $150,000 MAGI single / $300,000 joint. Tips are still subject to FICA and state tax \u2014 it is a federal income tax deduction only, claimed on Schedule 1-A."
+   },
+   {
+    "q": "What is the tipped minimum wage?",
+    "a": "The federal tipped minimum wage is $2.13 per hour, with a maximum tip credit of $5.12, for a combined $7.25 per hour \u2014 and the employer must make up the difference if tips fall short. Seven states prohibit tip credits entirely (Alaska, California, Minnesota, Montana, Nevada, Oregon, Washington) and require the full state minimum wage before tips."
+   },
+   {
+    "q": "Is gratuity the same as a tip?",
+    "a": "In American English, yes \u2014 gratuity and tip are the same thing. \u2018Gratuity\u2019 is the formal word for a voluntary payment for service. The only common exception is statutory gratuity in India, a lump-sum retirement benefit under the Payment of Gratuity Act, 1972 \u2014 an employment benefit, not a tip."
+   }
+  ]
+ },
+ "gst-calculator": {
+  "faq": [
+   {
+    "a": "GST (Goods and Services Tax) is India's tax on the supply of goods and services, charged in slabs of 0%, 5%, 12%, 18%, and 28% depending on what is being sold.",
+    "q": "What is GST?"
+   },
+   {
+    "a": "The GST inside an inclusive price is price \u00d7 rate / (100 + rate), and the net price is the price minus that GST. At 18%, a \u20b91,000 inclusive price contains \u20b9152.54 of GST, leaving a net price of \u20b9847.46.",
+    "q": "How does the GST calculator remove GST from a price?"
+   },
+   {
+    "q": "What are the GST rate slabs in India now?",
+    "a": "Since GST 2.0 on 22 September 2025, India's main slabs are 0%, 5%, 18%, and 40%, plus 3% on gold, silver, and jewellery and 0.25% on rough diamonds. The old 12% slab is gone and the 28% slab is largely gone."
+   },
+   {
+    "q": "What is the difference between CGST, SGST, and IGST?",
+    "a": "CGST and SGST apply to a sale within one state: the GST splits equally between the Centre and the state. IGST applies to a sale between two states: the full GST is charged as IGST. At 18%, an intra-state sale is 9% CGST plus 9% SGST."
+   },
+   {
+    "q": "How do I remove GST from a price?",
+    "a": "Divide the inclusive price by (1 + rate / 100) to get the net price, then subtract it from the price to get the GST. At 18%, a \u20b91,000 inclusive price holds \u20b9152.54 of GST, not \u20b9180."
+   },
+   {
+    "q": "What is the GST rate on gold?",
+    "a": "Gold, silver, and jewellery are charged 3% GST. That rate was unchanged by GST 2.0."
+   },
+   {
+    "q": "Does the calculator work for Australia?",
+    "a": "This calculator is built for India's GST slabs. Australia charges a flat 10% GST, so the same inclusive formula applies \u2014 A$110 gross divided by 1.10 is A$100 net, GST A$10 \u2014 but 10% is not one of the Indian rate options above."
+   },
+   {
+    "q": "What is input tax credit?",
+    "a": "Input tax credit is the GST a registered business claims back on its purchases, offset against the GST it charges on its sales. This calculator works out the GST on one price only \u2014 it does not work out input tax credit."
+   },
+   {
+    "q": "How do I calculate GST on a bill with multiple items?",
+    "a": "Work out each item separately at its own rate, then add the GST amounts together. Items in different slabs \u2014 for example 5% food and 18% electronics \u2014 must not be combined into one rate."
+   }
+  ],
+  "intro": "Use this free GST calculator for India to add GST to a price or pull GST out of a GST-inclusive price, at 0%, 3%, 5%, 18%, or 40%. Enter the price, pick the rate and price type, and see the GST amount, net price, and gross price \u2014 for example, \u20b9180 of GST on a \u20b91,000 price at 18% \u2014 split into CGST and SGST for a same-state sale, or IGST for a different-state one.",
+  "meta": "Free GST calculator for India: add GST to a price or pull GST out of a GST-inclusive price at 0%, 3%, 5%, 18%, or 40%, with the CGST, SGST, and IGST split.",
+  "primary": "gst calculator",
+  "variants": [
+   "gst calculator india",
+   "calculate gst",
+   "cgst sgst calculator",
+   "gst rate calculator"
+  ]
+ },
+ "iban-calculator": {
+  "faq": [
+   {
+    "a": "An IBAN (International Bank Account Number) starts with a two-letter country code, then two check digits, then the BBAN \u2014 the basic bank account number used inside that country. IBANs are 15 to 34 characters long depending on the country.",
+    "q": "What is an IBAN?"
+   },
+   {
+    "a": "Move the first four characters to the end, convert every letter to a number (A = 10 through Z = 35), and divide by 97. A valid IBAN leaves a remainder of exactly 1 \u2014 that is the mod-97 check from the ISO 13616 standard.",
+    "q": "How does the IBAN calculator validate an IBAN?"
+   },
+   {
+    "a": "Take the BBAN plus the country code plus 00, find its remainder when divided by 97, and subtract that from 98. For country code GB and BBAN NWBK60161331926819 the check digits are 29.",
+    "q": "How are IBAN check digits worked out?"
+   },
+   {
+    "q": "How do I build an IBAN from a UK sort code?",
+    "a": "Switch to the build mode above and enter the UK sort code and account number. The calculator looks up the bank code from the sort code, assembles the BBAN, and works out the check digits. Sort code 60-16-13 and account 31926819 give GB29 NWBK 6016 1331 9268 19."
+   },
+   {
+    "q": "Does a valid IBAN mean the account exists?",
+    "a": "No. A valid IBAN only proves the number is well formed, not that the account is open or belongs to the person you expect. Always confirm the recipient details separately before sending money."
+   },
+   {
+    "q": "What is the difference between an IBAN and a BIC/SWIFT code?",
+    "a": "The IBAN identifies the account; the BIC identifies the bank. A BIC is 8 or 11 characters: 4 bank + 2 country + 2 location + an optional 3 branch. For euro transfers inside the EU you usually do not need a BIC at all."
+   },
+   {
+    "q": "Does the US use IBANs?",
+    "a": "No. US banks do not issue IBANs. A US account is identified by its routing number and account number, plus a SWIFT code for incoming wires. Canada, Australia, Mexico, India, China, and Japan also have no IBAN format."
+   },
+   {
+    "q": "What if my IBAN is invalid?",
+    "a": "The most common causes are transposed digits, a wrong length for the country, wrong check digits, look-alike characters (the letter O for zero, lowercase L for one), or spaces and dashes pasted into the field. Check the IBAN against the sender's own copy, character by character."
+   },
+   {
+    "q": "What is the IBAN print format?",
+    "a": "On paper IBANs are printed in groups of four, for example GB29 NWBK 6016 1331 9268 19. In payment files they are written without spaces: GB29NWBK60161331926819."
+   }
+  ],
+  "intro": "Use this free iban checker to validate any International Bank Account Number with the mod-97 check, and to work out the two check digits from a country code and BBAN. A valid IBAN only proves the number is well formed, not that the account exists.",
+  "meta": "Free IBAN calculator: validate any International Bank Account Number with the mod-97 check, work out its check digits, or build a GB IBAN from a UK sort code. No sign-up.",
+  "primary": "iban calculator",
+  "variants": [
+   "iban checker",
+   "validate iban",
+   "iban generator",
+   "what is iban"
+  ]
+ },
+ "nps-calculator": {
+  "faq": [
+   {
+    "a": "NPS (Net Promoter Score) measures how likely customers are to recommend you, from a single survey question scored 0 to 10. Respondents who score 9 or 10 are promoters, 7 or 8 are passives, and 0 to 6 are detractors.",
+    "q": "What is a Net Promoter Score?"
+   },
+   {
+    "a": "NPS = % promoters \u2212 % detractors. Passives count in the total but not in the score. With 70 promoters, 20 passives, and 10 detractors out of 100 responses, the NPS is 70% \u2212 10% = 60.",
+    "q": "How does the NPS calculator work?"
+   },
+   {
+    "a": "As a rough guide, above 70 is world-class, 50 to 69 is excellent, 20 to 49 is good, 0 to 19 needs improvement, and below 0 means you have more detractors than promoters. Averages vary a lot by industry, so the most useful comparison is your own score over time.",
+    "q": "What is a good NPS?"
+   },
+   {
+    "q": "How do I calculate the example of NPS calculation?",
+    "a": "Enter the promoters, passives, and detractors, then click Calculate. The calculator shows your net promoter score, promoters, and detractors. Worked example: 70 promoters, 20 passives, and 10 detractors out of 100 responses is 70% promoters minus 10% detractors, for an NPS of 60.0 \u2014 excellent (50 to 69)."
+   },
+   {
+    "q": "How do I calculate my NPS percentage?",
+    "a": "Enter the promoters, passives, and detractors, then click Calculate. The calculator shows your net promoter score, promoters, and detractors. The score is the percentage of promoters minus the percentage of detractors, so it runs from \u2212100 to +100."
+   }
+  ],
+  "intro": "Use this free NPS calculator to work out your Net Promoter Score from promoter, passive, and detractor counts, with the score and what it means. The score is % promoters minus % detractors, running from -100 to +100.",
+  "meta": "Free NPS calculator: work out your Net Promoter Score from promoter, passive, and detractor counts, with the score and what it means.",
+  "primary": "nps calculator",
+  "variants": [
+   "net promoter score calculation",
+   "nps score calculation",
+   "example of nps calculation",
+   "nps net promoter score"
+  ]
+ },
+ "sip-calculator": {
+  "faq": [
+   {
+    "a": "A SIP (systematic investment plan) is a fixed amount invested every month, usually into a mutual fund. The maturity value grows from the money you put in plus the returns compounding on earlier contributions.",
+    "q": "What is a SIP?"
+   },
+   {
+    "a": "Maturity value = P \u00d7 ((1 + i)^n \u2212 1) / i \u00d7 (1 + i), where P is the monthly amount, i is the monthly return (annual return divided by 12 and by 100), and n is the number of months. The extra (1 + i) is there because each installment is invested at the start of the month.",
+    "q": "How does the SIP calculator work out the maturity value?"
+   },
+   {
+    "a": "No. The return you enter is an assumption, not a promise: mutual fund returns vary year to year. A 12% average can hide years well above and well below it, so treat the result as an estimate, not a guarantee.",
+    "q": "Is the return on a SIP guaranteed?"
+   },
+   {
+    "q": "What is a step-up SIP?",
+    "a": "A step-up (or top-up) SIP raises the monthly amount by a percentage you choose every year \u2014 for example 10% a year. It grows faster than a flat SIP because more money goes in as your income rises, and each increase has years to compound."
+   },
+   {
+    "q": "How much will \u20b95,000 a month grow to in 10 years?",
+    "a": "$1,161,695.38 at a 12% return \u2014 $600,000 invested and $561,695.38 of estimated gains. With a 10% step-up it grows to $1,687,163.13."
+   },
+   {
+    "q": "SIP vs lump sum, which is better?",
+    "a": "On steady-return math the lump sum wins \u2014 $600,000 invested at once at 12% for 10 years grows to $1,863,508.93, against $1,161,695.38 drip-fed as a $5,000 monthly SIP \u2014 because all the money compounds from day one. The SIP's edge is discipline and rupee-cost averaging when returns are lumpy."
+   },
+   {
+    "q": "What return should I assume for a SIP?",
+    "a": "12% is the Indian-equity convention \u2014 the Nifty 50 returned about 11\u201312% a year over the last 10\u201315 years. A U.S. index fund averaged about 10% a year since 1926, so it calls for a lower rate."
+   },
+   {
+    "q": "Does the calculator account for fees and tax?",
+    "a": "No \u2014 the result is before costs. A fund charges an expense ratio, and in India long-term gains on listed equity are taxed at 12.5% above \u20b91.25 lakh a year."
+   },
+   {
+    "q": "What is the minimum SIP amount?",
+    "a": "\u20b9500 a month is the usual minimum for Indian mutual funds."
+   }
+  ],
+  "intro": "Use this free SIP calculator to work out what a monthly systematic investment plan grows to. Enter your monthly amount, expected annual return, and years \u2014 and an annual step-up if you raise the amount each year \u2014 to see the amount invested, estimated gains, and maturity value.",
+  "meta": "Free SIP calculator: work out what a monthly systematic investment plan grows to, with an annual step-up if you raise the amount each year. No sign-up.",
+  "primary": "sip calculator",
+  "variants": [
+   "sip investment calculator",
+   "sip return calculator",
+   "mutual fund sip calculator",
+   "step up sip calculator"
+  ]
+ },
+ "stamp-duty-calculator": {
+  "faq": [
+   {
+    "a": "Stamp Duty Land Tax is the tax paid when buying land or a home in England or Northern Ireland. It is charged in bands, like income tax: each rate applies only to the part of the price inside that band. The standard rates from 1 April 2025 are 0% to \u00a3125,000, 2% to \u00a3250,000, 5% to \u00a3925,000, 10% to \u00a31.5 million, and 12% above that.",
+    "q": "What is stamp duty (SDLT)?"
+   },
+   {
+    "a": "Enter the property price and your buyer type, and the SDLT calculator applies the current band rates to each slice of the price, with first-time buyer relief or the additional property surcharge where they apply. It shows the total SDLT, the effective rate, and the band-by-band breakdown.",
+    "q": "How does the stamp duty calculator work?"
+   },
+   {
+    "a": "First-time buyers pay no SDLT on the first \u00a3300,000 and 5% on the part from \u00a3300,001 to \u00a3500,000, but only if the whole price is \u00a3500,000 or less. Above that the relief disappears entirely and the standard rates apply to the whole price.",
+    "q": "Do first-time buyers pay stamp duty?"
+   },
+   {
+    "a": "Buying an additional residential property, such as a second home or a buy-to-let, adds 5 percentage points to every standard SDLT band. On a \u00a3300,000 additional property that means \u00a320,000 of SDLT instead of \u00a35,000.",
+    "q": "What is the additional property surcharge?"
+   },
+   {
+    "q": "How do I calculate my stamp duty land tax rates?",
+    "a": "Enter the property price and buyer type, then click Calculate. The calculator shows your stamp duty (SDLT), and effective rate. It is charged in bands, like income tax: each rate applies only to the part of the price inside that band, not to the whole price."
+   },
+   {
+    "q": "How do I calculate my second home stamp duty?",
+    "a": "Enter the property price and buyer type, then click Calculate. The calculator shows your stamp duty (SDLT), and effective rate. Free stamp duty calculator (SDLT): work out the Stamp Duty Land Tax on a home in England or Northern Ireland, with first-time buyer relief and the additional property surcharge."
+   }
+  ],
+  "intro": "Use this free stamp duty calculator (SDLT) to work out the Stamp Duty Land Tax on a home in England or Northern Ireland, with first-time buyer relief and the additional property surcharge. Enter the property price and buyer type to see the SDLT total, the effective rate, and the breakdown by band.",
+  "meta": "Free stamp duty calculator (SDLT): work out the Stamp Duty Land Tax on a home in England or Northern Ireland, with first-time buyer relief and the surcharge.",
+  "primary": "stamp duty calculator",
+  "variants": [
+   "stamp duty rates",
+   "stamp duty cost",
+   "stamp duty fee",
+   "price of stamp duty"
+  ]
+ },
+ "timesheet-calculator": {
+  "faq": [
+   {
+    "a": "Under the standard US weekly overtime rule, the first 40 hours are regular time at the hourly rate, and any hours over 40 are overtime at time-and-a-half \u2014 1.5 times the hourly rate. Gross pay is regular pay plus overtime pay.",
+    "q": "How is overtime calculated?"
+   },
+   {
+    "a": "The 40-hour threshold is weekly, not daily: overtime only starts once the whole week passes 40 hours. Some states and contracts pay daily overtime too, but this timesheet calculator follows the federal weekly rule.",
+    "q": "What counts as overtime?"
+   },
+   {
+    "a": "Yes \u2014 run each week separately and add the two gross pay figures together. Overtime is worked out per week, so a 44-hour week followed by a 36-hour week is 4 overtime hours in the first week and none in the second.",
+    "q": "Does this timesheet calculator work for a two-week pay period?"
+   },
+   {
+    "q": "How do I calculate my decimal timesheet?",
+    "a": "Enter the monday hours, tuesday hours, wednesday hours, thursday hours, friday hours, saturday hours, sunday hours, hourly rate, and overtime at time-and-a-half over 40 hours?, then click Calculate. The calculator shows your total hours, regular pay, and overtime pay. Enter zero for days not worked, and use decimals for part hours \u2014 7.5 for seven and a half hours."
+   },
+   {
+    "q": "How do I calculate my add up my time sheet?",
+    "a": "Enter the monday hours, tuesday hours, wednesday hours, thursday hours, friday hours, saturday hours, sunday hours, hourly rate, and overtime at time-and-a-half over 40 hours?, then click Calculate. The calculator shows your total hours, regular pay, and overtime pay. Free timesheet calculator: add up a week of hours, apply time-and-a-half overtime over 40 hours, and work out gross pay."
+   }
+  ],
+  "intro": "Use this free timesheet calculator to add up a week of hours, apply time-and-a-half overtime over 40 hours, and work out gross pay. Enter each day's hours and your hourly rate \u2014 use decimals for part hours, like 7.5 \u2014 and the calculator splits regular pay from overtime pay.",
+  "meta": "Free timesheet calculator: time timesheet \u2014 Add up weekly hours and work out gross pay with overtime. No sign-up.",
+  "primary": "timesheet calculator",
+  "variants": [
+   "time timesheet",
+   "hour timesheet",
+   "timesheet with lunch break",
+   "timesheet with breaks"
+  ]
+ }
+}

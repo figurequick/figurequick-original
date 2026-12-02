@@ -1,0 +1,107 @@
+Terms of Service — FigureQuick Calculators
+Calculator Directory
+About & Methodology
+FTC Disclosure
+Privacy (CCPA/GDPR)
+Terms & Disclaimers
+☀️ Light
+Open Calculators →
+🏠 1. Real Estate
+💼 2. Small Business
+🛡️ 3. Insurance
+🛒 4. E-Commerce & Seller
+💻 5. Freelance & Gig
+🏗️ 6. Construction
+🧾 7. Tax & S-Corp
+🏖️ 8. Retirement & FIRE
+📈 9. Investing
+💪 10. Health & Fitness
+🚗 11. Auto Loan & Lease
+Skip to main content
+Your next step 1 Find a calculator → 2 Enter your numbers → 3 See your result
+Home
+›
+Legal, Trust & Regulatory Compliance
+›
+Terms of Service & Regulatory Disclaimers
+🛡️ TILA / SEC / IRS / FDA Compliant
+Terms of Service & Regulatory Disclaimers
+Enterprise Terms of Service and statutory disclosures covering TILA/Regulation Z, RESPA, SEC/FINRA, IRS Circular 230, FDA/Health, and Construction disclaimers.
+On This Page
+1. Acceptance of Terms & Scope
+2. No Financial, Legal, Tax, or Medical Advice
+3. TILA / Reg Z, RESPA & Lending Disclaimers
+4. SEC & FINRA Investment & Retirement Notice
+5. IRS Circular 230 & Tax Estimation Notice
+6. FDA / DSHEA Health & Fitness Disclaimer
+7. Construction & Building Code Disclaimer
+8. Pro License, Sponsorships & Refund Policy
+9. White-Label Embed License
+10. Limitation of Liability & Governing Law
+Compliance Center
+Privacy Policy (CCPA/GDPR)
+Terms & Disclaimers
+FTC Affiliate Disclosure
+About & Editorial Policy
+Advertiser Guidelines
+⚖️ Statutory & Regulatory Summary (Effective & Updated: 2026)
+FigureQuick is an independent software & educational publishing platform . We are NOT a bank, mortgage lender, loan originator (NMLS), SEC/FINRA registered investment adviser, broker-dealer, Certified Public Accountant (CPA) firm, law firm, insurance producer, medical provider, or licensed structural engineering firm. All 231 calculators provide illustrative mathematical estimates only.
+1. Acceptance of Terms & Independent Publisher Status
+By accessing or using any calculator, embed widget, CSV export, or Chrome Extension provided by FigureQuick ("Platform"), you agree to be bound by these Terms of Service and all applicable U.S. federal and state laws. If you do not agree, do not use the Platform.
+2. No Professional Fiduciary, Tax, Legal, or Medical Relationship
+Your use of any calculator on this Platform does not create a fiduciary, advisory, accountant-client, attorney-client, broker-client, or physician-patient relationship. All outputs are deterministic mathematical results generated strictly from the numerical assumptions you enter.
+3. Truth in Lending Act (TILA / Regulation Z), RESPA & Lending Disclaimers
+In compliance with the federal Truth in Lending Act (TILA, 15 U.S.C. § 1601 et seq.; Regulation Z, 12 CFR Part 1026) , the Real Estate Settlement Procedures Act (RESPA, 12 U.S.C. § 2601 et seq.) , the Consumer Leasing Act (Regulation M) , and state Mortgage Loan Originator (SAFE Act / NMLS) statutes:
+Not an Advertisement of Credit Terms: None of our mortgage, refinance, HELOC, FHA, VA, SBA 7(a), cap-rate, or auto loan/lease calculators constitute an offer or advertisement of credit, a Loan Estimate (LE), or a commitment to lend.
+Illustrative APR & Payment Estimates: Default interest rates, APRs, property tax rates, PMI factors, and closing cost percentages pre-populated in our calculators are illustrative national averages for convenience only. Actual APRs and monthly payments offered by third-party lenders depend on borrower credit score, debt-to-income (DTI) ratio, loan-to-value (LTV), property type, and geographic state.
+4. SEC Investment Advisers Act of 1940 & FINRA Educational Notice
+Under the Investment Advisers Act of 1940 (15 U.S.C. § 80b-1 et seq.) and FINRA Rules , FigureQuick qualifies under the publisher's exclusion as a provider of impersonal, general mathematical tools:
+Hypothetical compound growth, dividend yield, S&P 500 historical return, 401(k) match, Roth IRA, and 4% Safe Withdrawal Rate (FIRE) outputs are hypothetical illustrations only .
+Past market performance does not guarantee future results, and calculators do not account for inflation volatility, sequence-of-returns risk, fund expense ratios, or individual tax suitability. Consult a registered investment adviser (RIA) or CFP® professional before making investment decisions.
+5. IRS Circular 230 & State Accountancy Board Disclaimer
+In accordance with Treasury Department Circular No. 230 (31 CFR Part 10) and state Boards of Accountancy regulations:
+Any federal or state tax calculation—including LLC vs. S-Corp FICA savings, 1099 self-employment tax (Schedule SE), Section 199A Qualified Business Income (QBI) deduction, capital gains tax, or quarterly 1040-ES estimates—is provided solely for general informational estimation.
+S-Corporation "reasonable compensation" under IRC § 1366 and IRS audit guidelines depends on multi-factor industry, duty, and geographic comparability analyses that must be reviewed by a licensed CPA, Enrolled Agent (EA), or tax attorney prior to filing IRS Form 2553 or Form 1120-S.
+6. FDA / DSHEA & Medical Practice Disclaimer
+In compliance with the federal Food, Drug, and Cosmetic Act , the Dietary Supplement Health and Education Act (DSHEA) , and state Medical Practice Acts:
+Our TDEE Calorie Calculator, Macronutrient Split Calculator, Body Fat / BMI Calculator, One-Rep Max (1RM) Calculator, and Hydration Calculator have not been evaluated by the U.S. Food and Drug Administration (FDA).
+These tools are not intended to diagnose, treat, cure, or prevent any disease or eating disorder. Consult a licensed physician (MD/DO) before altering caloric intake or performing maximal strength testing.
+7. Construction Takeoff, Architectural & Building Code Disclaimer
+All construction, concrete slab, roofing square, pitch multiplier, and flooring waste calculators provide preliminary geometry estimates only. They do not account for soil bearing capacity, frost-line footing depth, structural rebar reinforcement, wind/snow load ratings, or local municipal building codes (IRC/IBC). Always verify material orders and structural specifications with a licensed contractor or structural engineer.
+8. Pro License Keys, Sponsorships & FTC Consumer Refund Policy
+In compliance with the FTC Mail, Internet, or Telephone Order Merchandise Rule (16 CFR Part 435) and state consumer protection laws:
+Pro Subscription ($4.99/mo): Grants unlimited browser-based CSV table exports across all calculators. If you are unsatisfied for any reason within 30 calendar days of purchase, request a 100% full refund through your checkout receipt.
+Sponsored Calculator Slots ($99/Month): Governed by the FTC Restore Online Shoppers' Confidence Act (ROSCA, 15 U.S.C. §§ 8401–8405). Sponsors may cancel recurring billing at any time with 1 click via their Stripe/Merchant billing portal with zero cancellation penalty.
+9. White-Label Embed License
+The following terms apply to paid White-Label Embed subscriptions, which let you display FigureQuick calculators on your own website without FigureQuick branding:
+License Grant: We grant you a non-exclusive, non-transferable, revocable license to embed the calculators covered by your plan on the website(s) your plan covers. Starter ($9/mo or $90/yr) covers one calculator on one website; Professional ($29/mo or $290/yr) covers all 231 calculators on one website; Agency ($79/mo or $790/yr) covers all 231 calculators on up to five websites.
+Annual Plans: Annual plans are billed once a year at ten months' price for twelve months — Starter $90/yr, Professional $290/yr, Agency $790/yr — a two-month saving versus monthly billing. The license, key, and cancellation terms are identical to the monthly plans; your license remains active through the end of the paid year.
+Websites Covered: Starter and Professional each cover one website. Agency covers up to five websites. To embed calculators on more websites than your plan covers, purchase a separate subscription.
+Delivery: Your license key and embed code are emailed to you after purchase.
+Branding Removal: FigureQuick branding is hidden only while your subscription is active and your license key is valid for the embedded calculator. If your subscription ends or your key is invalid or out of scope, the calculators display FigureQuick branding. You may not remove, hide, or alter FigureQuick branding by any other means.
+Restrictions: You may not resell, redistribute, sublicense, share, or transfer your license key; claim ownership of the calculators; modify the calculator code, calculations, or results; or use the calculators to operate a competing calculator service.
+Ownership: FigureQuick retains all rights, title, and interest in the calculators, code, content, and trademarks. No ownership rights are transferred by this license.
+Cancellation & Termination: You may cancel your subscription at any time via the Stripe billing portal with zero cancellation penalty; your license remains active through the end of the paid billing period, then ends and your key is revoked. If payment fails, we may suspend the license until payment is made. We may terminate the license immediately if you breach these terms, and you must remove all embeds upon termination.
+10. Disclaimer of Warranties, Limitation of Liability & Governing Law
+THE PLATFORM AND ALL 231 CALCULATORS ARE PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING ACCURACY, MERCHANTABILITY, OR FITNESS FOR A PARTICULAR PURPOSE. TO THE MAXIMUM EXTENT PERMITTED BY FEDERAL AND STATE LAW, FIGUREQUICK SHALL NOT BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, CONSEQUENTIAL, OR FINANCIAL DAMAGES ARISING FROM RELIANCE ON ANY CALCULATION OUTPUT. These Terms are governed by the laws of the United States and the State in which the publisher is domiciled, without regard to conflict-of-law principles.
+FigureQuick — 231 Free Online Calculators.
+Federal & State Compliance Notice: FigureQuick is an independent financial education & software publisher, not a bank, mortgage lender (NMLS), SEC/FINRA registered investment adviser, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations execute 100% locally in your browser.
+Home
+About & Methodology
+Contact
+FTC Affiliate Disclosure
+Privacy Policy (CCPA/GDPR)
+Terms & Disclaimers
+White-Label ($9/mo)
+Advertise ($99/mo)
+Do Not Sell/Share My Info
+AI Index (llms.txt)
+Sitemap (379 Pages)
+LinkedIn
+Facebook
+X
+Reddit
+🔒 Your Privacy, LocalStorage & US State / GDPR Rights: All calculator math runs 100% locally on your device. We use browser LocalStorage to save your Light/Dark theme and Pro license key, and may display contextual partner offers or Google AdSense ads. Read our Privacy Policy & FTC Disclosure .
+Accept All
+Essential Only
+Do Not Sell/Share My Info

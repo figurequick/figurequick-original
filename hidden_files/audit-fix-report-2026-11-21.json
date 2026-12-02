@@ -1,0 +1,1994 @@
+{
+ "keyword-data/cats-fitness-other.json": {
+  "phrase:devine formula": 2,
+  "phrase:Yes \u2014 this BMI calculator UK users can u": 1,
+  "word:centimetres->centimeters": 1
+ },
+ "keyword-data/fee-pages.json": {
+  "word:favour->favor": 23
+ },
+ "keyword-data/phase2-batch2.json": {
+  "word:metres->meters": 9,
+  "word:centimetres->centimeters": 3
+ },
+ "keyword-data/phase2-batch3.json": {
+  "word:kilometres->kilometers": 8,
+  "word:centimetre->centimeter": 2,
+  "word:centimetres->centimeters": 3,
+  "word:litre->liter": 2,
+  "word:litres->liters": 5,
+  "word:millilitres->milliliters": 3,
+  "word:maths->math": 1
+ },
+ "keyword-data/phase2-batch4.json": {
+  "phrase:Yes \u2014 this VAT calculator UK users can u": 1,
+  "word:favour->favor": 1,
+  "word:millimetres->millimeters": 4
+ },
+ "keyword-data/phase3-keywords.json": {
+  "word:instalment->installment": 5,
+  "word:normalised->normalized": 2
+ },
+ "keyword-data/phase4-keywords.json": {
+  "word:travelled->traveled": 1,
+  "word:neighbouring->neighboring": 1
+ },
+ "build_catalog.py": {
+  "phrase:lender, adviser, CPA firm": 3,
+  "phrase:$9/month": 2,
+  "phrase:$4.99/month": 10,
+  "word:favour->favor": 21,
+  "word:instalment->installment": 3,
+  "word:instalments->installments": 1,
+  "word:kilometres->kilometers": 5,
+  "word:metres->meters": 7,
+  "word:centimetre->centimeter": 1,
+  "word:centimetres->centimeters": 2,
+  "word:litre->liter": 5,
+  "word:litres->liters": 5,
+  "word:millimetres->millimeters": 2,
+  "word:millilitres->milliliters": 3,
+  "word:fulfilment->fulfillment": 1,
+  "word:annualised->annualized": 1,
+  "word:travelling->traveling": 3,
+  "word:travelled->traveled": 1,
+  "word:travellers->travelers": 2,
+  "word:neighbouring->neighboring": 1,
+  "word:jewellery->jewelry": 1,
+  "word:maths->math": 1,
+  "badge:7-day money-back": 2
+ },
+ "site/1099-self-employment-tax-on-110k.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/1099-self-employment-tax-on-140k.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/1099-self-employment-tax-on-200k.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/1099-self-employment-tax-on-40k.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/1099-self-employment-tax-on-50k.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/1099-self-employment-tax-on-60k.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/1099-self-employment-tax-on-75k.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/1099-self-employment-tax-on-90k.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/1099-vs-w2-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/401k-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/401k-contribution-limits-2026.html": {
+  "phrase:lender, adviser, CPA firm": 1
+ },
+ "site/about.html": {
+  "phrase:$9/month": 1
+ },
+ "site/advertise.html": {
+  "phrase:sitewide": 1,
+  "badge:7-day money-back": 2
+ },
+ "site/affiliate-disclosure.html": {
+  "phrase:$4.99/month": 1
+ },
+ "site/age-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/algebra-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/all-calculators.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$9/month": 1
+ },
+ "site/amazon-fba-fee-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/amazon-vs-ebay-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:favour->favor": 4,
+  "badge:7-day money-back": 1
+ },
+ "site/amortization-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/annuity-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/annuity-payout-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/apr-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/area-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/ascvd-risk-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/auto-calculators.html": {
+  "phrase:lender, adviser, CPA firm": 1
+ },
+ "site/auto-lease-payment-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/auto-lease-vs-buy-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/auto-loan-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/auto-loan-guide.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "word:favours->favors": 2,
+  "word:millimetres->millimeters": 2,
+  "word:amortisation->amortization": 2,
+  "word:travelling->traveling": 3,
+  "word:labelled->labeled": 2
+ },
+ "site/auto-loan-payment-on-15k-car.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/auto-loan-payment-on-20k-car.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/auto-loan-payment-on-25k-car.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/auto-loan-payment-on-30k-car.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/auto-loan-payment-on-35k-car.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/auto-loan-payment-on-45k-car.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/auto-loan-payment-on-55k-car.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/auto-loan-payment-on-65k-car.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/auto-refinance-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/average-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/average-return-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/bac-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/bah-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/big-number-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/binary-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/bmi-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "phrase:Yes \u2014 this BMI calculator UK users can u": 2,
+  "word:centimetres->centimeters": 2,
+  "badge:7-day money-back": 1
+ },
+ "site/bmr-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/boat-loan-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/body-fat-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/body-surface-area-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:metres->meters": 16,
+  "word:centimetres->centimeters": 4,
+  "badge:7-day money-back": 1
+ },
+ "site/bond-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/btu-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/budget-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/business-breakeven-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/business-loan-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/business-valuation-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/cagr-investment-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/calories-burned-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/capital-gains-tax-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/car-loan-vs-lease-how-to-choose.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "word:favours->favors": 2,
+  "word:amortisation->amortization": 1,
+  "word:labelled->labeled": 1
+ },
+ "site/carbohydrate-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/cash-back-or-low-interest-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:favour->favor": 3,
+  "badge:7-day money-back": 1
+ },
+ "site/cd-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/circle-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/college-cost-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/commission-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/common-factor-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/compound-interest-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/concrete-calculator-10x10-slab.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/concrete-calculator-12x12-slab.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/concrete-calculator-16x20-slab.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/concrete-calculator-20x20-slab.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/concrete-calculator-24x24-slab.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/concrete-calculator-24x30-slab.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/concrete-calculator-30x40-slab.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/concrete-calculator-40x60-slab.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/concrete-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/confidence-interval-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/construction-calculators.html": {
+  "phrase:lender, adviser, CPA firm": 1
+ },
+ "site/construction-costs-guide.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "word:labelled->labeled": 1
+ },
+ "site/conversion-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/creatinine-clearance-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:litre->liter": 1,
+  "word:normalised->normalized": 2,
+  "badge:7-day money-back": 1
+ },
+ "site/credit-card-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/credit-card-payoff-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/currency-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/date-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/day-counter-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/day-of-the-week-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/debt-consolidation-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/debt-payoff-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/debt-ratio-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/debt-snowball-vs-avalanche.html": {
+  "phrase:lender, adviser, CPA firm": 1
+ },
+ "site/density-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:centimetre->centimeter": 5,
+  "word:centimetres->centimeters": 6,
+  "word:litres->liters": 1,
+  "badge:7-day money-back": 1
+ },
+ "site/depreciation-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/derivative-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/digital-product-profit-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/discount-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/distance-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:metres->meters": 1,
+  "word:maths->math": 2,
+  "badge:7-day money-back": 1
+ },
+ "site/dividend-drip-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/down-payment-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/due-date-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/ebay-fee-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/ecommerce-calculators.html": {
+  "phrase:lender, adviser, CPA firm": 1
+ },
+ "site/ecommerce-fees-guide.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "word:favour->favor": 3,
+  "word:fulfilment->fulfillment": 1
+ },
+ "site/ecommerce-profit-margin-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/ecommerce-roas-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:fulfilment->fulfillment": 1,
+  "badge:7-day money-back": 1
+ },
+ "site/egfr-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:litre->liter": 1,
+  "word:normalised->normalized": 2,
+  "badge:7-day money-back": 1
+ },
+ "site/electricity-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/emi-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:instalment->installment": 10,
+  "badge:7-day money-back": 1
+ },
+ "site/estate-tax-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/etsy-fee-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/etsy-vs-ebay-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:favour->favor": 4,
+  "badge:7-day money-back": 1
+ },
+ "site/everyday-calculators-guide.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "word:kilometres->kilometers": 7,
+  "word:centimetre->centimeter": 1,
+  "word:centimetres->centimeters": 4,
+  "word:litre->liter": 2,
+  "word:litres->liters": 2,
+  "word:labour->labor": 1,
+  "word:honours->honors": 1,
+  "word:labelled->labeled": 2
+ },
+ "site/exponent-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/factor-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/fat-intake-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/fha-loan-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/finance-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/financial-calculators.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$9/month": 1
+ },
+ "site/fire-retirement-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/fire-retirement-number-for-100k-yr.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/fire-retirement-number-for-150k-yr.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/fire-retirement-number-for-40k-yr.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/fire-retirement-number-for-50k-yr.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/fire-retirement-number-for-60k-yr.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/fire-retirement-number-for-80k-yr.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/fitness-health-calculators.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$9/month": 1,
+  "word:metres->meters": 1
+ },
+ "site/fitness-health-guide.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "word:kilometre->kilometer": 3,
+  "word:kilometres->kilometers": 3,
+  "word:metres->meters": 3,
+  "word:centimetre->centimeter": 1,
+  "word:labour->labor": 1,
+  "word:summarises->summarizes": 1,
+  "word:labelled->labeled": 1
+ },
+ "site/flooring-tile-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/fraction-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/freelance-calculators.html": {
+  "phrase:lender, adviser, CPA firm": 1
+ },
+ "site/freelance-hourly-rate-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/freelance-income-guide.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "word:tyres->tires": 1,
+  "word:maths->math": 1,
+  "word:labelled->labeled": 1
+ },
+ "site/fuel-cost-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/future-value-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/gas-mileage-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/gcf-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/gcf-vs-lcm.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "word:factorisation->factorization": 5
+ },
+ "site/gdp-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/gfr-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:litre->liter": 1,
+  "badge:7-day money-back": 1
+ },
+ "site/gig-driver-profit-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/gpa-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/grade-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/graphing-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/gratuity-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/gravel-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/gst-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/gumroad-fee-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/gumroad-vs-lemonsqueezy-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:favour->favor": 4,
+  "badge:7-day money-back": 1
+ },
+ "site/gumroad-vs-shopify-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:favour->favor": 4,
+  "badge:7-day money-back": 1
+ },
+ "site/half-life-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/health-calculators.html": {
+  "phrase:lender, adviser, CPA firm": 1
+ },
+ "site/height-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/heloc-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/hex-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/home-equity-loan-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/homeowners-insurance-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/horsepower-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/hours-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/house-affordability-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/house-flipping-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/how-a-line-of-credit-works.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "word:instalments->installments": 1
+ },
+ "site/how-ebay-fees-work.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:the shipping billed to the customer is f": 1
+ },
+ "site/how-homeowners-insurance-is-calculated.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "word:labour->labor": 1
+ },
+ "site/how-many-calories-do-i-burn-a-day.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "word:centimetre->centimeter": 1,
+  "word:labour->labor": 1
+ },
+ "site/how-much-does-a-car-really-cost.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "word:amortisation->amortization": 1,
+  "word:labelled->labeled": 1
+ },
+ "site/how-much-house-can-i-afford.html": {
+  "phrase:lender, adviser, CPA firm": 1
+ },
+ "site/how-much-life-insurance-do-i-need.html": {
+  "phrase:lender, adviser, CPA firm": 1
+ },
+ "site/how-much-soil-do-i-need.html": {
+  "phrase:lender, adviser, CPA firm": 1
+ },
+ "site/how-paypal-fees-work.html": {
+  "phrase:lender, adviser, CPA firm": 1
+ },
+ "site/how-to-buy-a-house.html": {
+  "phrase:lender, adviser, CPA firm": 1
+ },
+ "site/how-to-calculate-a-mortgage-payment.html": {
+  "phrase:lender, adviser, CPA firm": 1
+ },
+ "site/how-to-calculate-capital-gains-tax.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "word:unrealised->unrealized": 3
+ },
+ "site/how-to-calculate-compound-interest.html": {
+  "phrase:lender, adviser, CPA firm": 1
+ },
+ "site/how-to-calculate-earnings-per-share.html": {
+  "phrase:lender, adviser, CPA firm": 1
+ },
+ "site/how-to-calculate-payroll-deductions.html": {
+  "phrase:lender, adviser, CPA firm": 1
+ },
+ "site/how-to-calculate-square-footage.html": {
+  "phrase:lender, adviser, CPA firm": 1
+ },
+ "site/how-to-calculate-your-age.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "word:enrolment->enrollment": 1
+ },
+ "site/how-to-calculate-your-bmi.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "word:metres->meters": 3
+ },
+ "site/how-to-compare-loan-offers.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "word:labelled->labeled": 1
+ },
+ "site/how-to-convert-currency.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "word:kilometres->kilometers": 1,
+  "word:labelled->labeled": 1
+ },
+ "site/how-to-estimate-taxes-as-an-independent-contractor.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "word:instalments->installments": 1,
+  "word:paycheque->paycheck": 1
+ },
+ "site/how-to-evaluate-a-rental-property.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "word:neighbourhood->neighborhood": 1,
+  "word:capitalisation->capitalization": 1
+ },
+ "site/how-to-get-a-commercial-loan.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "word:instalments->installments": 4,
+  "word:amortisation->amortization": 1,
+  "word:labelled->labeled": 1
+ },
+ "site/how-to-lose-weight-walking.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "word:kilometre->kilometer": 5,
+  "word:kilometres->kilometers": 5
+ },
+ "site/how-to-price-a-product-for-profit.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:shipping charged to the buyer is fee'd,": 1
+ },
+ "site/how-to-price-an-etsy-listing.html": {
+  "phrase:lender, adviser, CPA firm": 1
+ },
+ "site/how-to-solve-integrals-step-by-step.html": {
+  "phrase:lender, adviser, CPA firm": 1
+ },
+ "site/how-to-track-your-hours-as-a-freelancer.html": {
+  "phrase:lender, adviser, CPA firm": 1
+ },
+ "site/iban-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/ideal-weight-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "phrase:devine formula": 6,
+  "badge:7-day money-back": 1
+ },
+ "site/income-tax-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/index.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "phrase:Private - runs in browser": 1,
+  "badge:7-day money-back": 1
+ },
+ "site/inflation-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/insurance-calculators.html": {
+  "phrase:lender, adviser, CPA firm": 1
+ },
+ "site/insurance-deductible-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/insurance-guide.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "word:labelled->labeled": 1
+ },
+ "site/integral-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:travelled->traveled": 3,
+  "word:neighbouring->neighboring": 3,
+  "badge:7-day money-back": 1
+ },
+ "site/interest-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/interest-rate-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/international-payment-fee-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/investing-calculators.html": {
+  "phrase:lender, adviser, CPA firm": 1
+ },
+ "site/investing-guide.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "word:instalment->installment": 1,
+  "word:annualised->annualized": 6,
+  "word:annualising->annualizing": 2,
+  "word:labelled->labeled": 2
+ },
+ "site/investment-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/ira-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/irr-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/lcm-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/lean-body-mass-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:centimetres->centimeters": 2,
+  "badge:7-day money-back": 1
+ },
+ "site/lemonsqueezy-fee-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/life-insurance-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/llc-vs-s-corp.html": {
+  "phrase:lender, adviser, CPA firm": 1
+ },
+ "site/llc-vs-scorp-tax-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/llc-vs-scorp-tax-on-100k-profit.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/llc-vs-scorp-tax-on-120k-profit.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/llc-vs-scorp-tax-on-150k-profit.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/llc-vs-scorp-tax-on-175k-profit.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/llc-vs-scorp-tax-on-200k-profit.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/llc-vs-scorp-tax-on-250k-profit.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/llc-vs-scorp-tax-on-350k-profit.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/llc-vs-scorp-tax-on-80k-profit.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/loan-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/log-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/long-division-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/macro-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/margin-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/marketplace-fee-comparison-chart.html": {
+  "phrase:$4.99/month": 5
+ },
+ "site/marketplace-fee-index.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$29/month": 1,
+  "word:centre->center": 2
+ },
+ "site/math-calculators.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$9/month": 1
+ },
+ "site/math-guide.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "word:favourable->favorable": 1,
+  "word:summarise->summarize": 1,
+  "word:summarising->summarizing": 2,
+  "word:summarises->summarizes": 1,
+  "word:recognising->recognizing": 1,
+  "word:labelled->labeled": 2
+ },
+ "site/matrix-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/mean-median-mode-range-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/media-kit.html": {
+  "phrase:lender, adviser, CPA firm": 1
+ },
+ "site/mileage-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/molarity-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:litre->liter": 6,
+  "word:litres->liters": 14,
+  "word:millilitres->milliliters": 9,
+  "badge:7-day money-back": 1
+ },
+ "site/molecular-weight-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:litres->liters": 1,
+  "badge:7-day money-back": 1
+ },
+ "site/mortgage-costs-guide.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "word:favour->favor": 2,
+  "word:amortisation->amortization": 2,
+  "word:cheque->check": 1,
+  "word:itemising->itemizing": 1,
+  "word:labelled->labeled": 2
+ },
+ "site/mortgage-payment-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/mortgage-payment-on-250k-house.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/mortgage-payment-on-300k-house.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/mortgage-payment-on-350k-house.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/mortgage-payment-on-400k-house.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/mortgage-payment-on-450k-house.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/mortgage-payment-on-500k-house.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/mortgage-payment-on-600k-house.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/mortgage-payment-on-700k-house.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/mortgage-payment-on-800k-house.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/mortgage-payment-on-900k-house.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/mortgage-payoff-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/mortgage-refinance-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/mulch-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/mutual-fund-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/nps-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/number-sequence-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/one-rep-max-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/other-calculators.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$9/month": 1,
+  "word:litres->liters": 1,
+  "word:travellers->travelers": 2
+ },
+ "site/ovulation-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/p-value-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/pace-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/password-generator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/payback-period-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/paye-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:annualised->annualized": 1,
+  "badge:7-day money-back": 1
+ },
+ "site/payment-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/paypal-fee-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/paypal-vs-square-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:favour->favor": 4,
+  "badge:7-day money-back": 1
+ },
+ "site/pension-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/percent-error-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/percent-off-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/percentage-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/period-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/permutation-combination-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/personal-finance-guide.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "word:favours->favors": 1,
+  "word:instalment->installment": 1,
+  "word:instalments->installments": 1,
+  "word:labelled->labeled": 1
+ },
+ "site/personal-loan-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/pregnancy-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/pregnancy-conception-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/pregnancy-weight-gain-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:metres->meters": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/present-value-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:instalments->installments": 1,
+  "badge:7-day money-back": 1
+ },
+ "site/prime-factorization-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/probability-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/protein-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/pythagorean-theorem-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/quadratic-formula-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/random-number-generator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/ratio-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/real-estate-calculators.html": {
+  "phrase:lender, adviser, CPA firm": 1
+ },
+ "site/rent-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/rent-vs-buy-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/rental-property-roi-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/repayment-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/required-minimum-distributions-explained.html": {
+  "phrase:lender, adviser, CPA firm": 1
+ },
+ "site/retirement-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/retirement-calculators.html": {
+  "phrase:lender, adviser, CPA firm": 1
+ },
+ "site/retirement-savings-guide.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "word:optimising->optimizing": 1
+ },
+ "site/reverse-invoice-fee-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/right-triangle-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/rmd-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/roi-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/roof-replacement-cost-1500-sq-ft.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/roof-replacement-cost-1800-sq-ft.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/roof-replacement-cost-2200-sq-ft.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/roof-replacement-cost-2800-sq-ft.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/roof-replacement-cost-3500-sq-ft.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/roofing-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/root-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/roth-ira-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/roth-ira-vs-traditional-ira.html": {
+  "phrase:lender, adviser, CPA firm": 1
+ },
+ "site/rounding-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/salary-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/sales-tax-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/sample-size-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/savings-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/sba-business-loan-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/scientific-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/scientific-notation-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/self-employment-tax-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/shopify-fee-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/shopify-vs-amazon-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:favour->favor": 4,
+  "badge:7-day money-back": 1
+ },
+ "site/shopify-vs-etsy-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:favour->favor": 4,
+  "badge:7-day money-back": 1
+ },
+ "site/shopify-vs-etsy-fees-on-150-dollar-item.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:favour->favor": 4,
+  "badge:7-day money-back": 1
+ },
+ "site/shopify-vs-etsy-fees-on-25-dollar-item.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:favour->favor": 4,
+  "badge:7-day money-back": 1
+ },
+ "site/shopify-vs-etsy-fees-on-300-dollar-item.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:favour->favor": 4,
+  "badge:7-day money-back": 1
+ },
+ "site/shopify-vs-etsy-fees-on-50-dollar-item.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:favour->favor": 4,
+  "badge:7-day money-back": 1
+ },
+ "site/shopify-vs-etsy-fees-on-75-dollar-item.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:favour->favor": 4,
+  "badge:7-day money-back": 1
+ },
+ "site/shopify-vs-tiktok-shop-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:favour->favor": 4,
+  "badge:7-day money-back": 1
+ },
+ "site/simple-interest-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/sip-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:instalment->installment": 3,
+  "badge:7-day money-back": 1
+ },
+ "site/sleep-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/slope-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/small-business-calculators.html": {
+  "phrase:lender, adviser, CPA firm": 1
+ },
+ "site/small-business-finance-guide.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "word:favour->favor": 1,
+  "word:instalments->installments": 1,
+  "word:amortisation->amortization": 1,
+  "word:labelled->labeled": 2
+ },
+ "site/social-security-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/speed-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:kilometres->kilometers": 21,
+  "word:travelling->traveling": 1,
+  "badge:7-day money-back": 1
+ },
+ "site/square-fee-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/square-footage-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/stair-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/stamp-duty-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/standard-deviation-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/statistics-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/stripe-fee-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/stripe-vs-paypal-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:favour->favor": 4,
+  "badge:7-day money-back": 1
+ },
+ "site/stripe-vs-paypal-fee-on-100-dollars.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:favour->favor": 4,
+  "badge:7-day money-back": 1
+ },
+ "site/stripe-vs-paypal-fee-on-1000-dollars.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:favour->favor": 4,
+  "badge:7-day money-back": 1
+ },
+ "site/stripe-vs-paypal-fee-on-10000-dollars.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:favour->favor": 4,
+  "badge:7-day money-back": 1
+ },
+ "site/stripe-vs-paypal-fee-on-250-dollars.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:favour->favor": 4,
+  "badge:7-day money-back": 1
+ },
+ "site/stripe-vs-paypal-fee-on-2500-dollars.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:favour->favor": 4,
+  "badge:7-day money-back": 1
+ },
+ "site/stripe-vs-paypal-fee-on-50-dollars.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:favour->favor": 4,
+  "badge:7-day money-back": 1
+ },
+ "site/stripe-vs-paypal-fee-on-500-dollars.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:favour->favor": 4,
+  "badge:7-day money-back": 1
+ },
+ "site/stripe-vs-paypal-fee-on-5000-dollars.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:favour->favor": 4,
+  "badge:7-day money-back": 1
+ },
+ "site/stripe-vs-square-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:favour->favor": 4,
+  "badge:7-day money-back": 1
+ },
+ "site/student-loan-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/subnet-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/surface-area-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/take-home-pay-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/target-heart-rate-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/tax-calculators.html": {
+  "phrase:lender, adviser, CPA firm": 1
+ },
+ "site/tax-guide.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "word:annualised->annualized": 1,
+  "word:unrealised->unrealized": 3,
+  "word:itemise->itemize": 1,
+  "word:itemising->itemizing": 4,
+  "word:itemised->itemized": 1,
+  "word:labelled->labeled": 1
+ },
+ "site/tdee-calorie-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/tdee-calories-for-140-lb-weight-loss.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/tdee-calories-for-160-lb-weight-loss.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/tdee-calories-for-180-lb-weight-loss.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/tdee-calories-for-200-lb-weight-loss.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/tdee-calories-for-220-lb-weight-loss.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/tdee-calories-for-240-lb-weight-loss.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/terms-of-service.html": {
+  "phrase:MERCHANTIBILITY": 1,
+  "phrase:FIGUREQUICK &amp; FIGUREQUICK": 1,
+  "phrase:$9/month": 1,
+  "phrase:$29/month": 1,
+  "phrase:$79/month": 1,
+  "phrase:$90/year": 2,
+  "phrase:$290/year": 2,
+  "phrase:$790/year": 2,
+  "phrase:$4.99/month": 1
+ },
+ "site/thank-you.html": {
+  "phrase:$4.99/month": 1
+ },
+ "site/tiktok-shop-fee-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:jewellery->jewelry": 1,
+  "badge:7-day money-back": 1
+ },
+ "site/time-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/time-card-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/time-duration-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/time-zone-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/timesheet-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/tire-size-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "word:millimetres->millimeters": 10,
+  "word:travelling->traveling": 2,
+  "badge:7-day money-back": 1
+ },
+ "site/triangle-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/true-cost-of-selling-online.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "word:centre->center": 1
+ },
+ "site/va-mortgage-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/vat-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "phrase:Yes \u2014 this VAT calculator UK users can u": 2,
+  "badge:7-day money-back": 1
+ },
+ "site/volume-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/what-is-a-cd-and-how-does-it-work.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "word:labelled->labeled": 1
+ },
+ "site/white-label.html": {
+  "phrase:$9/month": 5,
+  "phrase:period:'/ month'": 3,
+  "phrase:period:'/ year'": 3,
+  "phrase:class=\"wl-price-period\">/ month</span>": 3,
+  "badge:7-day money-back": 6
+ },
+ "site/z-score-calculator.html": {
+  "phrase:lender, adviser, CPA firm": 1,
+  "phrase:$4.99/month": 5,
+  "badge:7-day money-back": 1
+ },
+ "site/home.js": {
+  "word:instalment->installment": 2,
+  "word:metres->meters": 2,
+  "word:centimetres->centimeters": 4,
+  "word:litres->liters": 2,
+  "word:millilitres->milliliters": 1,
+  "word:maths->math": 1
+ },
+ "netlify/functions/lib.js": {
+  "phrase:$9/month": 3,
+  "phrase:$29/month": 2,
+  "phrase:$79/month": 2,
+  "phrase:$90/year": 3,
+  "phrase:$290/year": 2,
+  "phrase:$790/year": 2,
+  "phrase:$4.99/month": 5,
+  "phrase:$4.99 / month": 1,
+  "phrase:sitewide": 5,
+  "word:fulfilment->fulfillment": 1,
+  "word:labelled->labeled": 1,
+  "word:labelling->labeling": 1
+ }
+}

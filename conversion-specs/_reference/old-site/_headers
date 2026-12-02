@@ -1,0 +1,25 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  # NOTE: No X-Frame-Options header is set on purpose — the site's embed widget
+  # lets other sites frame the calculators, and SAMEORIGIN/DENY would break it.
+
+/*.css
+  Cache-Control: public, max-age=86400
+  # NOTE: no `immutable` — CSS/JS filenames are unhashed, so a 1-day cache is
+  # the safe maximum across redeploys (immutable + 1yr would serve stale files).
+
+/*.js
+  Cache-Control: public, max-age=86400
+
+/*.png
+  Cache-Control: public, max-age=604800
+
+/*.jpg
+  Cache-Control: public, max-age=604800
+
+/manifest.webmanifest
+  Content-Type: application/manifest+json
+  Cache-Control: public, max-age=86400

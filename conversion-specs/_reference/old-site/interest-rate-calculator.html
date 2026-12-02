@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Interest Rate Calculator — FigureQuick</title>
+<meta name="description" content="Find the annual interest rate on a loan from the loan amount, monthly payment, and loan term." />
+<link rel="canonical" href="https://figurequick.com/interest-rate-calculator.html" />
+<link rel="stylesheet" href="./home.css" />
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<script type="text/javascript">(function(i,m,p,a,c,t){c.ire_o=p;c[p]=c[p]||function(){(c[p].a=c[p].a||[]).push(arguments)};t=a.createElement(m);var z=a.getElementsByTagName(m)[0];t.async=1;t.src=i;z.parentNode.insertBefore(t,z)})('https://utt.impactcdn.com/P-A8221146-2dc5-46b4-b42e-a333a88e89c01.js','script','impactStat',document,window);impactStat('transformLinks');impactStat('trackImpression');</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a href="./index.html"><img src="./figurequick-header-light.png" alt="FigureQuick.com - Solving all Your Problems"></a>
+<nav><a href="./index.html">Home</a><a href="./all-calculators.html">All Calculators</a><a href="./about.html">About</a><a href="./affiliate-disclosure.html">Disclosure</a></nav>
+</div></header>
+<div class="wrap">
+<a class="back-link" href="./financial-calculators.html">&larr; Financial Calculators</a>
+<h1>Interest Rate Calculator</h1>
+<p class="calc-intro">Find the interest rate on a loan from the amount, payment, and term.</p>
+<form id="calcForm" onsubmit="return false;">
+<table class="calc-form">
+<tr><td><label for="amount">Loan amount ($)</label></td><td><input type="number" id="amount" data-f="num" value="200000" step="any"></td></tr><tr><td><label for="payment">Monthly payment ($)</label></td><td><input type="number" id="payment" data-f="num" value="1199.10" step="any"></td></tr><tr><td><label for="months">Loan term (months)</label></td><td><input type="number" id="months" data-f="num" value="360" step="any"></td></tr></table>
+<button type="button" class="calc-btn" id="calcBtn">Calculate</button>
+<button type="button" class="calc-btn secondary" id="clearBtn">Clear</button>
+</form>
+<div class="calc-results" id="results"></div>
+<div class="aff-slot" data-aff-card="real-estate"></div>
+<div class="aff-slot" data-aff-zip="real-estate"></div>
+<div class="explainer"><h2>How it works</h2>
+<p>There is no simple formula that solves a loan's interest rate directly from its payment, so this calculator finds it by trial and error: it tests rates until the payment produced by the standard loan formula matches the payment you entered. The loan payment formula is M = P × r / (1 − (1 + r)<sup>−n</sup>), where P is the amount borrowed, r is the monthly rate, and n is the number of payments.</p>
+<p>This is useful when you know the loan amount, the monthly payment, and the term — for example, when comparing a dealer's financing offer against a bank loan. A small change in the payment means a noticeable change in the rate, so enter the payment exactly.</p>
+</div>
+<div class="aff-slot" data-aff-top3="real-estate"></div>
+<div class="explainer"><h2>More Financial Calculators</h2><ul class="niche-list"><li><a href="./mortgage-payment-calculator.html">Mortgage Calculator</a></li><li><a href="./loan-calculator.html">Loan Calculator</a></li><li><a href="./auto-loan-calculator.html">Auto Loan Calculator</a></li><li><a href="./interest-calculator.html">Interest Calculator</a></li><li><a href="./payment-calculator.html">Payment Calculator</a></li><li><a href="./retirement-calculator.html">Retirement Calculator</a></li><li><a href="./amortization-calculator.html">Amortization Calculator</a></li><li><a href="./investment-calculator.html">Investment Calculator</a></li><li><a href="./inflation-calculator.html">Inflation Calculator</a></li><li><a href="./finance-calculator.html">Finance Calculator</a></li><li><a href="./income-tax-calculator.html">Income Tax Calculator</a></li><li><a href="./compound-interest-calculator.html">Compound Interest Calculator</a></li><li><a href="./salary-calculator.html">Salary Calculator</a></li><li><a href="./sales-tax-calculator.html">Sales Tax Calculator</a></li></ul></div>
+<a class="back-link" href="./index.html">&larr; Back to all calculators</a>
+</div>
+<footer class="site-footer"><div class="wrap">
+<a href="./index.html">Home</a><a href="./about.html">About</a><a href="./affiliate-disclosure.html">FTC Affiliate Disclosure</a><a href="./privacy-policy.html">Privacy Policy</a><a href="./terms-of-service.html">Terms</a>
+<p class="cat-links"><a href="./financial-calculators.html">Financial Calculators</a><a href="./fitness-health-calculators.html">Fitness &amp; Health Calculators</a><a href="./math-calculators.html">Math Calculators</a><a href="./other-calculators.html">Other Calculators</a></p>
+<p>FigureQuick is an independent financial education publisher, not a bank, lender, adviser, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.</p>
+<p>&copy; 2026 FigureQuick. Free to use. No account needed. Just answers.</p>
+</div></footer>
+<script>
+
+function calc(inp){
+  function pmt(r){
+    var m = r / 12;
+    return m === 0 ? inp.amount / inp.months : inp.amount * m / (1 - Math.pow(1 + m, -inp.months));
+  }
+  var lo = 0.0001, hi = 1.0;
+  for (var i = 0; i < 200; i++) {
+    var mid = (lo + hi) / 2;
+    if (pmt(mid) < inp.payment) lo = mid; else hi = mid;
+  }
+  var rate = (lo + hi) / 2 * 100;
+  return [['Annual interest rate', pct(rate)]];
+}
+
+
+function money(v){ return '$' + Number(v).toLocaleString('en-US',{minimumFractionDigits:2, maximumFractionDigits:2}); }
+function num(v, d){ if(d===undefined) d=2; return Number(v).toLocaleString('en-US',{minimumFractionDigits:d, maximumFractionDigits:d}); }
+function num0(v){ return Number(v).toLocaleString('en-US',{maximumFractionDigits:0}); }
+function pct(v, d){ if(d===undefined) d=2; return num(v, d) + '%'; }
+function parseDate(s){ var p = String(s).split('-'); return new Date(+p[0], +p[1]-1, +p[2]); }
+function fmtDate(d){ return d.toLocaleDateString('en-US',{year:'numeric', month:'long', day:'numeric'}); }
+function addDays(d, n){ var r = new Date(d); r.setDate(r.getDate()+n); return r; }
+function daysBetween(a, b){ return Math.round((b - a) / 86400000); }
+function renderOut(out){
+  var html = '';
+  out.forEach(function(pair){
+    var label = pair[0], v = pair[1];
+    if (v && typeof v === 'object' && v.table){
+      html += '<div class="res-line"><b>' + label + '</b></div><table><tr>' +
+        v.table.headers.map(function(h){ return '<th>'+h+'</th>'; }).join('') + '</tr>' +
+        v.table.rows.map(function(r){ return '<tr>' + r.map(function(c){ return '<td>'+c+'</td>'; }).join('') + '</tr>'; }).join('') + '</table>';
+    } else {
+      html += '<div class="res-line">' + label + ': <b>' + v + '</b></div>';
+    }
+  });
+  return html;
+}
+if (typeof document !== 'undefined') {
+  document.addEventListener('DOMContentLoaded', function(){
+    var btn = document.getElementById('calcBtn');
+    function run(){
+      var inp = {};
+      document.querySelectorAll('#calcForm [data-f]').forEach(function(el){
+        var t = el.getAttribute('data-f');
+        if (t === 'str') inp[el.id] = el.value;
+        else inp[el.id] = parseFloat(el.value);
+      });
+      try {
+        var out = calc(inp);
+        document.getElementById('results').innerHTML = renderOut(out);
+      } catch(e){
+        document.getElementById('results').innerHTML = '<div class="res-line">Please check your inputs.</div>';
+      }
+    }
+    var unitSel = document.getElementById('unitSel');
+    function applyUnits(){
+      if(!unitSel) return;
+      var u = unitSel.value;
+      document.querySelectorAll('#calcForm tr[data-grp]').forEach(function(tr){
+        tr.style.display = (tr.getAttribute('data-grp') === u) ? '' : 'none';
+      });
+    }
+    if (unitSel) { unitSel.addEventListener('change', function(){ applyUnits(); run(); }); applyUnits(); }
+    if (btn) btn.addEventListener('click', run);
+    var clr = document.getElementById('clearBtn');
+    if (clr) clr.addEventListener('click', function(){ document.getElementById('results').innerHTML = ''; });
+    run();
+  });
+}
+if (typeof module !== 'undefined' && typeof calc !== 'undefined') { module.exports = { calc: calc }; }
+
+</script>
+<script src="./config.js" defer></script>
+<script src="./affiliate-cards.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Consent Mode default v2 (2026-11-26): region-aware. EEA + UK + Switzerland default to denied until the visitor opts in via the CookieYes banner; all other regions (including the US) default analytics_storage to granted so Clarity/GA4 fire without a banner click. Must run BEFORE the CookieYes script and before GTM loads. CookieYes (Support GCM ON) pushes consent updates when the visitor saves a choice. -->
+<script>
+/* __fqNonEeaConsent (2026-11-26): fail-closed default, false (EEA/denied). fq-track.js derives the region-based default from google_tag_data.ics.entries.analytics_storage.default and sets this to true only when analytics_storage defaults to granted (non-EEA/US). */
+window.__fqNonEeaConsent = false;
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  'ad_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied',
+  'analytics_storage': 'denied',
+  'functionality_storage': 'denied',
+  'personalization_storage': 'denied',
+  'security_storage': 'granted',
+  'region': ['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IS', 'IE', 'IT', 'LV', 'LI', 'LT', 'LU', 'MT', 'NL', 'NO', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'GB', 'CH'],
+  'wait_for_update': 500
+});
+gtag('consent', 'default', {
+  'ad_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied',
+  'analytics_storage': 'granted',
+  'functionality_storage': 'denied',
+  'personalization_storage': 'denied',
+  'security_storage': 'granted',
+  'wait_for_update': 500
+});
+</script>
+<!-- CookieYes + GTM + fq-track.js load via the deferred __fq3p loader below (first interaction, idle-after-load, or 2.5s fallback — whichever is first). Do NOT re-add a blocking CookieYes tag here; the consent-mode default above must stay first. -->
+<script>
+gtag('js', new Date());
+/* Deferred third-party loader (2026-11-26, CLS/PSI fix): GTM, AdSense, Impact, fq-track.js and CookieYes load on WHICHEVER happens first — (1) first user interaction (pointerdown, keydown, scroll, touchstart), (2) requestIdleCallback (timeout 2000) or window load + 300ms, or (3) a hard setTimeout(..., 2500) fallback, so analytics + consent still fire on a zero-interaction bounce visit. __fq3pDone guards against double-fire. Early events are not lost: before fq-track.js loads, the wiring pushes them straight to window.dataLayer (see __fqCalcPush / fqPush fallbacks), which GTM reads when it loads. */
+var __fq3pDone=false;
+function __fq3p(){if(__fq3pDone)return;__fq3pDone=true;var d=document;function l(u,c,i){var e=d.createElement('script');e.async=true;if(c){e.crossOrigin='anonymous';}if(i){e.id=i;}e.src=u;d.head.appendChild(e);}l('https://www.googletagmanager.com/gtm.js?id=GTM-57RTCVQ8');(function(i,m,p,a,c,t){c.ire_o=p;c[p]=c[p]||function(){(c[p].a=c[p].a||[]).push(arguments)};t=a.createElement(m);var z=a.getElementsByTagName(m)[0];t.async=1;t.src=i;z.parentNode.insertBefore(t,z)})('https://utt.impactcdn.com/P-A8221146-2dc5-46b4-b42e-a333a88e89c01.js','script','impactStat',document,window);impactStat('transformLinks');impactStat('trackImpression');l('/fq-track.js');l('https://cdn-cookieyes.com/client_data/1d42639e3e13cef549bd6cfd43e3048a/script.js',0,'cookieyes');}
+if(window.addEventListener){['pointerdown','keydown','scroll','touchstart'].forEach(function(ev){window.addEventListener(ev,function(){__fq3p();},{once:true,passive:true});});}
+if('requestIdleCallback' in window){requestIdleCallback(__fq3p,{timeout:2000});}else if(window.addEventListener){window.addEventListener('load',function(){setTimeout(__fq3p,300);});}else{__fq3p();}
+setTimeout(__fq3p,2500);
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pricing — Free, Pro &amp; White-Label Calculators | FigureQuick</title>
+<meta name="description" content="Use all 19 calculators free forever, start a 30-day Pro trial ($39/yr) for PDF & Excel exports, or embed white-label calculators on your website from $29/mo.">
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Pricing — Free, Pro &amp; White-Label Calculators | FigureQuick" />
+<meta property="og:description" content="Use all 19 calculators free forever, start a 30-day Pro trial ($39/yr) for PDF & Excel exports, or embed white-label calculators on your website from $29/mo." />
+<meta property="og:url" content="https://figurequick.com/pricing.html" />
+<meta property="og:image" content="https://figurequick.com/og-image.png" />
+<link rel="canonical" href="https://figurequick.com/pricing.html" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/styles.min.css?v=20261128">
+<style>
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif; }
+  /* 44px touch-target floor (gate fix 2026-11-26): the Tailwind CDN does
+     not load in the offline verifier, so unstyled controls must still meet
+     Jacob's 44px rule. When Tailwind loads live its classes win (higher
+     specificity), so this is only a floor -- it also lifts designed-small
+     controls (hamburger, star buttons) to 44px, which is correct per the rule. */
+  /* CookieYes revisit-consent widget hardening (2026-11-26, global fix).
+     CookieYes injects this widget as the FIRST child of <body> (before the
+     header) and styles it ONLY via its own injected <style id="cky-style">.
+     If that stylesheet fails to apply, the widget renders as an in-flow block
+     at the top of the page and its <img> falls back to the unstyled alt text
+     "Revisit consent button" above the sticky header (reproduced in a render
+     test 2026-11-26). These first-party rules pin the widget to a subtle
+     bottom-left floating button whatever happens to the third-party CSS or
+     its revisit.svg, and keep it hidden until the visitor has given consent
+     (when CookieYes removes .cky-revisit-hide). The icon is painted from
+     first-party CSS (inline SVG data URI), so a blocked revisit.svg can
+     never leak alt text onto the page. */
+  .cky-btn-revisit-wrapper{position:fixed !important;bottom:12px !important;left:12px !important;top:auto !important;right:auto !important;width:44px !important;height:44px !important;border-radius:50% !important;background:#0056a7 !important;display:flex !important;align-items:center !important;justify-content:center !important;z-index:999999 !important;cursor:pointer !important;box-shadow:0 2px 10px rgba(0,0,0,.25) !important;overflow:hidden !important}
+  .cky-btn-revisit-wrapper.cky-revisit-hide{display:none !important}
+  .cky-btn-revisit-wrapper .cky-btn-revisit{display:flex !important;align-items:center !important;justify-content:center !important;width:100% !important;height:100% !important;min-width:0 !important;min-height:0 !important;margin:0 !important;padding:0 !important;background:transparent !important;border:0 !important;cursor:pointer !important}
+  .cky-btn-revisit-wrapper .cky-btn-revisit img{display:none !important}
+  .cky-btn-revisit-wrapper .cky-btn-revisit::before{content:"";display:block;width:26px;height:26px;background:url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2036%2036%22%3E%3Ccircle%20cx=%2217%22%20cy=%2219%22%20r=%2215%22%20fill=%22#fff%22/%3E%3Ccircle%20cx=%2230%22%20cy=%226%22%20r=%227%22%20fill=%22#0056a7%22/%3E%3Ccircle%20cx=%2212%22%20cy=%2214%22%20r=%222.4%22%20fill=%22#0056a7%22/%3E%3Ccircle%20cx=%2222%22%20cy=%2212%22%20r=%221.9%22%20fill=%22#0056a7%22/%3E%3Ccircle%20cx=%2223%22%20cy=%2223%22%20r=%222.4%22%20fill=%22#0056a7%22/%3E%3Ccircle%20cx=%2212%22%20cy=%2223%22%20r=%221.9%22%20fill=%22#0056a7%22/%3E%3C/svg%3E") center/contain no-repeat}
+  /* If CookieYes's own stylesheet ever fails, keep its hidden parts hidden
+     and its notice bar pinned to the viewport bottom (its own design), so no
+     unstyled banner text can sit above the header either. These mirror
+     CookieYes's own .cky-hide and .cky-box-bottom-left rules and change
+     nothing while its stylesheet loads. */
+  .cky-hide{display:none !important}
+  .cky-consent-container{position:fixed !important;bottom:0 !important;left:0 !important}
+  .cky-modal{position:fixed !important;top:50% !important;left:50% !important;transform:translate(-50%,100%) !important;visibility:hidden !important;z-index:999999999 !important;max-width:calc(100% - 16px) !important}
+  .cky-modal.cky-modal-open{transform:translate(-50%,-50%) !important;visibility:visible !important}
+  button, input:not([type="range"]), select, textarea, [role="button"] { min-height: 44px; min-width: 44px; }
+  button, a.btn { text-align: center; justify-content: center; }
+  .tabular-nums, .tnum { font-variant-numeric: tabular-nums; }
+  @keyframes fade-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+  .fade-in { animation: fade-in .35s ease-out; }
+  .modal-hidden { display: none; }
+  /* Hiding guarantee independent of the Tailwind CDN: these states must
+     stay hidden on initial load even if the CDN utility fails to apply. */
+  #mobileMenu.hidden { display: none; }
+  /* CLS reservations (2026-11-26, pricing PSI fix): explicit min-heights so
+     the billing toggle row, the Pro price/note swap, and the FAQ accordion
+     hold a stable height before fonts load and when toggled/expanded.
+     Min-heights only -- nothing here clips text at small widths. */
+  .billing-toggle-row { min-height: 44px; } /* toggle button floor (44px touch target) */
+  #proPrice { display: inline-block; min-height: 2.5rem; } /* text-4xl line height */
+  #proBillingNote { min-height: 1rem; white-space: nowrap; } /* text-xs, one line */
+  .faq-list { min-height: 328px; } /* 5 collapsed items x 56px + 4 x 12px gaps */
+  .faq-list > details { min-height: 56px; } /* collapsed item: py-4 (32px) + 1 text line (24px) */
+  .faq-list summary { min-height: 56px; } /* question row itself, stable before fonts load */
+  /* Pro card highlight (Lane B 2026-11-26, design spec §3): 2px Logo Green border + badge. */
+  .pro-card{border:2px solid #059669 !important;}
+  .most-popular-badge{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:#059669;color:#fff;font-size:0.75rem;font-weight:800;letter-spacing:0.05em;border-radius:9999px;padding:0.25rem 0.875rem;white-space:nowrap;}
+  .pro-cta{background-color:#059669;}
+  .pro-cta:hover{background-color:#047857 !important;}
+  /* Compare table mobile rebuild (remediation Phase 1, 2026-11-30):
+     stacked plan cards below 640px; the desktop table is hidden there
+     and the cards are hidden at 640px and up. Plain CSS -- the compiled
+     styles.min.css has no sm:block / sm:hidden / sm:min-w utilities. */
+  @media (max-width: 639px) { .compare-table-wrap { display: none; } }
+  @media (min-width: 640px) { .compare-cards { display: none; } }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Product",
+      "name": "FigureQuick Pro",
+      "description": "FigureQuick Pro unlocks PDF and Excel/CSV exports, unlimited saved scenarios and scenario comparison across all 19 FigureQuick calculators, after a 30-day free trial.",
+      "brand": {
+        "@type": "Brand",
+        "name": "FigureQuick"
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "priceCurrency": "USD",
+          "price": 4.99,
+          "description": "FigureQuick Pro, billed monthly",
+          "url": "https://pay.figurequick.com/b/00weVcgq89Oacvq896fYY0a",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "priceCurrency": "USD",
+          "price": 39,
+          "description": "FigureQuick Pro, billed annually (Save 35%)",
+          "url": "https://buy.stripe.com/8x2cN45Lud0mdzuahefYY0b",
+          "availability": "https://schema.org/InStock"
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "name": "FigureQuick White-Label Professional",
+      "description": "White-label FigureQuick calculators on one website, branded with your logo and colors, with lead capture and no FigureQuick attribution.",
+      "brand": {
+        "@type": "Brand",
+        "name": "FigureQuick"
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "priceCurrency": "USD",
+          "price": 29,
+          "description": "White-Label Professional, billed monthly",
+          "url": "https://pay.figurequick.com/b/7sY5kC8XGe4qcvqdtqfYY01",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "priceCurrency": "USD",
+          "price": 290,
+          "description": "White-Label Professional, billed annually (2 months free)",
+          "url": "https://pay.figurequick.com/b/eVqbJ0gq8bWiani2OMfYY07",
+          "availability": "https://schema.org/InStock"
+        }
+      ]
+    },
+    {
+      "@type": "Product",
+      "name": "FigureQuick White-Label Agency",
+      "description": "White-label FigureQuick calculators across up to 5 websites, with custom brand colors and logo, zero branding and priority support.",
+      "brand": {
+        "@type": "Brand",
+        "name": "FigureQuick"
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "priceCurrency": "USD",
+          "price": 79,
+          "description": "White-Label Agency, billed monthly",
+          "url": "https://pay.figurequick.com/b/eVqaEWddW4tQ1QM752fYY02",
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "@type": "Offer",
+          "priceCurrency": "USD",
+          "price": 790,
+          "description": "White-Label Agency, billed annually (Save $158/yr, 2 months free)",
+          "url": "https://pay.figurequick.com/b/3cI00i2zi7G28fafByfYY08",
+          "availability": "https://schema.org/InStock"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I cancel anytime?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Cancel in one click through the Stripe Customer Portal — no emails, no phone calls, no retention scripts. You keep access until the end of the billing period you already paid for."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is my data kept private?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your inputs and saved calculations belong to you. We never sell your data, we never share it with advertisers, and you can delete your saved work at any time. Calculations run in your browser, and only the work you choose to save is stored locally in your browser storage on your device — it is not uploaded to our servers."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is your refund policy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We do not offer refunds for partial billing periods except where required by law. If you believe you were charged in error, contact us at contact@figurequick.com and we will review it. See our Terms of Service for full subscription terms."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you offer team seats?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. A Pro plan covers one seat, and teams can add extra seats so each advisor, broker, or consultant gets their own saved work and exports under the same billing account. Contact us and we will set up seats for your team."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I put FigureQuick calculators on my own website?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes — if you want FigureQuick calculators on your own website, branded with your logo and colors, see our For Business page."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body class="bg-white text-slate-900 antialiased">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-57RTCVQ8"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<!-- ============ HEADER ============ -->
+<header id="siteHeader" class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+    <a href="/index.html" class="flex items-center gap-2 shrink-0" aria-label="FigureQuick home">
+      <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg text-white font-extrabold text-lg leading-none" style="background:#059669">F</span>
+      <span class="font-extrabold text-xl tracking-tight text-slate-900">FigureQuick</span>
+    </a>
+    <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600" aria-label="Primary">
+      <a href="/investing-calculators.html" class="hover:text-slate-900">Investing &amp; FIRE</a>
+      <a href="/real-estate-calculators.html" class="hover:text-slate-900">Mortgage &amp; Debt</a>
+      <a href="/small-business-calculators.html" class="hover:text-slate-900">Business &amp; Real Estate</a>
+      <a href="/fitness-health-calculators.html" class="hover:text-slate-900">Health &amp; Macros</a>
+      <a href="/pricing.html" class="hover:text-slate-900">Pricing</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="/pricing.html" class="fq-header-pro hidden sm:inline-flex items-center justify-center rounded-full px-5 py-3 text-sm font-semibold text-white" style="background:#059669">Start 30-Day Pro Trial</a>
+      <button id="mobileMenuBtn" type="button" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg border border-slate-200 text-slate-700" aria-label="Open menu" aria-expanded="false">
+        <svg width="20" height="20" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 bg-white px-4 py-3" aria-hidden="true">
+    <nav class="flex flex-col gap-1 text-sm font-medium text-slate-700" aria-label="Mobile">
+      <a href="/investing-calculators.html" class="py-2">Investing &amp; FIRE</a>
+      <a href="/real-estate-calculators.html" class="py-2">Mortgage &amp; Debt</a>
+      <a href="/small-business-calculators.html" class="py-2">Business &amp; Real Estate</a>
+      <a href="/fitness-health-calculators.html" class="py-2">Health &amp; Macros</a>
+      <a href="/pricing.html" class="py-2">Pricing</a>
+      <a href="/pricing.html" class="py-2 font-semibold text-slate-900">Start 30-Day Pro Trial</a>
+    </nav>
+  </div>
+<script>(function(){var b=document.getElementById('mobileMenuBtn');if(!b){return;}b.addEventListener('click',function(){var m=document.getElementById('mobileMenu');if(!m){return;}var open=m.classList.toggle('hidden')===false;m.setAttribute('aria-hidden',String(!open));b.setAttribute('aria-expanded',String(open));});})();</script>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="pt-10 pb-6 px-4 sm:px-6 lg:px-8">
+  <div class="max-w-3xl mx-auto text-center">
+    <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-slate-900">Simple Pricing — Free Forever, Pro &amp; White-Label Plans</h1>
+    <p class="mt-3 text-base sm:text-lg text-slate-600">Every calculator is free to use. Upgrade only when you want calculator PDF export, Excel CSV calculator export, saved work, or client-ready reports — and cancel anytime.</p>
+  </div>
+</section>
+
+<!-- ============ TIER CARDS ============ -->
+<main class="px-4 sm:px-6 lg:px-8 py-6">
+  <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-5 items-stretch">
+
+    <!-- Free -->
+    <div class="rounded-2xl border border-slate-200 bg-white p-6 md:p-8 flex flex-col">
+      <h2 class="text-lg font-bold text-slate-900">Free Tier — $0 Forever</h2>
+      <p class="mt-1 text-sm text-slate-500">For quick, one-off calculations.</p>
+      <p class="mt-5"><span class="text-4xl font-extrabold tracking-tight text-slate-900 tabular-nums">$0</span><span class="text-sm font-medium text-slate-500"> / forever</span></p>
+      <ul class="mt-6 space-y-3 text-sm font-medium text-slate-700 flex-1">
+        <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">✓</span> All calculators</li>
+        <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">✓</span> Instant results</li>
+        <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">✓</span> No signup required</li>
+      </ul>
+      <a href="/index.html#directory" class="mt-7 inline-flex items-center justify-center w-full rounded-xl border border-slate-900 px-6 py-3.5 text-base font-bold text-slate-900 hover:bg-slate-900 hover:text-white transition-colors">Start Calculating Free</a>
+    </div>
+
+    <!-- Pro -->
+    <div class="relative rounded-2xl pro-card bg-white p-6 md:p-8 flex flex-col shadow-lg">
+      <span class="most-popular-badge">MOST POPULAR</span>
+      <h2 id="proHeading" class="text-lg font-bold text-slate-900">FigureQuick Pro — $39/yr after 30-Day Free Trial</h2>
+      <p class="mt-1 text-sm text-slate-500">For Individuals, Advisors &amp; Brokers</p>
+      <div class="billing-toggle-row mt-5 flex items-center gap-2" role="group" aria-label="Pro billing period">
+        <button type="button" id="proBillingMonthly" class="flex-1 rounded-lg bg-slate-100 text-slate-700 font-bold text-sm px-4 py-2.5 transition-colors" aria-pressed="false">Monthly</button>
+        <button type="button" id="proBillingAnnual" class="flex-1 rounded-lg bg-emerald-600 text-white font-bold text-sm px-4 py-2.5 transition-colors" aria-pressed="true">Annual — Save 35%</button>
+      </div>
+      <p class="mt-5"><span id="proPrice" class="text-4xl font-extrabold tracking-tight text-slate-900 tabular-nums">$39</span><span id="proPeriod" class="text-sm font-medium text-slate-500"> / year</span></p>
+      <p id="proBillingNote" class="mt-1 text-xs text-slate-500 tabular-nums">Billed annually — Save 35%</p>
+      <p class="mt-2 text-sm text-slate-600">Monthly: $4.99/mo ($59.88/yr) · Annual: $39/yr (Save 35%) — 30-day free trial, cancel in 1 click.</p>
+      <ul class="mt-6 space-y-3 text-sm font-medium text-slate-700 flex-1">
+        <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">✓</span> Everything in Free</li>
+        <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">✓</span> PDF / CSV export</li>
+        <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">✓</span> Unlimited saved scenarios (browser-local)</li>
+        <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">✓</span> Scenario comparison</li>
+      </ul>
+      <a id="proCtaLink" href="https://buy.stripe.com/8x2cN45Lud0mdzuahefYY0b" class="pro-cta mt-7 w-full inline-flex items-center justify-center rounded-xl text-white font-bold text-base px-6 py-3.5 transition-colors">Start 30-Day Free Trial</a>
+      <p class="mt-2 text-center text-xs text-slate-500">$0.00 due today. Cancel anytime in 1 click before day 30.</p>
+    </div>
+
+  </div>
+
+  <p class="mt-6 text-center text-xs text-slate-500">Prices in USD. Cancel anytime in one click — you keep access until the end of your billing period.</p>
+
+  <!-- ============ WHITE-LABEL FOR BUSINESS ============ -->
+  <section class="max-w-5xl mx-auto mt-14" aria-labelledby="wl-heading">
+    <h2 id="wl-heading" class="text-2xl font-extrabold tracking-tight text-slate-900 text-center">For Business: White-Label Website Embeds</h2>
+    <p class="mt-3 text-center text-base text-slate-600">Put FigureQuick calculators on your own website, branded with your logo and colors. White-label calculator pricing starts at $29/mo.</p>
+    <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-5 items-stretch">
+
+      <!-- Professional -->
+      <div class="relative rounded-2xl border-2 border-blue-600 bg-white p-6 md:p-8 flex flex-col shadow-lg">
+        <h3 class="text-lg font-bold text-slate-900">Professional</h3>
+        <p class="mt-1 text-sm text-slate-500">For growing sites that capture leads.</p>
+        <p class="mt-5"><span class="text-4xl font-extrabold tracking-tight text-slate-900 tabular-nums">$29</span><span class="text-sm font-medium text-slate-500"> / month</span></p>
+        <p class="mt-1 text-xs text-slate-500 tabular-nums">Billed monthly</p>
+        <ul class="mt-6 space-y-3 text-sm font-medium text-slate-700 flex-1">
+          <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">✓</span> All 19 calculators (1 website)</li>
+          <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">✓</span> Built-in lead capture webhook</li>
+          <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">✓</span> Remove FigureQuick attribution</li>
+        </ul>
+        <a href="https://pay.figurequick.com/b/7sY5kC8XGe4qcvqdtqfYY01" class="mt-7 inline-flex items-center justify-center w-full rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-base px-6 py-3.5 shadow-md transition-colors">Start 14-Day Trial — $29/mo</a>
+        <p class="mt-2 text-center text-xs text-slate-500">Prefer annual? <a id="wlProfessionalAnnualCta" href="https://pay.figurequick.com/b/eVqbJ0gq8bWiani2OMfYY07" class="font-semibold text-blue-700 hover:text-blue-800">$290/yr (2 months free)</a> — direct checkout, no extra step.</p>
+      </div>
+
+      <!-- Agency -->
+      <div class="rounded-2xl border border-slate-200 bg-white p-6 md:p-8 flex flex-col">
+        <h3 class="text-lg font-bold text-slate-900">Agency</h3>
+        <p class="mt-1 text-sm text-slate-500">White-label all 19 calculators across up to 5 sites.</p>
+        <div class="billing-toggle-row mt-5 flex items-center gap-2" role="group" aria-label="Agency billing period">
+          <button type="button" id="wlAgencyBillingMonthly" class="flex-1 rounded-lg bg-slate-100 text-slate-700 font-bold text-sm px-4 py-2.5 transition-colors" aria-pressed="false">Monthly</button>
+          <button type="button" id="wlAgencyBillingAnnual" class="flex-1 rounded-lg bg-emerald-600 text-white font-bold text-sm px-4 py-2.5 transition-colors" aria-pressed="true">Annual — Save $158/yr</button>
+        </div>
+        <p class="mt-5"><span id="wlAgencyPrice" class="text-4xl font-extrabold tracking-tight text-slate-900 tabular-nums">$790</span><span id="wlAgencyPeriod" class="text-sm font-medium text-slate-500">/yr</span></p>
+        <p id="wlAgencyBillingNote" class="mt-1 text-xs text-slate-500 tabular-nums">Billed annually — Save $158/yr (2 months free)</p>
+        <ul class="mt-6 space-y-3 text-sm font-medium text-slate-700 flex-1">
+          <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">✓</span> All 19 calculators (up to 5 sites)</li>
+          <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">✓</span> Custom brand colors &amp; logo</li>
+          <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">✓</span> Zero branding + priority onboarding</li>
+          <li class="flex items-start gap-2"><span class="text-emerald-600 font-bold">✓</span> Priority support</li>
+        </ul>
+        <a id="wlAgencyCta" href="https://pay.figurequick.com/b/3cI00i2zi7G28fafByfYY08" class="mt-7 inline-flex items-center justify-center w-full rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-base px-6 py-3.5 transition-colors">Get Agency — $790/yr</a>
+      </div>
+
+    </div>
+    <div id="fqZeroRiskGuarantee" class="mt-6 rounded-2xl border-2 p-5 md:p-6" style="border-color:#059669;background:#ecfdf5;">
+      <p class="text-sm md:text-base leading-relaxed" style="color:#0F172A;"><strong>Nothing Breaks If You Cancel — Zero Risk Guarantee:</strong> Start with a <strong>14-day free trial</strong> on White-Label Professional ($29/mo after trial; cancel anytime in 1 click). If you ever cancel, your embedded calculator <strong>never breaks or shows an error</strong> — it simply reverts to the free attribution version so your webpage stays live 24/7.</p>
+    </div>
+    <p class="mt-6 text-center text-sm"><a href="white-label.html" class="font-semibold text-blue-700 hover:text-blue-800">Want to preview it on your site first? See a live embed demo →</a></p>
+  </section>
+
+  <!-- ============ COMPARE ALL FEATURES ============ -->
+  <div class="max-w-5xl mx-auto mt-14">
+    <h2 class="text-2xl font-extrabold tracking-tight text-slate-900 text-center">Compare all features</h2>
+    <div class="mt-6 overflow-x-auto rounded-2xl border border-slate-200 compare-table-wrap">
+      <table class="w-full text-sm border-collapse">
+        <thead>
+          <tr class="bg-slate-900 text-white">
+            <th class="text-left font-semibold px-4 py-3">Feature</th>
+            <th class="text-center font-semibold px-4 py-3">Free</th>
+            <th class="text-center font-semibold px-4 py-3">Pro</th>
+          </tr>
+        </thead>
+        <tbody class="text-slate-700">
+          <tr class="border-b border-slate-200"><td class="px-4 py-3 font-medium text-slate-900">All calculators</td><td class="text-center px-4 py-3 text-emerald-600 font-bold">✓</td><td class="text-center px-4 py-3 text-emerald-600 font-bold">✓</td></tr>
+          <tr class="border-b border-slate-200 bg-slate-50"><td class="px-4 py-3 font-medium text-slate-900">Instant results, no signup</td><td class="text-center px-4 py-3 text-emerald-600 font-bold">✓</td><td class="text-center px-4 py-3 text-emerald-600 font-bold">✓</td></tr>
+          <tr class="border-b border-slate-200"><td class="px-4 py-3 font-medium text-slate-900">PDF / CSV export</td><td class="text-center px-4 py-3 text-slate-400">—</td><td class="text-center px-4 py-3 text-emerald-600 font-bold">✓</td></tr>
+          <tr class="border-b border-slate-200 bg-slate-50"><td class="px-4 py-3 font-medium text-slate-900">Unlimited saved scenarios (browser-local)</td><td class="text-center px-4 py-3 text-slate-400">—</td><td class="text-center px-4 py-3 text-emerald-600 font-bold">✓</td></tr>
+          <tr class="border-b border-slate-200"><td class="px-4 py-3 font-medium text-slate-900">Scenario comparison</td><td class="text-center px-4 py-3 text-slate-400">—</td><td class="text-center px-4 py-3 text-emerald-600 font-bold">✓</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <!-- Mobile compare cards (<640px): same features and values as the table above, stacked so no horizontal swipe is needed. -->
+    <div class="mt-6 space-y-4 compare-cards">
+      <div class="rounded-2xl border border-slate-200 p-5">
+        <h3 class="text-base font-bold text-slate-900">Free — $0 forever</h3>
+        <dl class="mt-3 space-y-2 text-sm text-slate-700">
+          <div class="flex items-center justify-between gap-4"><dt data-label="Feature">All calculators</dt><dd class="text-emerald-600 font-bold">✓</dd></div>
+          <div class="flex items-center justify-between gap-4"><dt data-label="Feature">Instant results, no signup</dt><dd class="text-emerald-600 font-bold">✓</dd></div>
+          <div class="flex items-center justify-between gap-4"><dt data-label="Feature">PDF / CSV export</dt><dd class="text-slate-400">—</dd></div>
+          <div class="flex items-center justify-between gap-4"><dt data-label="Feature">Unlimited saved scenarios (browser-local)</dt><dd class="text-slate-400">—</dd></div>
+          <div class="flex items-center justify-between gap-4"><dt data-label="Feature">Scenario comparison</dt><dd class="text-slate-400">—</dd></div>
+        </dl>
+      </div>
+      <div class="rounded-2xl border border-slate-200 p-5">
+        <h3 class="text-base font-bold text-slate-900">Pro — $39/yr after 30-day free trial</h3>
+        <dl class="mt-3 space-y-2 text-sm text-slate-700">
+          <div class="flex items-center justify-between gap-4"><dt data-label="Feature">All calculators</dt><dd class="text-emerald-600 font-bold">✓</dd></div>
+          <div class="flex items-center justify-between gap-4"><dt data-label="Feature">Instant results, no signup</dt><dd class="text-emerald-600 font-bold">✓</dd></div>
+          <div class="flex items-center justify-between gap-4"><dt data-label="Feature">PDF / CSV export</dt><dd class="text-emerald-600 font-bold">✓</dd></div>
+          <div class="flex items-center justify-between gap-4"><dt data-label="Feature">Unlimited saved scenarios (browser-local)</dt><dd class="text-emerald-600 font-bold">✓</dd></div>
+          <div class="flex items-center justify-between gap-4"><dt data-label="Feature">Scenario comparison</dt><dd class="text-emerald-600 font-bold">✓</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ FAQ ============ -->
+  <div class="max-w-3xl mx-auto mt-14">
+    <h2 class="text-2xl font-extrabold tracking-tight text-slate-900 text-center">Frequently Asked Questions</h2>
+    <div class="faq-list mt-6 space-y-3">
+      <details class="rounded-2xl border border-slate-200 bg-white open:shadow-sm">
+        <summary class="cursor-pointer px-5 py-4 text-base font-bold text-slate-900 list-none flex items-center justify-between gap-4">Can I cancel anytime? <span aria-hidden="true" class="text-slate-400 font-normal">+</span></summary>
+        <p class="px-5 pb-5 text-slate-600 leading-relaxed text-sm">Yes. Cancel in one click through the <a href="https://pay.figurequick.com/p/login/6oU7sK1ve5xUfHC4WUfYY00" target="_blank" rel="noopener noreferrer" class="font-semibold text-blue-700 hover:text-blue-800">Stripe Customer Portal</a> — no emails, no phone calls, no retention scripts. You keep access until the end of the billing period you already paid for.</p>
+      </details>
+      <details class="rounded-2xl border border-slate-200 bg-white open:shadow-sm">
+        <summary class="cursor-pointer px-5 py-4 text-base font-bold text-slate-900 list-none flex items-center justify-between gap-4">How is my data kept private? <span aria-hidden="true" class="text-slate-400 font-normal">+</span></summary>
+        <p class="px-5 pb-5 text-slate-600 leading-relaxed text-sm">Your inputs and saved calculations belong to you. We never sell your data, we never share it with advertisers, and you can delete your saved work at any time. Calculations run in your browser, and only the work you choose to save is stored locally in your browser storage on your device — it is not uploaded to our servers.</p>
+      </details>
+      <details class="rounded-2xl border border-slate-200 bg-white open:shadow-sm">
+        <summary class="cursor-pointer px-5 py-4 text-base font-bold text-slate-900 list-none flex items-center justify-between gap-4">What is your refund policy? <span aria-hidden="true" class="text-slate-400 font-normal">+</span></summary>
+        <p class="px-5 pb-5 text-slate-600 leading-relaxed text-sm">We do not offer refunds for partial billing periods except where required by law. If you believe you were charged in error, contact us at <a href="mailto:contact@figurequick.com" class="font-semibold text-blue-700 hover:text-blue-800">contact@figurequick.com</a> and we will review it. See our <a href="terms-of-service.html" class="font-semibold text-blue-700 hover:text-blue-800">Terms of Service</a> for full subscription terms.</p>
+      </details>
+      <details class="rounded-2xl border border-slate-200 bg-white open:shadow-sm">
+        <summary class="cursor-pointer px-5 py-4 text-base font-bold text-slate-900 list-none flex items-center justify-between gap-4">Do you offer team seats? <span aria-hidden="true" class="text-slate-400 font-normal">+</span></summary>
+        <p class="px-5 pb-5 text-slate-600 leading-relaxed text-sm">Yes. A Pro plan covers one seat, and teams can add extra seats so each advisor, broker, or consultant gets their own saved work and exports under the same billing account. Contact us and we will set up seats for your team.</p>
+      </details>
+      <details class="rounded-2xl border border-slate-200 bg-white open:shadow-sm">
+        <summary class="cursor-pointer px-5 py-4 text-base font-bold text-slate-900 list-none flex items-center justify-between gap-4">Can I put FigureQuick calculators on my own website? <span aria-hidden="true" class="text-slate-400 font-normal">+</span></summary>
+        <p class="px-5 pb-5 text-slate-600 leading-relaxed text-sm">Yes — if you want FigureQuick calculators on your own website, branded with your logo and colors, see our <a href="white-label.html" class="font-semibold text-blue-700 hover:text-blue-800">For Business</a> page.</p>
+      </details>
+    </div>
+  </div>
+<section class="fq-pro-band">
+<p>Unlock FigureQuick Pro — ad-free workspace, unlimited saved scenarios, and instant PDF/CSV exports. 30 days free, then $39/yr (Save 35%) or $4.99/mo.</p>
+<a href="https://buy.stripe.com/8x2cN45Lud0mdzuahefYY0b" target="_blank" rel="noopener">Start 30-Day Pro Trial</a>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer id="siteFooter" class="border-t border-slate-200 py-8 px-4 sm:px-6 lg:px-8">
+  <div class="max-w-7xl mx-auto flex flex-col items-center gap-4">
+    <nav class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm font-medium text-slate-600" aria-label="Footer">
+      <a href="/guides.html" class="hover:text-slate-900">Guides</a>
+      <a href="/pricing.html" class="hover:text-slate-900">Pricing</a>
+      <a href="/white-label.html" class="hover:text-slate-900">For Business</a>
+      <a href="/advertise.html" class="hover:text-slate-900">Advertise</a>
+      <a href="/contact.html" class="hover:text-slate-900">Contact</a>      <a href="/about.html" class="hover:text-slate-900">About</a>      <a href="/affiliate-disclosure.html" class="hover:text-slate-900">Affiliate Disclosure</a>
+      <a href="/privacy-policy.html" class="hover:text-slate-900">Privacy</a>
+      <a href="/terms-of-service.html" class="hover:text-slate-900">Terms</a>
+      <a href="/cookie-policy.html" class="hover:text-slate-900">Cookie Policy</a>
+      <a href="#cookie-settings" class="cky-banner-element" onclick="if(window.revisitCkyConsent){window.revisitCkyConsent();}return false;">Cookie Settings</a>
+    </nav>
+    <p class="max-w-3xl text-center text-xs leading-relaxed text-slate-400">FigureQuick calculators are educational tools. Results are estimates for planning purposes only and are not financial, tax, or legal advice. Consult a qualified professional before making financial decisions. <a href="/methodology.html" class="underline hover:text-slate-600">Methodology →</a></p>
+    <p class="text-xs text-slate-400">© 2026 FigureQuick. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="js/modals.min.js" defer></script>
+<script>
+(function () {
+  'use strict';
+
+  /* ---- Pro billing toggle: Monthly $4.99/mo <-> Annual $39/yr (Save 35%) ----
+     Annual is the default. Annual swaps the
+     price, period, billing note, heading, and CTA href to the $39/yr
+     Stripe Payment Link (30-day free trial, $0 due today). */
+  var PRO_MONTHLY_URL = 'https://pay.figurequick.com/b/00weVcgq89Oacvq896fYY0a';
+  var PRO_ANNUAL_URL = 'https://buy.stripe.com/8x2cN45Lud0mdzuahefYY0b';
+  var proPrice = document.getElementById('proPrice');
+  var proPeriod = document.getElementById('proPeriod');
+  var proBillingNote = document.getElementById('proBillingNote');
+  var proHeading = document.getElementById('proHeading');
+  var proCtaLink = document.getElementById('proCtaLink');
+  var btnMonthly = document.getElementById('proBillingMonthly');
+  var btnAnnual = document.getElementById('proBillingAnnual');
+  function setProBilling(annual) {
+    if (!proPrice || !proPeriod || !proBillingNote || !proHeading || !proCtaLink || !btnMonthly || !btnAnnual) { return; }
+    if (annual) {
+      proPrice.textContent = '$39';
+      proPeriod.textContent = ' / year';
+      proBillingNote.textContent = 'Billed annually — Save 35%';
+      proHeading.textContent = 'FigureQuick Pro — $39/yr after 30-Day Free Trial';
+      proCtaLink.href = PRO_ANNUAL_URL;
+      btnMonthly.className = 'flex-1 rounded-lg bg-slate-100 text-slate-700 font-bold text-sm px-4 py-2.5 transition-colors';
+      btnAnnual.className = 'flex-1 rounded-lg bg-emerald-600 text-white font-bold text-sm px-4 py-2.5 transition-colors';
+      btnMonthly.setAttribute('aria-pressed', 'false');
+      btnAnnual.setAttribute('aria-pressed', 'true');
+    } else {
+      proPrice.textContent = '$4.99';
+      proPeriod.textContent = ' / month';
+      proBillingNote.textContent = 'Billed monthly';
+      proHeading.textContent = 'FigureQuick Pro — $4.99/mo after 30-Day Free Trial';
+      proCtaLink.href = PRO_MONTHLY_URL;
+      btnMonthly.className = 'flex-1 rounded-lg bg-emerald-600 text-white font-bold text-sm px-4 py-2.5 transition-colors';
+      btnAnnual.className = 'flex-1 rounded-lg bg-slate-100 text-slate-700 font-bold text-sm px-4 py-2.5 transition-colors';
+      btnMonthly.setAttribute('aria-pressed', 'true');
+      btnAnnual.setAttribute('aria-pressed', 'false');
+    }
+  }
+  if (btnMonthly) { btnMonthly.addEventListener('click', function () { setProBilling(false); }); }
+  if (btnAnnual) { btnAnnual.addEventListener('click', function () { setProBilling(true); }); }
+  setProBilling(true);
+
+  /* ---- Agency billing toggle: Monthly $79/mo <-> Annual $790/yr (Annual
+     is the default, matching white-label.html). Annual swaps the price,
+     period, billing note, and CTA href to the annual Stripe Payment Link
+     ($790/yr — Save $158/yr, 2 months free). Professional's $290/yr annual option is wired directly to its Stripe
+     Payment Link (FIGUREQUICK_CONFIG.wlProfessionalAnnualUrl) above. */
+  var WL_AGENCY_MONTHLY_URL = 'https://pay.figurequick.com/b/eVqaEWddW4tQ1QM752fYY02';
+  var WL_AGENCY_ANNUAL_URL = 'https://pay.figurequick.com/b/3cI00i2zi7G28fafByfYY08';
+  var wlAgencyPrice = document.getElementById('wlAgencyPrice');
+  var wlAgencyPeriod = document.getElementById('wlAgencyPeriod');
+  var wlAgencyBillingNote = document.getElementById('wlAgencyBillingNote');
+  var wlAgencyCta = document.getElementById('wlAgencyCta');
+  var wlAgencyBtnMonthly = document.getElementById('wlAgencyBillingMonthly');
+  var wlAgencyBtnAnnual = document.getElementById('wlAgencyBillingAnnual');
+  function setAgencyBilling(annual) {
+    if (!wlAgencyPrice || !wlAgencyPeriod || !wlAgencyBillingNote || !wlAgencyCta || !wlAgencyBtnMonthly || !wlAgencyBtnAnnual) { return; }
+    if (annual) {
+      wlAgencyPrice.textContent = '$790';
+      wlAgencyPeriod.textContent = '/yr';
+      wlAgencyBillingNote.textContent = 'Billed annually — Save $158/yr (2 months free)';
+      wlAgencyCta.textContent = 'Get Agency — $790/yr';
+      wlAgencyCta.href = WL_AGENCY_ANNUAL_URL;
+      wlAgencyBtnMonthly.className = 'flex-1 rounded-lg bg-slate-100 text-slate-700 font-bold text-sm px-4 py-2.5 transition-colors';
+      wlAgencyBtnAnnual.className = 'flex-1 rounded-lg bg-emerald-600 text-white font-bold text-sm px-4 py-2.5 transition-colors';
+      wlAgencyBtnMonthly.setAttribute('aria-pressed', 'false');
+      wlAgencyBtnAnnual.setAttribute('aria-pressed', 'true');
+    } else {
+      wlAgencyPrice.textContent = '$79';
+      wlAgencyPeriod.textContent = ' / month';
+      wlAgencyBillingNote.textContent = 'Billed monthly';
+      wlAgencyCta.textContent = 'Get Agency — $79/mo';
+      wlAgencyCta.href = WL_AGENCY_MONTHLY_URL;
+      wlAgencyBtnMonthly.className = 'flex-1 rounded-lg bg-emerald-600 text-white font-bold text-sm px-4 py-2.5 transition-colors';
+      wlAgencyBtnAnnual.className = 'flex-1 rounded-lg bg-slate-100 text-slate-700 font-bold text-sm px-4 py-2.5 transition-colors';
+      wlAgencyBtnMonthly.setAttribute('aria-pressed', 'true');
+      wlAgencyBtnAnnual.setAttribute('aria-pressed', 'false');
+    }
+  }
+  if (wlAgencyBtnMonthly) { wlAgencyBtnMonthly.addEventListener('click', function () { setAgencyBilling(false); }); }
+  if (wlAgencyBtnAnnual) { wlAgencyBtnAnnual.addEventListener('click', function () { setAgencyBilling(true); }); }
+  setAgencyBilling(true);
+
+})();
+</script>
+<script>if (new URLSearchParams(location.search).get('embed') === '1') { document.querySelectorAll('.fq-pro-band').forEach(el => el.style.display = 'none'); }</script>
+</body>
+</html>

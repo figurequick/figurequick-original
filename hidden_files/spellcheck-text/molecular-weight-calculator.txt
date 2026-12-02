@@ -1,0 +1,65 @@
+Molecular Weight Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Molecular Weight Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/molecular-weight-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Other Calculators
+Molecular Weight Calculator
+Use this free molecular weight calculator to work out the weight of a compound. Pick up to four elements and enter their atom counts to get the molecular weight in g/mol, using standard atomic weights for twelve common elements. Enter your numbers below and the calculator shows your molecular weight (g/mol) instantly.
+Element 1 Hydrogen (H) Carbon (C) Nitrogen (N) Oxygen (O) Sodium (Na) Chlorine (Cl) Calcium (Ca) Iron (Fe) Potassium (K) Sulfur (S) Phosphorus (P) Magnesium (Mg) Atoms of element 1 Element 2 Hydrogen (H) Carbon (C) Nitrogen (N) Oxygen (O) Sodium (Na) Chlorine (Cl) Calcium (Ca) Iron (Fe) Potassium (K) Sulfur (S) Phosphorus (P) Magnesium (Mg) Atoms of element 2 Element 3 Hydrogen (H) Carbon (C) Nitrogen (N) Oxygen (O) Sodium (Na) Chlorine (Cl) Calcium (Ca) Iron (Fe) Potassium (K) Sulfur (S) Phosphorus (P) Magnesium (Mg) Atoms of element 3 Element 4 Hydrogen (H) Carbon (C) Nitrogen (N) Oxygen (O) Sodium (Na) Chlorine (Cl) Calcium (Ca) Iron (Fe) Potassium (K) Sulfur (S) Phosphorus (P) Magnesium (Mg) Atoms of element 4
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/molecular-weight-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Age Calculator Date Calculator Time Calculator Hours Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Other Calculators The Complete Guide to Everyday Numbers: Age, Dates, Time, Grades, and Conversions Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Molarity Calculator Find molarity from moles and liters, and moles from mass. Open Related Calculator → Distance Calculator Find the distance between two points and the midpoint between them. Open Related Calculator → Height Calculator Predict a child's adult height and convert heights between feet/inches and centimeters. Open Related Calculator → Age Calculator Calculate your exact age in years, months, and days. Open Related Calculator → Subnet Calculator Find the network, broadcast, mask, and usable hosts for any IPv4 subnet. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+A molecule's weight is the sum of the weights of its atoms. Each element has a standard atomic weight — hydrogen 1.008, carbon 12.011, oxygen 15.999, and so on — and you multiply each element's weight by how many atoms of it appear in the formula, then add the results together. Water, H₂O, is two hydrogens plus one oxygen: 2 × 1.008 + 15.999, which is about 18.02 g/mol.
+Pick up to four elements and enter the atom count for each. Rows you do not need should be left at zero atoms, so they add nothing to the total. The calculator uses the standard atomic weights for the twelve common elements it offers.
+Molecular weight is what turns a weighed sample into moles: divide the mass in grams by the molecular weight in grams per mole. That is why it sits at the start of most chemistry calculations, from preparing a solution to working out a reaction yield.
+Example: Water, with 2 hydrogen atoms and 1 oxygen atom, has a molecular weight of 18.02 g/mol (2 × 1.008 + 15.999).
+Worked example: With the element 1 of Hydrogen (H), the atoms of element 1 of 2, the element 2 of Oxygen (O), the atoms of element 2 of 1, the element 3 of Carbon (C), the atoms of element 3 of 0, the element 4 of Nitrogen (N) and the atoms of element 4 of 0, the molecular weight (g/mol) is 18.02.
+Frequently asked questions
+How do you calculate molecular weight? Multiply each element's standard atomic weight by how many atoms of it appear in the formula, then add the results together. Water, H2O, is two hydrogens plus one oxygen, which is about 18.02 g/mol.
+Which elements can I use? The molecular weight calculator offers twelve common elements: hydrogen, carbon, nitrogen, oxygen, sodium, chlorine, calcium, iron, potassium, sulfur, phosphorus, and magnesium. Leave unused rows at zero atoms.
+What is molecular weight used for? It turns a weighed sample into moles: divide the mass in grams by the molecular weight in grams per mole. That is the starting point for most chemistry calculations, from preparing a solution to working out a reaction yield.
+How do I calculate my molecular mass? Enter the element 1, atoms of element 1, element 2, atoms of element 2, element 3, atoms of element 3, element 4, and atoms of element 4, then click Calculate. The calculator shows your molecular weight (g/mol). Molecular weight is what turns a weighed sample into moles: divide the mass in grams by the molecular weight in grams per mole.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-21 · Built by Jacob Levy, Founder of FigureQuick.com
+More Other Calculators Age Calculator Date Calculator Time Calculator Hours Calculator GPA Calculator Grade Calculator Height Calculator Concrete Calculator IP Subnet Calculator Password Generator Conversion Calculator Day Counter Calculator Day of the Week Calculator Density Calculator Distance Calculator GDP Calculator Molarity Calculator Speed Calculator Time Card Calculator Time Duration Calculator Time Zone Calculator Currency Calculator BAH Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

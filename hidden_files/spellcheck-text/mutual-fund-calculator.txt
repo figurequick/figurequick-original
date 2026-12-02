@@ -1,0 +1,66 @@
+Mutual Fund Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Mutual Fund Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/mutual-fund-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Investing & Wealth Calculators
+Mutual Fund Calculator
+Use this free mutual fund calculator to project how a mutual fund investment grows. As a mutual fund returns calculator it takes the initial investment, monthly contribution, expected annual return, expense ratio, and years, and shows the final value, total contributions, and investment growth. Enter your numbers below and the calculator shows your final value instantly.
+Initial Investment ($) Monthly Contribution ($) Expected Annual Return (%) Expense Ratio (%) Investment Period (yrs)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/mutual-fund-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Dividend DRIP Calculator Investment CAGR Calculator Average Return Calculator Bond Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Investing & Wealth Calculators The Complete Guide to Investing: Returns, Risk, and Growing Your Money Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → SIP Calculator Estimate what a monthly SIP grows to over time. Open Related Calculator → CD Calculator Work out what a certificate of deposit will be worth at maturity and how much interest it earns. Open Related Calculator → Average Return Calculator Turn a starting value, an ending value, and the years held into a total return, a simple average, and a CAGR. Open Related Calculator → ROI Calculator Work out return on investment, net profit, and annualized ROI from the amount invested and the amount returned. Open Related Calculator → Investment CAGR Calculator Measure the true annualized return of an investment — and how buying dips lowers your cost basis. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+A mutual fund balance grows from two streams at once: the initial investment compounding month by month, and each monthly contribution compounding from the month it goes in. The future value is FV = Initial × (1 + r)^n + Monthly × [((1 + r)^n − 1) / r], where r is the monthly return and n is the number of months.
+The average mutual fund return used here is the annual return minus the expense ratio, because the fund takes its fee out of the return every year. A fund returning 8% with a 0.5% expense ratio grows at an effective 7.5% a year — a small-looking fee that still costs thousands over twenty years, which is why the expense ratio deserves its own line in the comparison.
+Total contributions add the initial investment to every monthly payment, and investment growth is the final value minus that total — the part of the ending balance that came from compounding rather than from money paid in. The figures are projections from the return you enter, not a promise of what the fund will earn.
+Example: Invest $5,000 at the start, add $200 a month, and earn 8% a year with a 0.5% expense ratio for 20 years — the fund grows to $133,050.23 from $53,000.00 of contributions, a gain of $80,050.23.
+Worked example: With the initial investment of $5,000, the monthly contribution of $200, the expected annual return of 8%, the expense ratio of 0.5% and the investment period (yrs) of 20, the final value is $133,050.23.
+Frequently asked questions
+How does a mutual fund calculator project my fund growth? Enter the initial investment, the monthly contribution, the expected annual return, the expense ratio, and the investment period, then click Calculate. The calculator compounds the balance monthly and shows the final value, total contributions, and investment growth.
+How does the expense ratio affect my return? The calculator subtracts the expense ratio from the annual return before compounding, because the fund takes its fee out of the return every year. A fund returning 8% with a 0.5% expense ratio grows at an effective 7.5% a year.
+What is investment growth in the results? Investment growth is the final value minus the total contributions. It is the part of the ending balance that came from compounding rather than from money paid in.
+How do I calculate my mutual fund return? Enter the initial investment, monthly contribution, expected annual return, expense ratio, and investment period, then click Calculate. The calculator shows your final value, total contributions, and investment growth. Project how a mutual fund investment grows from an initial investment and monthly contributions, with the annual return reduced by the expense ratio.
+How do I calculate my mutual fund investment? Enter the initial investment, monthly contribution, expected annual return, expense ratio, and investment period, then click Calculate. The calculator shows your final value, total contributions, and investment growth. Project how a mutual fund investment grows from an initial investment and monthly contributions, with the annual return reduced by the expense ratio.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Investing & Wealth Calculators Dividend DRIP Calculator Investment CAGR Calculator Average Return Calculator Bond Calculator CD Calculator IRR Calculator Margin Calculator Payback Period Calculator ROI Calculator SIP Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

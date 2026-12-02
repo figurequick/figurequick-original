@@ -1,0 +1,64 @@
+Pace Calculator — Running Pace & Speed — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Pace Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/pace-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Fitness & Health Calculators
+Pace Calculator
+Use this free running pace calculator to find your pace per kilometer or mile from distance and time, or work out your finish time from a target pace. Enter your distance and time and this pace calculator also shows your speed in km/h and mph. Enter your numbers below and the calculator shows your pace per kilometer instantly.
+Distance Unit Kilometers Miles Time — hours Time — minutes Time — seconds
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/pace-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. BMI Calculator Calorie Calculator Body Fat Calculator BMR Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Fitness & Health Calculators The Complete Guide to Fitness and Health: BMI, Calories, and Training Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Ovulation Calculator Estimate your ovulation date and fertile window from your last period. Open Related Calculator → BMI Calculator Calculate your Body Mass Index and see your weight category. Open Related Calculator → Body Fat Calculator Estimate body fat percentage with the U.S. Navy tape-measure method. Open Related Calculator → Calorie Calculator Your maintenance calories, resting BMR, daily macro targets, and 12-week weight projection from the Mifflin-St Jeor equation. Open Related Calculator → Due Date Calculator Calculate your due date from your last period or conception date. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Pace is time divided by distance. Run 10 kilometers in 50 minutes and your pace is 5 minutes per kilometer, or about 8 minutes per mile. Speed is the same relationship flipped: distance divided by time, so that same run is 12 kilometers per hour.
+To predict a race finish time, multiply your target pace by the distance: a 5:00 per kilometer pace over 10 kilometers is a 50-minute finish. To set a pace goal from a target time, divide the target time by the distance. Most training plans mix slow easy runs with faster intervals at or below race pace.
+Worked example: With the distance of 10, the unit of Kilometers, the time — hours of 0, the time — minutes of 50 and the time — seconds of 0, the pace per kilometer is 5:00 min/km.
+Frequently asked questions
+How does the pace calculator work out my running pace? Pace is time divided by distance. Run 10 kilometers in 50 minutes and your pace is 5 minutes per kilometer, or about 8 minutes per mile. Enter your distance and time and the calculator shows pace per kilometer, pace per mile, and speed.
+How do I predict a race finish time? Multiply your target pace by the distance: a 5:00 per kilometer pace over 10 kilometers is a 50-minute finish. To set a pace goal from a target time, divide the target time by the distance.
+What is the difference between pace and speed? Pace is time per unit of distance, like minutes per kilometer, while speed is distance per unit of time, like kilometers per hour. The same 10-kilometer run in 50 minutes is a 5:00 per kilometer pace and 12 kilometers per hour.
+How do I calculate my race pace? Enter the distance, unit, time — hours, time — minutes, and time — seconds, then click Calculate. The calculator shows your pace per kilometer, pace per mile, and speed. To predict a race finish time, multiply your target pace by the distance: a 5:00 per kilometer pace over 10 kilometers is a 50-minute finish.
+How do I calculate my mile pace? Enter the distance, unit, time — hours, time — minutes, and time — seconds, then click Calculate. The calculator shows your pace per kilometer, pace per mile, and speed. Calculate your running pace per kilometer or mile from distance and time, or find your finish time from a target pace.
+Methodology: uses the standard published formula shown in “How it works” above. The result is an estimate for information only — it is not medical advice.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Fitness & Health Calculators BMI Calculator Calorie Calculator Body Fat Calculator BMR Calculator Ideal Weight Calculator Bodybuilding & Fitness Macro Split Calculator (Per Day & Per Meal) One-Rep Max (1RM) Bench, Squat & Deadlift Percentage Calculator Pregnancy Calculator Pregnancy Conception Calculator Due Date Calculator BAC Calculator Body Surface Area Calculator Calories Burned Calculator Carbohydrate Calculator Fat Intake Calculator Lean Body Mass Calculator Ovulation Calculator Period Calculator Pregnancy Weight Gain Calculator Protein Calculator Sleep Calculator Target Heart Rate Calculator Creatinine Clearance Calculator ASCVD Risk Calculator eGFR Calculator GFR Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

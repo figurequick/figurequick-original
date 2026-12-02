@@ -1,0 +1,64 @@
+Time Duration Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Time Duration Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/time-duration-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Other Calculators
+Time Duration Calculator
+Use this free time duration calculator to find how long something lasts. Enter a start time and an end time to see the duration in decimal hours, hours and minutes, and total minutes - ideal for events, shifts, trips, and timesheets. Enter your numbers below and the calculator shows your duration (hours) instantly.
+Start time (HH:MM) End time (HH:MM)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/time-duration-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Age Calculator Date Calculator Time Calculator Hours Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Other Calculators The Complete Guide to Everyday Numbers: Age, Dates, Time, Grades, and Conversions Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Time Card Calculator Turn clock-in and clock-out times into hours worked. Open Related Calculator → Hours Calculator Calculate hours worked from start and end times, minus breaks. Open Related Calculator → Time Zone Calculator Convert a time from your time zone to any UTC offset. Open Related Calculator → Distance Calculator Find the distance between two points and the midpoint between them. Open Related Calculator → Time Calculator Add or subtract hours and minutes from a time. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+A time duration is the gap between a start time and an end time. Subtract the start from the end, and the result is the length of the event, the shift, or the trip. A start of 09:15 and an end of 17:45 is 8 hours and 30 minutes.
+Times use the 24-hour clock, so 5:45 in the afternoon is 17:45. If the end time is earlier than the start time, the calculator assumes the event ran overnight and adds 24 hours — a film that starts at 22:30 and ends at 01:15 lasted 2 hours and 45 minutes.
+The result comes in three forms: decimal hours, hours and minutes, and total minutes, so you can use whichever fits — decimal hours for a timesheet, hours and minutes for a schedule, and total minutes for adding several durations together.
+Example: From 09:15 to 17:45 is 8 hours 30 minutes — 8.50 hours, or 510 minutes in total.
+Worked example: With the start time (hh:mm) of 09:15 and the end time (hh:mm) of 17:45, the duration (hours) is 8.50.
+Frequently asked questions
+How does the time duration calculator work? Subtract the start time from the end time. A start of 09:15 and an end of 17:45 is 8 hours and 30 minutes. The calculator shows the result in decimal hours, hours and minutes, and total minutes.
+What if the end time is earlier than the start time? The calculator assumes the event ran overnight and adds 24 hours. A film that starts at 22:30 and ends at 01:15 lasted 2 hours and 45 minutes.
+How do I calculate my hour duration? Enter the start time and end time, then click Calculate. The calculator shows your duration (hours), duration, and total minutes. Find how long something lasts between a start time and an end time, in hours and minutes, with this free time duration calculator.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Other Calculators Age Calculator Date Calculator Time Calculator Hours Calculator GPA Calculator Grade Calculator Height Calculator Concrete Calculator IP Subnet Calculator Password Generator Conversion Calculator Day Counter Calculator Day of the Week Calculator Density Calculator Distance Calculator GDP Calculator Molarity Calculator Molecular Weight Calculator Speed Calculator Time Card Calculator Time Zone Calculator Currency Calculator BAH Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

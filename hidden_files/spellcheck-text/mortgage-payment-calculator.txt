@@ -1,0 +1,67 @@
+Mortgage Payment Calculator (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Mortgage Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/mortgage-payment-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Financial Calculators
+Mortgage Calculator
+Use this free mortgage calculator to work out your total monthly mortgage payment, including principal and interest, property taxes, homeowners insurance, HOA dues, and PMI. Enter the home price, down payment, rate, and term to see the full payment breakdown. Enter your numbers below and the calculator shows your total monthly payment instantly.
+Home Purchase Price ($) Down Payment (%) Interest Rate (APR) (%) Loan Term (years) 30-Year Fixed 20-Year Fixed 15-Year Fixed 10-Year Fixed Annual Property Taxes ($) Annual Homeowners Insurance ($) Monthly HOA Dues ($)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/mortgage-payment-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Mortgage Refinance Calculator House Affordability Calculator Down Payment Calculator Rent vs Buy Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Financial Calculators The Complete Guide to Personal Finance: Loans, Interest, Debt, and Savings Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Loan Calculator Calculate monthly payments, total paid, and total interest on any loan. Open Related Calculator → Interest Rate Calculator Find the interest rate on a loan from the amount, payment, and term. Open Related Calculator → Interest Calculator Calculate simple interest or compound interest on savings or loans. Open Related Calculator → Amortization Calculator See the monthly payment and a year-by-year amortization schedule for any loan. Open Related Calculator → Retirement Calculator Estimate your retirement savings from current savings, contributions, and return. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Your monthly mortgage payment is more than just principal and interest. The standard payment formula is M = P × r / (1 − (1 + r) −n ), where P is the amount borrowed, r is the monthly interest rate, and n is the number of payments. On top of that, most lenders collect property taxes and homeowners insurance every month into escrow, and add HOA dues if the home is in an association.
+If your down payment is under 20%, the lender also adds private mortgage insurance (PMI), here estimated at 0.65% of the loan amount per year. PMI drops off once you reach 20% equity, so a smaller down payment costs you twice: a bigger loan and a monthly PMI charge. Putting 20% down avoids PMI entirely.
+The total lifetime interest is what the loan really costs: a $340,000 loan at 6.25% over 30 years costs about $413,638 in interest alone. A 15-year term nearly halves that interest, but raises the monthly payment sharply. Extra principal payments are the cheapest way to cut lifetime interest, because every extra dollar reduces the balance that all future interest is charged on. The number that matters for your budget is the total monthly payment, not just principal and interest. Taxes, insurance, and PMI are collected with the mortgage payment every month, so a home that looks affordable on the loan payment alone can still stretch a budget once escrow is added. Before locking in a price, compare the total payment against your take-home pay and check whether a slightly larger down payment would remove PMI. Worked example: a $300,000 home with a 10% down payment ($30,000) leaves a $270,000 loan. At 6.5% over 30 years, principal and interest come to $1,706.58 a month. Add $300.00 a month for property taxes ($3,600 a year), $100.00 for insurance ($1,200 a year), and $146.25 of PMI, and the total payment is $2,252.83 a month, with $344,370.12 of lifetime interest. Learn more in our guide: How to Calculate a Mortgage Payment . Learn more in our guide: How Much House Can I Afford? .
+Frequently asked questions
+What does the mortgage calculator include in my total monthly mortgage payment? The total covers principal and interest, plus property taxes and homeowners insurance collected monthly into escrow, and HOA dues if the home is in an association. If your down payment is under 20%, private mortgage insurance (PMI) is added too.
+When does PMI drop off? PMI is estimated here at 0.65% of the loan amount per year when the down payment is under 20%, and it drops off once you reach 20% equity. Putting 20% down avoids PMI entirely.
+How does the loan term change the total cost? A 15-year term nearly halves the lifetime interest compared with a 30-year term, but it raises the monthly payment sharply. For example, a $340,000 loan at 6.25% over 30 years costs about $413,638 in interest alone.
+Is this the same as a home loan calculator? Yes — this mortgage payment calculator is a home loan calculator: enter the price, down payment, rate, and term to work out the monthly payment, including taxes, insurance, HOA, and PMI.
+Does this work as a mortgage repayment calculator? Yes. A mortgage repayment calculator shows what you pay each month to repay the loan — principal and interest plus taxes, insurance, HOA, and PMI — and this calculator shows the total monthly payment and the total interest over the life of the loan.
+How do I calculate my 30-year mortgage rate? Enter the home purchase price, down payment, interest rate, loan term, annual property taxes, annual homeowners insurance, and monthly HOA dues, then click Calculate. The calculator shows your total monthly payment, loan principal, and monthly taxes, insurance & HOA. The total lifetime interest is what the loan really costs: a $340,000 loan at 6.25% over 30 years costs about $413,638 in interest alone.
+How do I calculate my mortgage price? Enter the home purchase price, down payment, interest rate, loan term, annual property taxes, annual homeowners insurance, and monthly HOA dues, then click Calculate. The calculator shows your total monthly payment, loan principal, and monthly taxes, insurance & HOA. Before locking in a price, compare the total payment against your take-home pay and check whether a slightly larger down payment would remove PMI.
+How do I calculate my extra mortgage payment? Enter the home purchase price, down payment, interest rate, loan term, annual property taxes, annual homeowners insurance, and monthly HOA dues, then click Calculate. The calculator shows your total monthly payment, loan principal, and monthly taxes, insurance & HOA. Extra principal payments are the cheapest way to cut lifetime interest, because every extra dollar reduces the balance that all future interest is charged on.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Financial Calculators Loan Calculator Auto Loan Calculator Interest Calculator Payment Calculator Retirement Calculator Amortization Calculator Investment Calculator Inflation Calculator Finance Calculator Income Tax Calculator Compound Interest Calculator Salary Calculator Interest Rate Calculator Sales Tax Calculator Annuity Calculator Annuity Payout Calculator APR Calculator Budget Calculator College Cost Calculator Credit Card Calculator Credit Card Payoff Calculator Debt Consolidation Calculator Debt-to-Income Ratio Calculator Discount Calculator Future Value Calculator Personal Loan Calculator Present Value Calculator Loan Repayment Calculator Savings Calculator Simple Interest Calculator Student Loan Calculator Take-Home Pay Calculator EMI Calculator IBAN Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

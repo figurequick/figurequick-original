@@ -1,0 +1,66 @@
+Term Life Insurance Calculator (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Life Insurance Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/life-insurance-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Insurance Calculators
+Life Insurance Calculator
+Use this free life insurance calculator to find your exact life insurance protection gap using the financial-planner DIME formula: debt, income, mortgage, and education minus assets. Enter your income, debts, and savings to size your term policy. Enter your numbers below and the calculator shows your recommended term policy instantly.
+Annual Income to Replace ($) Years of Income Needed for Family (yrs) Remaining Mortgage Balance ($) Other Debts (Auto, Student, Credit) ($) Children's College + Final Expenses ($) Existing Savings & Life Insurance ($) Current Age (yrs)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/life-insurance-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Homeowners Insurance Calculator Insurance Deductible Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Insurance Calculators The Complete Guide to Insurance: Life and Homeowners Coverage Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Homeowners Insurance Calculator Estimate rebuild cost, coverage limits, and the 80% co-insurance threshold for your home. Open Related Calculator → Insurance Deductible Calculator Compare low vs high deductibles to see how fast premium savings cover the added risk. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Financial planners size life insurance with the DIME method: Coverage Needed = (Annual Income × Years) + Mortgage Balance + Debts + College Fund − Existing Liquid Assets. Each letter is a job the policy has to do — D clears debts, I replaces the paycheck for the years the family still needs it, M pays off the house, and E funds education — and the assets you already have reduce the gap, since the family would spend those first.
+The recommended policy is the exact DIME need rounded up to the nearest $50,000, because term policies are sold in round face amounts. The estimated monthly cost uses a preferred non-smoker rate per $1,000 of coverage that rises steeply with age — about $0.052 at 34 and under, $0.085 at 35–44, $0.19 at 45–54, and $0.42 at 55 and over — which is why locking in a 20-year level term policy early is so much cheaper than waiting.
+Pick the income years honestly: the common rule is until the youngest child finishes college, but a stay-at-home spouse re-entering work or a second income can shorten it. And remember this covers the gap only — any coverage you already own through work counts in the assets line.
+Example: Earning $95,000 a year with 15 years of income to replace, a $320,000 mortgage, $25,000 in other debts, $120,000 for college and final expenses, and $65,000 in existing assets, the recommended term policy is $1,850,000.00 at an estimated cost of $96.20 per month.
+Worked example: With the annual income to replace of $95,000, the years of income needed for family (yrs) of 15, the remaining mortgage balance of $320,000, the other debts (auto, student, credit) of $25,000, the children's college + final expenses of $120,000, the existing savings & life insurance of $65,000 and the current age (yrs) of 34, the recommended term policy is $1,850,000.00.
+Frequently asked questions
+What is the DIME method? The life insurance calculator finds coverage needed as (annual income times years) plus mortgage balance plus debts plus college fund minus existing liquid assets. D clears debts, I replaces the paycheck, M pays off the house, and E funds education, while assets you already have reduce the gap.
+Why is the recommended policy rounded up? The recommended policy is the exact DIME need rounded up to the nearest $50,000, because term policies are sold in round face amounts.
+Why does the monthly cost rise with age? The estimated monthly cost uses a preferred non-smoker rate per $1,000 of coverage that rises steeply with age: about $0.052 at 34 and under, $0.085 at 35 to 44, $0.19 at 45 to 54, and $0.42 at 55 and over. That is why locking in a 20-year level term policy early is so much cheaper than waiting.
+How do I calculate my life insurance? Enter the annual income to replace, years of income needed for family, remaining mortgage balance, other debts, children's college + final expenses, existing savings & life insurance, and current age, then click Calculate. The calculator shows your recommended term policy, est. 20-yr term cost, and income replacement pool.
+How do I calculate my life policy? Enter the annual income to replace, years of income needed for family, remaining mortgage balance, other debts, children's college + final expenses, existing savings & life insurance, and current age, then click Calculate. The calculator shows your recommended term policy, est. 20-yr term cost, and income replacement pool.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Insurance Calculators Homeowners Insurance Calculator Insurance Deductible Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

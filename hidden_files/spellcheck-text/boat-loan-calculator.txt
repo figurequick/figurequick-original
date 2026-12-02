@@ -1,0 +1,65 @@
+Boat Loan Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Boat Loan Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/boat-loan-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Auto Loan & Lease Calculators
+Boat Loan Calculator
+Use this free boat loan calculator to work out your monthly boat loan payment, total paid, and total interest before you buy. Enter the loan amount, annual rate, and term to see your monthly payment in seconds. Enter your numbers below and the calculator shows your monthly payment instantly.
+Loan Amount ($) Annual Interest Rate (%) Loan Term (years)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/boat-loan-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Car Lease vs Buy Calculator Auto Refinance Calculator Auto Lease Payment Calculator Cash-Back or Low-Interest Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Auto Loan & Lease Calculators The Complete Guide to Auto Loans, Leases, and Car Costs Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Auto Lease Payment Calculator Work out your monthly lease payment and see the depreciation and finance fees behind it. Open Related Calculator → Auto Refinance Calculator See how much refinancing your car loan saves each month and in total interest. Open Related Calculator → Fuel Cost Calculator Work out how much fuel a trip needs and what it will cost. Open Related Calculator → Gas Mileage Calculator Work out your miles per gallon and what that fuel cost. Open Related Calculator → Mileage Calculator Work out a mileage reimbursement from miles driven and a per-mile rate. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+A boat loan is an amortizing loan, so the monthly payment comes from the standard formula: payment = P × r / (1 − (1 + r)^−n), where P is the loan amount, r is the monthly interest rate (annual rate / 12), and n is the number of monthly payments. Each payment covers that month's interest first, and the rest reduces the balance, so the interest share shrinks over the life of the loan.
+Total paid is the monthly payment times the number of months, and total interest is total paid minus the amount borrowed. On a $40,000 loan at 8% over 10 years the monthly payment is about $485, and the interest adds up to roughly $18,237 — nearly half the price of the boat again, which is why the rate matters as much as the sticker price.
+A longer term lowers the monthly payment but raises the total interest, because the balance stays higher for longer. Before signing, compare the same loan at a shorter term and at a lower rate: a one-point rate cut or a few years off the term can save thousands, and a larger down payment cuts both the payment and the interest at once.
+Example: A $40,000 boat loan at 8% over 10 years costs $485.31 per month, $58,237.25 in total, of which $18,237.25 is interest.
+Worked example: With the loan amount of $40,000, the annual interest rate of 8% and the loan term (years) of 10, the monthly payment is $485.31/mo.
+Frequently asked questions
+How do I calculate my monthly boat loan payment? Enter the loan amount, the annual interest rate, and the term in years, then click Calculate. The boat loan calculator shows your monthly payment, total paid, and total interest.
+What is the total cost of a boat loan? The total cost is your monthly payment times the number of months. The calculator shows it as Total Paid, alongside Total Interest, so you can see what the loan costs beyond the amount borrowed.
+Does a longer boat loan term cost more overall? Yes. A longer term lowers the monthly payment but raises the total interest, because the balance stays higher for longer. Compare the same loan at a shorter term to see the difference.
+How do I calculate my boat loan rates? Enter the loan amount, annual interest rate, and loan term, then click Calculate. The calculator shows your monthly payment, total paid, and total interest. Work out the monthly payment, total paid, and total interest on a boat loan from the loan amount, annual rate, and term in years.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Auto Loan & Lease Calculators Car Lease vs Buy Calculator Auto Refinance Calculator Auto Lease Payment Calculator Cash-Back or Low-Interest Calculator Fuel Cost Calculator Gas Mileage Calculator Horsepower Calculator Mileage Calculator Tire Size Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

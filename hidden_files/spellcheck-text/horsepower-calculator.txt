@@ -1,0 +1,65 @@
+Horsepower Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Horsepower Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/horsepower-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Auto Loan & Lease Calculators
+Horsepower Calculator
+Use this free horsepower calculator to work out engine horsepower from torque in pound-feet and engine speed in RPM. Enter both figures from the same point on the engine's curve to see the horsepower produced there. Enter your numbers below and the calculator shows your horsepower instantly.
+Torque (lb-ft) Engine Speed (RPM)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/horsepower-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Car Lease vs Buy Calculator Auto Refinance Calculator Auto Lease Payment Calculator Boat Loan Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Auto Loan & Lease Calculators The Complete Guide to Auto Loans, Leases, and Car Costs Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Boat Loan Calculator Work out the monthly payment and total cost of a boat loan. Open Related Calculator → Auto Refinance Calculator See how much refinancing your car loan saves each month and in total interest. Open Related Calculator → Auto Lease Payment Calculator Work out your monthly lease payment and see the depreciation and finance fees behind it. Open Related Calculator → Fuel Cost Calculator Work out how much fuel a trip needs and what it will cost. Open Related Calculator → Gas Mileage Calculator Work out your miles per gallon and what that fuel cost. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Horsepower is torque times speed, converted into horsepower units: HP = torque (lb-ft) × RPM / 5252. The number 5252 is the constant that converts pound-feet per minute into horsepower — it comes from the definition of one horsepower as 33,000 foot-pounds per minute divided by 2π. An engine making 300 lb-ft at 5,000 RPM produces about 285.61 horsepower.
+Torque and horsepower describe the same engine in different ways. Torque is the twisting force the engine produces, while horsepower is how fast it can keep producing that force — so horsepower grows with RPM even when torque stays flat. Two engines with the same peak torque can have very different peak horsepower if one revs higher.
+Use the torque and RPM from the same point on the engine's curve for a meaningful figure: peak torque at its own RPM gives the horsepower at that RPM, not the engine's peak horsepower. For the peak figure, enter the torque the engine makes at the RPM where horsepower peaks.
+Example: An engine making 300 lb-ft of torque at 5,000 RPM produces 285.61 hp.
+Worked example: With the torque (lb-ft) of 300 and the engine speed (rpm) of 5,000, the horsepower is 285.61 hp.
+Frequently asked questions
+How do I calculate horsepower from torque and RPM? Enter the torque in pound-feet and the engine speed in RPM, then click Calculate. The horsepower calculator works out horsepower as torque times RPM divided by 5252.
+What is the 5252 in the horsepower formula? 5252 is the constant that converts pound-feet per minute into horsepower. It comes from the definition of one horsepower as 33,000 foot-pounds per minute divided by 2 pi.
+Why do torque and RPM both matter for horsepower? Torque is the twisting force the engine produces, while horsepower is how fast it can keep producing that force. Horsepower grows with RPM even when torque stays flat, so two engines with the same peak torque can have different peak horsepower.
+How do I calculate my engine horsepower estimator? Enter the torque and engine speed, then click Calculate. The calculator shows your horsepower. Work out engine horsepower from torque in pound-feet and engine speed in RPM using the standard torque-to-horsepower formula.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Auto Loan & Lease Calculators Car Lease vs Buy Calculator Auto Refinance Calculator Auto Lease Payment Calculator Boat Loan Calculator Cash-Back or Low-Interest Calculator Fuel Cost Calculator Gas Mileage Calculator Mileage Calculator Tire Size Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

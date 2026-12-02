@@ -1,0 +1,888 @@
+{
+  "concrete-calculator-10x10-slab": {
+    "primary": "how much concrete for a 10x10 slab",
+    "variants": [
+      "concrete calculator 10x10 slab",
+      "10x10 concrete slab cost",
+      "how many bags of concrete for a 10x10 slab"
+    ],
+    "intro": "Use this concrete calculator 10x10 slab to work out how much concrete for a 10x10 slab you need: cubic yards, 80-lb bags, and ready-mix truck cost for a 100 sq ft slab. Enter the thickness and waste allowance to see the full turnkey cost.",
+    "meta": "How much concrete for a 10x10 slab? Cubic yards, 80-lb bags, truck cost, and turnkey cost for 100 sq ft. Free concrete calculator 10x10 slab.",
+    "faq": [
+      {
+        "q": "How much concrete for a 10x10 slab?",
+        "a": "With the calculator starting values of a 4-inch slab and a 10 percent waste allowance, a 10 x 10 slab (100 sq ft) needs 1.36 cubic yards of concrete. That is 62 80-lb premix bags, and the ready-mix truck material cost comes to $224.07."
+      },
+      {
+        "q": "Should I order ready-mix or bags for a 10x10 slab?",
+        "a": "Once a pour passes about 1.5 cubic yards, a ready-mix truck is almost always cheaper than bags, and far faster. A 10x10 slab needs only 1.36 cubic yards, so bags are still an option, but the truck saves a full day of hand-mixing dozens of 80-lb bags."
+      },
+      {
+        "q": "What does the turnkey cost cover for a 10x10 slab?",
+        "a": "The turnkey total adds forming, rebar, and finishing labor per square foot to the ready-mix material cost. For a 10x10 slab at the starting values, the total installed turnkey cost is $674.07."
+      }
+    ]
+  },
+  "concrete-calculator-12x12-slab": {
+    "primary": "how much concrete for a 12x12 slab",
+    "variants": [
+      "concrete calculator 12x12 slab",
+      "12x12 concrete slab cost",
+      "how many bags of concrete for a 12x12 slab"
+    ],
+    "intro": "Use this concrete calculator 12x12 slab to work out how much concrete for a 12x12 slab you need: cubic yards, 80-lb bags, and ready-mix truck cost for a 144 sq ft slab. Enter the thickness and waste allowance to see the full turnkey cost.",
+    "meta": "How much concrete for a 12x12 slab? Cubic yards, 80-lb bags, truck cost, and turnkey cost for 144 sq ft. Free concrete calculator 12x12 slab.",
+    "faq": [
+      {
+        "q": "How much concrete for a 12x12 slab?",
+        "a": "With the calculator starting values of a 4-inch slab and a 10 percent waste allowance, a 12 x 12 slab (144 sq ft) needs 1.96 cubic yards of concrete. That is 89 80-lb premix bags, and the ready-mix truck material cost comes to $322.67."
+      },
+      {
+        "q": "Should I order ready-mix or bags for a 12x12 slab?",
+        "a": "Once a pour passes about 1.5 cubic yards, a ready-mix truck is almost always cheaper than bags, and far faster. A 12x12 slab needs 1.96 cubic yards, so a ready-mix truck is the better buy over mixing 89 80-lb bags by hand."
+      },
+      {
+        "q": "What does the turnkey cost cover for a 12x12 slab?",
+        "a": "The turnkey total adds forming, rebar, and finishing labor per square foot to the ready-mix material cost. For a 12x12 slab at the starting values, the total installed turnkey cost is $970.67."
+      }
+    ]
+  },
+  "concrete-calculator-16x20-slab": {
+    "primary": "how much concrete for a 16x20 slab",
+    "variants": [
+      "concrete calculator 16x20 slab",
+      "16x20 concrete slab cost",
+      "how many bags of concrete for a 16x20 slab"
+    ],
+    "intro": "Use this concrete calculator 16x20 slab to work out how much concrete for a 16x20 slab you need: cubic yards, 80-lb bags, and ready-mix truck cost for a 320 sq ft slab. Enter the thickness and waste allowance to see the full turnkey cost.",
+    "meta": "How much concrete for a 16x20 slab? Cubic yards, 80-lb bags, truck cost, and turnkey cost for 320 sq ft. Free concrete calculator 16x20 slab.",
+    "faq": [
+      {
+        "q": "How much concrete for a 16x20 slab?",
+        "a": "With the calculator starting values of a 4-inch slab and a 10 percent waste allowance, a 16 x 20 slab (320 sq ft) needs 4.35 cubic yards of concrete. That is 196 80-lb premix bags, and the ready-mix truck material cost comes to $717.04."
+      },
+      {
+        "q": "How thick should a 16x20 concrete slab be?",
+        "a": "Use a 4-inch slab for patios and walkways and a 5- to 6-inch slab for driveways or anything carrying heavy vehicles. The calculator starts at 4 inches thick, and you can raise the thickness to see how the cubic yards and cost change."
+      },
+      {
+        "q": "What does the turnkey cost cover for a 16x20 slab?",
+        "a": "The turnkey total adds forming, rebar, and finishing labor per square foot to the ready-mix material cost. For a 16x20 slab at the starting values, the total installed turnkey cost is $2,157.04."
+      }
+    ]
+  },
+  "concrete-calculator-20x20-slab": {
+    "primary": "how much concrete for a 20x20 slab",
+    "variants": [
+      "concrete calculator 20x20 slab",
+      "20x20 concrete slab cost",
+      "how many bags of concrete for a 20x20 slab"
+    ],
+    "intro": "Use this concrete calculator 20x20 slab to work out how much concrete for a 20x20 slab you need: cubic yards, 80-lb bags, and ready-mix truck cost for a 400 sq ft slab. Enter the thickness and waste allowance to see the full turnkey cost.",
+    "meta": "How much concrete for a 20x20 slab? Cubic yards, 80-lb bags, truck cost, and turnkey cost for 400 sq ft. Free concrete calculator 20x20 slab.",
+    "faq": [
+      {
+        "q": "How much concrete for a 20x20 slab?",
+        "a": "With the calculator starting values of a 4-inch slab and a 10 percent waste allowance, a 20 x 20 slab (400 sq ft) needs 5.43 cubic yards of concrete. That is 245 80-lb premix bags, and the ready-mix truck material cost comes to $896.30."
+      },
+      {
+        "q": "Why does the calculator add a waste allowance to a 20x20 slab?",
+        "a": "A 10 percent waste allowance covers spillage, an uneven subgrade, and over-excavation. The 5.43 cubic yards for a 20x20 slab already includes that allowance, so you order enough the first time."
+      },
+      {
+        "q": "What does the turnkey cost cover for a 20x20 slab?",
+        "a": "The turnkey total adds forming, rebar, and finishing labor per square foot to the ready-mix material cost. For a 20x20 slab at the starting values, the total installed turnkey cost is $2,696.30."
+      }
+    ]
+  },
+  "concrete-calculator-24x24-slab": {
+    "primary": "how much concrete for a 24x24 slab",
+    "variants": [
+      "concrete calculator 24x24 slab",
+      "24x24 concrete slab cost",
+      "how many bags of concrete for a 24x24 slab"
+    ],
+    "intro": "Use this concrete calculator 24x24 slab to work out how much concrete for a 24x24 slab you need: cubic yards, 80-lb bags, and ready-mix truck cost for a 576 sq ft slab. Enter the thickness and waste allowance to see the full turnkey cost.",
+    "meta": "How much concrete for a 24x24 slab? Cubic yards, 80-lb bags, truck cost, and turnkey cost for 576 sq ft. Free concrete calculator 24x24 slab.",
+    "faq": [
+      {
+        "q": "How much concrete for a 24x24 slab?",
+        "a": "With the calculator starting values of a 4-inch slab and a 10 percent waste allowance, a 24 x 24 slab (576 sq ft) needs 7.82 cubic yards of concrete. That is 353 80-lb premix bags, and the ready-mix truck material cost comes to $1,290.67."
+      },
+      {
+        "q": "How many 80-lb bags would a 24x24 slab take?",
+        "a": "Each 80-lb premix bag yields about 0.60 cubic feet of concrete, and the bag count is always rounded up because you cannot buy part of a bag. A 24x24 slab at 4 inches thick with a 10 percent waste allowance needs 353 80-lb bags, which is why a ready-mix truck is the practical choice at this size."
+      },
+      {
+        "q": "What does the turnkey cost cover for a 24x24 slab?",
+        "a": "The turnkey total adds forming, rebar, and finishing labor per square foot to the ready-mix material cost. For a 24x24 slab at the starting values, the total installed turnkey cost is $3,882.67."
+      }
+    ]
+  },
+  "concrete-calculator-24x30-slab": {
+    "primary": "how much concrete for a 24x30 slab",
+    "variants": [
+      "concrete calculator 24x30 slab",
+      "24x30 concrete slab cost",
+      "how many bags of concrete for a 24x30 slab"
+    ],
+    "intro": "Use this concrete calculator 24x30 slab to work out how much concrete for a 24x30 slab you need: cubic yards, 80-lb bags, and ready-mix truck cost for a 720 sq ft slab. Enter the thickness and waste allowance to see the full turnkey cost.",
+    "meta": "How much concrete for a 24x30 slab? Cubic yards, 80-lb bags, truck cost, and turnkey cost for 720 sq ft. Free concrete calculator 24x30 slab.",
+    "faq": [
+      {
+        "q": "How much concrete for a 24x30 slab?",
+        "a": "With the calculator starting values of a 4-inch slab and a 10 percent waste allowance, a 24 x 30 slab (720 sq ft) needs 9.78 cubic yards of concrete. That is 440 80-lb premix bags, and the ready-mix truck material cost comes to $1,613.33."
+      },
+      {
+        "q": "How thick should a 24x30 concrete slab be?",
+        "a": "Use a 4-inch slab for patios and walkways and a 5- to 6-inch slab for driveways or anything carrying heavy vehicles. The calculator starts at 4 inches thick, and you can raise the thickness to see how the cubic yards and cost change."
+      },
+      {
+        "q": "What does the turnkey cost cover for a 24x30 slab?",
+        "a": "The turnkey total adds forming, rebar, and finishing labor per square foot to the ready-mix material cost. For a 24x30 slab at the starting values, the total installed turnkey cost is $4,853.33."
+      }
+    ]
+  },
+  "concrete-calculator-30x40-slab": {
+    "primary": "how much concrete for a 30x40 slab",
+    "variants": [
+      "concrete calculator 30x40 slab",
+      "30x40 concrete slab cost",
+      "how many bags of concrete for a 30x40 slab"
+    ],
+    "intro": "Use this concrete calculator 30x40 slab to work out how much concrete for a 30x40 slab you need: cubic yards, 80-lb bags, and ready-mix truck cost for a 1200 sq ft slab. Enter the thickness and waste allowance to see the full turnkey cost.",
+    "meta": "How much concrete for a 30x40 slab? Cubic yards, 80-lb bags, truck cost, and turnkey cost for 1200 sq ft. Free concrete calculator 30x40 slab.",
+    "faq": [
+      {
+        "q": "How much concrete for a 30x40 slab?",
+        "a": "With the calculator starting values of a 4-inch slab and a 10 percent waste allowance, a 30 x 40 slab (1200 sq ft) needs 16.30 cubic yards of concrete. That is 734 80-lb premix bags, and the ready-mix truck material cost comes to $2,688.89."
+      },
+      {
+        "q": "Should I order ready-mix or bags for a 30x40 slab?",
+        "a": "Once a pour passes about 1.5 cubic yards, a ready-mix truck is almost always cheaper than bags, and far faster. A 30x40 slab needs 16.30 cubic yards, so mixing 734 80-lb bags by hand is not practical, and the truck material cost is $2,688.89."
+      },
+      {
+        "q": "Why does the calculator add a waste allowance to a 30x40 slab?",
+        "a": "A 10 percent waste allowance covers spillage, an uneven subgrade, and over-excavation. The 16.30 cubic yards for a 30x40 slab already includes that allowance, so you order enough the first time."
+      }
+    ]
+  },
+  "concrete-calculator-40x60-slab": {
+    "primary": "how much concrete for a 40x60 slab",
+    "variants": [
+      "concrete calculator 40x60 slab",
+      "40x60 concrete slab cost",
+      "how many bags of concrete for a 40x60 slab"
+    ],
+    "intro": "Use this concrete calculator 40x60 slab to work out how much concrete for a 40x60 slab you need: cubic yards, 80-lb bags, and ready-mix truck cost for a 2400 sq ft slab. Enter the thickness and waste allowance to see the full turnkey cost.",
+    "meta": "How much concrete for a 40x60 slab? Cubic yards, 80-lb bags, truck cost, and turnkey cost for 2400 sq ft. Free concrete calculator 40x60 slab.",
+    "faq": [
+      {
+        "q": "How much concrete for a 40x60 slab?",
+        "a": "With the calculator starting values of a 4-inch slab and a 10 percent waste allowance, a 40 x 60 slab (2400 sq ft) needs 32.59 cubic yards of concrete. That is 1467 80-lb premix bags, and the ready-mix truck material cost comes to $5,377.78."
+      },
+      {
+        "q": "How many 80-lb bags would a 40x60 slab take?",
+        "a": "Each 80-lb premix bag yields about 0.60 cubic feet of concrete, and the bag count is always rounded up because you cannot buy part of a bag. A 40x60 slab at 4 inches thick with a 10 percent waste allowance needs 1,467 80-lb bags, so a ready-mix truck is the only practical option at this size."
+      },
+      {
+        "q": "What does the turnkey cost cover for a 40x60 slab?",
+        "a": "The turnkey total adds forming, rebar, and finishing labor per square foot to the ready-mix material cost. For a 40x60 slab at the starting values, the total installed turnkey cost is $16,177.78."
+      }
+    ]
+  },
+  "flooring-tile-calculator": {
+    "primary": "flooring calculator",
+    "variants": [
+      "tile installation cost",
+      "vinyl tile",
+      "tile flooring installation cost",
+      "vinyl tile flooring"
+    ],
+    "intro": "Use this free flooring calculator and tile calculator to work out the net room area, waste allowance, and exact full cartons to buy for flooring or tile. Enter the room size and box coverage to see the material cost and total installed cost with labor.",
+    "meta": "Free flooring calculator: net room area, waste allowance, full cartons to buy, and installed cost. Try the tile calculator now, no sign-up.",
+    "faq": [
+      {
+        "q": "How many boxes of flooring do I need for a room?",
+        "a": "Boxes required equals the room length times width times one plus the waste percent, divided by the square feet per box, always rounded up to whole cartons because flooring is sold by the box. For the starting 18 by 22 foot room with 10 percent waste and 23.6 sq ft per box, that is 19 boxes covering 435.6 sq ft."
+      },
+      {
+        "q": "How much waste should I allow for flooring or tile?",
+        "a": "Use a 10 percent waste factor for a straight lay and 15 percent for herringbone or diagonal tile, where every angled cut leaves a scrap. This flooring calculator starts at 10 percent, and you can raise it for patterned layouts."
+      },
+      {
+        "q": "Is installation labor charged on the room size or the gross area?",
+        "a": "Installation labor is charged on the net room area, not the gross area, since the installer is not laying the waste pieces. The total installed cost is the box material cost plus labor on the net area, which is $2,579.00 for the starting room."
+      },
+      {
+        "q": "How to calculate tile installation cost?",
+        "a": "Enter the room length, room width, cut & pattern waste factor, sq ft coverage per box/carton, price per box of flooring/tile, and installation labor + prep per sq ft, then click Calculate. The calculator shows your boxes / cartons to order, total area + 10% waste, and flooring material cost. Calculate net room sq ft, pattern/cut waste allowance, exact full cartons to purchase, and total material + installation labor cost."
+      },
+      {
+        "q": "How to calculate tile flooring cost?",
+        "a": "Enter the room length, room width, cut & pattern waste factor, sq ft coverage per box/carton, price per box of flooring/tile, and installation labor + prep per sq ft, then click Calculate. The calculator shows your boxes / cartons to order, total area + 10% waste, and flooring material cost. Calculate net room sq ft, pattern/cut waste allowance, exact full cartons to purchase, and total material + installation labor cost."
+      }
+    ]
+  },
+  "roofing-calculator": {
+    "primary": "roofing calculator",
+    "variants": [
+      "roof cost",
+      "roof estimate",
+      "roof shingles",
+      "measurement of roof"
+    ],
+    "intro": "Use this free roofing calculator to turn a house footprint into sloped roof area, roofing squares, and shingle bundles. Enter the footprint, pitch, and waste factor in this roof replacement cost calculator to see the full replacement cost with tear-off and labor.",
+    "meta": "Free roofing calculator: footprint to roofing squares, shingle bundles, and full replacement cost. Try the roof replacement cost calculator, no sign-up.",
+    "faq": [
+      {
+        "q": "How many roofing squares do I need?",
+        "a": "Roofing squares equal the footprint square feet times the roof pitch multiplier times one plus the waste percent, divided by 100, since one roofing square is 100 square feet of roof surface. For the starting 2,000 sq ft footprint at a 6/12 pitch with 12 percent waste, that is 25.0 squares."
+      },
+      {
+        "q": "How many shingle bundles are in a roofing square?",
+        "a": "Shingles are sold by the bundle, with 3 bundles per square, and the bundle count is always rounded up because a half bundle cannot be ordered. The starting 2,000 sq ft roof needs 76 bundles, and the extra covers starter strips and ridge caps."
+      },
+      {
+        "q": "How much waste should I allow for a new roof?",
+        "a": "Use about 10 percent waste for a simple gable roof and 15 percent for a roof with hips, valleys, and dormers, where every cut leaves a scrap. This roofing calculator starts at 12 percent waste, and tear-off, underlayment, flashing, and labor are charged per square."
+      },
+      {
+        "q": "How do I calculate my roof cost?",
+        "a": "Enter the building ground footprint, roof pitch, ridge, hip & valley waste factor, cost per bundle of shingles, and labor, underlayment & tear-off per square, then click Calculate. The calculator shows your total roofing squares, shingle bundles needed, and shingle material cost. Convert house footprint sq ft into sloped roof area, roofing squares (100 sq ft), shingle bundles (3/sq), and full roof replacement cost."
+      },
+      {
+        "q": "How do I calculate my roof shingles?",
+        "a": "Enter the building ground footprint, roof pitch, ridge, hip & valley waste factor, cost per bundle of shingles, and labor, underlayment & tear-off per square, then click Calculate. The calculator shows your total roofing squares, shingle bundles needed, and shingle material cost. Convert house footprint sq ft into sloped roof area, roofing squares (100 sq ft), shingle bundles (3/sq), and full roof replacement cost."
+      },
+      {
+        "q": "How do I calculate my roof area estimator?",
+        "a": "Enter the building ground footprint, roof pitch, ridge, hip & valley waste factor, cost per bundle of shingles, and labor, underlayment & tear-off per square, then click Calculate. The calculator shows your total roofing squares, shingle bundles needed, and shingle material cost. Convert house footprint sq ft into sloped roof area, roofing squares (100 sq ft), shingle bundles (3/sq), and full roof replacement cost."
+      },
+      {
+        "q": "How do I calculate my roof square estimator?",
+        "a": "Enter the building ground footprint, roof pitch, ridge, hip & valley waste factor, cost per bundle of shingles, and labor, underlayment & tear-off per square, then click Calculate. The calculator shows your total roofing squares, shingle bundles needed, and shingle material cost. Convert house footprint sq ft into sloped roof area, roofing squares (100 sq ft), shingle bundles (3/sq), and full roof replacement cost."
+      }
+    ]
+  },
+  "roof-replacement-cost-1500-sq-ft": {
+    "primary": "roof replacement cost for 1500 sq ft house",
+    "variants": [
+      "how much does a new roof cost for a 1500 sq ft house",
+      "roof replacement cost calculator",
+      "roofing squares for 1500 sq ft house"
+    ],
+    "intro": "Use this roof replacement cost calculator to work out the roof replacement cost for 1500 sq ft house: roofing squares, shingle bundles, and full turnkey cost. Enter the pitch and waste factor to see the material and labor cost for your 1500 sq ft roof.",
+    "meta": "Roof replacement cost for 1500 sq ft house: squares, shingle bundles, and turnkey cost. Free roof replacement cost calculator, no sign-up.",
+    "faq": [
+      {
+        "q": "How much does a roof replacement cost for a 1500 sq ft house?",
+        "a": "With the calculator starting values of a 6/12 pitch, 12 percent waste, $42 per bundle, and $260 per square for labor, tear-off, and underlayment, a 1500 sq ft house needs 18.8 roofing squares and 57 shingle bundles. The shingle material cost is $2,394.00 and the total turnkey roof estimate is $7,277.42."
+      },
+      {
+        "q": "What is a roofing square?",
+        "a": "One roofing square is 100 square feet of roof surface. A 1,500 sq ft house at a 6/12 pitch with 12 percent waste works out to 18.8 squares, because the slope stretches the roof surface beyond the flat footprint."
+      },
+      {
+        "q": "How does roof pitch change the cost for a 1500 sq ft house?",
+        "a": "The pitch multiplier turns a flat footprint into sloped area: a 4/12 pitch is 1.054x, a 6/12 pitch is 1.118x, an 8/12 pitch is 1.202x, and a steep 12/12 mansard is 1.414x. A steep roof can have 20 to 40 percent more surface than the footprint it covers, which is the most common reason a roofing estimate comes in low."
+      }
+    ]
+  },
+  "roof-replacement-cost-1800-sq-ft": {
+    "primary": "roof replacement cost for 1800 sq ft house",
+    "variants": [
+      "how much does a new roof cost for a 1800 sq ft house",
+      "roof replacement cost calculator",
+      "roofing squares for 1800 sq ft house"
+    ],
+    "intro": "Use this roof replacement cost calculator to work out the roof replacement cost for 1800 sq ft house: roofing squares, shingle bundles, and full turnkey cost. Enter the pitch and waste factor to see the material and labor cost for your 1800 sq ft roof.",
+    "meta": "Roof replacement cost for 1800 sq ft house: squares, shingle bundles, and turnkey cost. Free roof replacement cost calculator, no sign-up.",
+    "faq": [
+      {
+        "q": "How much does a roof replacement cost for a 1800 sq ft house?",
+        "a": "With the calculator starting values of a 6/12 pitch, 12 percent waste, $42 per bundle, and $260 per square for labor, tear-off, and underlayment, a 1800 sq ft house needs 22.5 roofing squares and 68 shingle bundles. The shingle material cost is $2,856.00 and the total turnkey roof estimate is $8,716.11."
+      },
+      {
+        "q": "How many shingle bundles does an 1800 sq ft roof need?",
+        "a": "Shingles are sold by the bundle, with 3 bundles per square, and the bundle count is always rounded up because a half bundle cannot be ordered. A 1,800 sq ft house at a 6/12 pitch with 12 percent waste needs 22.5 squares, which is 68 bundles."
+      },
+      {
+        "q": "Should I include the roof overhangs in an 1800 sq ft roof estimate?",
+        "a": "Yes, include the roof overhangs in the footprint, roughly 100 to 150 extra square feet. Leaving them out understates the roof area, and the calculator lets you enter the full footprint including overhangs."
+      }
+    ]
+  },
+  "roof-replacement-cost-2200-sq-ft": {
+    "primary": "roof replacement cost for 2200 sq ft house",
+    "variants": [
+      "how much does a new roof cost for a 2200 sq ft house",
+      "roof replacement cost calculator",
+      "roofing squares for 2200 sq ft house"
+    ],
+    "intro": "Use this roof replacement cost calculator to work out the roof replacement cost for 2200 sq ft house: roofing squares, shingle bundles, and full turnkey cost. Enter the pitch and waste factor to see the material and labor cost for your 2200 sq ft roof.",
+    "meta": "Roof replacement cost for 2200 sq ft house: squares, shingle bundles, and turnkey cost. Free roof replacement cost calculator, no sign-up.",
+    "faq": [
+      {
+        "q": "How much does a roof replacement cost for a 2200 sq ft house?",
+        "a": "With the calculator starting values of a 6/12 pitch, 12 percent waste, $42 per bundle, and $260 per square for labor, tear-off, and underlayment, a 2200 sq ft house needs 27.5 roofing squares and 83 shingle bundles. The shingle material cost is $3,486.00 and the total turnkey roof estimate is $10,648.36."
+      },
+      {
+        "q": "What is a roofing square?",
+        "a": "One roofing square is 100 square feet of roof surface. A 2,200 sq ft house at a 6/12 pitch with 12 percent waste works out to 27.5 squares, because the slope stretches the roof surface beyond the flat footprint."
+      },
+      {
+        "q": "How much waste should I allow for a 2200 sq ft roof?",
+        "a": "Use about 10 percent waste for a simple gable roof and 15 percent for a roof with hips, valleys, and dormers, where every cut leaves a scrap. The calculator starts at 12 percent waste for a 2,200 sq ft house."
+      }
+    ]
+  },
+  "roof-replacement-cost-2800-sq-ft": {
+    "primary": "roof replacement cost for 2800 sq ft house",
+    "variants": [
+      "how much does a new roof cost for a 2800 sq ft house",
+      "roof replacement cost calculator",
+      "roofing squares for 2800 sq ft house"
+    ],
+    "intro": "Use this roof replacement cost calculator to work out the roof replacement cost for 2800 sq ft house: roofing squares, shingle bundles, and full turnkey cost. Enter the pitch and waste factor to see the material and labor cost for your 2800 sq ft roof.",
+    "meta": "Roof replacement cost for 2800 sq ft house: squares, shingle bundles, and turnkey cost. Free roof replacement cost calculator, no sign-up.",
+    "faq": [
+      {
+        "q": "How much does a roof replacement cost for a 2800 sq ft house?",
+        "a": "With the calculator starting values of a 6/12 pitch, 12 percent waste, $42 per bundle, and $260 per square for labor, tear-off, and underlayment, a 2800 sq ft house needs 35.1 roofing squares and 106 shingle bundles. The shingle material cost is $4,452.00 and the total turnkey roof estimate is $13,567.72."
+      },
+      {
+        "q": "How does roof pitch change the cost for a 2800 sq ft house?",
+        "a": "The pitch multiplier turns a flat footprint into sloped area: a 4/12 pitch is 1.054x, a 6/12 pitch is 1.118x, an 8/12 pitch is 1.202x, and a steep 12/12 mansard is 1.414x. A steep roof can have 20 to 40 percent more surface than the footprint it covers, which is the most common reason a roofing estimate comes in low."
+      },
+      {
+        "q": "How many shingle bundles does a 2800 sq ft roof need?",
+        "a": "Shingles are sold by the bundle, with 3 bundles per square, and the bundle count is always rounded up because a half bundle cannot be ordered. A 2,800 sq ft house at a 6/12 pitch with 12 percent waste needs 35.1 squares, which is 106 bundles."
+      }
+    ]
+  },
+  "roof-replacement-cost-3500-sq-ft": {
+    "primary": "roof replacement cost for 3500 sq ft house",
+    "variants": [
+      "how much does a new roof cost for a 3500 sq ft house",
+      "roof replacement cost calculator",
+      "roofing squares for 3500 sq ft house"
+    ],
+    "intro": "Use this roof replacement cost calculator to work out the roof replacement cost for 3500 sq ft house: roofing squares, shingle bundles, and full turnkey cost. Enter the pitch and waste factor to see the material and labor cost for your 3500 sq ft roof.",
+    "meta": "Roof replacement cost for 3500 sq ft house: squares, shingle bundles, and turnkey cost. Free roof replacement cost calculator, no sign-up.",
+    "faq": [
+      {
+        "q": "How much does a roof replacement cost for a 3500 sq ft house?",
+        "a": "With the calculator starting values of a 6/12 pitch, 12 percent waste, $42 per bundle, and $260 per square for labor, tear-off, and underlayment, a 3500 sq ft house needs 43.8 roofing squares and 132 shingle bundles. The shingle material cost is $5,544.00 and the total turnkey roof estimate is $16,938.66."
+      },
+      {
+        "q": "What is a roofing square?",
+        "a": "One roofing square is 100 square feet of roof surface. A 3,500 sq ft house at a 6/12 pitch with 12 percent waste works out to 43.8 squares, because the slope stretches the roof surface beyond the flat footprint."
+      },
+      {
+        "q": "How much waste should I allow for a 3500 sq ft roof?",
+        "a": "Use about 10 percent waste for a simple gable roof and 15 percent for a roof with hips, valleys, and dormers, where every cut leaves a scrap. The calculator starts at 12 percent waste for a 3,500 sq ft house."
+      }
+    ]
+  },
+  "self-employment-tax-calculator": {
+    "primary": "self employment tax calculator",
+    "variants": [
+      "self employed payroll tax",
+      "tax percentage for self employed",
+      "self employed tax refund",
+      "self employment net earnings"
+    ],
+    "intro": "Use this free self employment tax calculator to work out your Schedule C net profit, 15.3 percent SE tax, QBI deduction, and quarterly payments. Enter your 1099 income, write-offs, and state rate in this quarterly estimated tax calculator to see what to set aside.",
+    "meta": "Free 1099 self-employment tax calculator: self employed payroll tax — Work out your Schedule C profit, 15.3% self-employment tax, QBI deduction. No sign-up.",
+    "faq": [
+      {
+        "q": "How is self-employment tax calculated?",
+        "a": "This self employment tax calculator works out self-employment tax as 15.3 percent of 92.35 percent of your Schedule C net profit: 12.4 percent Social Security on the first $184,500 plus 2.9 percent Medicare on all of it. Half of the self-employment tax is deductible, and the 20 percent qualified business income (QBI) deduction applies to what is left after that deduction."
+      },
+      {
+        "q": "How do I work out my quarterly estimated tax payments?",
+        "a": "Federal income tax is worked out on the remaining taxable income, after the standard deduction and the QBI deduction, using the 2026 progressive brackets, then state tax is added at the rate you enter and any credits or withholding come off the total. Divide the total by four and you have each quarterly 1040-ES payment."
+      },
+      {
+        "q": "How much should I set aside from each 1099 payment?",
+        "a": "The practical move is to set aside the effective tax rate shown, roughly a quarter of net profit for many freelancers, from every invoice into a separate savings account, so the quarterly payments never catch you short. Track write-offs all year, since every deductible dollar lowers both the self-employment tax and the income tax."
+      },
+      {
+        "q": "How do I calculate my take home self employed?",
+        "a": "Enter the annual gross 1099 / self-employed revenue, schedule c business write-offs, filing status standard deduction, state income tax rate, and estimated tax credits / withholding paid, then click Calculate. The calculator shows your quarterly IRS + state est., net take-home profit, and self-employment fica (15.3%). Your Schedule C net profit is gross 1099 revenue minus business write-offs — equipment, software, home office, mileage, and marketing."
+      },
+      {
+        "q": "How do I calculate my self employed annual income?",
+        "a": "Enter the annual gross 1099 / self-employed revenue, schedule c business write-offs, filing status standard deduction, state income tax rate, and estimated tax credits / withholding paid, then click Calculate. The calculator shows your quarterly IRS + state est., net take-home profit, and self-employment fica (15.3%). Half of the self-employment tax is deductible, and the 20% qualified business income (QBI) deduction under Section 199A applies to what is left after that deduction."
+      }
+    ]
+  },
+  "1099-self-employment-tax-on-40k": {
+    "primary": "1099 self employment tax on 40000",
+    "variants": [
+      "how much tax on 40000 1099 income",
+      "1099 tax calculator 40000",
+      "self employment tax on 40000"
+    ],
+    "intro": "Use this 1099 tax calculator 40000 to work out the 1099 self employment tax on 40000: Schedule C profit, 15.3 percent SE tax, QBI deduction, and quarterly 1040-ES payment. Enter your write-offs and state rate to see exactly what you owe on $40,000 of 1099 income.",
+    "meta": "1099 self employment tax on 40000: Schedule C profit, 15.3 percent SE tax, QBI deduction, and quarterly payment. Free 1099 tax calculator 40000.",
+    "faq": [
+      {
+        "q": "How much is the self-employment tax on $40,000 of 1099 income?",
+        "a": "With $4,800 of write-offs, the single $16,100 standard deduction, and a 4.5 percent state rate, the calculator shows $4,973.60 in self-employment tax and a $6,542.64 QBI deduction on $40,000 of 1099 income. The quarterly IRS plus state payment is $1,863.19, and the net take-home profit is $27,747.25."
+      },
+      {
+        "q": "What is the QBI deduction on $40,000 of 1099 income?",
+        "a": "The 20 percent qualified business income (QBI) deduction under Section 199A applies to what is left after half of the self-employment tax is deducted. On $40,000 of 1099 income with $4,800 of write-offs, the QBI deduction is $6,542.64."
+      },
+      {
+        "q": "What standard deduction can I use on $40,000 of 1099 income?",
+        "a": "Federal income tax is worked out after the standard deduction and the QBI deduction. The calculator offers $16,100 for single filers, $32,200 for married filing jointly, and $24,150 for head of household."
+      }
+    ]
+  },
+  "1099-self-employment-tax-on-50k": {
+    "primary": "1099 self employment tax on 50000",
+    "variants": [
+      "how much tax on 50000 1099 income",
+      "1099 tax calculator 50000",
+      "self employment tax on 50000"
+    ],
+    "intro": "Use this 1099 tax calculator 50000 to work out the 1099 self employment tax on 50000: Schedule C profit, 15.3 percent SE tax, QBI deduction, and quarterly 1040-ES payment. Enter your write-offs and state rate to see exactly what you owe on $50,000 of 1099 income.",
+    "meta": "1099 self employment tax on 50000: Schedule C profit, 15.3 percent SE tax, QBI deduction, and quarterly payment. Free 1099 tax calculator 50000.",
+    "faq": [
+      {
+        "q": "How much is the self-employment tax on $50,000 of 1099 income?",
+        "a": "With $6,000 of write-offs, the single $16,100 standard deduction, and a 4.5 percent state rate, the calculator shows $6,217.00 in self-employment tax and a $8,178.30 QBI deduction on $50,000 of 1099 income. The quarterly IRS plus state payment is $2,450.68, and the net take-home profit is $34,197.30."
+      },
+      {
+        "q": "How is the 15.3 percent self-employment tax worked out on $50,000?",
+        "a": "Self-employment tax is 15.3 percent of 92.35 percent of your Schedule C net profit: 12.4 percent Social Security on the first $184,500 plus 2.9 percent Medicare on all of it. On $50,000 of 1099 income with $6,000 of write-offs, that comes to $6,217.00."
+      },
+      {
+        "q": "How much should I set aside from $50,000 of 1099 income?",
+        "a": "The practical move is to set aside the effective tax rate shown, roughly a quarter of net profit for many freelancers, from every invoice into a separate savings account, so the quarterly payments never catch you short."
+      }
+    ]
+  },
+  "1099-self-employment-tax-on-60k": {
+    "primary": "1099 self employment tax on 60000",
+    "variants": [
+      "how much tax on 60000 1099 income",
+      "1099 tax calculator 60000",
+      "self employment tax on 60000"
+    ],
+    "intro": "Use this 1099 tax calculator 60000 to work out the 1099 self employment tax on 60000: Schedule C profit, 15.3 percent SE tax, QBI deduction, and quarterly 1040-ES payment. Enter your write-offs and state rate to see exactly what you owe on $60,000 of 1099 income.",
+    "meta": "1099 self employment tax on 60000: Schedule C profit, 15.3 percent SE tax, QBI deduction, and quarterly payment. Free 1099 tax calculator 60000.",
+    "faq": [
+      {
+        "q": "How much is the self-employment tax on $60,000 of 1099 income?",
+        "a": "With $7,200 of write-offs, the single $16,100 standard deduction, and a 4.5 percent state rate, the calculator shows $7,460.40 in self-employment tax and a $9,813.96 QBI deduction on $60,000 of 1099 income. The quarterly IRS plus state payment is $3,049.81, and the net take-home profit is $40,600.76."
+      },
+      {
+        "q": "What is the QBI deduction on $60,000 of 1099 income?",
+        "a": "The 20 percent qualified business income (QBI) deduction under Section 199A applies to what is left after half of the self-employment tax is deducted. On $60,000 of 1099 income with $7,200 of write-offs, the QBI deduction is $9,813.96."
+      },
+      {
+        "q": "Do business write-offs lower my self-employment tax on $60,000?",
+        "a": "Yes. Your Schedule C net profit is gross 1099 revenue minus business write-offs, such as equipment, software, home office, mileage, and marketing. Every deductible dollar lowers both the self-employment tax and the income tax."
+      }
+    ]
+  },
+  "1099-self-employment-tax-on-75k": {
+    "primary": "1099 self employment tax on 75000",
+    "variants": [
+      "how much tax on 75000 1099 income",
+      "1099 tax calculator 75000",
+      "self employment tax on 75000"
+    ],
+    "intro": "Use this 1099 tax calculator 75000 to work out the 1099 self employment tax on 75000: Schedule C profit, 15.3 percent SE tax, QBI deduction, and quarterly 1040-ES payment. Enter your write-offs and state rate to see exactly what you owe on $75,000 of 1099 income.",
+    "meta": "1099 self employment tax on 75000: Schedule C profit, 15.3 percent SE tax, QBI deduction, and quarterly payment. Free 1099 tax calculator 75000.",
+    "faq": [
+      {
+        "q": "How much is the self-employment tax on $75,000 of 1099 income?",
+        "a": "With $9,000 of write-offs, the single $16,100 standard deduction, and a 4.5 percent state rate, the calculator shows $9,325.50 in self-employment tax and a $12,267.45 QBI deduction on $75,000 of 1099 income. The quarterly IRS plus state payment is $3,948.51, and the net take-home profit is $50,205.94."
+      },
+      {
+        "q": "How is the 15.3 percent self-employment tax worked out on $75,000?",
+        "a": "Self-employment tax is 15.3 percent of 92.35 percent of your Schedule C net profit: 12.4 percent Social Security on the first $184,500 plus 2.9 percent Medicare on all of it. On $75,000 of 1099 income with $9,000 of write-offs, that comes to $9,325.50."
+      },
+      {
+        "q": "What standard deduction can I use on $75,000 of 1099 income?",
+        "a": "Federal income tax is worked out after the standard deduction and the QBI deduction. The calculator offers $16,100 for single filers, $32,200 for married filing jointly, and $24,150 for head of household."
+      }
+    ]
+  },
+  "1099-self-employment-tax-on-90k": {
+    "primary": "1099 self employment tax on 90000",
+    "variants": [
+      "how much tax on 90000 1099 income",
+      "1099 tax calculator 90000",
+      "self employment tax on 90000"
+    ],
+    "intro": "Use this 1099 tax calculator 90000 to work out the 1099 self employment tax on 90000: Schedule C profit, 15.3 percent SE tax, QBI deduction, and quarterly 1040-ES payment. Enter your write-offs and state rate to see exactly what you owe on $90,000 of 1099 income.",
+    "meta": "1099 self employment tax on 90000: Schedule C profit, 15.3 percent SE tax, QBI deduction, and quarterly payment. Free 1099 tax calculator 90000.",
+    "faq": [
+      {
+        "q": "How much is the self-employment tax on $90,000 of 1099 income?",
+        "a": "With $10,800 of write-offs, the single $16,100 standard deduction, and a 4.5 percent state rate, the calculator shows $11,190.60 in self-employment tax and a $14,720.94 QBI deduction on $90,000 of 1099 income. The quarterly IRS plus state payment is $4,847.22, and the net take-home profit is $59,811.13."
+      },
+      {
+        "q": "What is the QBI deduction on $90,000 of 1099 income?",
+        "a": "The 20 percent qualified business income (QBI) deduction under Section 199A applies to what is left after half of the self-employment tax is deducted. On $90,000 of 1099 income with $10,800 of write-offs, the QBI deduction is $14,720.94."
+      },
+      {
+        "q": "How are my quarterly payments worked out on $90,000 of 1099 income?",
+        "a": "Federal income tax is worked out on taxable income after the standard deduction and the QBI deduction, using the 2026 progressive brackets, then state tax is added at the rate you enter and any credits or withholding come off the total. Divide the total by four and you have each quarterly 1040-ES payment, which is $4,847.22 here."
+      }
+    ]
+  },
+  "1099-self-employment-tax-on-110k": {
+    "primary": "1099 self employment tax on 110000",
+    "variants": [
+      "how much tax on 110000 1099 income",
+      "1099 tax calculator 110000",
+      "self employment tax on 110000"
+    ],
+    "intro": "Use this 1099 tax calculator 110000 to work out the 1099 self employment tax on 110000: Schedule C profit, 15.3 percent SE tax, QBI deduction, and quarterly 1040-ES payment. Enter your write-offs and state rate to see exactly what you owe on $110,000 of 1099 income.",
+    "meta": "1099 self employment tax on 110000: Schedule C profit, 15.3 percent SE tax, QBI deduction, and quarterly payment. Free 1099 tax calculator 110000.",
+    "faq": [
+      {
+        "q": "How much is the self-employment tax on $110,000 of 1099 income?",
+        "a": "With $13,200 of write-offs, the single $16,100 standard deduction, and a 4.5 percent state rate, the calculator shows $13,677.40 in self-employment tax and a $17,992.26 QBI deduction on $110,000 of 1099 income. The quarterly IRS plus state payment is $6,182.21, and the net take-home profit is $72,071.15."
+      },
+      {
+        "q": "How is the 15.3 percent self-employment tax worked out on $110,000?",
+        "a": "Self-employment tax is 15.3 percent of 92.35 percent of your Schedule C net profit: 12.4 percent Social Security on the first $184,500 plus 2.9 percent Medicare on all of it. On $110,000 of 1099 income with $13,200 of write-offs, that comes to $13,677.40."
+      },
+      {
+        "q": "Do business write-offs lower my self-employment tax on $110,000?",
+        "a": "Yes. Your Schedule C net profit is gross 1099 revenue minus business write-offs, such as equipment, software, home office, mileage, and marketing. Every deductible dollar lowers both the self-employment tax and the income tax."
+      }
+    ]
+  },
+  "1099-self-employment-tax-on-140k": {
+    "primary": "1099 self employment tax on 140000",
+    "variants": [
+      "how much tax on 140000 1099 income",
+      "1099 tax calculator 140000",
+      "self employment tax on 140000"
+    ],
+    "intro": "Use this 1099 tax calculator 140000 to work out the 1099 self employment tax on 140000: Schedule C profit, 15.3 percent SE tax, QBI deduction, and quarterly 1040-ES payment. Enter your write-offs and state rate to see exactly what you owe on $140,000 of 1099 income.",
+    "meta": "1099 self employment tax on 140000: Schedule C profit, 15.3 percent SE tax, QBI deduction, and quarterly payment. Free 1099 tax calculator 140000.",
+    "faq": [
+      {
+        "q": "How much is the self-employment tax on $140,000 of 1099 income?",
+        "a": "With $16,800 of write-offs, the single $16,100 standard deduction, and a 4.5 percent state rate, the calculator shows $17,407.61 in self-employment tax and a $22,899.24 QBI deduction on $140,000 of 1099 income. The quarterly IRS plus state payment is $8,470.32, and the net take-home profit is $89,318.73."
+      },
+      {
+        "q": "What is the QBI deduction on $140,000 of 1099 income?",
+        "a": "The 20 percent qualified business income (QBI) deduction under Section 199A applies to what is left after half of the self-employment tax is deducted. On $140,000 of 1099 income with $16,800 of write-offs, the QBI deduction is $22,899.24."
+      },
+      {
+        "q": "How much should I set aside from $140,000 of 1099 income?",
+        "a": "The practical move is to set aside the effective tax rate shown, roughly a quarter of net profit for many freelancers, from every invoice into a separate savings account, so the quarterly payments never catch you short."
+      }
+    ]
+  },
+  "1099-self-employment-tax-on-200k": {
+    "primary": "1099 self employment tax on 200000",
+    "variants": [
+      "how much tax on 200000 1099 income",
+      "1099 tax calculator 200000",
+      "self employment tax on 200000"
+    ],
+    "intro": "Use this 1099 tax calculator 200000 to work out the 1099 self employment tax on 200000: Schedule C profit, 15.3 percent SE tax, QBI deduction, and quarterly 1040-ES payment. Enter your write-offs and state rate to see exactly what you owe on $200,000 of 1099 income.",
+    "meta": "1099 self employment tax on 200000: Schedule C profit, 15.3 percent SE tax, QBI deduction, and quarterly payment. Free 1099 tax calculator 200000.",
+    "faq": [
+      {
+        "q": "How much is the self-employment tax on $200,000 of 1099 income?",
+        "a": "With $24,000 of write-offs, the single $16,100 standard deduction, and a 4.5 percent state rate, the calculator shows $24,868.01 in self-employment tax and a $32,713.20 QBI deduction on $200,000 of 1099 income. The quarterly IRS plus state payment is $12,954.29, and the net take-home profit is $124,182.85."
+      },
+      {
+        "q": "How is the 15.3 percent self-employment tax worked out on $200,000?",
+        "a": "Self-employment tax is 15.3 percent of 92.35 percent of your Schedule C net profit: 12.4 percent Social Security on the first $184,500 plus 2.9 percent Medicare on all of it. On $200,000 of 1099 income with $24,000 of write-offs, that comes to $24,868.01."
+      },
+      {
+        "q": "What standard deduction can I use on $200,000 of 1099 income?",
+        "a": "Federal income tax is worked out after the standard deduction and the QBI deduction. The calculator offers $16,100 for single filers, $32,200 for married filing jointly, and $24,150 for head of household."
+      }
+    ]
+  },
+  "1099-vs-w2-calculator": {
+    "primary": "1099 vs w2 calculator",
+    "variants": [
+      "convert 1099 rate to w2",
+      "1099 rate vs w2 rate",
+      "1099 to w2 conversion",
+      "1099 to w2 rate conversion"
+    ],
+    "intro": "Use this free 1099 vs W2 calculator to compare a W-2 salary package against a 1099 hourly rate on the same footing. Enter the salary, benefits, 401(k) match, and time off to see which side wins and the break-even rate from this 1099 vs W2 pay calculator.",
+    "meta": "Free 1099 vs W2 calculator: compare a W-2 salary, benefits, and 401(k) match against a 1099 hourly rate. Try the 1099 vs W2 pay calculator.",
+    "faq": [
+      {
+        "q": "How do you compare a 1099 rate to a W-2 salary fairly?",
+        "a": "A W-2 salary is not just the paycheck: the employer pays half of FICA (7.65 percent), plus health benefits and a 401(k) match, and pays you for days off, while a 1099 rate includes none of that. This 1099 vs W2 calculator puts both sides on the same footing by counting benefits, the match, and paid time off on the W-2 side and expenses, self-employment tax, and the QBI deduction on the 1099 side."
+      },
+      {
+        "q": "How many billable days does a 1099 contractor have in a year?",
+        "a": "Billable days are 260 working days minus your PTO days, floored at 180, at 8 hours a day, so a $75 per hour rate at 240 billable days is $144,000 gross, before any of the costs of working for yourself."
+      },
+      {
+        "q": "What 1099 hourly rate breaks even with a $110,000 W-2 salary?",
+        "a": "With $8,400 of benefits, a 4 percent 401(k) match, 20 days off, and a $75 per hour 1099 rate with $9,000 of expenses, the 1099 side is worth $99,152.60 a year against $95,305.00 for the W-2 side, a difference of $3,847.60. The break-even 1099 rate is $69.08 per hour, and as a rule of thumb a 1099 rate needs to be roughly 30 to 40 percent above the equivalent W-2 hourly rate to come out even."
+      }
+    ]
+  },
+  "capital-gains-tax-calculator": {
+    "primary": "capital gains tax calculator",
+    "variants": [
+      "property gains tax",
+      "capital gains",
+      "long term capital gains tax percentage",
+      "long term property gain tax"
+    ],
+    "intro": "Use this free capital gains tax calculator to compare short term vs long term capital gains tax on stocks, crypto, or real estate. Enter the purchase price, sale price, holding period, and state rate to see your tax and what holding over a year saves you.",
+    "meta": "Free capital gains tax calculator: property gains tax — Compare short-term vs long-term capital gains tax on a sale — and see what holding over. No sign-up.",
+    "faq": [
+      {
+        "q": "What is the difference between short-term and long-term capital gains tax?",
+        "a": "Held more than a year, a gain is long-term and taxed at 0 percent, 15 percent, or 20 percent depending on total income: 0 percent up to $49,450, 15 percent up to $545,500, and 20 percent above that. Held a year or less, it is a short-term gain taxed at ordinary income rates of 10, 12, 22, 24, 32, 35, or 37 percent."
+      },
+      {
+        "q": "How much tax would I pay on a $50,000 long-term gain?",
+        "a": "Your taxable gain is the sale price minus your cost basis. A $50,000 long-term gain at 15 percent federal plus 5 percent state costs $10,000 in tax, while the same gain held short-term at a 24 percent rate would cost $14,500, including state. This capital gains tax calculator shows $10,000 in total tax and $65,000 in net proceeds for its starting example."
+      },
+      {
+        "q": "What is the 3.8 percent NIIT on capital gains?",
+        "a": "A 3.8 percent net investment income tax (NIIT) applies on top of the federal rate when total income passes $200,000, and your state taxes the gain at the rate you enter, since states do not give a long-term discount."
+      },
+      {
+        "q": "How do I calculate my capital gain and loss?",
+        "a": "Enter the original purchase price + cost basis, gross sale proceeds, holding period, other annual taxable income, and state capital gains tax rate, then click Calculate. The calculator shows your total capital gains tax, net cash proceeds after tax, and total taxable capital gain. Tax-loss harvesting, selling losers to offset gains, is the other lever worth using before year-end."
+      },
+      {
+        "q": "How do I calculate my capital gains tax rate by income?",
+        "a": "Enter the original purchase price + cost basis, gross sale proceeds, holding period, other annual taxable income, and state capital gains tax rate, then click Calculate. The calculator shows your total capital gains tax, net cash proceeds after tax, and total taxable capital gain. How long you held the asset decides the federal rate."
+      }
+    ]
+  },
+  "llc-vs-scorp-tax-calculator": {
+    "primary": "llc vs s corp tax calculator",
+    "variants": [
+      "s corp tax savings calculator",
+      "llc vs s corp calculator",
+      "how much does an s corp save in taxes",
+      "s corp vs llc self employment tax"
+    ],
+    "intro": "Use this free LLC vs S Corp tax calculator to see how much 15.3 percent FICA tax you save by splitting profit into a reasonable salary and K-1 distributions. Enter your profit, salary, and admin costs in this S Corp tax savings calculator to see your net annual savings.",
+    "meta": "Free LLC vs S Corp tax calculator: see your annual FICA savings from an S-Corp election. Try the S Corp tax savings calculator.",
+    "faq": [
+      {
+        "q": "How does an S-Corp save on self-employment tax?",
+        "a": "This LLC vs S Corp tax calculator starts from the sole-proprietor baseline: as a sole proprietor or single-member LLC, you pay 15.3 percent self-employment tax on 92.35 percent of your entire net profit. With an S-Corp election, FICA applies to your reasonable W-2 salary alone, and the rest of the profit comes out as a K-1 distribution, which is exempt from self-employment tax entirely."
+      },
+      {
+        "q": "When does an S-Corp start paying off?",
+        "a": "S-Corps usually only pay off once net profit is above roughly $65,000 a year, since below that the payroll and filing costs eat the saving. On $140,000 of profit with a $60,000 salary, the FICA saving is about $10,601, leaving about $8,801 a year after costs."
+      },
+      {
+        "q": "What is a reasonable S-Corp salary?",
+        "a": "The IRS requires market-rate pay for the work you do, usually around 40 to 50 percent of net profit. Paying yourself an unreasonably low salary to dodge FICA is the fastest way to attract an IRS audit, so keep it in line with what someone else would be paid for the same job."
+      }
+    ]
+  },
+  "llc-vs-scorp-tax-on-80k-profit": {
+    "primary": "llc vs s corp tax on $80,000 profit",
+    "variants": [
+      "s corp savings on $80,000 profit",
+      "llc vs s corp $80,000 profit",
+      "how much tax does an s corp save on $80,000"
+    ],
+    "intro": "Use this LLC vs S Corp tax on $80,000 profit calculator to see the S Corp savings on $80,000 profit: FICA tax, K-1 distribution, and net annual savings. Enter a reasonable salary and admin costs to see your K-1 distribution and net annual savings.",
+    "meta": "LLC vs S Corp tax on $80,000 profit: FICA savings, K-1 distribution, and net annual savings. See the S Corp savings on $80,000 profit.",
+    "faq": [
+      {
+        "q": "How much does an S-Corp save on $80,000 of business profit?",
+        "a": "For LLC vs S Corp tax on $80,000 profit, with a $33,600 reasonable salary and $1,800 a year in payroll and tax return costs, the calculator shows $4,362.84 a year in net S-Corp savings on $80,000 of profit. The K-1 distribution is $44,600.00, the sole prop or LLC self-employment tax is $11,303.64, and the S-Corp payroll FICA tax is $5,140.80."
+      },
+      {
+        "q": "Is $80,000 of profit enough for an S-Corp to pay off?",
+        "a": "S-Corps usually only pay off once net profit is above roughly $65,000 a year, since below that the payroll and filing costs eat the saving. At $80,000 of profit, the calculator shows $4,362.84 a year in net savings after the $1,800 payroll and filing cost."
+      },
+      {
+        "q": "What is a reasonable S-Corp salary on $80,000 of profit?",
+        "a": "The IRS requires market-rate pay for the work you do, usually around 40 to 50 percent of net profit. The calculator starts with a $33,600 salary on $80,000 of profit, which is 42 percent, and the rest comes out as a K-1 distribution exempt from self-employment tax."
+      }
+    ]
+  },
+  "llc-vs-scorp-tax-on-100k-profit": {
+    "primary": "llc vs s corp tax on $100,000 profit",
+    "variants": [
+      "s corp savings on $100,000 profit",
+      "llc vs s corp $100,000 profit",
+      "how much tax does an s corp save on $100,000"
+    ],
+    "intro": "Use this LLC vs S Corp tax on $100,000 profit calculator to see the S Corp savings on $100,000 profit: FICA tax, K-1 distribution, and net annual savings. Enter a reasonable salary and admin costs to see your K-1 distribution and net annual savings.",
+    "meta": "LLC vs S Corp tax on $100,000 profit: FICA savings, K-1 distribution, and net annual savings. See the S Corp savings on $100,000 profit.",
+    "faq": [
+      {
+        "q": "How much does an S-Corp save on $100,000 of business profit?",
+        "a": "For LLC vs S Corp tax on $100,000 profit, with a $42,000 reasonable salary and $1,800 a year in payroll and tax return costs, the calculator shows $5,903.55 a year in net S-Corp savings on $100,000 of profit. The K-1 distribution is $56,200.00, the sole prop or LLC self-employment tax is $14,129.55, and the S-Corp payroll FICA tax is $6,426.00."
+      },
+      {
+        "q": "How does the K-1 distribution save tax on $100,000 of profit?",
+        "a": "With an S-Corp election, FICA applies to your reasonable W-2 salary alone, and the rest of the profit comes out as a K-1 distribution, which is exempt from self-employment tax entirely. On $100,000 of profit with a $42,000 salary, the K-1 distribution is $56,200.00."
+      },
+      {
+        "q": "What does running an S-Corp cost each year?",
+        "a": "The saving is the FICA tax on the distribution minus the cost of running the S-Corp: payroll software and the 1120-S tax return, typically around $1,800 a year. On $100,000 of profit, that cost leaves $5,903.55 a year in net savings."
+      }
+    ]
+  },
+  "llc-vs-scorp-tax-on-120k-profit": {
+    "primary": "llc vs s corp tax on $120,000 profit",
+    "variants": [
+      "s corp savings on $120,000 profit",
+      "llc vs s corp $120,000 profit",
+      "how much tax does an s corp save on $120,000"
+    ],
+    "intro": "Use this LLC vs S Corp tax on $120,000 profit calculator to see the S Corp savings on $120,000 profit: FICA tax, K-1 distribution, and net annual savings. Enter a reasonable salary and admin costs to see your K-1 distribution and net annual savings.",
+    "meta": "LLC vs S Corp tax on $120,000 profit: FICA savings, K-1 distribution, and net annual savings. See the S Corp savings on $120,000 profit.",
+    "faq": [
+      {
+        "q": "How much does an S-Corp save on $120,000 of business profit?",
+        "a": "For LLC vs S Corp tax on $120,000 profit, with a $50,400 reasonable salary and $1,800 a year in payroll and tax return costs, the calculator shows $7,444.26 a year in net S-Corp savings on $120,000 of profit. The K-1 distribution is $67,800.00, the sole prop or LLC self-employment tax is $16,955.46, and the S-Corp payroll FICA tax is $7,711.20."
+      },
+      {
+        "q": "What is a reasonable S-Corp salary on $120,000 of profit?",
+        "a": "The IRS requires market-rate pay for the work you do, usually around 40 to 50 percent of net profit. The calculator starts with a $50,400 salary on $120,000 of profit, which is 42 percent, and the rest comes out as a K-1 distribution exempt from self-employment tax."
+      },
+      {
+        "q": "Does income tax change with an S-Corp election on $120,000 of profit?",
+        "a": "No, income tax itself is the same either way, because an S-Corp is still a pass-through. The calculator estimates it at your effective rate on 80 percent of profit, reflecting the 20 percent QBI deduction, so only the FICA tax changes."
+      }
+    ]
+  },
+  "llc-vs-scorp-tax-on-150k-profit": {
+    "primary": "llc vs s corp tax on $150,000 profit",
+    "variants": [
+      "s corp savings on $150,000 profit",
+      "llc vs s corp $150,000 profit",
+      "how much tax does an s corp save on $150,000"
+    ],
+    "intro": "Use this LLC vs S Corp tax on $150,000 profit calculator to see the S Corp savings on $150,000 profit: FICA tax, K-1 distribution, and net annual savings. Enter a reasonable salary and admin costs to see your K-1 distribution and net annual savings.",
+    "meta": "LLC vs S Corp tax on $150,000 profit: FICA savings, K-1 distribution, and net annual savings. See the S Corp savings on $150,000 profit.",
+    "faq": [
+      {
+        "q": "How much does an S-Corp save on $150,000 of business profit?",
+        "a": "For LLC vs S Corp tax on $150,000 profit, with a $63,000 reasonable salary and $1,800 a year in payroll and tax return costs, the calculator shows $9,755.32 a year in net S-Corp savings on $150,000 of profit. The K-1 distribution is $85,200.00, the sole prop or LLC self-employment tax is $21,194.32, and the S-Corp payroll FICA tax is $9,639.00."
+      },
+      {
+        "q": "How does the K-1 distribution save tax on $150,000 of profit?",
+        "a": "With an S-Corp election, FICA applies to your reasonable W-2 salary alone, and the rest of the profit comes out as a K-1 distribution, which is exempt from self-employment tax entirely. On $150,000 of profit with a $63,000 salary, the K-1 distribution is $85,200.00."
+      },
+      {
+        "q": "What does running an S-Corp cost each year?",
+        "a": "The saving is the FICA tax on the distribution minus the cost of running the S-Corp: payroll software and the 1120-S tax return, typically around $1,800 a year. On $150,000 of profit, that cost leaves $9,755.32 a year in net savings."
+      }
+    ]
+  },
+  "llc-vs-scorp-tax-on-175k-profit": {
+    "primary": "llc vs s corp tax on $175,000 profit",
+    "variants": [
+      "s corp savings on $175,000 profit",
+      "llc vs s corp $175,000 profit",
+      "how much tax does an s corp save on $175,000"
+    ],
+    "intro": "Use this LLC vs S Corp tax on $175,000 profit calculator to see the S Corp savings on $175,000 profit: FICA tax, K-1 distribution, and net annual savings. Enter a reasonable salary and admin costs to see your K-1 distribution and net annual savings.",
+    "meta": "LLC vs S Corp tax on $175,000 profit: FICA savings, K-1 distribution, and net annual savings. See the S Corp savings on $175,000 profit.",
+    "faq": [
+      {
+        "q": "How much does an S-Corp save on $175,000 of business profit?",
+        "a": "For LLC vs S Corp tax on $175,000 profit, with a $73,500 reasonable salary and $1,800 a year in payroll and tax return costs, the calculator shows $11,681.21 a year in net S-Corp savings on $175,000 of profit. The K-1 distribution is $99,700.00, the sole prop or LLC self-employment tax is $24,726.71, and the S-Corp payroll FICA tax is $11,245.50."
+      },
+      {
+        "q": "What is a reasonable S-Corp salary on $175,000 of profit?",
+        "a": "The IRS requires market-rate pay for the work you do, usually around 40 to 50 percent of net profit. The calculator starts with a $73,500 salary on $175,000 of profit, which is 42 percent, and the rest comes out as a K-1 distribution exempt from self-employment tax."
+      },
+      {
+        "q": "Does income tax change with an S-Corp election on $175,000 of profit?",
+        "a": "No, income tax itself is the same either way, because an S-Corp is still a pass-through. The calculator estimates it at your effective rate on 80 percent of profit, reflecting the 20 percent QBI deduction, so only the FICA tax changes."
+      }
+    ]
+  },
+  "llc-vs-scorp-tax-on-200k-profit": {
+    "primary": "llc vs s corp tax on $200,000 profit",
+    "variants": [
+      "s corp savings on $200,000 profit",
+      "llc vs s corp $200,000 profit",
+      "how much tax does an s corp save on $200,000"
+    ],
+    "intro": "Use this LLC vs S Corp tax on $200,000 profit calculator to see the S Corp savings on $200,000 profit: FICA tax, K-1 distribution, and net annual savings. Enter a reasonable salary and admin costs to see your K-1 distribution and net annual savings.",
+    "meta": "LLC vs S Corp tax on $200,000 profit: FICA savings, K-1 distribution, and net annual savings. See the S Corp savings on $200,000 profit.",
+    "faq": [
+      {
+        "q": "How much does an S-Corp save on $200,000 of business profit?",
+        "a": "For LLC vs S Corp tax on $200,000 profit, with a $84,000 reasonable salary and $1,800 a year in payroll and tax return costs, the calculator shows $11,610.70 a year in net S-Corp savings on $200,000 of profit. The K-1 distribution is $114,200.00, the sole prop or LLC self-employment tax is $26,262.70, and the S-Corp payroll FICA tax is $12,852.00."
+      },
+      {
+        "q": "How does the K-1 distribution save tax on $200,000 of profit?",
+        "a": "With an S-Corp election, FICA applies to your reasonable W-2 salary alone, and the rest of the profit comes out as a K-1 distribution, which is exempt from self-employment tax entirely. On $200,000 of profit with an $84,000 salary, the K-1 distribution is $114,200.00."
+      },
+      {
+        "q": "Why is the S-Corp saving smaller at $200,000 than at $175,000 of profit?",
+        "a": "Self-employment tax is 12.4 percent Social Security on the first $168,600 of 92.35 percent of profit, plus 2.9 percent Medicare on all of it. Once profit is high enough that the Social Security part is capped, the extra profit adds less FICA to save, so the net saving levels off even as profit grows."
+      }
+    ]
+  },
+  "llc-vs-scorp-tax-on-250k-profit": {
+    "primary": "llc vs s corp tax on $250,000 profit",
+    "variants": [
+      "s corp savings on $250,000 profit",
+      "llc vs s corp $250,000 profit",
+      "how much tax does an s corp save on $250,000"
+    ],
+    "intro": "Use this LLC vs S Corp tax on $250,000 profit calculator to see the S Corp savings on $250,000 profit: FICA tax, K-1 distribution, and net annual savings. Enter a reasonable salary and admin costs to see your K-1 distribution and net annual savings.",
+    "meta": "LLC vs S Corp tax on $250,000 profit: FICA savings, K-1 distribution, and net annual savings. See the S Corp savings on $250,000 profit.",
+    "faq": [
+      {
+        "q": "How much does an S-Corp save on $250,000 of business profit?",
+        "a": "For LLC vs S Corp tax on $250,000 profit, with a $105,000 reasonable salary and $1,800 a year in payroll and tax return costs, the calculator shows $9,736.78 a year in net S-Corp savings on $250,000 of profit. The K-1 distribution is $143,200.00, the sole prop or LLC self-employment tax is $27,601.78, and the S-Corp payroll FICA tax is $16,065.00."
+      },
+      {
+        "q": "What is a reasonable S-Corp salary on $250,000 of profit?",
+        "a": "The IRS requires market-rate pay for the work you do, usually around 40 to 50 percent of net profit. The calculator starts with a $105,000 salary on $250,000 of profit, which is 42 percent, and the rest comes out as a K-1 distribution exempt from self-employment tax."
+      },
+      {
+        "q": "Why does the S-Corp saving level off at $250,000 of profit?",
+        "a": "Self-employment tax is 12.4 percent Social Security on the first $168,600 of 92.35 percent of profit, plus 2.9 percent Medicare on all of it. Once profit is high enough that the Social Security part is capped, extra profit adds less FICA to save, so the net saving levels off even as profit grows."
+      }
+    ]
+  },
+  "llc-vs-scorp-tax-on-350k-profit": {
+    "primary": "llc vs s corp tax on $350,000 profit",
+    "variants": [
+      "s corp savings on $350,000 profit",
+      "llc vs s corp $350,000 profit",
+      "how much tax does an s corp save on $350,000"
+    ],
+    "intro": "Use this LLC vs S Corp tax on $350,000 profit calculator to see the S Corp savings on $350,000 profit: FICA tax, K-1 distribution, and net annual savings. Enter a reasonable salary and admin costs to see your K-1 distribution and net annual savings.",
+    "meta": "LLC vs S Corp tax on $350,000 profit: FICA savings, K-1 distribution, and net annual savings. See the S Corp savings on $350,000 profit.",
+    "faq": [
+      {
+        "q": "How much does an S-Corp save on $350,000 of business profit?",
+        "a": "For LLC vs S Corp tax on $350,000 profit, with a $147,000 reasonable salary and $1,800 a year in payroll and tax return costs, the calculator shows $5,988.93 a year in net S-Corp savings on $350,000 of profit. The K-1 distribution is $201,200.00, the sole prop or LLC self-employment tax is $30,279.93, and the S-Corp payroll FICA tax is $22,491.00."
+      },
+      {
+        "q": "How does the K-1 distribution save tax on $350,000 of profit?",
+        "a": "With an S-Corp election, FICA applies to your reasonable W-2 salary alone, and the rest of the profit comes out as a K-1 distribution, which is exempt from self-employment tax entirely. On $350,000 of profit with a $147,000 salary, the K-1 distribution is $201,200.00."
+      },
+      {
+        "q": "Why is the S-Corp saving smaller at $350,000 of profit than at lower profits?",
+        "a": "Self-employment tax is 12.4 percent Social Security on the first $168,600 of 92.35 percent of profit, plus 2.9 percent Medicare on all of it. Once profit is high enough that the Social Security part is capped, extra profit adds less FICA to save, so the net saving falls even as profit grows."
+      }
+    ]
+  }
+}

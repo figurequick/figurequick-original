@@ -1,0 +1,63 @@
+Stripe Fee Calculator (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Stripe Fee Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/stripe-fee-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Small Business Finance Calculators
+Stripe Fee Calculator
+Use this free Stripe fee calculator to work out exactly what Stripe takes from every sale and what lands in your bank. Enter your sale price and costs to see the 2.9% fee, net payout, and reverse invoice amount. Enter your numbers below and the calculator shows your platform fee instantly.
+Sale price ($) Shipping charged to buyer ($) Product cost / COGS ($) Your shipping cost ($) Orders per month Fee rate (%) Fixed fee per order ($) International card? No Yes Currency conversion? No Yes
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/stripe-fee-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. SBA Loan Calculator Business Break-Even Calculator Business Valuation Calculator Square Fee Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Small Business Finance Calculators The Complete Guide to Small Business Finance: Loans, Fees, and Profit Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Square Fee Calculator See what Square takes on online, in-person, and invoice payments — and what you keep. Open Related Calculator → Depreciation Calculator Compare straight-line and double-declining depreciation for an asset. Open Related Calculator → Business Loan Calculator Find the monthly payment and total cost of a business loan. Open Related Calculator → SBA Loan Calculator Calculate monthly payments on an SBA or small business loan, including fees and extra payments. Open Related Calculator → Commission Calculator Find commission earned on sales, plus total pay with a base salary. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Every Stripe sale loses two slices to fees: a percentage of the gross sale (sale price plus shipping charged to the buyer) and a fixed amount per order. Stripe charges 2.9% plus $0.30 on every US card payment. An international card adds another 1.5%, and a currency conversion adds 1.0% on top of that. The fee is Fee = Gross × Rate% + Fixed Fee, so the fee grows with the sale price while the fixed amount stays the same. What reaches your bank is the net payout — gross minus the fee. Subtract your product cost and what you paid to ship, and you get net profit per order; multiply that by your monthly orders for monthly net profit. Stripe has no monthly subscription, so monthly profit is simply per-order profit times orders. On a $100 sale with $25 of product cost, Stripe takes $3.20, leaving $71.80 of profit per order — $7,180.00 a month at 100 orders. If you need to receive an exact amount, work backwards: charge (Desired Net + Fixed Fee) ÷ (1 − Rate%). That reverse invoice amount is what to put on the invoice so the fee comes out of the buyer's payment instead of your margin. The comparison table runs the same sale through all twelve platforms, so check the monthly column, not just the per-order rate: a low headline rate can still lose at low volume, and a subscription plan only wins once your orders cover its monthly cost. Example: Sell an item for $100 with $25 of product cost and 100 orders a month: Stripe takes a $3.20 fee, leaving a $96.80 payout and $71.80 profit per order — $7,180.00 a month.
+Worked example: With the sale price of $100, the shipping charged to buyer of $0, the product cost / COGS of $25, the shipping cost of $0, the orders per month of 100, the fee rate of 2.9% and the fixed fee per order of $0.3, the platform fee is $3.20.
+Frequently asked questions
+How much does Stripe charge per payment? The Stripe fee calculator uses Stripe's rate of 2.9% plus $0.30 on every US card payment.
+What do international Stripe payments cost? An international card adds another 1.5%, and a currency conversion adds 1.0% on top of that.
+How do I net exactly $100 after Stripe fees? Charge (Desired Net + Fixed Fee) divided by (1 - Fee%). On Stripe's standard rate, receiving $100 net means billing $103.30.
+How do I calculate my Stripe fee international? Enter the sale price, shipping charged to buyer, product cost / cogs, shipping cost, orders per month, fee rate, fixed fee per order, international card?, and currency conversion?, then click Calculate. The calculator shows your platform fee, net payout, and net profit / order. Calculate exact Stripe processing fees (2.9% + $0.30), international card surcharges, and reverse invoice amounts to net 100% of your payout.
+How do I calculate my Stripe invoice fee? Enter the sale price, shipping charged to buyer, product cost / cogs, shipping cost, orders per month, fee rate, fixed fee per order, international card?, and currency conversion?, then click Calculate. The calculator shows your platform fee, net payout, and net profit / order. Calculate exact Stripe processing fees (2.9% + $0.30), international card surcharges, and reverse invoice amounts to net 100% of your payout.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-21 · Built by Jacob Levy, Founder of FigureQuick.com
+More Small Business Finance Calculators SBA Loan Calculator Business Break-Even Calculator Business Valuation Calculator Square Fee Calculator Stripe vs PayPal Business Fee Calculator Stripe vs Square Fee Comparison Calculator International Card & FX Fee Calculator Business Loan Calculator Commission Calculator Depreciation Calculator NPS Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

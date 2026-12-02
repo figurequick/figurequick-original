@@ -1,0 +1,69 @@
+BAC Calculator — Blood Alcohol Content — FigureQuick
+Home All Calculators About Media Kit Disclosure
+BAC Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/bac-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Fitness & Health Calculators
+BAC Calculator
+Use this free bac calculator to estimate your blood alcohol concentration from drinks, weight, and time. Enter the number of standard drinks, your body weight, and the hours since your first drink to see your estimated BAC and how long until it reaches zero. Enter your numbers below and the calculator shows your estimated bac instantly.
+Standard drinks Body weight (kg) Hours since first drink Sex Male Female
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/bac-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. BMI Calculator Calorie Calculator Body Fat Calculator BMR Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Fitness & Health Calculators The Complete Guide to Fitness and Health: BMI, Calories, and Training Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Body Fat Calculator Estimate body fat percentage with the U.S. Navy tape-measure method. Open Related Calculator → Ovulation Calculator Estimate your ovulation date and fertile window from your last period. Open Related Calculator → BMI Calculator Calculate your Body Mass Index and see your weight category. Open Related Calculator → Pregnancy Calculator Find your due date, weeks pregnant, and trimester from your last period. Open Related Calculator → BMR Calculator Calculate the calories your body burns at rest each day. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+This calculator uses the Widmark formula. Each standard drink holds about 14 grams of pure alcohol, so the total alcohol is drinks times 14. Your estimated BAC is then total grams divided by body weight in kilograms times a body-water factor (0.68 for men, 0.55 for women) times 10, minus 0.015 percentage points for each hour since the first drink, because the body clears alcohol at roughly that rate.
+The result is a percentage: 0.08% is the legal driving limit in most US states. A higher body weight spreads the same amount of alcohol over more body water, so the BAC comes out lower, while drinking over more hours lets the body clear more of it before the estimate is taken.
+These are estimates only, not legal or medical guidance. Food, health, medicines, and individual differences all change how alcohol affects you, and the only safe choice after drinking is not to drive. If the estimate is above zero, wait until it reaches zero and you feel fully sober.
+Example: A man weighing 80 kg who has 3 standard drinks over 2 hours gets an estimated BAC of 0.047%, from 42 g of alcohol, and the estimate would take about 3.1 hours to reach zero.
+Worked example: With the standard drinks of 3, the body weight (kg) of 80, the hours since first drink of 2 and the sex of Male, the estimated bac is 0.047%.
+Frequently asked questions
+How is BAC calculated? The bac calculator uses the Widmark formula. Each standard drink holds about 14 grams of alcohol, and the BAC is the total grams divided by body weight times a body-water factor, minus 0.015 percentage points per hour.
+What does a BAC of 0.08% mean? A BAC of 0.08% is the legal driving limit in most US states. The calculator shows your estimated BAC as a percentage, so you can compare it with that limit.
+Is the BAC result exact? No. The result is an estimate only, not legal or medical guidance. Food, health, medicines, and individual differences all change how alcohol affects you, and the only safe choice after drinking is not to drive.
+How do I calculate my blood alcohol level? Enter the standard drinks, body weight, hours since first drink, and sex, then click Calculate. The calculator shows your estimated BAC, alcohol consumed, and time until BAC reaches zero. Estimate your blood alcohol level from drinks, weight, and time.
+How do I calculate my BAC level? Enter the standard drinks, body weight, hours since first drink, and sex, then click Calculate. The calculator shows your estimated BAC, alcohol consumed, and time until BAC reaches zero. Estimate your blood alcohol level from drinks, weight, and time.
+How do I calculate my alcohol blood percentage? Enter the standard drinks, body weight, hours since first drink, and sex, then click Calculate. The calculator shows your estimated BAC, alcohol consumed, and time until BAC reaches zero. Your estimated BAC is then total grams divided by body weight in kilograms times a body-water factor (0.68 for men, 0.55 for women) times 10, minus 0.015 percentage points for each hour since the first drink, because the body clears alcohol at roughly that rate.
+How do I calculate my estimated BAC? Enter the standard drinks, body weight, hours since first drink, and sex, then click Calculate. The calculator shows your estimated BAC, alcohol consumed, and time until BAC reaches zero. Your estimated BAC is then total grams divided by body weight in kilograms times a body-water factor (0.68 for men, 0.55 for women) times 10, minus 0.015 percentage points for each hour since the first drink, because the body clears alcohol at roughly that rate.
+How do I calculate my BAC over time? Enter the standard drinks, body weight, hours since first drink, and sex, then click Calculate. The calculator shows your estimated BAC, alcohol consumed, and time until BAC reaches zero. Estimate your blood alcohol level from drinks, weight, and time.
+Methodology: uses the standard published formula shown in “How it works” above. The result is an estimate for information only — it is not medical advice.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Fitness & Health Calculators BMI Calculator Calorie Calculator Body Fat Calculator BMR Calculator Ideal Weight Calculator Bodybuilding & Fitness Macro Split Calculator (Per Day & Per Meal) One-Rep Max (1RM) Bench, Squat & Deadlift Percentage Calculator Pace Calculator Pregnancy Calculator Pregnancy Conception Calculator Due Date Calculator Body Surface Area Calculator Calories Burned Calculator Carbohydrate Calculator Fat Intake Calculator Lean Body Mass Calculator Ovulation Calculator Period Calculator Pregnancy Weight Gain Calculator Protein Calculator Sleep Calculator Target Heart Rate Calculator Creatinine Clearance Calculator ASCVD Risk Calculator eGFR Calculator GFR Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

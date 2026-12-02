@@ -1,0 +1,64 @@
+Interest Rate Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Interest Rate Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/interest-rate-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Financial Calculators
+Interest Rate Calculator
+Use this free interest rate calculator to find the annual interest rate on a loan from the loan amount, monthly payment, and loan term. Enter the amount, payment, and months to see the annual interest rate behind the deal. Enter your numbers below and the calculator shows your annual interest rate instantly.
+Loan amount ($) Monthly payment ($) Loan term (months)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/interest-rate-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Mortgage Calculator Loan Calculator Auto Loan Calculator Interest Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Financial Calculators The Complete Guide to Personal Finance: Loans, Interest, Debt, and Savings Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Loan Calculator Calculate monthly payments, total paid, and total interest on any loan. Open Related Calculator → Mortgage Calculator Calculate your monthly mortgage payment with taxes, PMI, and amortization. Open Related Calculator → Compound Interest Calculator See what your money grows to with regular monthly contributions, compounding, and inflation taken into account. Open Related Calculator → Interest Calculator Calculate simple interest or compound interest on savings or loans. Open Related Calculator → Amortization Calculator See the monthly payment and a year-by-year amortization schedule for any loan. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+There is no simple formula that solves a loan's interest rate directly from its payment, so this calculator finds it by trial and error: it tests rates until the payment produced by the standard loan formula matches the payment you entered. The loan payment formula is M = P × r / (1 − (1 + r) −n ), where P is the amount borrowed, r is the monthly rate, and n is the number of payments.
+This is useful when you know the loan amount, the monthly payment, and the term — for example, when comparing a dealer's financing offer against a bank loan. A small change in the payment means a noticeable change in the rate, so enter the payment exactly.
+Example: a $200,000 loan with a monthly payment of $1,199.10 over 360 months (30 years) carries an annual interest rate of 6.00%.
+Worked example: With the loan amount of $200,000, the monthly payment of $1,199.1 and the loan term (months) of 360, the annual interest rate is 6.00%.
+Frequently asked questions
+How do I find the interest rate on a loan? Enter the loan amount, the monthly payment, and the loan term in months. There is no simple formula that solves a loan's interest rate directly from its payment, so this interest rate calculator finds it by trial and error, testing rates until the payment produced by the standard loan formula matches the payment you entered.
+When is this calculator useful? It is useful when you know the loan amount, the monthly payment, and the term, for example when comparing a dealer's financing offer against a bank loan.
+How exact should my payment be? Enter the payment exactly. A small change in the payment means a noticeable change in the rate, so an exact payment gives a more exact rate.
+How do I calculate my interest only payment? Enter the loan amount, monthly payment, and loan term, then click Calculate. The calculator shows your annual interest rate. Find the annual interest rate on a loan from the loan amount, monthly payment, and loan term.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Financial Calculators Mortgage Calculator Loan Calculator Auto Loan Calculator Interest Calculator Payment Calculator Retirement Calculator Amortization Calculator Investment Calculator Inflation Calculator Finance Calculator Income Tax Calculator Compound Interest Calculator Salary Calculator Sales Tax Calculator Annuity Calculator Annuity Payout Calculator APR Calculator Budget Calculator College Cost Calculator Credit Card Calculator Credit Card Payoff Calculator Debt Consolidation Calculator Debt-to-Income Ratio Calculator Discount Calculator Future Value Calculator Personal Loan Calculator Present Value Calculator Loan Repayment Calculator Savings Calculator Simple Interest Calculator Student Loan Calculator Take-Home Pay Calculator EMI Calculator IBAN Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

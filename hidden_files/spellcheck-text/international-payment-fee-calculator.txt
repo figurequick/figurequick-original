@@ -1,0 +1,63 @@
+International Payment Fee Calculator (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+International Card & FX Fee Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/international-payment-fee-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Small Business Finance Calculators
+International Card & FX Fee Calculator
+Use this free international payment fee calculator to see the true cost of getting paid from abroad. Enter your sale amount to add cross-border card surcharges and currency conversion markups on Stripe, PayPal, and other gateways. Enter your numbers below and the calculator shows your platform fee instantly.
+Sale / Invoice Price ($) Shipping Charged ($) Product Cost (COGS) ($) Shipping Cost to You ($) Estimated Monthly Orders Fee % Override (%) Fixed Fee Override ($) International card? No Yes Currency conversion required? No Yes
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/international-payment-fee-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. SBA Loan Calculator Business Break-Even Calculator Business Valuation Calculator Stripe Fee Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Small Business Finance Calculators The Complete Guide to Small Business Finance: Loans, Fees, and Profit Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → SBA Loan Calculator Calculate monthly payments on an SBA or small business loan, including fees and extra payments. Open Related Calculator → Square Fee Calculator See what Square takes on online, in-person, and invoice payments — and what you keep. Open Related Calculator → Stripe Fee Calculator See exactly what Stripe takes from every sale — and what lands in your bank. Open Related Calculator → Stripe vs PayPal Business Fee Calculator See exactly what Stripe and PayPal each take from the same sale — fee, payout, and profit side by side. Open Related Calculator → Stripe vs Square Fee Comparison Calculator Stripe’s 2.9% online rate undercuts Square’s 3.3% — see where they actually differ on your orders. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+An international sale costs more to collect than a domestic one, because the card networks and the processor each take an extra cut. The fee on any sale is Fee = Gross × Fee% + Fixed Fee, where Gross is the sale price plus any shipping you charged the buyer. A cross-border card adds a surcharge on top of the base rate — Stripe adds 1.5%, PayPal adds 1.5% — and if the payment has to be converted into another currency, a conversion markup is added as well: 1% on Stripe, 3% on PayPal, up to 2.5% on Etsy. The effective rate you actually pay is the total fee divided by the gross sale.
+What lands in your bank is Net Payout = Gross − Fee, and what you keep after costs is Net Profit = Net Payout − Product Cost (COGS) − Shipping Cost. Net Margin is that profit divided by the gross sale. A $100 order that costs you $25 in product looks like a 75% margin before fees, but after a 5.4% international-plus-conversion fee on Stripe it keeps $69.30 per order, not $75.
+Two practical tips: first, charge the fee to the right base — processors take their percentage of the whole amount the buyer pays, including shipping charged, so free-shipping offers also cut your fee bill slightly. Second, if you want to receive the full sale price after fees, bill the reverse invoice amount: (Desired Net + Fixed Fee) ÷ (1 − Fee%). On a $100 domestic Stripe sale that is $103.30; with international and conversion surcharges it rises to $277.80 on a $262.50 gross. Compare the table below before choosing a gateway — on cross-border volume, a processor with no conversion markup can beat a cheaper headline rate. Example: On a $100 domestic Stripe sale with $25 of product cost, the fee is $3.20, leaving a $96.80 payout and $71.80 profit per order — $7,180.00 a month at 100 orders.
+Worked example: With the sale / invoice price of $100, the shipping charged of $0, the product cost (COGS) of $25, the shipping cost to you of $0, the estimated monthly orders of 100, the fee % override of 2.9% and the fixed fee override of $0.3, the platform fee is $3.20.
+Frequently asked questions
+What extra fees apply to an international sale? The international payment fee calculator works out the extra fees on an international sale: a cross-border card adds a surcharge on top of the base rate, with Stripe adding 1.5% and PayPal adding 1.5%. If the payment has to be converted into another currency, a conversion markup is added as well: 1% on Stripe, 3% on PayPal, up to 2.5% on Etsy.
+How much does an international fee change my margin? A $100 order that costs you $25 in product looks like a 75% margin before fees, but after a 5.4% international-plus-conversion fee on Stripe it keeps $69.30 per order, not $75.
+Does the fee apply to shipping I charge the buyer? Yes. Processors take their percentage of the whole amount the buyer pays, including shipping charged, so free-shipping offers also cut your fee bill slightly.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-21 · Built by Jacob Levy, Founder of FigureQuick.com
+More Small Business Finance Calculators SBA Loan Calculator Business Break-Even Calculator Business Valuation Calculator Stripe Fee Calculator Square Fee Calculator Stripe vs PayPal Business Fee Calculator Stripe vs Square Fee Comparison Calculator Business Loan Calculator Commission Calculator Depreciation Calculator NPS Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

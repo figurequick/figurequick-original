@@ -1,0 +1,69 @@
+Take-Home Pay Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Take-Home Pay Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/take-home-pay-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Financial Calculators
+Take-Home Pay Calculator
+Use this free take home pay calculator to work out your net pay after taxes and deductions, before payday arrives. Enter your gross salary, tax rates, and deductions in this take home pay calculator after tax to see annual and monthly take-home pay. Enter your numbers below and the calculator shows your annual take-home pay instantly.
+Gross Annual Salary ($) Federal Tax Rate (%) State Tax Rate (%) Other Deductions ($ / year)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/take-home-pay-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Mortgage Calculator Loan Calculator Auto Loan Calculator Interest Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Financial Calculators The Complete Guide to Personal Finance: Loans, Interest, Debt, and Savings Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Income Tax Calculator Estimate your 2026 federal income tax from income and filing status. Open Related Calculator → Mortgage Calculator Calculate your monthly mortgage payment with taxes, PMI, and amortization. Open Related Calculator → Retirement Calculator Estimate your retirement savings from current savings, contributions, and return. Open Related Calculator → Loan Calculator Calculate monthly payments, total paid, and total interest on any loan. Open Related Calculator → Interest Rate Calculator Find the interest rate on a loan from the amount, payment, and term. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Take-home pay is gross salary minus everything taken out before it reaches you. Total Annual Taxes is the salary times the federal and state tax rates combined, and Annual Take-Home Pay is the salary minus those taxes and minus other annual deductions. Monthly Take-Home Pay is the annual net divided by 12.
+The tax rates here are flat percentages you enter — they are a simple estimate, not a tax calculation, because real tax depends on brackets, filing status, and deductions that vary by person. Enter the effective rates that match your situation for a realistic estimate.
+Use the monthly figure for budgeting: it is the amount that actually lands each month to cover housing, food, and everything else. If the monthly take-home pay is lower than expected, the gap is usually the tax rates — a raise that pushes income into a higher bracket does not raise take-home pay by the full raise.
+Example: On a $60,000 salary with 15% federal tax, 5% state tax, and $2,400 a year of other deductions, total taxes are $12,000.00 and take-home pay is $45,600.00 a year, or $3,800.00 a month.
+Worked example: With the gross annual salary of $60,000, the federal tax rate of 15%, the state tax rate of 5% and the other deductions ($ / year) of 2,400, the annual take-home pay is $45,600.00.
+Frequently asked questions
+How does the take home pay calculator work? Enter your gross annual salary, your federal and state tax rates, and other annual deductions. The calculator subtracts the taxes and deductions from the salary to show annual and monthly take-home pay.
+What is Total Annual Taxes? Total Annual Taxes is your salary times the federal and state tax rates combined. It is the tax part of the deductions, before any other deductions are subtracted.
+Is this an exact tax calculation? No. The calculator uses flat tax rates you enter, so it is an estimate. Real tax depends on brackets, filing status, and deductions that vary by person.
+Is this the same as a paycheck calculator? Yes — this take-home pay calculator is a paycheck calculator: enter your gross annual salary and it works out your net pay after taxes and deductions, annually and monthly.
+How do I calculate my take home income? Enter the gross annual salary, federal tax rate, state tax rate, and other deductions, then click Calculate. The calculator shows your annual take-home pay, monthly take-home pay, and total annual taxes. If the monthly take-home pay is lower than expected, the gap is usually the tax rates — a raise that pushes income into a higher bracket does not raise take-home pay by the full raise.
+How do I calculate my net income? Enter the gross annual salary, federal tax rate, state tax rate, and other deductions, then click Calculate. The calculator shows your annual take-home pay, monthly take-home pay, and total annual taxes. If the monthly take-home pay is lower than expected, the gap is usually the tax rates — a raise that pushes income into a higher bracket does not raise take-home pay by the full raise.
+How do I calculate my after tax income? Enter the gross annual salary, federal tax rate, state tax rate, and other deductions, then click Calculate. The calculator shows your annual take-home pay, monthly take-home pay, and total annual taxes. If the monthly take-home pay is lower than expected, the gap is usually the tax rates — a raise that pushes income into a higher bracket does not raise take-home pay by the full raise.
+How do I calculate my pay after taxes? Enter the gross annual salary, federal tax rate, state tax rate, and other deductions, then click Calculate. The calculator shows your annual take-home pay, monthly take-home pay, and total annual taxes. Work out take-home pay — gross salary minus taxes and deductions.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Financial Calculators Mortgage Calculator Loan Calculator Auto Loan Calculator Interest Calculator Payment Calculator Retirement Calculator Amortization Calculator Investment Calculator Inflation Calculator Finance Calculator Income Tax Calculator Compound Interest Calculator Salary Calculator Interest Rate Calculator Sales Tax Calculator Annuity Calculator Annuity Payout Calculator APR Calculator Budget Calculator College Cost Calculator Credit Card Calculator Credit Card Payoff Calculator Debt Consolidation Calculator Debt-to-Income Ratio Calculator Discount Calculator Future Value Calculator Personal Loan Calculator Present Value Calculator Loan Repayment Calculator Savings Calculator Simple Interest Calculator Student Loan Calculator EMI Calculator IBAN Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

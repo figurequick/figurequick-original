@@ -1,0 +1,353 @@
+{
+  "ascvd-risk-calculator": {
+    "faq": [
+      {
+        "a": "ASCVD is atherosclerotic cardiovascular disease — the plaque in the arteries that causes heart attacks and strokes. The pooled cohort equations estimate the chance of a first hard ASCVD event (a non-fatal heart attack, death from coronary heart disease, or a fatal or non-fatal stroke) in the next 10 years.",
+        "q": "What is ASCVD risk?"
+      },
+      {
+        "a": "The 2018 cholesterol guideline reads the result in four bands: under 5% is low risk, 5% to 7.4% is borderline, 7.5% to 19.9% is intermediate, and 20% or more is high. The categories start a conversation with a clinician — they are not a treatment rule on their own.",
+        "q": "What do the ASCVD risk categories mean?"
+      },
+      {
+        "a": "People who already have heart disease, a stroke, or peripheral artery disease; people with LDL cholesterol of 190 mg/dL or more; and people outside ages 40 to 79. The equations were not built for them. This calculator is for information and education only and is not medical advice.",
+        "q": "Who should not use this ASCVD risk calculator?"
+      },
+      {
+        "q": "How do I calculate my AHA risk?",
+        "a": "Enter the age, sex, race, total cholesterol, hdl cholesterol, systolic blood pressure, taking blood pressure medicine?, current smoker?, and diabetic?, then click Calculate. The calculator shows your 10-year ASCVD risk, and risk category. Free ASCVD risk calculator: estimate your 10-year risk of a first heart attack or stroke with the 2013 ACC/AHA pooled cohort equations."
+      }
+    ],
+    "intro": "Use this free ASCVD risk calculator to estimate your 10-year risk of a first heart attack or stroke with the 2013 ACC/AHA pooled cohort equations, from your age, sex, cholesterol, blood pressure, smoking, and diabetes.",
+    "meta": "Free ASCVD risk: Estimate your 10-year ASCVD risk with the pooled cohort equations. Try the ASCVD risk estimator — no sign-up.",
+    "primary": "ascvd risk calculator",
+    "variants": [
+      "ascvd risk estimator",
+      "10-year ascvd risk",
+      "10-year cvd risk",
+      "ascvd risk score"
+    ]
+  },
+  "creatinine-clearance-calculator": {
+    "faq": [
+      {
+        "a": "Creatinine clearance is an estimate of how much blood the kidneys filter each minute, worked out from the creatinine in a blood test. The Cockcroft-Gault equation is (140 − age) × weight in kg / (72 × serum creatinine in mg/dL), multiplied by 0.85 for women.",
+        "q": "What is creatinine clearance?"
+      },
+      {
+        "a": "The creatinine clearance calculator shows a normal result as roughly 90 to 120 mL/min. Values of 60 to 89 are mildly reduced, 30 to 59 moderately reduced, 15 to 29 severely reduced, and below 15 is kidney failure.",
+        "q": "What is a normal creatinine clearance?"
+      },
+      {
+        "a": "Creatinine clearance from Cockcroft-Gault is an older estimate that uses body weight, while eGFR from the CKD-EPI 2021 equation uses only creatinine, age, and sex and is normalised to a body surface area of 1.73 m². Both estimate kidney filtration, and both need a stable creatinine level to be meaningful.",
+        "q": "How is creatinine clearance different from eGFR?"
+      },
+      {
+        "q": "How do I calculate my crcl?",
+        "a": "Enter the age, body weight, serum creatinine, and sex, then click Calculate. The calculator shows your creatinine clearance, and interpretation. The Cockcroft-Gault equation is CrCl = (140 − age) × weight in kg / (72 × serum creatinine in mg/dL), multiplied by 0.85 for women, because women on average have less muscle mass and so produce less creatinine."
+      },
+      {
+        "q": "How do I calculate my cockcroft gault creatinine clearance?",
+        "a": "Enter the age, body weight, serum creatinine, and sex, then click Calculate. The calculator shows your creatinine clearance, and interpretation. Free creatinine clearance calculator: estimate kidney function with the Cockcroft-Gault equation from age, weight, sex, and serum creatinine."
+      }
+    ],
+    "intro": "Use this free creatinine clearance calculator to estimate kidney function with the Cockcroft-Gault equation, from your age, weight, sex, and serum creatinine. The result is read in mL/min against the usual bands, from 90 to 120 for normal down to below 15 for kidney failure.",
+    "meta": "Free creatinine clearance calculator: cr clearance — Estimate creatinine clearance with the Cockcroft-Gault equation. No sign-up.",
+    "primary": "creatinine clearance calculator",
+    "variants": [
+      "cr clearance",
+      "estimated creatinine clearance",
+      "cockcroft gault creatinine clearance",
+      "cockroft gault creatinine clearance"
+    ]
+  },
+  "egfr-calculator": {
+    "faq": [
+      {
+        "a": "eGFR (estimated glomerular filtration rate) is the standard way to judge how well the kidneys filter blood, worked out from a routine serum creatinine test plus age and sex. It is measured in mL/min/1.73 m².",
+        "q": "What is eGFR?"
+      },
+      {
+        "a": "The eGFR calculator shows 90 or above as normal or high (stage G1). Values of 60 to 89 are mildly decreased (G2), 45 to 59 are G3a, 30 to 44 are G3b, 15 to 29 are G4, and below 15 is kidney failure (G5). A single low reading needs repeating before it means anything.",
+        "q": "What is a normal eGFR?"
+      },
+      {
+        "a": "eGFR from the CKD-EPI 2021 equation uses only creatinine, age, and sex and is normalised to a body surface area of 1.73 m². Creatinine clearance from Cockcroft-Gault is an older estimate that also uses body weight. Both estimate kidney filtration from the same blood test.",
+        "q": "What is the difference between eGFR and creatinine clearance?"
+      },
+      {
+        "q": "How do I calculate my EGFR estimated glomerular filtration rate?",
+        "a": "Enter the serum creatinine, age, and sex, then click Calculate. The calculator shows your estimated GFR, and CKD stage. eGFR (estimated glomerular filtration rate) is the standard way to judge how well the kidneys are filtering blood, worked out from a routine serum creatinine test plus age and sex."
+      }
+    ],
+    "intro": "Use this free eGFR calculator to estimate kidney function with the race-free CKD-EPI 2021 equation, from your serum creatinine, age, and sex — with the matching CKD stage. Results run from stage G1 at 90 or above down to G5 below 15, and a low reading needs repeating before it means anything.",
+    "meta": "Free EGFR: Estimate kidney function with the CKD-EPI 2021 equation. Try the EGFR estimate — no sign-up.",
+    "primary": "egfr calculator",
+    "variants": [
+      "egfr estimate",
+      "egfr estimated glomerular filtration rate",
+      "estimated glomerular filtration rate normal range",
+      "egfr computation"
+    ]
+  },
+  "emi-calculator": {
+    "faq": [
+      {
+        "a": "EMI is the equated monthly instalment: the fixed amount you pay every month until a loan is cleared. Every EMI is part interest and part principal, and the split changes as the balance falls.",
+        "q": "What is EMI?"
+      },
+      {
+        "a": "EMI = P × r × (1 + r)^n / ((1 + r)^n − 1), where P is the loan amount, r is the monthly interest rate (annual rate divided by 12 and by 100), and n is the number of months.",
+        "q": "How does the EMI calculator work?"
+      },
+      {
+        "a": "Yes, a longer tenure lowers the monthly EMI, but it raises the total interest sharply because interest is charged for more months. A shorter tenure or a larger down payment cuts the total interest.",
+        "q": "Does a longer loan tenure lower my EMI?"
+      },
+      {
+        "q": "How do I calculate my home loan and EMI?",
+        "a": "Enter the loan amount, annual interest rate, and loan tenure, then click Calculate. The calculator shows your monthly EMI, total interest, and total payment. Free EMI calculator: work out your equated monthly instalment on any loan from the amount, interest rate, and tenure — plus total interest and total payment."
+      }
+    ],
+    "intro": "Use this free EMI calculator to work out your equated monthly instalment on any loan. Enter the loan amount, annual interest rate, and tenure to see the monthly EMI, total interest, and total payment.",
+    "meta": "Free EMI calculator: work out your equated monthly instalment on any loan from the amount, interest rate, and tenure — plus total interest and total payment.",
+    "primary": "emi calculator",
+    "variants": [
+      "home loan and emi",
+      "house loan emi",
+      "emi loan",
+      "personal loan emi"
+    ]
+  },
+  "gratuity-calculator": {
+    "faq": [
+      {
+        "a": "Under the Payment of Gratuity Act, 1972, you become eligible after five years of continuous service with the same employer, waived where service ends because of death or disablement. The Act applies to establishments with 10 or more employees.",
+        "q": "Who is eligible for gratuity in India?"
+      },
+      {
+        "a": "Gratuity received by a non-government employee is exempt from income tax up to ₹20 lakh in a lifetime across all employers, under Section 10(10) of the Income Tax Act. Any amount above that is taxed as salary income. Government employees have their gratuity fully exempt with no ceiling.",
+        "q": "Is gratuity tax-free in India?"
+      },
+      {
+        "a": "The gratuity calculator uses your last drawn monthly salary: basic pay plus dearness allowance. The formula is salary × 15 / 26 × completed years of service, where 15/26 comes from 15 days' wages for each year on a 26-working-day month.",
+        "q": "What counts as salary for gratuity?"
+      },
+      {
+        "q": "How do I calculate my gratuity amount?",
+        "a": "Enter the last drawn monthly salary — basic + da and completed years of service, then click Calculate. The calculator shows your gratuity amount, tax-free portion, and taxable portion. Any amount above that is taxed as salary income."
+      },
+      {
+        "q": "How do I calculate my 10-year gratuity calculation?",
+        "a": "Enter the last drawn monthly salary — basic + da and completed years of service, then click Calculate. The calculator shows your gratuity amount, tax-free portion, and taxable portion. The Act applies to establishments with 10 or more employees, and the statutory figure is capped at ₹20 lakh — an employer can pay more by agreement, but the Act itself does not require it."
+      }
+    ],
+    "intro": "Use this free gratuity calculator for India to work out your gratuity under the Payment of Gratuity Act, 1972, from your last drawn salary and years of service — including the tax-free portion. Eligibility starts after five years of service, and the statutory figure is capped at ₹20 lakh.",
+    "meta": "Free gratuity calculator for India: work out your gratuity under the Payment of Gratuity Act, 1972, from your last drawn salary and years of service.",
+    "primary": "gratuity calculator",
+    "variants": [
+      "gratuity tip",
+      "gratuity computation",
+      "gratuity in private companies",
+      "gratuity amount"
+    ]
+  },
+  "gst-calculator": {
+    "faq": [
+      {
+        "a": "GST (Goods and Services Tax) is India's tax on the supply of goods and services, charged in slabs of 0%, 5%, 12%, 18%, and 28% depending on what is being sold.",
+        "q": "What is GST?"
+      },
+      {
+        "a": "The GST inside an inclusive price is price × rate / (100 + rate), and the net price is the price minus that GST. At 18%, a ₹1,000 inclusive price contains ₹152.54 of GST, leaving a net price of ₹847.46.",
+        "q": "How does the GST calculator remove GST from a price?"
+      },
+      {
+        "a": "India's GST slabs are 0% (exempt), 5%, 12%, 18%, and 28%. Most everyday goods and services fall in the 5%, 12%, or 18% slabs, while luxury and sin goods are at 28%.",
+        "q": "What are the GST rate slabs in India?"
+      },
+      {
+        "q": "How do I calculate my amount before GST?",
+        "a": "Enter the price, GST rate, and price type, then click Calculate. The calculator shows your GST amount, net price, and gross price."
+      },
+      {
+        "q": "How do I calculate my excluding GST?",
+        "a": "Enter the price, GST rate, and price type, then click Calculate. The calculator shows your GST amount, net price, and gross price. Worked example: a ₹1,000 price excluding GST at 18% carries ₹180.00 of GST, for a gross price of ₹1,180.00."
+      }
+    ],
+    "intro": "Use this free GST calculator for India to add GST to a price or pull GST out of a GST-inclusive price, at 0%, 5%, 12%, 18%, or 28%. Enter the price, pick the rate and price type, and see the GST amount, net price, and gross price — for example, ₹180 of GST on a ₹1,000 price at 18%.",
+    "meta": "Free GST calculator for India: add GST to a price or pull GST out of a GST-inclusive price at 0%, 5%, 12%, 18%, or 28%.",
+    "primary": "gst calculator",
+    "variants": [
+      "gst ca",
+      "gst amount from total",
+      "after gst",
+      "amount before gst"
+    ]
+  },
+  "iban-calculator": {
+    "faq": [
+      {
+        "a": "An IBAN (International Bank Account Number) starts with a two-letter country code, then two check digits, then the BBAN — the basic bank account number used inside that country. IBANs are 15 to 34 characters long depending on the country.",
+        "q": "What is an IBAN?"
+      },
+      {
+        "a": "Move the first four characters to the end, convert every letter to a number (A = 10 through Z = 35), and divide by 97. A valid IBAN leaves a remainder of exactly 1 — that is the mod-97 check from the ISO 13616 standard.",
+        "q": "How does the IBAN calculator validate an IBAN?"
+      },
+      {
+        "a": "Take the BBAN plus the country code plus 00, find its remainder when divided by 97, and subtract that from 98. For country code GB and BBAN NWBK60161331926819 the check digits are 29.",
+        "q": "How are IBAN check digits worked out?"
+      },
+      {
+        "q": "How do I calculate my IBAN account checker?",
+        "a": "Enter the IBAN to validate, country code, and bban — basic bank account number, then click Calculate. The calculator shows your IBAN valid, formatted IBAN, and country code. Free IBAN calculator: validate any International Bank Account Number with the mod-97 check and work out the two check digits from a country code and BBAN."
+      }
+    ],
+    "intro": "Use this free IBAN calculator to validate any International Bank Account Number with the mod-97 check, and to work out the two check digits from a country code and BBAN. A valid IBAN only proves the number is well formed, not that the account exists.",
+    "meta": "Free IBAN calculator: validate any International Bank Account Number with the mod-97 check and work out the two check digits from a country code and BBAN.",
+    "primary": "iban calculator",
+    "variants": [
+      "iban account checker",
+      "iban creator",
+      "iban number",
+      "account number convert to iban"
+    ]
+  },
+  "nps-calculator": {
+    "faq": [
+      {
+        "a": "NPS (Net Promoter Score) measures how likely customers are to recommend you, from a single survey question scored 0 to 10. Respondents who score 9 or 10 are promoters, 7 or 8 are passives, and 0 to 6 are detractors.",
+        "q": "What is a Net Promoter Score?"
+      },
+      {
+        "a": "NPS = % promoters − % detractors. Passives count in the total but not in the score. With 70 promoters, 20 passives, and 10 detractors out of 100 responses, the NPS is 70% − 10% = 60.",
+        "q": "How does the NPS calculator work?"
+      },
+      {
+        "a": "As a rough guide, above 70 is world-class, 50 to 69 is excellent, 20 to 49 is good, 0 to 19 needs improvement, and below 0 means you have more detractors than promoters. Averages vary a lot by industry, so the most useful comparison is your own score over time.",
+        "q": "What is a good NPS?"
+      },
+      {
+        "q": "How do I calculate the example of NPS calculation?",
+        "a": "Enter the promoters, passives, and detractors, then click Calculate. The calculator shows your net promoter score, promoters, and detractors. Worked example: 70 promoters, 20 passives, and 10 detractors out of 100 responses is 70% promoters minus 10% detractors, for an NPS of 60.0 — excellent (50 to 69)."
+      },
+      {
+        "q": "How do I calculate my NPS percentage?",
+        "a": "Enter the promoters, passives, and detractors, then click Calculate. The calculator shows your net promoter score, promoters, and detractors. The score is the percentage of promoters minus the percentage of detractors, so it runs from −100 to +100."
+      }
+    ],
+    "intro": "Use this free NPS calculator to work out your Net Promoter Score from promoter, passive, and detractor counts, with the score and what it means. The score is % promoters minus % detractors, running from -100 to +100.",
+    "meta": "Free NPS calculator: work out your Net Promoter Score from promoter, passive, and detractor counts, with the score and what it means.",
+    "primary": "nps calculator",
+    "variants": [
+      "net promoter score calculation",
+      "nps score calculation",
+      "example of nps calculation",
+      "nps net promoter score"
+    ]
+  },
+  "sip-calculator": {
+    "faq": [
+      {
+        "a": "A SIP (systematic investment plan) is a fixed amount invested every month, usually into a mutual fund. The maturity value grows from the money you put in plus the returns compounding on earlier contributions.",
+        "q": "What is a SIP?"
+      },
+      {
+        "a": "Maturity value = P × ((1 + i)^n − 1) / i × (1 + i), where P is the monthly amount, i is the monthly return (annual return divided by 12 and by 100), and n is the number of months. The extra (1 + i) is there because each instalment is invested at the start of the month.",
+        "q": "How does the SIP calculator work out the maturity value?"
+      },
+      {
+        "a": "No. The return you enter is an assumption, not a promise: mutual fund returns vary year to year. A 12% average can hide years well above and well below it, so treat the result as an estimate, not a guarantee.",
+        "q": "Is the return on a SIP guaranteed?"
+      },
+      {
+        "q": "How do I calculate my grow SIP?",
+        "a": "Enter the monthly investment, expected annual return, and investment period, then click Calculate. The calculator shows your amount invested, estimated gains, and maturity value. Estimate what a monthly SIP grows to over time."
+      },
+      {
+        "q": "How do I calculate my SIP investment return?",
+        "a": "Enter the monthly investment, expected annual return, and investment period, then click Calculate. The calculator shows your amount invested, estimated gains, and maturity value. Free SIP calculator: estimate the maturity value of a monthly systematic investment plan from your monthly amount, expected return, and years."
+      }
+    ],
+    "intro": "Use this free SIP calculator to estimate the maturity value of a monthly systematic investment plan. Enter your monthly amount, expected annual return, and years to see the amount invested, estimated gains, and maturity value.",
+    "meta": "Free SIP calculator: estimate the maturity value of a monthly systematic investment plan from your monthly amount, expected return, and years.",
+    "primary": "sip calculator",
+    "variants": [
+      "sip investment",
+      "sip plan",
+      "sip investment plan",
+      "sip investment planner"
+    ]
+  },
+  "stamp-duty-calculator": {
+    "faq": [
+      {
+        "a": "Stamp Duty Land Tax is the tax paid when buying land or a home in England or Northern Ireland. It is charged in bands, like income tax: each rate applies only to the part of the price inside that band. The standard rates from 1 April 2025 are 0% to £125,000, 2% to £250,000, 5% to £925,000, 10% to £1.5 million, and 12% above that.",
+        "q": "What is stamp duty (SDLT)?"
+      },
+      {
+        "a": "Enter the property price and your buyer type, and the SDLT calculator applies the current band rates to each slice of the price, with first-time buyer relief or the additional property surcharge where they apply. It shows the total SDLT, the effective rate, and the band-by-band breakdown.",
+        "q": "How does the stamp duty calculator work?"
+      },
+      {
+        "a": "First-time buyers pay no SDLT on the first £300,000 and 5% on the part from £300,001 to £500,000, but only if the whole price is £500,000 or less. Above that the relief disappears entirely and the standard rates apply to the whole price.",
+        "q": "Do first-time buyers pay stamp duty?"
+      },
+      {
+        "a": "Buying an additional residential property, such as a second home or a buy-to-let, adds 5 percentage points to every standard SDLT band. On a £300,000 additional property that means £20,000 of SDLT instead of £5,000.",
+        "q": "What is the additional property surcharge?"
+      },
+      {
+        "q": "How do I calculate my stamp duty land tax rates?",
+        "a": "Enter the property price and buyer type, then click Calculate. The calculator shows your stamp duty (SDLT), and effective rate. It is charged in bands, like income tax: each rate applies only to the part of the price inside that band, not to the whole price."
+      },
+      {
+        "q": "How do I calculate my second home stamp duty?",
+        "a": "Enter the property price and buyer type, then click Calculate. The calculator shows your stamp duty (SDLT), and effective rate. Free stamp duty calculator (SDLT): work out the Stamp Duty Land Tax on a home in England or Northern Ireland, with first-time buyer relief and the additional property surcharge."
+      }
+    ],
+    "intro": "Use this free stamp duty calculator (SDLT) to work out the Stamp Duty Land Tax on a home in England or Northern Ireland, with first-time buyer relief and the additional property surcharge. Enter the property price and buyer type to see the SDLT total, the effective rate, and the breakdown by band.",
+    "meta": "Free stamp duty calculator (SDLT): work out the Stamp Duty Land Tax on a home in England or Northern Ireland, with first-time buyer relief and the surcharge.",
+    "primary": "stamp duty calculator",
+    "variants": [
+      "stamp duty rates",
+      "stamp duty cost",
+      "stamp duty fee",
+      "price of stamp duty"
+    ]
+  },
+  "timesheet-calculator": {
+    "faq": [
+      {
+        "a": "Under the standard US weekly overtime rule, the first 40 hours are regular time at the hourly rate, and any hours over 40 are overtime at time-and-a-half — 1.5 times the hourly rate. Gross pay is regular pay plus overtime pay.",
+        "q": "How is overtime calculated?"
+      },
+      {
+        "a": "The 40-hour threshold is weekly, not daily: overtime only starts once the whole week passes 40 hours. Some states and contracts pay daily overtime too, but this timesheet calculator follows the federal weekly rule.",
+        "q": "What counts as overtime?"
+      },
+      {
+        "a": "Yes — run each week separately and add the two gross pay figures together. Overtime is worked out per week, so a 44-hour week followed by a 36-hour week is 4 overtime hours in the first week and none in the second.",
+        "q": "Does this timesheet calculator work for a two-week pay period?"
+      },
+      {
+        "q": "How do I calculate my decimal timesheet?",
+        "a": "Enter the monday hours, tuesday hours, wednesday hours, thursday hours, friday hours, saturday hours, sunday hours, hourly rate, and overtime at time-and-a-half over 40 hours?, then click Calculate. The calculator shows your total hours, regular pay, and overtime pay. Enter zero for days not worked, and use decimals for part hours — 7.5 for seven and a half hours."
+      },
+      {
+        "q": "How do I calculate my add up my time sheet?",
+        "a": "Enter the monday hours, tuesday hours, wednesday hours, thursday hours, friday hours, saturday hours, sunday hours, hourly rate, and overtime at time-and-a-half over 40 hours?, then click Calculate. The calculator shows your total hours, regular pay, and overtime pay. Free timesheet calculator: add up a week of hours, apply time-and-a-half overtime over 40 hours, and work out gross pay."
+      }
+    ],
+    "intro": "Use this free timesheet calculator to add up a week of hours, apply time-and-a-half overtime over 40 hours, and work out gross pay. Enter each day's hours and your hourly rate — use decimals for part hours, like 7.5 — and the calculator splits regular pay from overtime pay.",
+    "meta": "Free timesheet calculator: time timesheet — Add up weekly hours and work out gross pay with overtime. No sign-up.",
+    "primary": "timesheet calculator",
+    "variants": [
+      "time timesheet",
+      "hour timesheet",
+      "timesheet with lunch break",
+      "timesheet with breaks"
+    ]
+  }
+}

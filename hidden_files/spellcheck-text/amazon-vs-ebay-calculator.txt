@@ -1,0 +1,64 @@
+Amazon vs eBay Fees Calculator (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Amazon vs eBay Seller Fee Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/amazon-vs-ebay-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← E-Commerce & Seller Tools Calculators
+Amazon vs eBay Seller Fee Calculator
+Use this free Amazon vs eBay fees calculator to compare Amazon's 15% referral fee against eBay's 13.6% Final Value Fee on the same product. Enter your price and costs to see which platform nets more per order. Enter your numbers below and the calculator shows your amazon fee instantly.
+Sale price ($) Shipping charged to buyer ($) Product cost (COGS) ($) Shipping cost you pay ($) Orders per month Amazon fee rate (%) Amazon fixed fee per order ($) International card? No Yes Currency conversion? No Yes
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/amazon-vs-ebay-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. E-Commerce ROAS Calculator Shopify Fee Calculator Etsy Fee Calculator Amazon FBA Fee Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in E-Commerce & Seller Tools Calculators The Complete Guide to E-Commerce Fees: eBay, Amazon, Etsy, and Shopify Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Amazon FBA Fee Calculator See what Amazon takes from every sale before you launch or reprice a product. Open Related Calculator → eBay Fee Calculator See eBay’s Final Value Fee on every sale — and what you actually pocket. Open Related Calculator → Etsy Fee Calculator See your true Etsy take-home after listing, transaction, and payment fees. Open Related Calculator → Lemon Squeezy Fee Calculator See Lemon Squeezy’s Merchant of Record fee and your net on every sale. Open Related Calculator → Shopify Fee Calculator See what Shopify Payments takes per order, including the monthly plan cost. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+The fee on any platform is Gross × Fee% + Fixed fee, where Gross is the sale price plus any shipping you charge the buyer. Net payout is Gross minus the fee, and net profit per order is the payout minus your product cost and the shipping you pay. The reverse invoice amount — what to charge so you net a chosen amount after fees — is (Target + Fixed fee) ÷ (1 − Fee%). International cards add the platform’s international surcharge to the percentage, and currency conversion adds its conversion surcharge.
+Amazon (Professional) charges a 15% referral fee in most categories with no per-order fee and a $39.99/month Professional subscription, with no international or currency-conversion surcharge. eBay charges a 13.6% Final Value Fee plus $0.40 per order, with +1.65% for international cards and +3.25% for currency conversion. On a $100 domestic sale that is $15.00 versus $14.00 — a $1.00 gap per order in eBay’s favor. Note: this flat model uses eBay’s 13.6% rate up to $7,500 — the portion of a sale over $7,500 is charged 2.35%, orders of $10 or less carry a $0.30 per-order fee instead of $0.40, and the $0.35 insertion fee is not included. The table below runs the same inputs through all twelve platforms so you can see the full ranking, not just these two.
+Use the fee-rate override to test a negotiated or enterprise rate: type your own percentage and fixed fee and the Amazon lines and the whole table update. The monthly profit lines subtract each platform’s subscription (Amazon ($39.99/mo)), so a cheap per-order rate can still lose at low volume once the subscription is counted. Example: On a $100 sale with $25 of product cost, Amazon takes $15.00 and eBay takes $14.00 — a $1.00 gap per order in eBay’s favor — leaving $60.00 versus $61.00 profit per order, or $5,960.01 versus $6,100.00 a month at 100 orders.
+Worked example: With the sale price of $100, the shipping charged to buyer of $0, the product cost (COGS) of $25, the shipping cost you pay of $0, the orders per month of 100, the amazon fee rate of 15% and the amazon fixed fee per order of $0, the amazon fee is $15.00.
+Frequently asked questions
+Which is cheaper, Amazon or eBay? The Amazon vs eBay fees calculator shows that on a $100 domestic sale Amazon takes $15.00 and eBay takes $14.00, a $1.00 gap per order in eBay's favor. Enter your own price to see the gap on your product.
+What fees does each platform charge? Amazon charges a 15% referral fee with no per-order fee and a $39.99/month Professional subscription. eBay charges a 13.6% Final Value Fee plus $0.40 per order.
+What do international sales cost on each? Amazon (Professional) has no international surcharge and no currency-conversion surcharge. eBay adds 1.65% for international cards and 3.25% for currency conversion.
+How do I calculate my Amazon vs eBay? Enter the sale price, shipping charged to buyer, product cost, shipping cost you pay, orders per month, Amazon fee rate, Amazon fixed fee per order, international card?, and currency conversion?, then click Calculate. The calculator shows your Amazon fee, Amazon net payout, and Amazon net profit / order.
+Methodology: uses each platform’s published fee schedule as described in “How it works” above. Platforms change their fees — confirm the current schedule on the platform’s own site.
+Last reviewed 2026-11-21 · Built by Jacob Levy, Founder of FigureQuick.com
+More E-Commerce & Seller Tools Calculators E-Commerce ROAS Calculator Shopify Fee Calculator Etsy Fee Calculator Amazon FBA Fee Calculator eBay Fee Calculator TikTok Shop Fee Calculator Gumroad Fee Calculator Lemon Squeezy Fee Calculator Shopify vs Etsy Fee & Profit Comparison Shopify vs Amazon Profit Margin Calculator Shopify vs TikTok Shop Margin Comparison Etsy vs eBay Fee & Profit Calculator Gumroad vs Lemon Squeezy Fee Calculator Gumroad vs Shopify Profit Calculator E-Commerce Net Profit Margin Calculator All-in-One Marketplace Fee Comparison Digital Product Fee & Revenue Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

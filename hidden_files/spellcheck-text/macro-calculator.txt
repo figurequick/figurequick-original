@@ -1,0 +1,67 @@
+Fitness Macro Calculator (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Bodybuilding & Fitness Macro Split Calculator (Per Day & Per Meal)
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/macro-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Fitness & Health Calculators
+Bodybuilding & Fitness Macro Split Calculator (Per Day & Per Meal)
+Use this free macro calculator to split your daily calories into exact grams of protein, carbs, and fat for cutting, recomposition, or lean bulking. Enter your calories, body weight, and protein target to see your macro split per day and per meal. Enter your numbers below and the calculator shows your daily protein target instantly.
+Daily Target Calories (kcal) Body Weight (lbs) Protein Target (Grams Per lb of Body Weight) 0.8g / lb (Active Recreational) 1.0g / lb (Gold Standard Strength/Hypertrophy) 1.2g / lb (High-Satiety Calorie Deficit Cut) Dietary Fat Share (% of Total Calories) Meals Per Day (For Per-Meal Breakdown)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/macro-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. BMI Calculator Calorie Calculator Body Fat Calculator BMR Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Fitness & Health Calculators The Complete Guide to Fitness and Health: BMI, Calories, and Training Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Calorie Calculator Your maintenance calories, resting BMR, daily macro targets, and 12-week weight projection from the Mifflin-St Jeor equation. Open Related Calculator → Protein Calculator Work out your daily protein target in grams from weight and activity. Open Related Calculator → Body Fat Calculator Estimate body fat percentage with the U.S. Navy tape-measure method. Open Related Calculator → BMR Calculator Calculate the calories your body burns at rest each day. Open Related Calculator → Carbohydrate Calculator Turn a daily calorie target and carb share into grams of carbs per day. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+A calorie target only becomes a diet once it is split into macros, and the split runs on fixed energy densities: protein and carbohydrates each carry 4 calories per gram, while dietary fat carries 9. Protein is set first, from body weight — 0.8 grams per pound for active recreational training, 1.0 gram as the standard for strength and muscle building, and 1.2 grams when cutting, because extra protein protects muscle and keeps hunger down in a deficit.
+Fat is set next, as a share of total calories — 20% to 30% supports hormone health, with 25% as the default — and carbohydrates get whatever calories are left over. That is why the carb number moves when you change calories, protein, or fat share: carbs are the flexible filler. Divide each daily gram total by your number of meals and you get the per-meal plate: protein, carbs, and fat in every meal, at the same calorie total per meal.
+If the carb target comes out very low, the diet will feel hard to sustain — either raise total calories, drop the fat share toward 20%, or accept a smaller deficit. The one number not to cut is protein: in a calorie deficit it is the difference between losing fat and losing muscle. Recalculate whenever your weight or calorie target changes by more than a few pounds or a hundred calories.
+Example: At 2,100 calories a day, 180 lbs body weight, 1.0 g of protein per lb, and 25% of calories from fat across 4 meals, the targets are 180g of protein, 214g of carbs, and 58g of fat a day — 525 kcal per meal.
+Worked example: With the daily target calories (kcal) of 2,100, the body weight (lbs) of 180, the protein target (grams per lb of body weight) of 1.0g / lb (Gold Standard Strength/Hypertrophy), the dietary fat share (% of total calories) of 25 and the meals per day (for per-meal breakdown) of 4, the daily protein target is 180g / day.
+Frequently asked questions
+How does the macro calculator split my calories? Protein is set first from your body weight, fat is set as a share of total calories, and carbs get whatever calories are left over. Protein and carbs carry 4 calories per gram and fat carries 9 calories per gram.
+What protein target should I choose? The calculator offers 0.8 grams per pound for active recreational training, 1.0 gram as the standard for strength and muscle building, and 1.2 grams when cutting. In a calorie deficit, protein protects muscle and keeps hunger down.
+Why does my carb target change when I change calories or fat? Carbs are the flexible filler: they get the calories left after protein and fat are set. Raise calories or lower your fat share and the carb target goes up. Results are estimates, so recalculate whenever your weight or calorie target changes.
+How do I calculate my calorie and macro? Enter the daily target calories, body weight, protein target, dietary fat share, and meals per day, then click Calculate. The calculator shows your daily protein target, daily carbohydrate target, and daily dietary fat target. A calorie target only becomes a diet once it is split into macros, and the split runs on fixed energy densities: protein and carbohydrates each carry 4 calories per gram, while dietary fat carries 9.
+How do I calculate my macros for building muscle? Enter the daily target calories, body weight, protein target, dietary fat share, and meals per day, then click Calculate. The calculator shows your daily protein target, daily carbohydrate target, and daily dietary fat target. Protein is set first, from body weight — 0.8 grams per pound for active recreational training, 1.0 gram as the standard for strength and muscle building, and 1.2 grams when cutting, because extra protein protects muscle and keeps hunger down in a deficit.
+How do I calculate my macro kcal? Enter the daily target calories, body weight, protein target, dietary fat share, and meals per day, then click Calculate. The calculator shows your daily protein target, daily carbohydrate target, and daily dietary fat target. Example: At 2,100 calories a day, 180 lbs body weight, 1.0 g of protein per lb, and 25% of calories from fat across 4 meals, the targets are 180g of protein, 214g of carbs, and 58g of fat a day — 525 kcal per meal.
+Methodology: uses the standard published formula shown in “How it works” above. The result is an estimate for information only — it is not medical advice.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Fitness & Health Calculators BMI Calculator Calorie Calculator Body Fat Calculator BMR Calculator Ideal Weight Calculator One-Rep Max (1RM) Bench, Squat & Deadlift Percentage Calculator Pace Calculator Pregnancy Calculator Pregnancy Conception Calculator Due Date Calculator BAC Calculator Body Surface Area Calculator Calories Burned Calculator Carbohydrate Calculator Fat Intake Calculator Lean Body Mass Calculator Ovulation Calculator Period Calculator Pregnancy Weight Gain Calculator Protein Calculator Sleep Calculator Target Heart Rate Calculator Creatinine Clearance Calculator ASCVD Risk Calculator eGFR Calculator GFR Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

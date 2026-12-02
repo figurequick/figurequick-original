@@ -1,0 +1,66 @@
+Debt-to-Income Ratio Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Debt-to-Income Ratio Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/debt-ratio-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Financial Calculators
+Debt-to-Income Ratio Calculator
+Use this free debt to income ratio calculator to work out your DTI from monthly income and debts and see how much room a new payment leaves. Enter your income and debt payments in this dti calculator to see your DTI, total monthly debt, and housing ratio. Enter your numbers below and the calculator shows your debt-to-income ratio instantly.
+Gross Monthly Income ($) Housing Payment ($) Car Payment ($) Other Monthly Debts ($)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/debt-ratio-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Mortgage Calculator Loan Calculator Auto Loan Calculator Interest Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Financial Calculators The Complete Guide to Personal Finance: Loans, Interest, Debt, and Savings Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Mortgage Calculator Calculate your monthly mortgage payment with taxes, PMI, and amortization. Open Related Calculator → Loan Calculator Calculate monthly payments, total paid, and total interest on any loan. Open Related Calculator → Interest Rate Calculator Find the interest rate on a loan from the amount, payment, and term. Open Related Calculator → Interest Calculator Calculate simple interest or compound interest on savings or loans. Open Related Calculator → Payment Calculator Calculate the monthly payment on any loan from amount, rate, and term. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Your debt-to-income ratio, or DTI, is Total Monthly Debt divided by Gross Monthly Income, times 100. Total Monthly Debt adds up housing, car, and other debt payments — the fixed bills that come out every month. The Housing Ratio is the same idea for housing alone.
+Lenders use DTI to judge how much room a new payment leaves in your budget. A lower ratio means more of your income is free after debts, which is why paying down a card or a car loan before applying can improve the result more than a small raise would.
+Use gross income before taxes, not take-home pay, because that is the income lenders measure against. If the ratio is above 50%, the budget has very little slack — trimming a monthly debt or two is usually the fastest way to bring it down.
+Example: With $6,000 of gross monthly income, $1,800 of housing, a $350 car payment, and $400 of other debts, total monthly debt is $2,550.00 — a debt-to-income ratio of 42.5%, with housing alone at 30.0%.
+Worked example: With the gross monthly income of $6,000, the housing payment of $1,800, the car payment of $350 and the other monthly debts of $400, the debt-to-income ratio is 42.5%.
+Frequently asked questions
+How does this debt to income ratio calculator work out my DTI? Add up your monthly debt payments for housing, car, and other debts, then divide by your gross monthly income and multiply by 100. The calculator does the adding and dividing for you.
+Should I use gross income or take-home pay? Use gross monthly income before taxes. That is the income lenders measure debt against, so using take-home pay would make the ratio look higher than a lender would calculate it.
+What is the Housing Ratio? The Housing Ratio is your housing payment alone as a share of gross monthly income. It shows how much of your income the home itself takes before any other debts.
+How do I calculate my loan to income ratio? Enter the gross monthly income, housing payment, car payment, and other monthly debts, then click Calculate. The calculator shows your debt-to-income ratio, total monthly debt, and housing ratio. A lower ratio means more of your income is free after debts, which is why paying down a card or a car loan before applying can improve the result more than a small raise would.
+How do I calculate my loan to debt ratio? Enter the gross monthly income, housing payment, car payment, and other monthly debts, then click Calculate. The calculator shows your debt-to-income ratio, total monthly debt, and housing ratio. A lower ratio means more of your income is free after debts, which is why paying down a card or a car loan before applying can improve the result more than a small raise would.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Financial Calculators Mortgage Calculator Loan Calculator Auto Loan Calculator Interest Calculator Payment Calculator Retirement Calculator Amortization Calculator Investment Calculator Inflation Calculator Finance Calculator Income Tax Calculator Compound Interest Calculator Salary Calculator Interest Rate Calculator Sales Tax Calculator Annuity Calculator Annuity Payout Calculator APR Calculator Budget Calculator College Cost Calculator Credit Card Calculator Credit Card Payoff Calculator Debt Consolidation Calculator Discount Calculator Future Value Calculator Personal Loan Calculator Present Value Calculator Loan Repayment Calculator Savings Calculator Simple Interest Calculator Student Loan Calculator Take-Home Pay Calculator EMI Calculator IBAN Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

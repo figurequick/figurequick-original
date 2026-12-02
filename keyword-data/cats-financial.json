@@ -1,0 +1,1136 @@
+{
+ "amortization-calculator": {
+  "faq": [
+   {
+    "q": "What is an amortization schedule?",
+    "a": "An amortization schedule shows how each payment on a loan is split between interest and principal over time. In the early years almost all of your payment goes to interest, because the balance is at its largest, and as the balance shrinks, more of each payment goes to principal."
+   },
+   {
+    "q": "How does the amortization calculator build the schedule?",
+    "a": "The schedule is built month by month: interest for the month equals the remaining balance times the monthly rate, and the rest of the payment reduces the balance. The calculator shows the monthly payment, first-year interest, and a table of year, interest paid, principal paid, and balance."
+   },
+   {
+    "q": "Do extra payments shorten the loan?",
+    "a": "Yes. Extra payments go straight to principal, which cuts the interest on every following month and shortens the loan. On a $200,000 loan at 6% over 30 years, adding $100 a month pays it off in 295 months instead of 360 \u2014 5.4 years early \u2014 and saves $49,138.41 in interest."
+   },
+   {
+    "q": "How do I calculate my monthly loan payment?",
+    "a": "Divide the annual interest rate by 12 to get the monthly rate, multiply the years by 12 to get the number of payments, then apply the loan formula: payment equals the loan amount times the monthly rate times (1 plus the monthly rate) to the power of the number of payments, divided by ((1 plus the monthly rate) to the power of the number of payments minus 1). Or enter the loan amount, rate, and term above and the calculator does it instantly."
+   },
+   {
+    "q": "How much interest will I pay on a $200,000 loan at 6% over 30 years?",
+    "a": "The total interest is $231,676.38, so the total of all payments is $431,676.38. The monthly payment is $1,199.10. In the first year you pay $11,933.19 in interest and only $2,456.02 in principal."
+   },
+   {
+    "q": "What is the difference between an amortization schedule and a loan term?",
+    "a": "Amortization is the schedule over which the payments are calculated \u2014 the 360 monthly payments that pay a 30-year loan down to zero. The loan term is the period before the loan is due. They usually match, but they can differ: a loan can amortize over 30 years and come due after 10, with a large balloon payment at the end."
+   },
+   {
+    "q": "How do I read an amortization schedule?",
+    "a": "Read the four columns: the year, the interest paid that year, the principal paid that year, and the balance at the end of the year. Watch for the crossover year, when the principal column first passes the interest column \u2014 on a $200,000 loan at 6% over 30 years that happens in year 19. Before that year interest wins every year; after it, principal wins every year."
+   }
+  ],
+  "intro": "Use this free amortization calculator to work out the monthly payment on a loan and see a year-by-year amortization schedule of interest, principal, and remaining balance. Enter the loan amount, rate, and term to see how each year of payments is split.",
+  "meta": "Amortization calculator: find your monthly payment, total interest, and a year-by-year amortization schedule \u2014 see what extra payments save.",
+  "primary": "amortization calculator",
+  "variants": [
+   "amortization schedule",
+   "amortization mortgage",
+   "loan amortization",
+   "loan amortization schedule"
+  ]
+ },
+ "auto-loan-calculator": {
+  "faq": [
+   {
+    "a": "The amount financed is the negotiated price plus sales tax, charged on the price after any trade-in credit in most states, minus your cash down payment and any positive equity in the trade-in. If you owe more on the trade-in than it is worth, that negative equity is rolled into the new loan instead.",
+    "q": "How is the amount financed worked out?"
+   },
+   {
+    "a": "A longer term lowers the monthly payment but raises the total interest sharply, and it can leave you owing more than the car is worth for years. A bigger down payment or a trade-in with real equity is the most direct way to cut both the payment and the interest.",
+    "q": "How does the loan term affect my car payment?"
+   },
+   {
+    "a": "Total interest is the monthly payment times the number of months, minus the amount financed. The monthly payment uses the standard loan formula, with the financed amount, the monthly APR, and the number of months.",
+    "q": "How is total loan interest calculated?"
+   },
+   {
+    "q": "Is this a car loan calculator?",
+    "a": "Yes \u2014 this auto loan calculator is a car loan calculator: it works out your monthly car payment from the amount actually financed, including trade-in equity and sales tax, not just the sticker price."
+   },
+   {
+    "q": "How do I calculate my auto loan?",
+    "a": "Enter the vehicle negotiated price, cash down payment, trade-in vehicle value, loan payoff owed on trade-in, auto loan APR, loan term, and sales tax & registration fees, then click Calculate. The calculator shows your monthly car payment, total amount financed, and total loan interest."
+   },
+   {
+    "q": "How do I calculate my auto finance rate?",
+    "a": "Enter the vehicle negotiated price, cash down payment, trade-in vehicle value, loan payoff owed on trade-in, auto loan APR, loan term, and sales tax & registration fees, then click Calculate. The calculator shows your monthly car payment, total amount financed, and total loan interest. A pre-approval from your own bank gives you a rate to compare against the dealer's offer."
+   },
+   {
+    "q": "How do I calculate my vehicle loan interest?",
+    "a": "Enter the vehicle negotiated price, cash down payment, trade-in vehicle value, loan payoff owed on trade-in, auto loan APR, loan term, and sales tax & registration fees, then click Calculate. The calculator shows your monthly car payment, total amount financed, and total loan interest. Total interest is the monthly payment times the number of months, minus the amount financed."
+   },
+   {
+    "q": "What is APR?",
+    "a": "APR \u2014 annual percentage rate \u2014 is the yearly cost of borrowing, including the interest rate and most lender fees, expressed as a single percentage. A lower APR means a cheaper loan at the same amount and term; the calculator uses the APR you enter as the monthly rate (APR \u00f7 12)."
+   }
+  ],
+  "intro": "Use this free auto loan calculator to work out your monthly car payment from the amount actually financed, not just the sticker price. Enter the vehicle price, down payment, trade-in, APR, and term, and the car payment calculator shows your monthly payment and total loan interest.",
+  "meta": "Free auto loan calculator: work out your monthly car payment with trade-in equity and sales tax. See the amount financed and total loan interest.",
+  "primary": "auto loan calculator",
+  "variants": [
+   "car payment",
+   "loan car loan",
+   "vehicle payment",
+   "auto payment"
+  ]
+ },
+ "compound-interest-calculator": {
+  "faq": [
+   {
+    "a": "Compound interest means your returns earn returns of their own. The future value combines the starting principal grown at the chosen compounding frequency with every monthly contribution compounded monthly at the monthly rate.",
+    "q": "What is compound interest?"
+   },
+   {
+    "a": "The nominal balance is only half the story. The inflation-adjusted value is the future value divided by (1 + Inflation) to the power of the years. For example, $25,000 plus $1,000 a month at 9%, compounded monthly, grows to $818,116 in 20 years \u2014 and at 2.5% inflation, that buys what about $499,272 buys today.",
+    "q": "How does inflation change the result?"
+   },
+   {
+    "a": "The compound interest calculator shows that time does more work than the contribution size: on $25,000 plus $1,000 a month at 9%, compounded monthly, the first 10 years build about $255,000, but the second 10 years add roughly $563,000, because most of the growth lands late, when the balance is large.",
+    "q": "Why does most of the growth land late?"
+   },
+   {
+    "q": "What is the compound annual growth rate (CAGR)?",
+    "a": "CAGR = (Ending value \u00f7 Beginning value)^(1 \u00f7 years) \u2212 1. It is the steady annual rate that would take the beginning value to the ending value. For example, $10,000 growing to $21,589.25 in 10 years is a CAGR of 8%."
+   }
+  ],
+  "intro": "Use this free compound interest calculator to see what your money grows to with regular monthly contributions, compounding, and inflation taken into account. Enter your starting principal, monthly contribution, return, and years to see the future portfolio value.",
+  "meta": "Free compound interest calculator: see what your money grows to with monthly contributions, compounding, and inflation.",
+  "primary": "compound interest calculator",
+  "variants": [
+   "compound daily",
+   "compound annual growth",
+   "compound interest formula",
+   "compound interest vs simple interest"
+  ]
+ },
+ "finance-calculator": {
+  "faq": [
+   {
+    "a": "Almost every savings and loan question is a time-value-of-money problem: money today is worth more than the same money later, because it can earn interest in the meantime. Given any four of the five values, present value, future value, payment, interest rate, and time, the fifth can be calculated.",
+    "q": "What is a time-value-of-money problem?"
+   },
+   {
+    "a": "It can solve for Future Value, Present Value, Payment, or Number of Years. Pick the value to solve for, then enter the present value, monthly payment, annual interest rate, number of years, and future value.",
+    "q": "What can this finance calculator solve for?"
+   },
+   {
+    "a": "No. Solving for the rate itself needs trial and error, which is what the interest rate calculator does. This calculator assumes monthly compounding with payments at the end of each month.",
+    "q": "Can this calculator solve for the interest rate?"
+   },
+   {
+    "q": "How do I calculate my finance payment?",
+    "a": "Enter the solve for, present value, monthly payment, annual interest rate, number of years, and future value, then click Calculate. The calculator shows your future value. Solve time-value-of-money problems: find the future value, present value, payment, or number of periods for savings and loans."
+   }
+  ],
+  "intro": "Use this free finance calculator to solve time-value-of-money problems: find the future value, present value, payment, or number of periods for savings and loans. Pick what to solve for, then enter the other values to see the missing one.",
+  "meta": "Free finance calculator: finance payment \u2014 Solve for future value, present value, payment, or time in any savings or loan plan. No sign-up.",
+  "primary": "finance calculator",
+  "variants": [
+   "finance payment",
+   "used vehicle finance",
+   "vehicle finance loan",
+   "financial planning"
+  ]
+ },
+ "income-tax-calculator": {
+  "primary": "income tax calculator",
+  "variants": [
+   "federal income tax calculator",
+   "how to calculate income tax",
+   "calculate federal income tax",
+   "federal income tax brackets"
+  ],
+  "intro": "Use this income tax calculator (2026) to estimate your federal income tax from your income and filing status, using the 2026 federal tax brackets and standard deduction. Enter your annual income and filing status to see your tax, effective rate, and after-tax income.",
+  "meta": "Income tax calculator (2026): estimate your federal income tax from income and filing status, with 2026 brackets and standard deduction. Free, no sign-up.",
+  "faq": [
+   {
+    "q": "What are the 2026 federal tax brackets?",
+    "a": "For single filers, the 2026 brackets are 10% on taxable income up to $12,400, 12% to $50,400, 22% to $105,700, 24% to $201,775, 32% to $256,225, 35% to $640,600, and 37% over $640,600. For married couples filing jointly, the ranges are roughly twice as wide: 10% to $24,800, 12% to $100,800, 22% to $211,400, 24% to $403,550, 32% to $512,450, 35% to $768,700, and 37% over $768,700."
+   },
+   {
+    "q": "What is the standard deduction for 2026?",
+    "a": "The 2026 standard deduction is $16,100 for single filers, $32,200 for married couples filing jointly, $24,150 for heads of household, and $16,100 for married couples filing separately. It is subtracted from your income before any of it is taxed. This calculator uses the standard deduction for the filing status you pick."
+   },
+   {
+    "q": "How much tax will I pay on $100,000?",
+    "a": "A single filer earning $100,000 in 2026 has taxable income of $83,900 after the $16,100 standard deduction, and pays $13,170 in federal income tax \u2014 an effective rate of 13.17%, leaving $86,830 after tax. A married couple filing jointly at $100,000 pays $7,640, an effective rate of 7.64%."
+   },
+   {
+    "q": "What is my marginal tax bracket?",
+    "a": "Your marginal tax bracket is the rate on your last dollar of taxable income. A single filer with taxable income of $83,900 (a $100,000 salary) is in the 22% bracket; at $43,900 (a $60,000 salary) the marginal rate is 12%; at $233,900 (a $250,000 salary) it is 32%. Only the income inside that bracket is taxed at that rate."
+   },
+   {
+    "q": "How do I calculate my taxable income?",
+    "a": "Subtract the standard deduction from your income: taxable income = income \u2212 standard deduction. For a single filer earning $100,000, that is $100,000 \u2212 $16,100 = $83,900. For a married couple filing jointly at $100,000, it is $100,000 \u2212 $32,200 = $67,800."
+   },
+   {
+    "q": "What is the difference between marginal and effective tax rate?",
+    "a": "Your marginal rate is the rate on your last dollar of income; your effective rate is your total tax divided by your total income. Your effective rate is always lower than your marginal rate, because the lower brackets tax the first slices of your income. At $100,000 single, the marginal rate is 22% and the effective rate is 13.17%."
+   },
+   {
+    "q": "Does this calculator include state tax?",
+    "a": "No. This calculator covers federal income tax only. It does not include state tax, Social Security, Medicare, or credits and deductions beyond the standard deduction."
+   }
+  ]
+ },
+ "inflation-calculator": {
+  "faq": [
+   {
+    "a": "Inflation shrinks what a dollar buys. If prices rise 3% a year, something that costs $100 today costs about $134 in 10 years, and $100 saved today buys only about $74 worth of goods in 10 years.",
+    "q": "How does inflation change what money buys?"
+   },
+   {
+    "a": "It shows the Future Cost of the Same Goods and the Purchasing Power of Today's Amount. Enter an amount, an annual inflation rate, and a number of years.",
+    "q": "What does this inflation calculator show?"
+   },
+   {
+    "a": "Long-term savings need to earn more than inflation to grow in real terms. A savings account paying 1% while inflation runs 3% loses about 2% of purchasing power every year, even though the balance goes up.",
+    "q": "Why do savings need to beat inflation?"
+   },
+   {
+    "q": "What is CPI?",
+    "a": "The Consumer Price Index for All Urban Consumers (CPI-U) tracks the average price of a basket of goods and services in U.S. cities, set to 100 for 1982\u201384. The BLS publishes it monthly; this calculator uses the annual averages."
+   },
+   {
+    "q": "How is inflation calculated between two years?",
+    "a": "Divide the later year's CPI by the earlier year's CPI and subtract 1. $100 in 2000 (CPI 172.2) is worth $100 \u00d7 321.943 \u00f7 172.2 = $186.96 in 2025, a cumulative 86.96%."
+   },
+   {
+    "q": "What was $100 in 2000 worth in 2025?",
+    "a": "$186.96 \u2014 the CPI rose from 172.2 to 321.943, an average of 2.53% a year."
+   },
+   {
+    "q": "What is the Fed's inflation target?",
+    "a": "2% a year \u2014 measured on a different index (PCE), not the CPI, so the CPI usually runs a little above the target."
+   },
+   {
+    "q": "How long does it take for inflation to halve purchasing power?",
+    "a": "About 70 \u00f7 the inflation rate: 23.3 years at 3%, 35.0 years at 2%, 14.0 years at 5%."
+   },
+   {
+    "q": "Why is October 2025 missing from the CPI?",
+    "a": "The BLS did not collect data that month during the lapse in appropriations, so no October 2025 CPI was published. The annual averages are unaffected."
+   }
+  ],
+  "intro": "Use this free inflation calculator to work out what a sum of money was worth in the past \u2014 from the U.S. CPI \u2014 or what it will cost in the future at an inflation rate you choose. Enter the amount and the years to see the value, the cumulative inflation, and the average rate.",
+  "meta": "Free inflation calculator: work out what a sum of money will be worth in another year \u2014 past prices from the CPI, or future prices at a rate you choose. No sign-up.",
+  "primary": "inflation calculator",
+  "variants": [
+   "us inflation calculator",
+   "inflation calculator usd",
+   "calculate inflation",
+   "money inflation calculator"
+  ]
+ },
+ "interest-calculator": {
+  "primary": "interest calculator",
+  "variants": [
+   "simple interest calculator",
+   "how to calculate interest",
+   "interest on savings",
+   "loan interest calculator"
+  ],
+  "intro": "Use this interest calculator (2026) to work out simple interest or compound interest on your savings, with annual, semi-annual, quarterly, monthly, or daily compounding. Enter the principal, rate, and time \u2014 plus a monthly contribution if you deposit regularly \u2014 to see the interest earned and the total value. For a loan, use the payment calculator.",
+  "meta": "Interest calculator (2026): work out simple or compound interest on your savings, with annual, semi-annual, quarterly, monthly, or daily compounding.",
+  "faq": [
+   {
+    "q": "What is the difference between simple and compound interest?",
+    "a": "Simple interest is charged only on the original principal, so the interest is the same every year. Compound interest is charged on the principal plus all interest earned so far, so the balance grows faster the longer it runs. On $10,000 at 5% for 3 years, simple interest is $1,500 and compound interest is $1,576.25 compounded annually."
+   },
+   {
+    "q": "How do you calculate interest?",
+    "a": "For simple interest, multiply the principal by the annual rate by the time in years: I = P \u00d7 r \u00d7 t. For compound interest, use total = principal \u00d7 (1 + rate \u00f7 n) raised to (n \u00d7 years), where n is how many times per year interest compounds. Enter the principal, rate, and time above and the calculator does both."
+   },
+   {
+    "q": "How much interest will I earn on $10,000 at 5%?",
+    "a": "On $10,000 at 5% for 3 years you earn $1,500 in simple interest, $1,576.25 compounded annually, $1,614.72 compounded monthly, or $1,618.22 compounded daily. The longer the money runs, the bigger the gap between simple and compound interest."
+   },
+   {
+    "q": "What is the Rule of 72?",
+    "a": "The Rule of 72 estimates how long money takes to double: divide 72 by the annual interest rate. At 5% your money doubles in about 14.4 years; at 7% it takes about 10.3 years; at 10% it takes about 7.2 years."
+   },
+   {
+    "q": "What is APY?",
+    "a": "APY is the annual percentage yield \u2014 the effective annual rate once compounding is counted. A savings account that quotes 5% compounded monthly actually pays 5.116% a year; compounded daily it pays 5.127%. When you compare savings accounts, compare the APY, not the stated rate."
+   },
+   {
+    "q": "Does compounding frequency change the result?",
+    "a": "Yes. For example, $10,000 at 5% for 3 years earns $1,500 in simple interest, but $1,576.25 compounded annually, $1,614.72 compounded monthly, and $1,618.22 compounded daily. That is why the annual percentage yield (APY) of a savings account is higher than its stated rate when interest compounds more than once a year."
+   },
+   {
+    "q": "What do I need to calculate interest?",
+    "a": "Enter the principal amount, the annual interest rate, and the time in years, then pick simple or compound interest and the compounding frequency. The calculator shows Interest Earned and Total Value."
+   }
+  ]
+ },
+ "interest-rate-calculator": {
+  "faq": [
+   {
+    "a": "Enter the loan amount, the monthly payment, and the loan term in months. There is no simple formula that solves a loan's interest rate directly from its payment, so this interest rate calculator finds it by trial and error, testing rates until the payment produced by the standard loan formula matches the payment you entered.",
+    "q": "How do I find the interest rate on a loan?"
+   },
+   {
+    "a": "It is useful when you know the loan amount, the monthly payment, and the term, for example when comparing a dealer's financing offer against a bank loan.",
+    "q": "When is this calculator useful?"
+   },
+   {
+    "a": "Enter the payment exactly. A small change in the payment means a noticeable change in the rate, so an exact payment gives a more exact rate.",
+    "q": "How exact should my payment be?"
+   },
+   {
+    "q": "How do I calculate my interest only payment?",
+    "a": "Enter the loan amount, monthly payment, and loan term, then click Calculate. The calculator shows your annual interest rate. Find the annual interest rate on a loan from the loan amount, monthly payment, and loan term."
+   }
+  ],
+  "intro": "Use this free interest rate calculator to find the annual interest rate on a loan from the loan amount, monthly payment, and loan term. Enter the amount, payment, and months to see the annual interest rate behind the deal.",
+  "meta": "Free interest rate calculator: cumulative interest \u2014 Find the interest rate on a loan from the amount, payment, and term. No sign-up.",
+  "primary": "interest rate calculator",
+  "variants": [
+   "cumulative interest",
+   "accumulated interest",
+   "interest savings",
+   "interest rate car"
+  ]
+ },
+ "investment-calculator": {
+  "faq": [
+   {
+    "a": "The investment calculator shows growth through compounding: returns are earned not only on the money you put in, but on all the returns earned in earlier years. The future value is the initial deposit grown at the annual return, plus every monthly contribution grown for the time remaining after it was made.",
+    "q": "How does an investment grow over time?"
+   },
+   {
+    "a": "Two things drive the result more than anything else: time and the return rate. Small differences in the return rate compound into large differences over 20 or 30 years, which is why fees matter, since a 1% annual fee can take a large share of the final balance.",
+    "q": "What matters most for the final balance?"
+   },
+   {
+    "a": "No. Returns are never guaranteed, so use a conservative rate when planning. The calculator shows Future Value, Total Contributions, and Investment Growth as estimates.",
+    "q": "Are the returns guaranteed?"
+   },
+   {
+    "q": "How much do I need to invest each month to have $1 million?",
+    "a": "Starting from $0, you need about $671 a month for 30 years at an 8% average annual return, or $996 a month at 6%. With 20 years, the amounts rise to $1,698 and $2,164 a month. Time does most of the work, so starting early lowers the monthly amount sharply. Returns are not guaranteed, so saving a little more than the minimum builds in a cushion."
+   },
+   {
+    "q": "How much will $500 a month grow to in 30 years?",
+    "a": "At a 7% average annual return, $500 a month for 30 years grows to about $609,986, even though you put in only $180,000. At 6% it would be about $502,258, and at 8% about $745,180. These figures assume end-of-month deposits, returns compounded monthly, and no fees or taxes."
+   },
+   {
+    "q": "What rate of return should I use in an investment calculator?",
+    "a": "Use a long-run average you would be comfortable relying on, after fees. U.S. large-company stocks returned about 10% a year on average from 1928 through 2025, but they lost money in 26 of those 98 years, and a mix that includes bonds has earned less. Testing a lower rate, such as 5% or 6%, shows how your plan holds up if markets disappoint."
+   }
+  ],
+  "intro": "Use this free investment calculator to estimate how an investment grows from an initial deposit, regular monthly contributions, and an expected annual return. Enter the deposit, monthly contribution, return, and years to see the future value and investment growth.",
+  "meta": "Investment Calculator \u2014 see future value from an initial deposit, monthly contributions, and return. Solve for any goal with a year-by-year table. No sign-up.",
+  "primary": "investment calculator",
+  "variants": [
+   "investment estimator",
+   "return over investment",
+   "investment growth",
+   "grow investment"
+  ]
+ },
+ "loan-calculator": {
+  "faq": [
+   {
+    "a": "Enter the loan amount, the annual interest rate, and the term in years, then click Calculate. The calculator shows your monthly payment, total interest, and total amount paid.",
+    "q": "How do I calculate my monthly loan payment?"
+   },
+   {
+    "a": "Interest is charged on the remaining balance, so you pay the most interest early in the loan and the most principal late in the loan. A $200,000 loan at 6% costs about $232,000 in interest over 30 years, but only about $104,000 over 15 years.",
+    "q": "Why does a shorter loan term save so much interest?"
+   },
+   {
+    "a": "The total cost is your monthly payment times the number of months. The calculator shows it as Total Amount Paid, alongside Total Interest Paid, so you can compare loan options side by side.",
+    "q": "What is the total cost of a loan?"
+   },
+   {
+    "q": "What does a payment calculator show?",
+    "a": "A payment calculator shows the monthly payment on a loan from the amount, interest rate, and term \u2014 plus the total interest and the total amount paid. Enter those three numbers and this loan calculator shows all three."
+   },
+   {
+    "q": "How do I calculate my pay down loan?",
+    "a": "Enter the loan amount, annual interest rate, and loan term, then click Calculate. The calculator shows your monthly payment. Because interest is charged on the remaining balance, you pay the most interest early in the loan and the most principal late in the loan."
+   },
+   {
+    "q": "How do I calculate my borrowing rate?",
+    "a": "Your loan rate comes from your lender \u2014 enter the rate they quote, along with the loan amount and term, and the calculator shows your monthly payment, total paid, and total interest. To compare rates, run the same loan at two different rates and compare the monthly payment and total interest."
+   },
+   {
+    "q": "How do I calculate my loan rate?",
+    "a": "Your loan rate comes from your lender \u2014 enter the rate they quote, along with the loan amount and term, and the calculator shows your monthly payment, total paid, and total interest. To compare rates, run the same loan at two different rates and compare the monthly payment and total interest."
+   },
+   {
+    "q": "How do I calculate my 15-year loan?",
+    "a": "Enter the loan amount, annual interest rate, and loan term, then click Calculate. The calculator shows your monthly payment. A shorter term raises the monthly payment but cuts the total interest sharply: a $200,000 loan at 6% costs about $232,000 in interest over 30 years, but only about $104,000 over 15 years."
+   }
+  ],
+  "intro": "Use this free loan calculator to work out your monthly payment, total interest, and total cost before you borrow. Enter the loan amount, annual rate, and term to see your monthly loan payment and compare loan options side by side.",
+  "meta": "Free loan calculator: work out your monthly loan payment, total interest, and total cost. Try the monthly loan payment calculator, no sign-up.",
+  "primary": "loan calculator",
+  "variants": [
+   "loan payment",
+   "bank loan payment",
+   "car loan",
+   "lender loan"
+  ]
+ },
+ "mortgage-payment-calculator": {
+  "faq": [
+   {
+    "a": "The total covers principal and interest, plus property taxes and homeowners insurance collected monthly into escrow, and HOA dues if the home is in an association. If your down payment is under 20%, private mortgage insurance (PMI) is added too.",
+    "q": "What does the mortgage calculator include in my total monthly mortgage payment?"
+   },
+   {
+    "a": "PMI is estimated here at 0.65% of the loan amount per year when the down payment is under 20%, and it drops off once you reach 20% equity. Putting 20% down avoids PMI entirely.",
+    "q": "When does PMI drop off?"
+   },
+   {
+    "a": "A 15-year term nearly halves the lifetime interest compared with a 30-year term, but it raises the monthly payment sharply. For example, a $340,000 loan at 6.25% over 30 years costs about $413,638 in interest alone.",
+    "q": "How does the loan term change the total cost?"
+   },
+   {
+    "q": "Is this the same as a home loan calculator?",
+    "a": "Yes \u2014 this mortgage payment calculator is a home loan calculator: enter the price, down payment, rate, and term to work out the monthly payment, including taxes, insurance, HOA, and PMI."
+   },
+   {
+    "q": "Does this work as a mortgage repayment calculator?",
+    "a": "Yes. A mortgage repayment calculator shows what you pay each month to repay the loan \u2014 principal and interest plus taxes, insurance, HOA, and PMI \u2014 and this calculator shows the total monthly payment and the total interest over the life of the loan."
+   },
+   {
+    "q": "How do I calculate my 30-year mortgage rate?",
+    "a": "Your mortgage rate comes from your lender \u2014 enter the rate they quote, along with the home price, down payment, term, taxes, insurance, and HOA dues, and the calculator shows your total monthly payment and total interest. To compare rates, run the same loan at two different rates and compare the monthly payment and total lifetime interest: a $340,000 loan at 6.25% over 30 years costs about $413,638 in interest alone."
+   },
+   {
+    "q": "How do I calculate my mortgage price?",
+    "a": "Enter the home purchase price, down payment, interest rate, loan term, annual property taxes, annual homeowners insurance, and monthly HOA dues, then click Calculate. The calculator shows your total monthly payment, loan principal, and monthly taxes, insurance & HOA. Before locking in a price, compare the total payment against your take-home pay and check whether a slightly larger down payment would remove PMI."
+   },
+   {
+    "q": "How do I calculate my extra mortgage payment?",
+    "a": "Enter the home purchase price, down payment, interest rate, loan term, annual property taxes, annual homeowners insurance, and monthly HOA dues, then click Calculate. The calculator shows your total monthly payment, loan principal, and monthly taxes, insurance & HOA. Extra principal payments are the cheapest way to cut lifetime interest, because every extra dollar reduces the balance that all future interest is charged on."
+   }
+  ],
+  "intro": "Use this free mortgage calculator to work out your total monthly mortgage payment, including principal and interest, property taxes, homeowners insurance, HOA dues, and PMI. Enter the home price, down payment, rate, and term to see the full payment breakdown.",
+  "meta": "Free mortgage payment calculator: calculate your monthly mortgage payment with taxes, PMI, and amortization \u2014 no sign-up.",
+  "primary": "mortgage calculator",
+  "variants": [
+   "mortgage estimator",
+   "home loan mortgage",
+   "mortgage simulation",
+   "house payment"
+  ]
+ },
+ "payment-calculator": {
+  "faq": [
+   {
+    "a": "The monthly payment is set so the loan is fully paid off in equal payments over the term. The formula is M = P times r divided by (1 minus (1 + r) to the power of minus n), where P is the amount borrowed, r is the monthly interest rate, and n is the number of monthly payments.",
+    "q": "How is the monthly payment on a loan calculated?"
+   },
+   {
+    "a": "Every payment covers the interest charged that month first, and whatever is left reduces the balance. That is why early payments are mostly interest and later payments are mostly principal, and why a lower rate or a shorter term saves so much total interest.",
+    "q": "Why are early loan payments mostly interest?"
+   },
+   {
+    "a": "It shows the Monthly Payment, the Total Amount Paid, and the Total Interest Paid. Enter the loan amount, the annual interest rate, and the loan term in months.",
+    "q": "What does this payment calculator show?"
+   },
+   {
+    "q": "How do I calculate my total payment?",
+    "a": "Enter the loan amount, annual interest rate, and loan term, then click Calculate. The calculator shows your monthly payment. That is why early payments are mostly interest and later payments are mostly principal, and why a lower rate or a shorter term saves so much total interest."
+   },
+   {
+    "q": "How do I calculate my payment term?",
+    "a": "Enter the loan amount, annual interest rate, and loan term, then click Calculate. The calculator shows your monthly payment. Calculate the monthly payment on any loan from amount, rate, and term."
+   }
+  ],
+  "intro": "Use this free payment calculator to work out the monthly payment on a loan from the loan amount, interest rate, and number of months. Enter the amount, rate, and term to see your monthly payment, total amount paid, and total interest paid.",
+  "meta": "Free payment calculator: monthly payment car \u2014 Calculate the monthly payment on any loan from amount, rate, and term. No sign-up.",
+  "primary": "payment calculator",
+  "variants": [
+   "monthly payment car",
+   "auto monthly payment",
+   "student debt payment",
+   "tax payment estimator"
+  ]
+ },
+ "retirement-calculator": {
+  "faq": [
+   {
+    "a": "Retirement savings grow in two ways: the money you put in, and the returns on everything already saved. The balance at retirement is the future value of your current savings plus the future value of every monthly contribution, compounded at the expected annual return.",
+    "q": "How does retirement savings grow?"
+   },
+   {
+    "a": "Starting early matters more than contributing a lot late: money saved at 30 has 35 years to compound, while money saved at 50 has only 15. The retirement calculator shows Balance at Retirement, Total Contributions, and Investment Growth.",
+    "q": "Why does starting early matter so much?"
+   },
+   {
+    "a": "No. The expected return is an average, and real returns bounce around year to year, so treat the result as a planning estimate, not a promise. This calculator ignores taxes, inflation, and employer matching.",
+    "q": "Is the result a promise of what I will have?"
+   },
+   {
+    "q": "How do I calculate my retirement money?",
+    "a": "Enter your current age, retirement age, current savings, monthly contribution, and expected annual return, then click Calculate. You get three numbers: the balance at retirement, your total contributions, and the investment growth \u2014 the difference between the two."
+   },
+   {
+    "q": "How do I calculate my retirement savings rate?",
+    "a": "Divide your monthly contribution by your monthly income and multiply by 100. A common rule of thumb is to save about 15% of your pre-tax income for retirement, including any employer match. Enter that contribution above to see what it grows to by your retirement age."
+   },
+   {
+    "q": "How can I find out my retirement age?",
+    "a": "Your full retirement age for Social Security depends on when you were born: 67 if you were born in 1960 or later, 66 to 67 if you were born between 1955 and 1959, and 66 if you were born between 1943 and 1954. You can claim as early as 62, but the monthly benefit is permanently reduced; waiting until 70 gives the largest benefit."
+   },
+   {
+    "q": "How do I calculate my investment retirement?",
+    "a": "Investment growth is the balance at retirement minus everything you put in. Enter your numbers and click Calculate \u2014 the result shows investment growth separately from total contributions, so you can see how much of the final balance came from returns rather than from your own savings."
+   },
+   {
+    "q": "How do I calculate my early retirement?",
+    "a": "Set the retirement age to the age you want to retire and run the numbers. Retiring earlier cuts the balance two ways: fewer years of contributions and fewer years of compounding \u2014 so check whether the balance still covers the income you need."
+   }
+  ],
+  "intro": "Use this free retirement calculator to estimate how much your retirement savings will grow from your current savings, monthly contributions, and expected return. Enter your current age, retirement age, savings, contribution, and return to see your balance at retirement.",
+  "meta": "Free retirement calculator: retirement planner \u2014 Estimate your retirement savings from current savings, contributions, and return. No sign-up.",
+  "primary": "retirement calculator",
+  "variants": [
+   "retirement planner",
+   "retirement savings",
+   "social security retirement",
+   "retirement planning"
+  ]
+ },
+ "salary-calculator": {
+  "faq": [
+   {
+    "a": "Annual pay from an hourly wage is simply wage times hours per week times 52 weeks. A $25 hourly wage at 40 hours a week is $1,000 a week and $52,000 a year.",
+    "q": "How does the salary calculator convert an hourly wage to an annual salary?"
+   },
+   {
+    "a": "Monthly pay is the annual figure divided by 12, which is slightly more than four weekly paychecks because most months have more than four weeks. For a $25 wage at 40 hours a week, monthly pay is $4,333.33.",
+    "q": "How is monthly pay worked out?"
+   },
+   {
+    "a": "This is gross pay before taxes and deductions. Overtime is included when you enter overtime hours \u2014 the calculator adds time-and-a-half pay for hours over 40 a week. Bonuses are not included. For take-home pay after federal tax and FICA, use the take-home pay calculator.",
+    "q": "Is this gross pay or take-home pay?"
+   },
+   {
+    "q": "How do I calculate my annual salary after taxes?",
+    "a": "Enter your annual salary (or your hourly wage) and hours worked per week, then click Calculate. The calculator shows your hourly rate, weekly, biweekly, and monthly pay. This is gross pay before taxes and deductions \u2014 for the after-tax figure, use the take-home pay calculator."
+   },
+   {
+    "q": "How do I calculate my hourly rate from salary?",
+    "a": "Divide your annual salary by the hours you work in a year: hourly rate = salary \u00f7 (hours per week \u00d7 paid weeks). A $60,000 salary at 40 hours a week for 52 weeks is $60,000 \u00f7 2,080 = $28.85 an hour."
+   },
+   {
+    "q": "How many hours are in a work year?",
+    "a": "A full-time work year is 40 hours a week \u00d7 52 weeks = 2,080 hours. The federal government uses 2,087 hours instead (5 U.S.C. 5504(b)) \u2014 on that divisor, $60,000 a year is $28.75 an hour."
+   },
+   {
+    "q": "What is the 2,087-hour divisor?",
+    "a": "It is the federal standard for converting an annual salary to an hourly rate: the U.S. Office of Personnel Management divides annual basic pay by 2,087 hours, the average over a 28-year calendar cycle. Most employers and salary converters use 2,080 hours (40 \u00d7 52) instead."
+   },
+   {
+    "q": "Do salaried employees get overtime?",
+    "a": "It depends on whether the job is exempt from the Fair Labor Standards Act. Non-exempt workers are paid time-and-a-half for hours over 40 in a week. Salaried workers who are exempt \u2014 generally those paid at least $684 a week ($35,568 a year) in an executive, administrative, or professional role \u2014 get no overtime pay."
+   },
+   {
+    "q": "How much is $60,000 a year per hour?",
+    "a": "$28.85 an hour at 40 hours a week for 52 weeks. With 2 unpaid weeks a year it is $30.00 an hour, because the same salary is spread over 2,000 paid hours instead of 2,080."
+   }
+  ],
+  "intro": "Use this free salary to hourly calculator to convert an annual salary to an hourly rate \u2014 or an hourly wage to an annual salary. Enter your salary (or wage), hours per week, and any unpaid weeks to see your hourly rate, weekly, biweekly, monthly, and daily pay.",
+  "meta": "Free salary to hourly calculator: convert salary to an hourly rate (and back) with hours per week, unpaid time off, and overtime. No sign-up.",
+  "primary": "salary to hourly calculator",
+  "variants": [
+   "hourly to salary calculator",
+   "salary to hourly",
+   "hour to salary calculator",
+   "how to calculate hourly rate from salary",
+   "how do you calculate annual salary to hourly rate",
+   "salary calculator",
+   "salary after tax"
+  ]
+ },
+ "sales-tax-calculator": {
+  "faq": [
+   {
+    "a": "Sales tax is a percentage of the selling price: tax equals price times rate, and the total is price plus tax. A $100 item with 8% sales tax costs $108 at the register.",
+    "q": "How does the sales tax calculator work?"
+   },
+   {
+    "a": "Divide by (1 + rate): $108 including 8% tax means the pre-tax price was $108 divided by 1.08, which is $100. The calculator shows Price Before Tax and Sales Tax Included in this mode.",
+    "q": "How do I work backward from a price that already includes tax?"
+   },
+   {
+    "a": "No. Sales tax rates vary by state, county, and city, and some places charge no sales tax at all. Some goods, such as groceries or clothing, are exempt in some states, so always check the rate where the purchase happens.",
+    "q": "Is the sales tax rate the same everywhere?"
+   },
+   {
+    "q": "How do I calculate my add tax to price?",
+    "a": "Enter the price, sales tax rate, and calculation, then click Calculate. The calculator shows your sales tax, and total with tax. Calculate sales tax on a purchase price, or work backward from a price that already includes tax."
+   },
+   {
+    "q": "How do I calculate my tax included in price?",
+    "a": "Enter the price, sales tax rate, and calculation, then click Calculate. The calculator shows your sales tax, and total with tax. Calculate sales tax on a purchase price, or work backward from a price that already includes tax."
+   }
+  ],
+  "intro": "Use this free sales tax calculator to calculate sales tax on a purchase price, or work backward from a price that already includes tax. Enter the price and the sales tax rate to see the sales tax and the total with tax.",
+  "meta": "Free sales tax calculator: calculate sales tax on a purchase price, or work backward from a price that already includes tax.",
+  "primary": "sales tax calculator",
+  "variants": [
+   "tax sales",
+   "retail tax",
+   "wage after tax",
+   "earnings after tax"
+  ]
+ },
+ "compound-interest-on-10k": {
+  "primary": "compound interest on $10,000",
+  "variants": [
+   "$10,000 compound interest calculator",
+   "compound interest on 10k",
+   "how much will $10,000 grow to"
+  ],
+  "intro": "See what $10,000 grows to with compound interest using this free compound interest calculator. Enter your monthly contribution, return, and years to see the future value, interest earned, and inflation-adjusted value.",
+  "meta": "Compound interest on $10,000: see what it grows to with monthly contributions, compounding, and inflation. Free calculator, no sign-up.",
+  "faq": [
+   {
+    "q": "How much will $10,000 grow to in 20 years?",
+    "a": "With $1,000 a month at 9%, compounded monthly, $10,000 grows to $727,978.39 in 20 years \u2014 $477,978.39 of it is compound interest. At 2.5% inflation, that balance buys what about $444,264.06 buys today."
+   },
+   {
+    "q": "How much of the $10,000 growth is compound interest?",
+    "a": "On $10,000 plus $1,000 a month at 9% for 20 years, you contribute $250,000 in total and compound interest adds $477,978.39 \u2014 almost twice what you put in. Most of that growth lands in the second 10 years, when the balance is large."
+   },
+   {
+    "q": "What if I invest $10,000 with no monthly contributions?",
+    "a": "With no monthly contributions, $10,000 at 9% compounded monthly for 20 years grows to $60,091.52. The monthly contributions do most of the work in the default calculation \u2014 try the calculator above with your own monthly amount."
+   }
+  ]
+ },
+ "compound-interest-on-50k": {
+  "primary": "compound interest on $50,000",
+  "variants": [
+   "$50,000 compound interest calculator",
+   "compound interest on 50k",
+   "how much will $50,000 grow to"
+  ],
+  "intro": "See what $50,000 grows to with compound interest using this free compound interest calculator. Enter your monthly contribution, return, and years to see the future value, interest earned, and inflation-adjusted value.",
+  "meta": "Compound interest on $50,000: see what it grows to with monthly contributions, compounding, and inflation. Free calculator, no sign-up.",
+  "faq": [
+   {
+    "q": "How much will $50,000 grow to in 20 years?",
+    "a": "With $1,000 a month at 9%, compounded monthly, $50,000 grows to $968,344.45 in 20 years \u2014 $678,344.45 of it is compound interest. At 2.5% inflation, that balance buys what about $590,952.48 buys today."
+   },
+   {
+    "q": "How much of the $50,000 growth is compound interest?",
+    "a": "On $50,000 plus $1,000 a month at 9% for 20 years, you contribute $290,000 in total and compound interest adds $678,344.45 \u2014 more than twice what you put in. Most of that growth lands in the second 10 years, when the balance is large."
+   },
+   {
+    "q": "What if I invest $50,000 with no monthly contributions?",
+    "a": "With no monthly contributions, $50,000 at 9% compounded monthly for 20 years grows to $300,457.58. The monthly contributions do most of the work in the default calculation \u2014 try the calculator above with your own monthly amount."
+   }
+  ]
+ },
+ "compound-interest-on-100k": {
+  "primary": "compound interest on $100,000",
+  "variants": [
+   "$100,000 compound interest calculator",
+   "compound interest on 100k",
+   "how much will $100,000 grow to"
+  ],
+  "intro": "See what $100,000 grows to with compound interest using this free compound interest calculator. Enter your monthly contribution, return, and years to see the future value, interest earned, and inflation-adjusted value.",
+  "meta": "Compound interest on $100,000: see what it grows to with monthly contributions, compounding, and inflation. Free calculator, no sign-up.",
+  "faq": [
+   {
+    "q": "How much will $100,000 grow to in 20 years?",
+    "a": "With $1,000 a month at 9%, compounded monthly, $100,000 grows to $1,268,802.02 in 20 years \u2014 $928,802.02 of it is compound interest. At 2.5% inflation, that balance buys what about $774,313.01 buys today."
+   },
+   {
+    "q": "How much of the $100,000 growth is compound interest?",
+    "a": "On $100,000 plus $1,000 a month at 9% for 20 years, you contribute $340,000 in total and compound interest adds $928,802.02 \u2014 more than two and a half times what you put in. Most of that growth lands in the second 10 years, when the balance is large."
+   },
+   {
+    "q": "What if I invest $100,000 with no monthly contributions?",
+    "a": "With no monthly contributions, $100,000 at 9% compounded monthly for 20 years grows to $600,915.15. The monthly contributions do most of the work in the default calculation \u2014 try the calculator above with your own monthly amount."
+   }
+  ]
+ },
+ "investment-on-10k": {
+  "primary": "investment on $10,000",
+  "variants": [
+   "$10,000 investment calculator",
+   "investment on 10k",
+   "how much will $10,000 grow to"
+  ],
+  "intro": "See what $10,000 grows to with this free investment calculator. Enter your monthly contribution, return, and years to see the future value, investment growth, and inflation-adjusted value.",
+  "meta": "Investment on $10,000: see what it grows to with monthly contributions, an expected return, and inflation. Free calculator, no sign-up.",
+  "faq": [
+   {
+    "q": "How much will $10,000 grow to in 30 years?",
+    "a": "With $500 a month at 7%, compounded monthly, $10,000 grows to $691,150.47 in 30 years \u2014 $501,150.47 of it is investment growth. At 3% inflation, that balance buys what about $284,744.84 buys today."
+   },
+   {
+    "q": "How much of the $10,000 growth is investment growth?",
+    "a": "On $10,000 plus $500 a month at 7% for 30 years, you contribute $190,000 in total and investment growth adds $501,150.47 \u2014 more than two and a half times what you put in. Most of that growth lands in the second 15 years, when the balance is large."
+   },
+   {
+    "q": "What if I invest $10,000 with no monthly contributions?",
+    "a": "With no monthly contributions, $10,000 at 7% compounded monthly for 30 years grows to $81,164.97. The monthly contributions do most of the work in the default calculation \u2014 try the calculator above with your own monthly amount."
+   }
+  ]
+ },
+ "investment-on-50k": {
+  "primary": "investment on $50,000",
+  "variants": [
+   "$50,000 investment calculator",
+   "investment on 50k",
+   "how much will $50,000 grow to"
+  ],
+  "intro": "See what $50,000 grows to with this free investment calculator. Enter your monthly contribution, return, and years to see the future value, investment growth, and inflation-adjusted value.",
+  "meta": "Investment on $50,000: see what it grows to with monthly contributions, an expected return, and inflation. Free calculator, no sign-up.",
+  "faq": [
+   {
+    "q": "How much will $50,000 grow to in 30 years?",
+    "a": "With $500 a month at 7%, compounded monthly, $50,000 grows to $1,015,810.37 in 30 years \u2014 $785,810.37 of it is investment growth. At 3% inflation, that balance buys what about $418,500.42 buys today."
+   },
+   {
+    "q": "How much of the $50,000 growth is investment growth?",
+    "a": "On $50,000 plus $500 a month at 7% for 30 years, you contribute $230,000 in total and investment growth adds $785,810.37 \u2014 more than three times what you put in. Most of that growth lands in the second 15 years, when the balance is large."
+   },
+   {
+    "q": "What if I invest $50,000 with no monthly contributions?",
+    "a": "With no monthly contributions, $50,000 at 7% compounded monthly for 30 years grows to $405,824.87. The monthly contributions add a large share in the default calculation \u2014 try the calculator above with your own monthly amount."
+   }
+  ]
+ },
+ "investment-on-100k": {
+  "primary": "investment on $100,000",
+  "variants": [
+   "$100,000 investment calculator",
+   "investment on 100k",
+   "how much will $100,000 grow to"
+  ],
+  "intro": "See what $100,000 grows to with this free investment calculator. Enter your monthly contribution, return, and years to see the future value, investment growth, and inflation-adjusted value.",
+  "meta": "Investment on $100,000: see what it grows to with monthly contributions, an expected return, and inflation. Free calculator, no sign-up.",
+  "faq": [
+   {
+    "q": "How much will $100,000 grow to in 30 years?",
+    "a": "With $1,000 a month at 7%, compounded monthly, $100,000 grows to $2,031,620.74 in 30 years \u2014 $1,571,620.74 of it is investment growth. At 3% inflation, that balance buys what about $837,000.85 buys today."
+   },
+   {
+    "q": "How much of the $100,000 growth is investment growth?",
+    "a": "On $100,000 plus $1,000 a month at 7% for 30 years, you contribute $460,000 in total and investment growth adds $1,571,620.74 \u2014 more than three times what you put in. Most of that growth lands in the second 15 years, when the balance is large."
+   },
+   {
+    "q": "What if I invest $100,000 with no monthly contributions?",
+    "a": "With no monthly contributions, $100,000 at 7% compounded monthly for 30 years grows to $811,649.75. The monthly contributions add a large share in the default calculation \u2014 try the calculator above with your own monthly amount."
+   }
+  ]
+ },
+ "savings-on-10k": {
+  "meta": "Savings on $10,000: see what it grows to with monthly deposits, compound interest, and inflation. Free calculator, no sign-up.",
+  "variants": [
+   "$10,000 savings calculator",
+   "savings on 10k",
+   "how much will $10,000 grow to"
+  ],
+  "faq": [
+   {
+    "q": "How much will $10,000 grow to in 10 years?",
+    "a": "With $300 a month at 5%, compounded monthly, $10,000 grows to $63,054.78 in 10 years ($46,000.00 of deposits and $17,054.78 of interest). In today\u2019s dollars at 3% inflation, that is $46,918.68."
+   },
+   {
+    "q": "How much of the $10,000 growth is interest?",
+    "a": "On $10,000 plus $300 a month at 5% for 10 years, you deposit $46,000.00 in total and earn $17,054.78 of interest, so interest is about 27% of the final balance."
+   },
+   {
+    "q": "What if I save $10,000 with no monthly deposits?",
+    "a": "With no monthly deposits, $10,000 at 5% compounded monthly for 10 years grows to $16,470.09, earning $6,470.09 of interest. The monthly deposit is what does most of the work \u2014 adding $300 a month lifts the balance to $63,054.78."
+   }
+  ]
+ },
+ "savings-on-50k": {
+  "meta": "Savings on $50,000: see what it grows to with monthly deposits, compound interest, and inflation. Free calculator, no sign-up.",
+  "variants": [
+   "$50,000 savings calculator",
+   "savings on 50k",
+   "how much will $50,000 grow to"
+  ],
+  "faq": [
+   {
+    "q": "How much will $50,000 grow to in 10 years?",
+    "a": "With $300 a month at 5%, compounded monthly, $50,000 grows to $128,935.16 in 10 years ($86,000.00 of deposits and $42,935.16 of interest). In today\u2019s dollars at 3% inflation, that is $95,939.87."
+   },
+   {
+    "q": "How much of the $50,000 growth is interest?",
+    "a": "On $50,000 plus $300 a month at 5% for 10 years, you deposit $86,000.00 in total and earn $42,935.16 of interest, so interest is about 33% of the final balance."
+   },
+   {
+    "q": "What if I save $50,000 with no monthly deposits?",
+    "a": "With no monthly deposits, $50,000 at 5% compounded monthly for 10 years grows to $82,350.47, earning $32,350.47 of interest. The monthly deposit is what does most of the work \u2014 adding $300 a month lifts the balance to $128,935.16."
+   }
+  ]
+ },
+ "savings-on-100k": {
+  "meta": "Savings on $100,000: see what it grows to with monthly deposits, compound interest, and inflation. Free calculator, no sign-up.",
+  "variants": [
+   "$100,000 savings calculator",
+   "savings on 100k",
+   "how much will $100,000 grow to"
+  ],
+  "faq": [
+   {
+    "q": "How much will $100,000 grow to in 10 years?",
+    "a": "With $300 a month at 5%, compounded monthly, $100,000 grows to $211,285.63 in 10 years ($136,000.00 of deposits and $75,285.63 of interest). In today\u2019s dollars at 3% inflation, that is $157,216.35."
+   },
+   {
+    "q": "How much of the $100,000 growth is interest?",
+    "a": "On $100,000 plus $300 a month at 5% for 10 years, you deposit $136,000.00 in total and earn $75,285.63 of interest, so interest is about 36% of the final balance."
+   },
+   {
+    "q": "What if I save $100,000 with no monthly deposits?",
+    "a": "With no monthly deposits, $100,000 at 5% compounded monthly for 10 years grows to $164,700.95, earning $64,700.95 of interest. The monthly deposit is what does most of the work \u2014 adding $300 a month lifts the balance to $211,285.63."
+   }
+  ]
+ },
+ "amortization-schedule": {
+  "primary": "amortization schedule",
+  "variants": [
+   "amortization schedule calculator",
+   "loan amortization schedule",
+   "amortization table"
+  ],
+  "intro": "Use this free amortization schedule calculator to build your loan's payment schedule \u2014 see every monthly payment split into interest and principal, and the balance left after each payment.",
+  "meta": "Amortization schedule calculator: build your loan's payment schedule \u2014 every payment split into interest and principal, with the balance after each month.",
+  "faq": [
+   {
+    "q": "How do I create an amortization schedule?",
+    "a": "Enter the loan amount, annual interest rate, and loan term above. The calculator builds the schedule month by month: each month's interest is the remaining balance times the monthly rate, and the rest of the payment goes to principal. The table shows the interest paid, principal paid, and balance for every year of the loan."
+   },
+   {
+    "q": "What does an amortization schedule show?",
+    "a": "For every payment, the schedule shows how much went to interest, how much went to principal, and the balance left after that payment. You can see exactly when the loan is paid off \u2014 and that in the early years most of each payment goes to interest, while in the later years most goes to principal."
+   },
+   {
+    "q": "Why does my amortization schedule show more interest than principal at first?",
+    "a": "Interest is charged on the remaining balance, which is at its largest at the start of the loan. On a $200,000 loan at 6% over 30 years, the first payment is $1,000.00 interest and only $199.10 principal. As the balance shrinks, more of each payment goes to principal \u2014 the crossover happens in year 19."
+   }
+  ]
+ },
+ "tax-bracket-calculator": {
+  "primary": "2026 tax brackets",
+  "variants": [
+   "tax bracket calculator",
+   "2026 federal tax brackets",
+   "what tax bracket am i in"
+  ],
+  "intro": "Find your place in the 2026 tax brackets with this tax bracket calculator. Enter your income and filing status to see your marginal tax bracket, your effective rate, and how much tax falls in each bracket.",
+  "meta": "Tax bracket calculator (2026): find your place in the 2026 tax brackets from your income and filing status, with your marginal and effective rates.",
+  "faq": [
+   {
+    "q": "What are the 2026 federal tax brackets?",
+    "a": "For single filers, the 2026 brackets are 10% on taxable income up to $12,400, 12% to $50,400, 22% to $105,700, 24% to $201,775, 32% to $256,225, 35% to $640,600, and 37% over $640,600. For married couples filing jointly, the ranges are roughly twice as wide: 10% to $24,800, 12% to $100,800, 22% to $211,400, 24% to $403,550, 32% to $512,450, 35% to $768,700, and 37% over $768,700."
+   },
+   {
+    "q": "What tax bracket am I in?",
+    "a": "Your tax bracket is the rate on your last dollar of taxable income. A single filer earning $100,000 in 2026 has taxable income of $83,900 after the $16,100 standard deduction, so they are in the 22% bracket. Enter your income and filing status in the calculator above to find your bracket."
+   },
+   {
+    "q": "Is a tax bracket calculator the same as an income tax calculator?",
+    "a": "They use the same 2026 tax brackets, but they answer different questions. A tax bracket calculator finds your marginal tax bracket \u2014 the rate on your last dollar of income. An income tax calculator works out your full tax bill: taxable income, total federal tax, effective rate, and after-tax income. This page does both: it shows your bracket and your tax."
+   }
+  ]
+ },
+ "net-worth-calculator": {
+  "primary": "net worth calculator",
+  "variants": [
+   "how to calculate net worth",
+   "calculate net worth",
+   "how do you calculate net worth",
+   "net worth",
+   "average net worth by age"
+  ],
+  "meta": "Free net worth calculator: total your assets, subtract your debts, and compare with the 2025 Federal Reserve medians by age. No sign-up.",
+  "intro": "Use this free net worth calculator to add up everything you own, subtract everything you owe, and see your net worth \u2014 then compare it with the median for your age from the Federal Reserve 2025 Survey of Consumer Finances.",
+  "faq": [
+   {
+    "q": "What is net worth?",
+    "a": "Net worth is what you own minus what you owe: total assets \u2212 total liabilities. It is a snapshot of your finances at one moment \u2014 a high earner with big debts can have a lower net worth than a modest earner who saves steadily."
+   },
+   {
+    "q": "How do I calculate my net worth?",
+    "a": "Add up the current value of everything you own \u2014 cash, investments, retirement accounts, your home at market value, vehicles at resale value \u2014 then subtract everything you owe \u2014 mortgage, auto loans, student loans, credit cards. The result is your net worth. This calculator does the same math: enter the figures and it totals both sides."
+   },
+   {
+    "q": "What counts as an asset?",
+    "a": "Cash and savings, investments, retirement accounts, real estate at market value, vehicles at resale value, and other valuables such as a business, jewelry, or collectibles. Income is not an asset, and furniture and clothing are usually left out \u2014 they rarely resell for much."
+   },
+   {
+    "q": "Does my house count in my net worth?",
+    "a": "Yes \u2014 at its full current market value, as an asset, with the full mortgage balance as a liability. A $300,000 home with a $240,000 mortgage adds $60,000 to your net worth. Never enter only the equity and then subtract the mortgage again, or you count the debt twice."
+   },
+   {
+    "q": "Can net worth be negative?",
+    "a": "Yes, and it is normal early on \u2014 student loans and a new mortgage often outweigh savings in your twenties and thirties. What matters is the trend: recalculate twice a year and watch the number climb."
+   },
+   {
+    "q": "How often should I check my net worth?",
+    "a": "Twice a year is enough for most people \u2014 January and July is a good rhythm. Checking more often adds noise; the number moves slowly, and the trend over years is what counts."
+   },
+   {
+    "q": "What is a good net worth for my age?",
+    "a": "The Federal Reserve's 2025 Survey of Consumer Finances puts the median at $33,000 for families headed by someone under 35, $155,600 at 35\u201344, $253,700 at 45\u201354, $411,900 at 55\u201364, $431,300 at 65\u201374, and $504,900 at 75 and over. The median \u2014 the family in the middle \u2014 is the fairest comparison; the mean is pulled up by a small number of very wealthy families."
+   },
+   {
+    "q": "Does my salary count toward my net worth?",
+    "a": "No. Net worth measures what you own and owe at a moment, not what you earn. Your salary matters because it funds the saving and debt repayment that build net worth \u2014 but the paycheck itself is not an asset."
+   },
+   {
+    "q": "How do I grow my net worth?",
+    "a": "Two ways: own more, or owe less. Pay down high-interest debt first \u2014 every dollar of credit card debt you clear raises your net worth by a dollar \u2014 then save and invest the difference. Recalculate twice a year and watch the trend."
+   }
+  ]
+ },
+ "dividend-calculator": {
+  "primary": "dividend calculator",
+  "variants": [
+   "dividend yield calculator",
+   "how to calculate dividend yield",
+   "dividend growth calculator",
+   "dividend reinvestment calculator",
+   "how much dividend income"
+  ],
+  "meta": "Free dividend calculator: project your dividend income year by year, with or without reinvestment, and see what your portfolio is worth. No sign-up.",
+  "intro": "Use this free dividend calculator to project your dividend income year by year \u2014 with dividends reinvested or paid out in cash \u2014 and see what your portfolio is worth at the end.",
+  "faq": [
+   {
+    "q": "What is a dividend?",
+    "a": "A dividend is a cash payment a company makes to its shareholders, usually quarterly, from its profits. Not every company pays one \u2014 growth companies often reinvest their profits instead \u2014 but most large, mature companies do."
+   },
+   {
+    "q": "How do I calculate dividend yield?",
+    "a": "Divide the annual dividend per share by the current share price and multiply by 100. A stock paying $2.40 a year per share at a $60 price yields 4.0%. This calculator works it out from the other direction: enter the amount invested and the yield, and it projects the income."
+   },
+   {
+    "q": "What is DRIP?",
+    "a": "DRIP stands for dividend reinvestment plan: each dividend payment automatically buys more shares, so the next payment is bigger. Over 20 years, $10,000 at a 4% yield with 5% dividend growth is worth $58,137 reinvested against $26,533 taken as cash."
+   },
+   {
+    "q": "Should I reinvest my dividends or take them as cash?",
+    "a": "Reinvest if you are building wealth and do not need the income yet \u2014 compounding does the heavy lifting. Take the cash if you are retired or living off the income. The calculator runs both ways from the same inputs so you can compare."
+   },
+   {
+    "q": "What is a good dividend yield?",
+    "a": "For established payers, 2\u20134% is typical. The S&P 500 yields about 1.1% (November 2026, near multi-decade lows). A yield above 6% often signals stress \u2014 check the payout ratio before buying for the yield alone."
+   },
+   {
+    "q": "How are dividends taxed?",
+    "a": "Qualified dividends are taxed at 0%, 15%, or 20%, the same rates as long-term capital gains. Non-qualified dividends \u2014 from REITs and some foreign stocks \u2014 are taxed as ordinary income, up to 37%, plus a 3.8% net investment income tax above certain thresholds."
+   },
+   {
+    "q": "What are Dividend Aristocrats?",
+    "a": "S&P 500 companies that have raised their dividend for 25 or more consecutive years \u2014 about 65 qualify, including Coca-Cola, Johnson & Johnson, and Walmart. They yield about 2.5% on average."
+   },
+   {
+    "q": "Can dividends be cut?",
+    "a": "Yes. A company can cut or suspend its dividend at any time, usually when profits fall or debt rises. A payout ratio above 80% (outside REITs) is a warning sign; below 60% is generally sustainable."
+   },
+   {
+    "q": "How much do I need invested to earn $1,000 a month?",
+    "a": "Divide the annual income you want by the yield: at 4% you need $300,000, at 5% $240,000, at 3% $400,000, and at 6% $200,000 \u2014 before tax. Tap a row in the income-goal table to load that figure into the calculator."
+   }
+  ]
+ },
+ "closing-cost-calculator": {
+  "primary": "closing cost calculator",
+  "variants": [
+   "how much are closing costs",
+   "closing costs calculator for home buyers",
+   "seller closing costs",
+   "cash to close calculator"
+  ],
+  "meta": "Free closing cost calculator: estimate your closing costs item by item, see the total as a percentage of the price, and find your cash to close. No sign-up.",
+  "intro": "Use this free closing cost calculator to estimate what you will pay at closing \u2014 item by item \u2014 and find your total cash to close.",
+  "faq": [
+   {
+    "q": "What are closing costs?",
+    "a": "The fees and charges you pay when a home purchase closes, on top of the down payment \u2014 lender fees, third-party services like the appraisal and title search, government taxes and recording fees, and prepaid items like interest, property tax escrow, and homeowners insurance."
+   },
+   {
+    "q": "How much are closing costs?",
+    "a": "Typically 2\u20135% of the home price, or 2\u20135% of the loan amount. The national average is $4,661 including recording and taxes (LodeStar via Bankrate, September 2025). On a $400,000 home with 20% down, the calculator's default case comes to $10,304.79, or 2.58% of the price."
+   },
+   {
+    "q": "Who pays closing costs?",
+    "a": "The buyer pays the lender fees, appraisal, inspection, and prepaids; the seller pays the agent commissions and, in some states, the transfer taxes. Seller closing costs run 8\u201310% of the sale price. Either side can negotiate \u2014 seller concessions can cover part of the buyer's costs."
+   },
+   {
+    "q": "What is cash to close?",
+    "a": "The total amount you bring to the closing table: down payment + closing costs \u2212 seller or lender credits. On the calculator's default case it is $90,304.79 \u2014 $80,000 down plus $10,304.79 in closing costs."
+   },
+   {
+    "q": "Can closing costs be negotiated?",
+    "a": "Some of them. Origination fees are negotiable, and title and appraisal services can be shopped. Government fees, property taxes, and insurance premiums are not negotiable. Ask the seller for concessions as part of your offer."
+   },
+   {
+    "q": "What is a Loan Estimate?",
+    "a": "A standard form your lender must send within three business days of receiving your mortgage application, listing the estimated interest rate, monthly payment, and closing costs. Compare Loan Estimates from at least three lenders."
+   },
+   {
+    "q": "What is a Closing Disclosure?",
+    "a": "The final statement of your loan terms and closing costs, which the lender must send at least three business days before closing. Check it against your Loan Estimate to make sure the numbers did not move."
+   },
+   {
+    "q": "Do I pay closing costs on a refinance?",
+    "a": "Yes \u2014 a refinance has closing costs too, averaging $2,403 with recording and taxes ($1,870 without). The same fees apply, but there is no down payment or home inspection, so the total is lower."
+   },
+   {
+    "q": "Can closing costs be rolled into the loan?",
+    "a": "Yes \u2014 a no-closing-cost mortgage has the lender pay the costs in exchange for a higher interest rate or rolling the fees into the loan. You pay less upfront but more per month and more over the life of the loan."
+   }
+  ]
+ },
+ "overtime-calculator": {
+  "primary": "overtime calculator",
+  "variants": [
+   "overtime pay calculator",
+   "no tax on overtime calculator",
+   "how to calculate overtime pay",
+   "how do you calculate overtime pay"
+  ],
+  "meta": "Free overtime calculator: work out your regular pay, overtime pay at time and a half or double time, and your 2025\u20132028 overtime tax deduction. No sign-up.",
+  "intro": "Use this free overtime calculator to work out your regular pay, your overtime pay at time and a half or double time, and how much of it is tax-deductible for 2025\u20132028.",
+  "faq": [
+   {
+    "q": "What is overtime pay?",
+    "a": "Pay at a higher rate \u2014 usually time and a half \u2014 for hours worked over 40 in a workweek, for non-exempt employees. At $20 an hour for 45 hours, the overtime pay is 5 \u00d7 $30 = $150 on top of $800 in regular pay."
+   },
+   {
+    "q": "How do you calculate overtime pay?",
+    "a": "Take the hours over 40 in the workweek, multiply them by the hourly rate times the multiplier \u2014 1.5 for time and a half, 2 for double time \u2014 and add the result to the regular pay for the first 40 hours. At $20 an hour for 45 hours, the total is $950."
+   },
+   {
+    "q": "What is time and a half?",
+    "a": "1.5 times the regular hourly rate \u2014 the rate federal law requires for overtime. At $20 an hour, time and a half is $30 an hour. The 'half' is the premium: the extra $10 an hour over the regular rate."
+   },
+   {
+    "q": "Is overtime taxed differently?",
+    "a": "Yes, for 2025\u20132028: the One Big Beautiful Bill Act created a federal income tax deduction for qualified overtime pay. It is a deduction, not tax-free overtime \u2014 the pay is still included in gross income and still subject to withholding, Social Security, Medicare, and FUTA."
+   },
+   {
+    "q": "How much overtime pay is tax-deductible?",
+    "a": "Only the premium portion \u2014 the 'half' in time and a half \u2014 up to $12,500 per return ($25,000 for married filing jointly). At $20 an hour with a $30 overtime rate, only the $10 an hour premium is deductible. The deduction phases out above $150,000 of modified adjusted gross income ($300,000 joint)."
+   },
+   {
+    "q": "Who is exempt from overtime?",
+    "a": "Salaried executive, administrative, and professional employees earning at least $684 a week ($35,568 a year) who meet the duties test \u2014 the level in force since the Department of Labor rescinded its 2024 rule on May 14, 2026. Highly compensated employees are exempt at $107,432 a year."
+   },
+   {
+    "q": "Does double time exist under federal law?",
+    "a": "No. Double time is not federal law \u2014 it comes from state law (California), union agreements, employer policy, or holiday agreements. California is the only state with a general double-time rule."
+   },
+   {
+    "q": "How does overtime work in California?",
+    "a": "1.5\u00d7 after 8 hours in a day, 2\u00d7 after 12 hours in a day, and on the seventh consecutive workday in a workweek, 1.5\u00d7 for the first 8 hours and 2\u00d7 after that. A 13-hour day at $30 an hour pays $480."
+   },
+   {
+    "q": "Is overtime calculated per week or per pay period?",
+    "a": "Per week. Federal law tests each workweek separately against 40 hours \u2014 averaging across two weeks is not allowed. A biweekly example: $20 an hour, 45 hours in week one and 42 in week two, pays $950 + $860 = $1,810."
+   }
+  ]
+ },
+ "emergency-fund-calculator": {
+  "primary": "emergency fund calculator",
+  "variants": [
+   "how much emergency fund",
+   "emergency fund calculator how many months",
+   "how much should I have in an emergency fund",
+   "how many months of expenses should I save"
+  ],
+  "meta": "Free emergency fund calculator: work out your target, the gap, and how many months it takes to get there \u2014 with the 3\u20136 month rule and the latest Fed and Bankrate figures. No sign-up.",
+  "intro": "Use this free emergency fund calculator to work out your target, the gap, and how many months it takes to get there \u2014 with the 3\u20136 month rule and the latest Fed and Bankrate figures.",
+  "faq": [
+   {
+    "q": "How much emergency fund do I need?",
+    "a": "Three to six months of essential expenses. Three months fits a stable salaried job with a dual income and few dependents. Six months is the safe default for most people, and the right floor for a single-income household. Nine to twelve months fits the self-employed, commission or freelance income, or a single earner supporting a family."
+   },
+   {
+    "q": "How many months of expenses should I save?",
+    "a": "Start with the number that fits your situation: 3 months for a stable salaried job with a dual income, 6 months as the safe default, 9\u201312 months if you are self-employed, on commission or freelance income, or a single earner supporting a family."
+   },
+   {
+    "q": "How long does it take to build an emergency fund?",
+    "a": "Divide the gap by your monthly contribution, and let the interest help. At $4,000 a month of expenses and six months of cover, the target is $24,000 \u2014 with $6,000 saved and $500 a month at 4%, it takes 33 months. At $1,000 a month the same gap closes in 18 months."
+   },
+   {
+    "q": "Where should I keep my emergency fund?",
+    "a": "In a high-yield savings account: FDIC-insured, same-day access, and around 4\u20135% a year today, against a national average savings rate of 0.38%. A certificate of deposit can hold a slice via a ladder, never the whole fund. Stocks and index funds are ruled out for the core fund."
+   },
+   {
+    "q": "What counts as an emergency?",
+    "a": "The unexpected, the necessary, and the urgent: job loss, reduced hours, an unexpected medical or dental bill, an urgent car repair you need to get to work, a burst pipe, a failed furnace, an essential appliance failure. Vacations, holiday gifts, sales, and planned purchases do not qualify."
+   },
+   {
+    "q": "Should I build an emergency fund or pay off debt first?",
+    "a": "Build a starter fund first \u2014 $500 is the usual first goal \u2014 then aggressively pay down high-interest debt, cards above roughly 10%, then finish the full fund. Always keep enough cash to capture any employer 401(k) match."
+   },
+   {
+    "q": "Should I invest my emergency fund instead of holding cash?",
+    "a": "No \u2014 not the core fund. Stocks and index funds can be down 20% on the exact day you get laid off, and you are most likely to need the money during a recession. Emergency cash beyond 6\u201312 months gives up years of compound growth, so once the fund is full, redirect the extra to higher-return goals."
+   },
+   {
+    "q": "How can I build my emergency fund faster?",
+    "a": "Automate a transfer on payday before the money is spendable, send every windfall (tax refunds, bonuses, cash gifts, side-gig income) straight to the fund, pause non-essentials temporarily, and raise the contribution with every raise. The monthly contribution moves the timeline far more than the interest rate does."
+   },
+   {
+    "q": "What do I do after using my emergency fund?",
+    "a": "Refill it first. The fund is meant to be tapped and replenished \u2014 when you use it, rebuild it before other goals, and the calculator tells you how long that takes."
+   }
+  ]
+ },
+ "markup-calculator": {
+  "primary": "markup calculator",
+  "variants": [
+   "margin markup calculator",
+   "retail markup calculator price"
+  ],
+  "meta": "Free markup calculator: work out the selling price, markup amount, and profit margin from a cost and a markup percentage \u2014 or find the price or max cost for a target margin. No sign-up.",
+  "intro": "Use this free markup calculator to price a product from its cost \u2014 enter the cost and the markup percentage to find the selling price, the markup amount, and the profit margin.",
+  "faq": [
+   {
+    "q": "How do you calculate markup?",
+    "a": "Divide the profit by the cost and multiply by 100: Markup = (Selling Price \u2212 Cost) \u00f7 Cost \u00d7 100. A $40 item sold for $60 carries a $20 profit, which is 20 \u00f7 40 \u00d7 100 = 50% markup. The selling price is the cost plus the markup amount."
+   },
+   {
+    "q": "What is the difference between markup and margin?",
+    "a": "Markup divides the profit by the cost; margin divides the same profit by the selling price. A $40 item sold for $60 is a 50% markup but only a 33.33% margin. Markup is always the bigger number for the same sale, and it can exceed 100% while margin cannot."
+   },
+   {
+    "q": "What is the markup formula?",
+    "a": "Markup % = (Selling Price \u2212 Cost) \u00f7 Cost \u00d7 100, and Price = Cost \u00d7 (1 + Markup % \u00f7 100). To find the price for a target margin instead, use Price = Cost \u00f7 (1 \u2212 Margin \u00f7 100). To find the most you can pay, use Max Cost = Price \u00d7 (1 \u2212 Margin \u00f7 100)."
+   },
+   {
+    "q": "How do I find the selling price from cost and markup?",
+    "a": "Multiply the cost by one plus the markup as a decimal: Price = Cost \u00d7 (1 + Markup \u00f7 100). A $40 cost at a 50% markup gives 40 \u00d7 1.50 = $60.00. At a 100% markup the price doubles to $80.00, and at 25% it is $50.00."
+   },
+   {
+    "q": "What is a good markup percentage?",
+    "a": "It depends on what you sell. The U.S. Census Bureau's 2022 retail figures imply an average markup of about 45% across all retail, 104% for furniture, 102% for clothing, and 39% for grocery stores. Compare your markup with stores like yours, not with other industries."
+   },
+   {
+    "q": "How do I calculate markup percentage?",
+    "a": "Subtract the cost from the selling price to get the profit, divide by the cost, and multiply by 100. A $60 price on a $40 cost leaves $20 of profit, and 20 \u00f7 40 \u00d7 100 = 50% markup. Enter the cost and price in the calculator above to get the markup and the margin."
+   }
+  ]
+ }
+}

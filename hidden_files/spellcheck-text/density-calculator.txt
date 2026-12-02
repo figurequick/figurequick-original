@@ -1,0 +1,64 @@
+Density Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Density Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/density-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Other Calculators
+Density Calculator
+Use this free density calculator to work out density from mass and volume. Enter the mass in grams and the volume in cubic centimeters to get density in g/cm3, plus the formula rearranged both ways so you can also find mass or volume. Enter your numbers below and the calculator shows your density (g/cm³) instantly.
+Mass (g) Volume (cm³)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/density-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Age Calculator Date Calculator Time Calculator Hours Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Other Calculators The Complete Guide to Everyday Numbers: Age, Dates, Time, Grades, and Conversions Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Distance Calculator Find the distance between two points and the midpoint between them. Open Related Calculator → Age Calculator Calculate your exact age in years, months, and days. Open Related Calculator → Subnet Calculator Find the network, broadcast, mask, and usable hosts for any IPv4 subnet. Open Related Calculator → Concrete Calculator Cubic yards, 80-lb and 60-lb bags, and turnkey cost for any concrete slab — length, width, depth, and waste included. Open Related Calculator → Molarity Calculator Find molarity from moles and liters, and moles from mass. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Density is how much mass is packed into a given volume, and the formula is density equals mass divided by volume. With mass in grams and volume in cubic centimeters, the result is in grams per cubic centimeter. A higher number means the same-sized piece weighs more.
+The same formula rearranges two ways. Multiply the density by a volume to get the mass of that much material, or divide a mass by the density to get the volume it would fill. The calculator shows both rearrangements for a 100-unit sample, so you can scale the result to any size by multiplying.
+Density is what decides whether something floats or sinks in water, which has a density of about 1 g/cm³: anything denser sinks, anything less dense floats. It is also the quickest way to check whether a metal sample is what it claims to be, since each pure material has its own density.
+Example: A sample with a mass of 100 grams and a volume of 25 cm³ has a density of 4.00 g/cm³.
+Worked example: With the mass (g) of 100 and the volume (cm³) of 25, the density (g/cm³) is 4.00.
+Frequently asked questions
+How do you calculate density? Divide the mass by the volume. With mass in grams and volume in cubic centimeters, the result is in grams per cubic centimeter. A higher number means the same-sized piece weighs more.
+How do I find mass from density and volume? Multiply the density by the volume to get the mass, or divide a mass by the density to get the volume it would fill. The density calculator shows both rearrangements for a 100-unit sample so you can scale the result to any size.
+How do I calculate my cubic density? Enter the mass and volume, then click Calculate. The calculator shows your density (g/cm³), mass of a 100 cm³ sample (g), and volume of a 100 g sample (cm³). With mass in grams and volume in cubic centimeters, the result is in grams per cubic centimeter.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-21 · Built by Jacob Levy, Founder of FigureQuick.com
+More Other Calculators Age Calculator Date Calculator Time Calculator Hours Calculator GPA Calculator Grade Calculator Height Calculator Concrete Calculator IP Subnet Calculator Password Generator Conversion Calculator Day Counter Calculator Day of the Week Calculator Distance Calculator GDP Calculator Molarity Calculator Molecular Weight Calculator Speed Calculator Time Card Calculator Time Duration Calculator Time Zone Calculator Currency Calculator BAH Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

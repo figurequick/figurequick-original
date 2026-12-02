@@ -1,0 +1,69 @@
+Calories Burned Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Calories Burned Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/calories-burned-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Fitness & Health Calculators
+Calories Burned Calculator
+Use this free calories burned calculator to estimate the calories you burn during a workout. Pick an activity, enter your weight and how long you exercised in this exercise calorie calculator to see the calories burned and your per-hour burn. Enter your numbers below and the calculator shows your calories burned instantly.
+Activity Walking (3.5 MET) Running (9.8 MET) Cycling (8.0 MET) Swimming (6.0 MET) Weightlifting (6.0 MET) Yoga (3.0 MET) Body weight (kg) Duration (minutes)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/calories-burned-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. BMI Calculator Calorie Calculator Body Fat Calculator BMR Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Fitness & Health Calculators The Complete Guide to Fitness and Health: BMI, Calories, and Training Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Calorie Calculator Your maintenance calories, resting BMR, daily macro targets, and 12-week weight projection from the Mifflin-St Jeor equation. Open Related Calculator → BMR Calculator Calculate the calories your body burns at rest each day. Open Related Calculator → Protein Calculator Work out your daily protein target in grams from weight and activity. Open Related Calculator → Body Fat Calculator Estimate body fat percentage with the U.S. Navy tape-measure method. Open Related Calculator → Bodybuilding & Fitness Macro Split Calculator (Per Day & Per Meal) Exact grams of protein, carbs, and healthy fats per day and per meal for cutting, recomposition, or lean bulking. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Calories burned are estimated with MET values: Calories = MET × body weight in kilograms × hours of activity. A MET is a measure of how hard an activity is compared with sitting still, which is 1 MET. Walking is 3.5 MET, yoga is 3.0, swimming and weightlifting are 6.0, cycling is 8.0, and running is 9.8 in this calculator.
+Weight matters as much as effort: a heavier person burns more calories doing the same activity for the same time, because moving a heavier body takes more energy. Doubling the time doubles the calories, and picking a harder activity raises the per-hour burn.
+Use the estimate to compare workouts or to plan a weekly total — for example, three 60-minute runs a week at 70 kg burns about 2,058 calories. Treat it as an estimate, not an exact count: fitness, terrain, and intensity all shift the real number.
+Example: Walking for 30 minutes at 80 kg burns 3.5 × 80 × 0.5 = 140 calories.
+Worked example: With the activity of Running (9.8 MET), the body weight (kg) of 70 and the duration (minutes) of 60, the calories burned is 686 calories.
+Frequently asked questions
+How are calories burned calculated? The calories burned calculator uses Calories = MET x body weight in kilograms x hours of activity. A MET measures how hard an activity is compared with sitting still, which is 1 MET.
+Why does body weight change the result? A heavier person burns more calories doing the same activity for the same time, because moving a heavier body takes more energy. Doubling the time doubles the calories burned.
+Is the calorie number exact? No, it is an estimate. Fitness, terrain, and intensity all shift the real number, so use it to compare workouts or plan a weekly total.
+How do I calculate my calories burned walking? Enter the activity, body weight, and duration, then click Calculate. The calculator shows your calories burned, and calories burned per hour. Walking is 3.5 MET, yoga is 3.0, swimming and weightlifting are 6.0, cycling is 8.0, and running is 9.8 in this calculator.
+How do I calculate my walking burn? Enter the activity, body weight, and duration, then click Calculate. The calculator shows your calories burned, and calories burned per hour. Estimate the calories you burn per workout from activity, weight, and time.
+How do I calculate my calories burned during running? Enter the activity, body weight, and duration, then click Calculate. The calculator shows your calories burned, and calories burned per hour. Walking is 3.5 MET, yoga is 3.0, swimming and weightlifting are 6.0, cycling is 8.0, and running is 9.8 in this calculator.
+How do I calculate my calories activity? Enter the activity, body weight, and duration, then click Calculate. The calculator shows your calories burned, and calories burned per hour. Estimate calories burned during exercise from your weight, the activity, and how long you did it, using MET values.
+How do I calculate my calories workout? Enter the activity, body weight, and duration, then click Calculate. The calculator shows your calories burned, and calories burned per hour. Estimate the calories you burn per workout from activity, weight, and time.
+Methodology: uses the standard published formula shown in “How it works” above. The result is an estimate for information only — it is not medical advice.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Fitness & Health Calculators BMI Calculator Calorie Calculator Body Fat Calculator BMR Calculator Ideal Weight Calculator Bodybuilding & Fitness Macro Split Calculator (Per Day & Per Meal) One-Rep Max (1RM) Bench, Squat & Deadlift Percentage Calculator Pace Calculator Pregnancy Calculator Pregnancy Conception Calculator Due Date Calculator BAC Calculator Body Surface Area Calculator Carbohydrate Calculator Fat Intake Calculator Lean Body Mass Calculator Ovulation Calculator Period Calculator Pregnancy Weight Gain Calculator Protein Calculator Sleep Calculator Target Heart Rate Calculator Creatinine Clearance Calculator ASCVD Risk Calculator eGFR Calculator GFR Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

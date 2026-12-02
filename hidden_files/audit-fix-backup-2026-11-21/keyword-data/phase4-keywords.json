@@ -1,0 +1,245 @@
+{
+  "algebra-calculator": {
+    "faq": [
+      {
+        "a": "It is the part under the square root in the quadratic formula, b squared minus 4ac. A positive discriminant means two different real roots, zero means exactly one repeated root, and a negative discriminant means no real roots.",
+        "q": "What is the discriminant?"
+      },
+      {
+        "a": "Then the equation is not quadratic at all — it is the linear equation bx + c = 0, and the algebra calculator solves it as one. A linear equation with a = 0 has either no solution or every value of x as a solution.",
+        "q": "What happens if a is 0?"
+      },
+      {
+        "a": "It means the parabola never crosses the x-axis, so no real value of x makes the equation true. The equation still has complex roots, but this calculator works with real numbers only.",
+        "q": "What does no real roots mean?"
+      },
+      {
+        "q": "How do I calculate my algebra?",
+        "a": "Enter the equation type, coefficient a, coefficient b, and coefficient c, then click Calculate. The calculator shows your equation, solution, and working."
+      },
+      {
+        "q": "How do I calculate my equation?",
+        "a": "Enter the equation type, coefficient a, coefficient b, and coefficient c, then click Calculate. The calculator shows your equation, solution, and working. Free algebra calculator: solve linear equations (ax + b = 0) and quadratic equations (ax squared + bx + c = 0) with the discriminant and steps shown."
+      },
+      {
+        "q": "How do I calculate my one step equations?",
+        "a": "Enter the equation type, coefficient a, coefficient b, and coefficient c, then click Calculate. The calculator shows your equation, solution, and working. Free algebra calculator: solve linear equations (ax + b = 0) and quadratic equations (ax squared + bx + c = 0) with the discriminant and steps shown."
+      },
+      {
+        "q": "How do I calculate my algebra with steps?",
+        "a": "Enter the equation type, coefficient a, coefficient b, and coefficient c, then click Calculate. The calculator shows your equation, solution, and working. Free algebra calculator: solve linear equations (ax + b = 0) and quadratic equations (ax squared + bx + c = 0) with the discriminant and steps shown."
+      },
+      {
+        "q": "How do I calculate my equation for x?",
+        "a": "Enter the equation type, coefficient a, coefficient b, and coefficient c, then click Calculate. The calculator shows your equation, solution, and working. Free algebra calculator: solve linear equations (ax + b = 0) and quadratic equations (ax squared + bx + c = 0) with the discriminant and steps shown."
+      }
+    ],
+    "intro": "Use this free algebra calculator to solve linear equations (ax + b = 0) and quadratic equations (ax squared + bx + c = 0). It shows the discriminant, the roots, and the working. Enter the coefficients, press Calculate, and the answer appears with the steps shown.",
+    "meta": "Free algebra calculator: algebra math — Solve linear and quadratic equations — roots, discriminant, and steps. No sign-up.",
+    "primary": "algebra calculator",
+    "variants": [
+      "algebra math",
+      "one step equations",
+      "algebra with steps",
+      "equation for x"
+    ]
+  },
+  "bah-calculator": {
+    "faq": [
+      {
+        "a": "Basic Allowance for Housing is the monthly, tax-free allowance the US Department of Defense pays service members who do not live in government housing, to cover rent and utilities off base.",
+        "q": "What is BAH?"
+      },
+      {
+        "a": "The Department of Defense publishes the rates each year (they take effect on 1 January). The official BAH calculator at the Defense Travel Management Office takes your duty station, pay grade, and dependency status and returns your exact monthly rate.",
+        "q": "Where do I find my BAH rate?"
+      },
+      {
+        "a": "No. BAH is not taxed, so the full amount reaches your pay. It is paid alongside your basic pay, not instead of it, and it stops when you move into government quarters.",
+        "q": "Is BAH taxed?"
+      },
+      {
+        "q": "How do I calculate my BAH allowance?",
+        "a": "Enter the monthly BAH with dependents, monthly BAH without dependents, and months, then click Calculate. The calculator shows your monthly BAH (with dependents), annual BAH (with dependents), and annual BAH (without dependents). Free BAH calculator: turn your monthly Basic Allowance for Housing rate into annual totals — with and without dependents — for US military members."
+      },
+      {
+        "q": "How do I calculate my military BAH?",
+        "a": "Enter the monthly BAH with dependents, monthly BAH without dependents, and months, then click Calculate. The calculator shows your monthly BAH (with dependents), annual BAH (with dependents), and annual BAH (without dependents). Free BAH calculator: turn your monthly Basic Allowance for Housing rate into annual totals — with and without dependents — for US military members."
+      },
+      {
+        "q": "How do I calculate my housing allowance military?",
+        "a": "Enter the monthly BAH with dependents, monthly BAH without dependents, and months, then click Calculate. The calculator shows your monthly BAH (with dependents), annual BAH (with dependents), and annual BAH (without dependents). Free BAH calculator: turn your monthly Basic Allowance for Housing rate into annual totals — with and without dependents — for US military members."
+      }
+    ],
+    "intro": "Use this free BAH calculator with dependents to turn your monthly Basic Allowance for Housing rate into annual totals, with and without dependents, and see the difference dependents make. Enter your official monthly rate and the number of months, and the calculator does the rest.",
+    "meta": "Free BAH: Turn your monthly BAH rate into annual totals — with and without dependents. Try the BAH estimator — no sign-up.",
+    "primary": "bah calculator",
+    "variants": [
+      "bah estimator",
+      "bah allowance",
+      "bah rate",
+      "army bah"
+    ]
+  },
+  "derivative-calculator": {
+    "faq": [
+      {
+        "a": "It is how fast the function is changing at that exact point. A positive derivative means the function is rising there, a negative one means it is falling, and zero means it is momentarily flat — the top of a hill or the bottom of a valley.",
+        "q": "What does the derivative tell me?"
+      },
+      {
+        "a": "With the central difference method: the derivative calculator evaluates the function a tiny step above and below the point (h = 0.00001) and divides the difference by the width of the step, which is the slope of the line joining those two nearby points.",
+        "q": "How is the derivative calculated?"
+      },
+      {
+        "a": "A derivative only exists where the curve is smooth. At a sharp corner or a break — like 1/x at x = 0 — there is no single slope to find, and the calculator says the derivative is undefined at that point.",
+        "q": "What if the derivative does not exist?"
+      },
+      {
+        "q": "How do I calculate my derivative function?",
+        "a": "Enter the function f and point a ), then click Calculate. The calculator shows your derivative f'(a), and method. The derivative of f(x) at a point is the slope of the curve there — how fast the function is changing at that exact x."
+      },
+      {
+        "q": "How do I calculate my derivative with steps?",
+        "a": "Enter the function f and point a ), then click Calculate. The calculator shows your derivative f'(a), and method. This calculator works it out numerically with the central difference method: it evaluates the function a tiny step above and below the point (h = 0.00001) and divides the difference by the width of the step, which is the slope of the line joining those two nearby points."
+      }
+    ],
+    "intro": "Use this free derivative calculator at a point to find the derivative of f(x), the slope of the curve there. It uses the central difference method, so it works for any function you can type, and it shows the formula used.",
+    "meta": "Free derivative calculator: calc derivatives — Find the derivative of f(x) at a point with the central difference method. No sign-up.",
+    "primary": "derivative calculator",
+    "variants": [
+      "calc derivatives",
+      "dy dx",
+      "derivative function",
+      "first and second derivative"
+    ]
+  },
+  "gfr-calculator": {
+    "faq": [
+      {
+        "a": "GFR (glomerular filtration rate) is the standard measure of how well the kidneys filter blood, estimated from a routine serum creatinine test plus age and sex. It is reported in mL/min/1.73 m2.",
+        "q": "What is GFR?"
+      },
+      {
+        "a": "Two equations are in common use. CKD-EPI 2021 is the current standard and needs no race input; the older MDRD equation is still quoted in older guidance and labs, but it is less accurate above 60 and is the only one of the two that uses a race term.",
+        "q": "Why does the GFR calculator show two numbers?"
+      },
+      {
+        "a": "G1 is 90 or above (normal or high), G2 is 60 to 89 (mildly decreased), G3a is 45 to 59, G3b is 30 to 44, G4 is 15 to 29, and G5 is below 15 (kidney failure). Kidney disease is only diagnosed when GFR stays below 60 for at least three months.",
+        "q": "What do the CKD stages mean?"
+      },
+      {
+        "q": "How do I calculate my estimated glomerular filtration rate?",
+        "a": "Enter the serum creatinine, age, sex, and race, then click Calculate. The calculator shows your GFR (CKD-epi 2021), GFR (mdrd), and CKD stage. GFR (glomerular filtration rate) is the standard measure of how well the kidneys filter blood, estimated from a routine serum creatinine test plus age and sex."
+      },
+      {
+        "q": "How do I calculate my GFR equation?",
+        "a": "Enter the serum creatinine, age, sex, and race, then click Calculate. The calculator shows your GFR (CKD-epi 2021), GFR (mdrd), and CKD stage. Free GFR calculator: compare kidney function with the CKD-EPI 2021 and MDRD equations side by side, from serum creatinine, age, and sex, with CKD stage."
+      },
+      {
+        "q": "How do I calculate my GFR estimate low?",
+        "a": "Enter the serum creatinine, age, sex, and race, then click Calculate. The calculator shows your GFR (CKD-epi 2021), GFR (mdrd), and CKD stage. Chronic kidney disease is only diagnosed when GFR stays below 60 for at least three months, or when there are other signs of kidney damage, so a single low reading needs repeating before it means anything."
+      }
+    ],
+    "intro": "Use this free GFR calculator to compare kidney function with the CKD-EPI 2021 and MDRD equations side by side, from serum creatinine, age, and sex, and see your CKD stage. This glomerular filtration rate calculator shows both estimates at once from your creatinine result.",
+    "meta": "Free GFR calculator: compare CKD-EPI 2021 and MDRD kidney function estimates side by side, with your CKD stage. Try the kidney function GFR calculator for free.",
+    "primary": "gfr calculator",
+    "variants": [
+      "glomerular filtration rate",
+      "glomerular filtration",
+      "estimated glomerular filtration rate",
+      "gfr clearance"
+    ]
+  },
+  "graphing-calculator": {
+    "faq": [
+      {
+        "a": "Type the function with x as the variable — x^2, sin(x), or 2*x+1 — set the x-range, and press Plot Graph. The graphing calculator draws the curve and reports f(0), f(1), and the minimum and maximum values in the range.",
+        "q": "How do I graph a function?"
+      },
+      {
+        "a": "The calculator understands sin, cos, tan, log (base 10), ln (natural log), sqrt, abs, exp, pi, and e, plus + - * / and ^ for powers. Use * for multiplication, so two times x is 2*x.",
+        "q": "What functions can I plot?"
+      },
+      {
+        "a": "Radians, which is the standard for calculus: sin(x) completes one full wave from 0 to about 6.28 (2 pi).",
+        "q": "Are the trig functions in degrees or radians?"
+      }
+    ],
+    "intro": "Use this free graphing calculator online to plot any function f(x) on a graph: type the function, set the x-range, and see the curve with its key values. It supports sin, cos, tan, logs, square roots, powers, and e^x, with trigonometry in radians.",
+    "meta": "Free graphing calculator: graph math — Plot any function f(x) on a graph — set the x-range and see the curve. No sign-up.",
+    "primary": "graphing calculator",
+    "variants": [
+      "graph math",
+      "algebra graphing",
+      "graphing site",
+      "math graphing"
+    ]
+  },
+  "integral-calculator": {
+    "faq": [
+      {
+        "a": "It is the area under the curve of f(x) between two limits, a and b — the total accumulation of the function over that stretch. The integral of a rate of change is the total change, so integrating a speed curve gives distance travelled.",
+        "q": "What is a definite integral?"
+      },
+      {
+        "a": "The integral calculator uses Simpson's rule with 1000 intervals: it fits a parabola through every three neighbouring points and adds up the pieces. That is accurate to four decimal places for the smooth functions people usually integrate.",
+        "q": "How does the calculator work it out?"
+      },
+      {
+        "a": "Yes. If the curve sits below the x-axis, the signed area counts against the parts above it, so the integral of sin(x) from 0 to 2 pi is zero — the two humps cancel exactly.",
+        "q": "Can the integral be negative?"
+      },
+      {
+        "q": "How do I calculate my integral with limits?",
+        "a": "Enter the function f, lower limit a, and upper limit b, then click Calculate. The calculator shows your definite integral, and method. A definite integral measures the area under the curve of f(x) between two limits, a and b — the total accumulation of the function over that stretch."
+      },
+      {
+        "q": "How do I calculate my integral calculus?",
+        "a": "Enter the function f, lower limit a, and upper limit b, then click Calculate. The calculator shows your definite integral, and method. Trigonometry here uses radians, which is the standard for calculus: sin(x) completes one full wave from 0 to about 6.28 (2π)."
+      }
+    ],
+    "intro": "Use this free definite integral calculator to work out the integral of f(x) between two limits, the area under the curve. It uses Simpson's rule with 1000 intervals, so the answer is accurate to four decimal places.",
+    "meta": "Free integral calculator: indefinite integral — Work out the definite integral of f(x) from a to b with Simpson's rule. No sign-up.",
+    "primary": "integral calculator",
+    "variants": [
+      "indefinite integral",
+      "integral with steps",
+      "evaluate integrals",
+      "integral calculus with steps"
+    ]
+  },
+  "paye-calculator": {
+    "faq": [
+      {
+        "a": "PAYE (Pay As You Earn) is how UK employers take income tax and National Insurance from your pay before it reaches your bank account. This PAYE calculator works it out for the 2026-27 tax year, using the rates published on GOV.UK.",
+        "q": "What is PAYE?"
+      },
+      {
+        "a": "Your tax code sets your personal allowance: the standard code 1257L means 12,570 pounds (1257 times 10 pounds). BR means the basic rate on everything, with no allowance. If your income is over 100,000 pounds, your allowance shrinks by 1 pound for every 2 pounds above that.",
+        "q": "How does my tax code affect the result?"
+      },
+      {
+        "a": "No. These are the rates for England, Wales, and Northern Ireland — Scotland has different income tax bands. Student loan repayments, salary sacrifice, and other deductions are not included either.",
+        "q": "Does the calculator include Scotland?"
+      },
+      {
+        "q": "How do I calculate my PAYE tax?",
+        "a": "Enter the gross pay, pay period, tax code, and pension contribution, then click Calculate. The calculator shows your annual gross pay, income tax (per year), and national insurance (per year). Free PAYE calculator UK: work out your take-home pay for 2026-27 — income tax, National Insurance, and pension — from gross pay, tax code, and pay period."
+      },
+      {
+        "q": "How do I calculate my PAYE take home?",
+        "a": "Enter the gross pay, pay period, tax code, and pension contribution, then click Calculate. The calculator shows your annual gross pay, income tax (per year), and national insurance (per year). Free PAYE calculator UK: work out your take-home pay for 2026-27 — income tax, National Insurance, and pension — from gross pay, tax code, and pay period."
+      }
+    ],
+    "intro": "Use this free PAYE calculator UK to work out your take-home pay for the 2026-27 tax year: income tax, National Insurance, and pension, from your gross pay, tax code, and pay period. The results show yearly, monthly, and weekly take-home pay.",
+    "meta": "Free PAYE calculator UK: work out your take-home pay for 2026-27, including income tax, National Insurance, and pension. From gross pay and tax code.",
+    "primary": "paye calculator",
+    "variants": [
+      "net paye",
+      "paye tax",
+      "paye deduction on payslip",
+      "paye take home"
+    ]
+  }
+}

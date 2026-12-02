@@ -1,0 +1,900 @@
+{
+ "scientific-calculator": {
+  "primary": "scientific calculator",
+  "variants": [
+   "online scientific calculator",
+   "scientific calculator online",
+   "scientific notation calculator",
+   "scientific calculator with degrees and radians"
+  ],
+  "intro": "Use this free scientific calculator online to work out trig, logarithms, powers, and roots in seconds, with exact answers every time. Switch between degrees and radians, use inverse trig and factorials, and type or tap any expression \\u2014 right in your browser.",
+  "meta": "Free scientific calculator online: trig, logs, powers, and roots with a DEG/RAD toggle, inverse trig, and factorials. No sign-up.",
+  "faq": [
+   {
+    "q": "What can a scientific calculator do that a basic calculator cannot?",
+    "a": "A scientific calculator handles trig functions, logarithms, powers, and roots, which a basic calculator does not offer."
+   },
+   {
+    "q": "Can I use this scientific calculator online for trigonometry?",
+    "a": "Yes. The calculator includes trig functions, so you can work out sines, cosines, and tangents alongside logs, powers, and roots."
+   },
+   {
+    "q": "Degrees vs radians \\u2014 which should I use?",
+    "a": "Degrees for school trig homework, radians for calculus. This calculator uses degrees by default \\u2014 switch with the DEG/RAD toggle above the keypad. sin(30) is 0.5 in degrees and \\u22120.988 in radians."
+   },
+   {
+    "q": "What is the difference between log and ln?",
+    "a": "log is base 10 (log(100) = 2) and ln is the natural logarithm (ln(e) = 1). Use log for orders of magnitude and ln for growth, decay, and calculus."
+   },
+   {
+    "q": "How do I calculate a factorial?",
+    "a": "Type the number followed by ! \\u2014 5! = 120. Factorials only work on whole numbers from 0 to 170."
+   },
+   {
+    "q": "What does EXP mean?",
+    "a": "EXP enters \\u00d7 10^, so 2 EXP 3 is 2 \\u00d7 10^3 = 2000. Very large or very small answers also switch to scientific notation automatically, like 2^100 = 1.2676506002e30."
+   },
+   {
+    "q": "Can I use fractions on this calculator?",
+    "a": "This calculator evaluates decimal expressions \\u2014 it has no fraction mode. For fraction arithmetic, use the fraction calculator, which simplifies the answer for you."
+   },
+   {
+    "q": "Does this calculator work offline?",
+    "a": "The keypad works in your browser once the page has loaded, so you can keep calculating without a connection. The page itself needs to load once first."
+   },
+   {
+    "q": "How is this different from the graphing calculator?",
+    "a": "This page evaluates any expression you type or tap. The graphing calculator plots f(x) on a graph \\u2014 a different job for a different page."
+   }
+  ]
+ },
+ "fraction-calculator": {
+  "primary": "fraction calculator",
+  "variants": [
+   "adding fractions",
+   "multiplying fractions",
+   "mixed number calculator",
+   "fraction to decimal"
+  ],
+  "intro": "Use this free fraction calculator to add, subtract, multiply, and divide fractions and get simplified answers. The add fractions calculator shows each result reduced to its simplest form, so you can check homework fast.",
+  "meta": "Free fraction calculator: add, subtract, multiply, and divide fractions and mixed numbers with simplified answers. No sign-up.",
+  "faq": [
+   {
+    "q": "How do I add fractions with different denominators?",
+    "a": "Enter both fractions and the calculator adds them for you, then simplifies the answer to its lowest terms."
+   },
+   {
+    "q": "Does the fraction calculator simplify the answer?",
+    "a": "Yes. Every result is shown simplified, whether you add, subtract, multiply, or divide the fractions."
+   },
+   {
+    "q": "How do I multiply fractions?",
+    "a": "Multiply the numerators together and the denominators together, then simplify the answer. For example, 2/3 × 3/5 = 6/15 = 2/5."
+   },
+   {
+    "q": "How do I divide fractions?",
+    "a": "Flip the second fraction and multiply. For example, 1/2 ÷ 3/4 = 1/2 × 4/3 = 4/6 = 2/3."
+   },
+   {
+    "q": "How do I convert an improper fraction to a mixed number?",
+    "a": "Divide the numerator by the denominator: the quotient is the whole number and the remainder goes over the same denominator. For example, 17/5 = 3 2/5."
+   },
+   {
+    "q": "How do I convert a mixed number to an improper fraction?",
+    "a": "Multiply the whole number by the denominator, then add the numerator. For example, 2 1/3 = 7/3."
+   },
+   {
+    "q": "How do I convert a fraction to a decimal?",
+    "a": "Divide the numerator by the denominator. For example, 3/4 = 0.75 and 1/3 = 0.3333."
+   },
+   {
+    "q": "How do I convert a fraction to a percent?",
+    "a": "Divide the numerator by the denominator, then multiply by 100. For example, 3/4 = 75%."
+   },
+   {
+    "q": "Can I use negative fractions?",
+    "a": "Yes. Enter a negative numerator, or a negative whole number for a negative mixed number, and the answer is normalized so the minus sign sits in front of the fraction. For example, −1 3/4 + 0 = −7/4."
+   }
+  ]
+ },
+ "percentage-calculator": {
+  "primary": "percentage calculator",
+  "variants": [
+   "percentage of fat loss",
+   "weight loss percentage",
+   "amount percentage",
+   "equation for percentage"
+  ],
+  "intro": "Use this free percentage calculator to find percentages, work out a percent of a number, and find percent change. The percent calculator gives you the answer in seconds, with no formulas to remember at all.",
+  "meta": "Free percentage calculator: percentage of fat loss \u2014 Find percentages, percent of a number, and percent change. No sign-up.",
+  "faq": [
+   {
+    "q": "How do I find what percent one number is of another?",
+    "a": "Enter the two numbers and the percentage calculator works out the percentage for you, along with percent of a number and percent change."
+   },
+   {
+    "q": "What is percent change?",
+    "a": "Percent change is how much a value has gone up or down compared with where it started, expressed as a percentage. This percent change calculator finds it from the old and new values."
+   },
+   {
+    "q": "How do I calculate a percentage increase?",
+    "a": "Subtract the old value from the new value, divide by the old value, and multiply by 100. A percentage increase calculator does exactly that: enter the old and new values and it shows the increase as a percentage."
+   },
+   {
+    "q": "How do I calculate my 20 percent?",
+    "a": "Enter the what to calculate, x, and y, then click Calculate. The calculator shows your answer. Common uses: a 20% tip on a $150 bill is $30; a price that rises from $50 to $75 went up 50%; and a $200 item on sale for $150 is 25% off."
+   }
+  ]
+ },
+ "random-number-generator": {
+  "primary": "random number generator",
+  "variants": [
+   "pseudo random number generator"
+  ],
+  "intro": "Use this free random number generator to generate random numbers between any minimum and maximum you choose, as many times as you like. The random number picker is handy for draws, games, and picking a winner fairly.",
+  "meta": "Free random number generator: generate random numbers between any minimum and maximum. Try the random number picker.",
+  "faq": [
+   {
+    "q": "How do I generate a random number between two numbers?",
+    "a": "Enter your minimum and maximum and the generator picks a random number between them."
+   },
+   {
+    "q": "What can I use a random number generator for?",
+    "a": "You can use it for prize draws, picking a winner, choosing teams, or any game or decision where a fair random pick is needed."
+   }
+  ]
+ },
+ "triangle-calculator": {
+  "primary": "triangle calculator",
+  "variants": [
+   "triangle area",
+   "value of x for a triangle",
+   "x of a triangle",
+   "missing side of triangle"
+  ],
+  "intro": "Use this free triangle calculator to solve any triangle: all sides, angles, area, and perimeter from the values you know. The solve triangle calculator works out the missing measurements in one step, with no formulas to look up.",
+  "meta": "Free triangle calculator: triangle area \u2014 Solve any triangle: all sides, angles, area, and perimeter. No sign-up.",
+  "faq": [
+   {
+    "q": "What does the triangle calculator find?",
+    "a": "It finds all sides, angles, area, and perimeter of a triangle from the measurements you enter."
+   },
+   {
+    "q": "What do I need to enter to solve a triangle?",
+    "a": "Enter the sides or angles you already know and the calculator works out the rest, including the area and perimeter."
+   },
+   {
+    "q": "How do I calculate my triangle area?",
+    "a": "Enter the side a, side b, side c, angle a in degrees, angle b in degrees, and angle c in degrees, then click Calculate. The calculator shows your angle a, angle b, and angle c. Finds all sides, angles, area, and perimeter."
+   },
+   {
+    "q": "How do I calculate my angle in triangle?",
+    "a": "Enter the side a, side b, side c, angle a in degrees, angle b in degrees, and angle c in degrees, then click Calculate. The calculator shows your angle a, angle b, and angle c. Solve a triangle from three sides, two sides and the included angle, or two angles and a side."
+   },
+   {
+    "q": "How do I calculate the sides of triangle?",
+    "a": "Enter the side a, side b, side c, angle a in degrees, angle b in degrees, and angle c in degrees, then click Calculate. The calculator shows your angle a, angle b, and angle c. Solve a triangle from three sides, two sides and the included angle, or two angles and a side."
+   }
+  ]
+ },
+ "standard-deviation-calculator": {
+  "primary": "standard deviation calculator",
+  "variants": [
+   "equation for standard deviation",
+   "standard score",
+   "standard deviation and variance",
+   "mean and standard deviation"
+  ],
+  "intro": "Use this free standard deviation calculator to find the mean, population standard deviation, and sample standard deviation of any list of numbers. Paste or type your data and the mean and standard deviation calculator does the rest.",
+  "meta": "Free standard deviation calculator: equation for standard deviation \u2014 Find the mean, population and sample standard deviation of any list. No sign-up.",
+  "faq": [
+   {
+    "q": "What is the difference between population and sample standard deviation?",
+    "a": "Population standard deviation treats your list as the whole group, while sample standard deviation treats it as a sample drawn from a larger group. This calculator shows both."
+   },
+   {
+    "q": "Does the standard deviation calculator also find the mean?",
+    "a": "Yes. Alongside the population and sample standard deviation, it shows the mean of the list you enter."
+   }
+  ]
+ },
+ "auto-lease-vs-buy-calculator": {
+  "primary": "car lease vs buy calculator",
+  "variants": [
+   "lease vs buy calculator",
+   "buy or lease a car",
+   "lease vs buy car",
+   "should i lease or buy a car"
+  ],
+  "intro": "Use this free car lease vs buy calculator to compare the true net cost of leasing against buying. Set the sales tax rate and the lease-end fee, and see the resale value where buying breaks even. The calculator counts the resale equity a buyer keeps and the zero equity a lease ends with.",
+  "meta": "Free car lease vs buy calculator: compare the true net cost of leasing vs buying, with the sales tax rate, lease-end fee, and breakeven resale value.",
+  "faq": [
+   {
+    "q": "How does the car lease vs buy calculator work out the true cost?",
+    "a": "Buying costs the down payment plus monthly loan payments over the comparison period, minus the equity left in the car, which is its resale value less the loan balance still owed. Leasing costs the upfront cash plus every lease payment plus a $495 lease-end fee, and leaves nothing to sell."
+   },
+   {
+    "q": "Why does leasing usually look cheaper month to month?",
+    "a": "Leasing usually wins on monthly cash flow because the lease payment is lower than a loan payment. It can still lose on total cost, because the buyer ends up owning an asset worth thousands while the lease ends with zero equity."
+   },
+   {
+    "q": "Does the calculator include sales tax?",
+    "a": "Yes. The amount financed includes 7% sales tax on the purchase price less the down payment."
+   },
+   {
+    "q": "What is a money factor, and how do I convert it to APR?",
+    "a": "The money factor is the interest rate on a lease, expressed as a small decimal. Multiply it by 2,400 to get the equivalent APR: a money factor of 0.0025 is 6% APR, and 0.00125 is 3%. A lower money factor means a lower finance charge."
+   },
+   {
+    "q": "At what resale value does buying win?",
+    "a": "Buying wins when the car holds more than the breakeven resale value the calculator shows. On the default case that is $29,282.85, or 69.7% of the $42,000 price. If the car holds more than that after three years, buying costs less; if it holds less, leasing costs less."
+   },
+   {
+    "q": "What happens if I drive over the mileage allowance?",
+    "a": "You pay an excess mileage charge, usually $0.15 to $0.25 per mile over the allowance. At $0.25 a mile, 5,000 extra miles a year costs $1,250 a year. This calculator assumes you stay within the mileage allowance; if you drive more, add the expected overage to the lease side yourself."
+   },
+   {
+    "q": "Can I buy the car when the lease ends?",
+    "a": "Yes. Most leases let you buy the car at the end for the residual value stated in the contract, plus any purchase-option fee and taxes. Whether that is a good deal depends on the market value at the time: if the car is worth more than the residual, buying it out can be the cheapest way to keep it."
+   },
+   {
+    "q": "Does sales tax differ by state?",
+    "a": "Yes. Sales tax on a vehicle purchase runs from 0% in states with no sales tax to over 10% in some states, and some states tax the full price while others tax only the monthly lease payment. Set the sales tax rate field to your state's rate — the calculator defaults to 7%."
+   },
+   {
+    "q": "Do I need GAP insurance on a lease?",
+    "a": "GAP insurance covers the difference between what you owe on the lease and what the car is worth if it is totaled or stolen. Many leases include it; if yours does not, your insurer can usually add it for a few dollars a month. It matters more on a lease than on a purchase, because the lessee owes the full remaining payments with no equity to offset them."
+   }
+  ]
+ },
+ "auto-refinance-calculator": {
+  "primary": "auto refinance calculator",
+  "variants": [
+   "car refinance",
+   "loan car refinance",
+   "car payment refinance",
+   "auto refinance estimator"
+  ],
+  "intro": "Use this free auto refinance calculator to see how much your monthly car payment drops and how much total interest you save by refinancing. Enter your current balance, rate, and remaining months, then compare a new rate and term.",
+  "meta": "Free auto refinance calculator: car refinance \u2014 See how much refinancing your car loan saves each month and in total interest. No sign-up.",
+  "faq": [
+   {
+    "q": "How much can refinancing my car loan save me?",
+    "a": "The auto refinance calculator works out the monthly saving as the old payment minus the new payment, both calculated with the standard amortization formula on the same remaining balance. Total interest saved is the interest left on the old loan minus the interest on the new loan over its term."
+   },
+   {
+    "q": "Is there a break-even period for an auto refinance?",
+    "a": "Unlike a mortgage refinance, an auto refinance usually has no origination or closing fees, so the savings start in the first month and there is no break-even period to wait out."
+   },
+   {
+    "q": "Does the extra principal payment field change the results?",
+    "a": "No. The extra principal payment field on this page does not change the results, because the original calculator's math ignores it. If you do pay extra each month, your real savings will be larger than shown."
+   },
+   {
+    "q": "How do I calculate my car refinance?",
+    "a": "Enter the current auto loan balance, current interest rate, remaining months on current loan, new refinance APR, new refinance term, and optional extra monthly principal payment, then click Calculate. The calculator shows your monthly payment drop, total interest saved, and APR rate reduction. See how much your monthly car payment drops and how much total interest you save by refinancing a high-APR dealership loan."
+   },
+   {
+    "q": "How do I calculate my auto loan refinance estimator?",
+    "a": "Enter the current auto loan balance, current interest rate, remaining months on current loan, new refinance APR, new refinance term, and optional extra monthly principal payment, then click Calculate. The calculator shows your monthly payment drop, total interest saved, and APR rate reduction. See how much your monthly car payment drops and how much total interest you save by refinancing a high-APR dealership loan."
+   },
+   {
+    "q": "How do I calculate my auto refinance payment?",
+    "a": "Enter the current auto loan balance, current interest rate, remaining months on current loan, new refinance APR, new refinance term, and optional extra monthly principal payment, then click Calculate. The calculator shows your monthly payment drop, total interest saved, and APR rate reduction. See how much your monthly car payment drops and how much total interest you save by refinancing a high-APR dealership loan."
+   },
+   {
+    "q": "How do I calculate my auto refinance rates?",
+    "a": "Enter the current auto loan balance, current interest rate, remaining months on current loan, new refinance APR, new refinance term, and optional extra monthly principal payment, then click Calculate. The calculator shows your monthly payment drop, total interest saved, and APR rate reduction. That makes even a modest rate drop worthwhile, as long as you do not stretch the new loan far longer than the old one, which would add back interest."
+   }
+  ]
+ },
+ "house-flipping-calculator": {
+  "primary": "house flipping calculator",
+  "variants": [
+   "home flipping",
+   "apartment vs house",
+   "buying a house vs investing",
+   "house flipping renovation budget"
+  ],
+  "intro": "Use this free house flipping calculator to check whether a flip pencils out, from the 70% rule to the final profit. Enter the purchase price, rehab budget, after-repair value, and holding time to see net profit and ROI.",
+  "meta": "Free house flipping calculator: check flip profit, the 70% rule max offer, and ROI. Try the house flip profit calculator.",
+  "faq": [
+   {
+    "q": "What is the 70% rule in house flipping?",
+    "a": "The 70% rule is the quick screen flippers use: the most you should pay is 70% of the after-repair value (ARV) minus the rehab budget. Pay more than that and the deal has no cushion for surprises."
+   },
+   {
+    "q": "What costs does the house flipping calculator count?",
+    "a": "It counts the purchase price, the rehab budget, financing and holding costs while you own the house, and the selling costs at the end, including agent and closing costs. Holding costs are interest on the money borrowed plus monthly taxes, insurance, and utilities."
+   },
+   {
+    "q": "Why does holding time matter so much in a flip?",
+    "a": "Every extra month adds another month of interest and carrying costs, and pushes the sale into a different season. A project that looks profitable at five months can go underwater at nine."
+   },
+   {
+    "q": "How do I calculate my house flipping renovation budget?",
+    "a": "Enter the purchase price, rehab / renovation budget, after-repair value, project holding time, hard money / financing APR, monthly taxes, insurance & utilities, and selling agent + closing costs, then click Calculate. The calculator shows your estimated net flip profit, 70% rule max offer (mao), and total holding & financing. Calculate Maximum Allowable Offer (70% Rule), hard-money financing costs, rehab budget, agent selling fees, and net house flip ROI."
+   }
+  ]
+ },
+ "mortgage-refinance-calculator": {
+  "primary": "mortgage refinance calculator",
+  "variants": [
+   "refinance mortgage payment",
+   "refinance home loan",
+   "home refinance",
+   "refinance house"
+  ],
+  "intro": "Use this free mortgage refinance calculator to see your exact monthly payment drop, closing cost break-even month, and net lifetime interest savings. Enter your current balance, rate, and years left, then compare a new rate and term.",
+  "meta": "Free mortgage refinance calculator: refinance mortgage payment \u2014 See how much refinancing saves each month and when the closing costs pay. No sign-up.",
+  "faq": [
+   {
+    "q": "How do I find the break-even month for refinancing?",
+    "a": "The mortgage refinance calculator finds the break-even point as the closing costs divided by the monthly saving, rounded up to whole months. If you plan to move before the break-even month, refinancing loses money even at a much lower rate."
+   },
+   {
+    "q": "Can a lower refinance rate raise my monthly payment?",
+    "a": "Yes. Switching to a 15-year term at a lower rate can raise your monthly payment while still saving a large amount of lifetime interest, because you are paying the loan off much faster."
+   },
+   {
+    "q": "What is the net lifetime saving from refinancing?",
+    "a": "The net lifetime saving is the interest saved over the remaining life of both loans, minus the closing costs you pay upfront."
+   },
+   {
+    "q": "How do I calculate my refinance mortgage payment?",
+    "a": "Enter the current remaining loan balance, current interest rate, years left on current mortgage, new refinance interest rate, new refinance term, and total refinance closing costs, then click Calculate. The calculator shows your monthly payment savings, break-even timeline, and net lifetime interest saved. See your exact monthly payment drop, closing cost break-even month, and net lifetime interest savings from refinancing your mortgage."
+   },
+   {
+    "q": "How do I calculate my refinance mortgage rates?",
+    "a": "Enter the current remaining loan balance, current interest rate, years left on current mortgage, new refinance interest rate, new refinance term, and total refinance closing costs, then click Calculate. The calculator shows your monthly payment savings, break-even timeline, and net lifetime interest saved. Refinancing replaces your current mortgage with a new loan at a new rate and term."
+   }
+  ]
+ },
+ "rental-property-roi-calculator": {
+  "primary": "rental property roi calculator",
+  "variants": [
+   "rental property return on investment",
+   "rental income",
+   "rental return on investment",
+   "rental roi"
+  ],
+  "intro": "Use this free rental property roi calculator to work out a rental property's cash flow, cap rate, and cash-on-cash return. Enter the price, rent, vacancy allowance, and costs to see net operating income and ROI.",
+  "meta": "Free rental property roi calculator: work out cash flow, cap rate, and cash-on-cash return. Try the rental property calculator.",
+  "faq": [
+   {
+    "q": "How does the rental property roi calculator work out a cap rate?",
+    "a": "Start with gross rent, subtract a vacancy allowance, then subtract operating costs such as repairs, capital expenses, property management, taxes, and insurance. What is left is the net operating income (NOI), and dividing NOI by the purchase price gives the cap rate."
+   },
+   {
+    "q": "What is cash-on-cash return?",
+    "a": "Cash-on-cash return is the annual cash flow after the mortgage payment, divided by the cash you actually put in, which is the down payment plus roughly 3% in closing costs."
+   },
+   {
+    "q": "What debt service coverage ratio do lenders want?",
+    "a": "Lenders watch the debt service coverage ratio, which is NOI divided by the annual mortgage payment, and usually want it at 1.20 or higher."
+   },
+   {
+    "q": "How do I calculate my rental property return on investment?",
+    "a": "Enter the property purchase price, down payment, mortgage interest rate, gross monthly rent, vacancy allowance, repairs, capex & property mgmt, and annual property tax + insurance, then click Calculate. The calculator shows your monthly net cash flow, cash-on-cash return, and cap rate (unlevered). Analyze investment properties with exact Net Operating Income (NOI), Cap Rate, DSCR, Vacancy & Maintenance reserves, and Cash-on-Cash ROI."
+   },
+   {
+    "q": "How do I calculate my rental income?",
+    "a": "Enter the property purchase price, down payment, mortgage interest rate, gross monthly rent, vacancy allowance, repairs, capex & property mgmt, and annual property tax + insurance, then click Calculate. The calculator shows your monthly net cash flow, cash-on-cash return, and cap rate (unlevered). Analyze investment properties with exact Net Operating Income (NOI), Cap Rate, DSCR, Vacancy & Maintenance reserves, and Cash-on-Cash ROI."
+   }
+  ]
+ },
+ "sba-business-loan-calculator": {
+  "primary": "sba loan calculator",
+  "variants": [
+   "sba 7a loan",
+   "sba 504",
+   "sba 504 loan",
+   "sba loan payment"
+  ],
+  "intro": "Use this free sba loan calculator to calculate monthly payments on an SBA or small business loan, including fees and extra payments. Enter the loan amount, rate, and term to see your payment, origination fee, and interest saved.",
+  "meta": "Free sba loan calculator: monthly payments, origination fees, and interest saved on a business loan. Try the sba business loan calculator.",
+  "faq": [
+   {
+    "q": "How much cash do I actually receive from an SBA loan?",
+    "a": "The origination or SBA guarantee fee is taken out of the loan upfront, so the cash you actually receive is the loan amount minus that fee."
+   },
+   {
+    "q": "Do extra principal payments save interest on a business loan?",
+    "a": "Yes. Extra principal payments go straight to the balance, which cuts the interest charged in every following month and shortens the loan. This sba loan calculator runs the payment month by month with your extra payment included."
+   },
+   {
+    "q": "What debt service coverage do lenders look for?",
+    "a": "Lenders look at debt service coverage: annual loan payments should be covered at least 1.25 times by the business's net operating income. If the payment is more than 80% of annual operating income, the loan is likely to strain the business."
+   },
+   {
+    "q": "How do I calculate my SBA loan payment?",
+    "a": "Enter the business loan amount, interest rate, loan term, origination / SBA guarantee fee, and extra monthly principal payment, then click Calculate. The calculator shows your monthly loan payment, net funding disbursed, and total interest cost. Calculate monthly commercial loan payments, SBA origination fees, net disbursed capital, and interest saved with extra principal payments."
+   },
+   {
+    "q": "How do I calculate my SBA commercial loan?",
+    "a": "Enter the business loan amount, interest rate, loan term, origination / SBA guarantee fee, and extra monthly principal payment, then click Calculate. The calculator shows your monthly loan payment, net funding disbursed, and total interest cost. Calculate monthly commercial loan payments, SBA origination fees, net disbursed capital, and interest saved with extra principal payments."
+   }
+  ]
+ },
+ "auto-loan-payment-on-15k-car": {
+  "primary": "monthly car payment on a $15,000 car",
+  "variants": [
+   "$15,000 car loan calculator",
+   "car payment on 15000 car 60 months",
+   "auto loan payment on a $15,000 car"
+  ],
+  "intro": "Work out the monthly car payment on a $15,000 car with this free car payment calculator. Enter your down payment, trade-in, APR, and term from 36 to 84 months to see your payment, total interest, and amount financed.",
+  "meta": "Monthly car payment on a $15,000 car: work out your payment, total interest, and amount financed. Try the $15,000 car loan calculator.",
+  "faq": [
+   {
+    "q": "What is the monthly car payment on a $15,000 car?",
+    "a": "With the default $1,800 down payment, 6.49% APR, a 60-month term, and 7% sales tax and registration fees, the monthly car payment on a $15,000 car is $278.75, with total loan interest of $2,475.05."
+   },
+   {
+    "q": "How much do I actually finance on a $15,000 car?",
+    "a": "The amount financed is the negotiated price plus sales tax, minus your cash down payment and any positive equity in a trade-in. With the default $1,800 down payment and no trade-in, the total amount financed on a $15,000 car is $14,250.00."
+   },
+   {
+    "q": "What loan terms can I compare for a $15,000 car?",
+    "a": "You can compare 36, 48, 60, 72, and 84-month terms. A longer term lowers the monthly payment but raises the total interest sharply, and can leave you owing more than the car is worth for years."
+   }
+  ]
+ },
+ "auto-loan-payment-on-20k-car": {
+  "primary": "monthly car payment on a $20,000 car",
+  "variants": [
+   "$20,000 car loan calculator",
+   "car payment on 20000 car 60 months",
+   "auto loan payment on a $20,000 car"
+  ],
+  "intro": "Work out the monthly car payment on a $20,000 car with this free car payment calculator. Enter your down payment, trade-in, APR, and term from 36 to 84 months to see your payment, total interest, and amount financed.",
+  "meta": "Monthly car payment on a $20,000 car: work out your payment, total interest, and amount financed. Try the $20,000 car loan calculator.",
+  "faq": [
+   {
+    "q": "What is the monthly car payment on a $20,000 car?",
+    "a": "With the default $2,400 down payment, 6.49% APR, a 60-month term, and 7% sales tax and registration fees, the monthly car payment on a $20,000 car is $371.67, with total loan interest of $3,300.07."
+   },
+   {
+    "q": "How much do I actually finance on a $20,000 car?",
+    "a": "The amount financed is the negotiated price plus sales tax, minus your cash down payment and any positive equity in a trade-in. With the default $2,400 down payment and no trade-in, the total amount financed on a $20,000 car is $19,000.00."
+   },
+   {
+    "q": "What loan terms can I compare for a $20,000 car?",
+    "a": "You can compare 36, 48, 60, 72, and 84-month terms. A longer term lowers the monthly payment but raises the total interest sharply, and can leave you owing more than the car is worth for years."
+   }
+  ]
+ },
+ "auto-loan-payment-on-25k-car": {
+  "primary": "monthly car payment on a $25,000 car",
+  "variants": [
+   "$25,000 car loan calculator",
+   "car payment on 25000 car 60 months",
+   "auto loan payment on a $25,000 car"
+  ],
+  "intro": "Work out the monthly car payment on a $25,000 car with this free car payment calculator. Enter your down payment, trade-in, APR, and term from 36 to 84 months to see your payment, total interest, and amount financed.",
+  "meta": "Monthly car payment on a $25,000 car: work out your payment, total interest, and amount financed. Try the $25,000 car loan calculator.",
+  "faq": [
+   {
+    "q": "What is the monthly car payment on a $25,000 car?",
+    "a": "With the default $3,000 down payment, 6.49% APR, a 60-month term, and 7% sales tax and registration fees, the monthly car payment on a $25,000 car is $464.58, with total loan interest of $4,125.09."
+   },
+   {
+    "q": "How much do I actually finance on a $25,000 car?",
+    "a": "The amount financed is the negotiated price plus sales tax, minus your cash down payment and any positive equity in a trade-in. With the default $3,000 down payment and no trade-in, the total amount financed on a $25,000 car is $23,750.00."
+   },
+   {
+    "q": "What loan terms can I compare for a $25,000 car?",
+    "a": "You can compare 36, 48, 60, 72, and 84-month terms. A longer term lowers the monthly payment but raises the total interest sharply, and can leave you owing more than the car is worth for years."
+   }
+  ]
+ },
+ "auto-loan-payment-on-30k-car": {
+  "primary": "monthly car payment on a $30,000 car",
+  "variants": [
+   "$30,000 car loan calculator",
+   "car payment on 30000 car 60 months",
+   "auto loan payment on a $30,000 car"
+  ],
+  "intro": "Work out the monthly car payment on a $30,000 car with this free car payment calculator. Enter your down payment, trade-in, APR, and term from 36 to 84 months to see your payment, total interest, and amount financed.",
+  "meta": "Monthly car payment on a $30,000 car: work out your payment, total interest, and amount financed. Try the $30,000 car loan calculator.",
+  "faq": [
+   {
+    "q": "What is the monthly car payment on a $30,000 car?",
+    "a": "With the default $3,600 down payment, 6.49% APR, a 60-month term, and 7% sales tax and registration fees, the monthly car payment on a $30,000 car is $557.50, with total loan interest of $4,950.10."
+   },
+   {
+    "q": "How much do I actually finance on a $30,000 car?",
+    "a": "The amount financed is the negotiated price plus sales tax, minus your cash down payment and any positive equity in a trade-in. With the default $3,600 down payment and no trade-in, the total amount financed on a $30,000 car is $28,500.00."
+   },
+   {
+    "q": "What loan terms can I compare for a $30,000 car?",
+    "a": "You can compare 36, 48, 60, 72, and 84-month terms. A longer term lowers the monthly payment but raises the total interest sharply, and can leave you owing more than the car is worth for years."
+   }
+  ]
+ },
+ "auto-loan-payment-on-35k-car": {
+  "primary": "monthly car payment on a $35,000 car",
+  "variants": [
+   "$35,000 car loan calculator",
+   "car payment on 35000 car 60 months",
+   "auto loan payment on a $35,000 car"
+  ],
+  "intro": "Work out the monthly car payment on a $35,000 car with this free car payment calculator. Enter your down payment, trade-in, APR, and term from 36 to 84 months to see your payment, total interest, and amount financed.",
+  "meta": "Monthly car payment on a $35,000 car: work out your payment, total interest, and amount financed. Try the $35,000 car loan calculator.",
+  "faq": [
+   {
+    "q": "What is the monthly car payment on a $35,000 car?",
+    "a": "With the default $4,200 down payment, 6.49% APR, a 60-month term, and 7% sales tax and registration fees, the monthly car payment on a $35,000 car is $650.42, with total loan interest of $5,775.12."
+   },
+   {
+    "q": "How much do I actually finance on a $35,000 car?",
+    "a": "The amount financed is the negotiated price plus sales tax, minus your cash down payment and any positive equity in a trade-in. With the default $4,200 down payment and no trade-in, the total amount financed on a $35,000 car is $33,250.00."
+   },
+   {
+    "q": "What loan terms can I compare for a $35,000 car?",
+    "a": "You can compare 36, 48, 60, 72, and 84-month terms. A longer term lowers the monthly payment but raises the total interest sharply, and can leave you owing more than the car is worth for years."
+   }
+  ]
+ },
+ "auto-loan-payment-on-45k-car": {
+  "primary": "monthly car payment on a $45,000 car",
+  "variants": [
+   "$45,000 car loan calculator",
+   "car payment on 45000 car 60 months",
+   "auto loan payment on a $45,000 car"
+  ],
+  "intro": "Work out the monthly car payment on a $45,000 car with this free car payment calculator. Enter your down payment, trade-in, APR, and term from 36 to 84 months to see your payment, total interest, and amount financed.",
+  "meta": "Monthly car payment on a $45,000 car: work out your payment, total interest, and amount financed. Try the $45,000 car loan calculator.",
+  "faq": [
+   {
+    "q": "What is the monthly car payment on a $45,000 car?",
+    "a": "With the default $5,400 down payment, 6.49% APR, a 60-month term, and 7% sales tax and registration fees, the monthly car payment on a $45,000 car is $836.25, with total loan interest of $7,425.16."
+   },
+   {
+    "q": "How much do I actually finance on a $45,000 car?",
+    "a": "The amount financed is the negotiated price plus sales tax, minus your cash down payment and any positive equity in a trade-in. With the default $5,400 down payment and no trade-in, the total amount financed on a $45,000 car is $42,750.00."
+   },
+   {
+    "q": "What loan terms can I compare for a $45,000 car?",
+    "a": "You can compare 36, 48, 60, 72, and 84-month terms. A longer term lowers the monthly payment but raises the total interest sharply, and can leave you owing more than the car is worth for years."
+   }
+  ]
+ },
+ "auto-loan-payment-on-55k-car": {
+  "primary": "monthly car payment on a $55,000 car",
+  "variants": [
+   "$55,000 car loan calculator",
+   "car payment on 55000 car 60 months",
+   "auto loan payment on a $55,000 car"
+  ],
+  "intro": "Work out the monthly car payment on a $55,000 car with this free car payment calculator. Enter your down payment, trade-in, APR, and term from 36 to 84 months to see your payment, total interest, and amount financed.",
+  "meta": "Monthly car payment on a $55,000 car: work out your payment, total interest, and amount financed. Try the $55,000 car loan calculator.",
+  "faq": [
+   {
+    "q": "What is the monthly car payment on a $55,000 car?",
+    "a": "With the default $6,600 down payment, 6.49% APR, a 60-month term, and 7% sales tax and registration fees, the monthly car payment on a $55,000 car is $1,022.09, with total loan interest of $9,075.19."
+   },
+   {
+    "q": "How much do I actually finance on a $55,000 car?",
+    "a": "The amount financed is the negotiated price plus sales tax, minus your cash down payment and any positive equity in a trade-in. With the default $6,600 down payment and no trade-in, the total amount financed on a $55,000 car is $52,250.00."
+   },
+   {
+    "q": "What loan terms can I compare for a $55,000 car?",
+    "a": "You can compare 36, 48, 60, 72, and 84-month terms. A longer term lowers the monthly payment but raises the total interest sharply, and can leave you owing more than the car is worth for years."
+   }
+  ]
+ },
+ "auto-loan-payment-on-65k-car": {
+  "primary": "monthly car payment on a $65,000 car",
+  "variants": [
+   "$65,000 car loan calculator",
+   "car payment on 65000 car 60 months",
+   "auto loan payment on a $65,000 car"
+  ],
+  "intro": "Work out the monthly car payment on a $65,000 car with this free car payment calculator. Enter your down payment, trade-in, APR, and term from 36 to 84 months to see your payment, total interest, and amount financed.",
+  "meta": "Monthly car payment on a $65,000 car: work out your payment, total interest, and amount financed. Try the $65,000 car loan calculator.",
+  "faq": [
+   {
+    "q": "What is the monthly car payment on a $65,000 car?",
+    "a": "With the default $7,800 down payment, 6.49% APR, a 60-month term, and 7% sales tax and registration fees, the monthly car payment on a $65,000 car is $1,207.92, with total loan interest of $10,725.23."
+   },
+   {
+    "q": "How much do I actually finance on a $65,000 car?",
+    "a": "The amount financed is the negotiated price plus sales tax, minus your cash down payment and any positive equity in a trade-in. With the default $7,800 down payment and no trade-in, the total amount financed on a $65,000 car is $61,750.00."
+   },
+   {
+    "q": "What loan terms can I compare for a $65,000 car?",
+    "a": "You can compare 36, 48, 60, 72, and 84-month terms. A longer term lowers the monthly payment but raises the total interest sharply, and can leave you owing more than the car is worth for years."
+   }
+  ]
+ },
+ "mortgage-payment-on-250k-house": {
+  "primary": "monthly mortgage payment on a $250,000 house",
+  "variants": [
+   "$250,000 mortgage calculator",
+   "mortgage payment on 250k house",
+   "250000 house monthly payment"
+  ],
+  "intro": "See the monthly mortgage payment on a $250,000 house with this free mortgage payment calculator. Enter your down payment, rate, and term to see principal and interest plus taxes, insurance, and HOA dues.",
+  "meta": "Monthly mortgage payment on a $250,000 house: principal, interest, taxes, insurance, and HOA. Try the $250,000 mortgage calculator.",
+  "faq": [
+   {
+    "q": "What is the monthly mortgage payment on a $250,000 house?",
+    "a": "With 20% down at 6.25% APR over 30 years, the total monthly payment on a $250,000 house is $1,618.93, including principal and interest plus monthly taxes, insurance, and HOA dues. Total lifetime interest is $243,316.38."
+   },
+   {
+    "q": "What is the loan amount on a $250,000 house with 20% down?",
+    "a": "With 20% down, the loan amount on a $250,000 house is $200,000, and the default annual property taxes are $3,000 with $1,650 a year for homeowners insurance. The calculator adds those monthly, along with any HOA dues."
+   },
+   {
+    "q": "Does a $250,000 house need PMI with 20% down?",
+    "a": "No. Putting 20% down avoids PMI entirely, because PMI is only added when the down payment is under 20%. With a smaller down payment, the lender adds PMI, estimated here at 0.65% of the loan amount per year, until you reach 20% equity."
+   }
+  ]
+ },
+ "mortgage-payment-on-300k-house": {
+  "primary": "monthly mortgage payment on a $300,000 house",
+  "variants": [
+   "$300,000 mortgage calculator",
+   "mortgage payment on 300k house",
+   "300000 house monthly payment"
+  ],
+  "intro": "See the monthly mortgage payment on a $300,000 house with this free mortgage payment calculator. Enter your down payment, rate, and term to see principal and interest plus taxes, insurance, and HOA dues.",
+  "meta": "Monthly mortgage payment on a $300,000 house: principal, interest, taxes, insurance, and HOA. Try the $300,000 mortgage calculator.",
+  "faq": [
+   {
+    "q": "How much do I borrow on a $300,000 house with 20% down?",
+    "a": "With 20% down, the loan amount on a $300,000 house is $240,000. The monthly mortgage payment on a $300,000 house is worked out from that loan amount, your rate, and your term, then adds monthly taxes, insurance, and HOA dues."
+   },
+   {
+    "q": "What is the loan amount on a $300,000 house with 20% down?",
+    "a": "With 20% down, the loan amount on a $300,000 house is $240,000, and the default annual property taxes are $3,600 with $1,650 a year for homeowners insurance. The calculator adds those monthly, along with any HOA dues."
+   },
+   {
+    "q": "What loan terms can I compare for a $300,000 house?",
+    "a": "You can compare 30, 20, 15, and 10-year fixed terms. A 15-year term nearly halves the lifetime interest compared with a 30-year term, but raises the monthly payment sharply."
+   }
+  ]
+ },
+ "mortgage-payment-on-350k-house": {
+  "primary": "monthly mortgage payment on a $350,000 house",
+  "variants": [
+   "$350,000 mortgage calculator",
+   "mortgage payment on 350k house",
+   "350000 house monthly payment"
+  ],
+  "intro": "See the monthly mortgage payment on a $350,000 house with this free mortgage payment calculator. Enter your down payment, rate, and term to see principal and interest plus taxes, insurance, and HOA dues.",
+  "meta": "Monthly mortgage payment on a $350,000 house: principal, interest, taxes, insurance, and HOA. Try the $350,000 mortgage calculator.",
+  "faq": [
+   {
+    "q": "How much do I borrow on a $350,000 house with 20% down?",
+    "a": "With 20% down, the loan amount on a $350,000 house is $280,000. The monthly mortgage payment on a $350,000 house is worked out from that loan amount, your rate, and your term, then adds monthly taxes, insurance, and HOA dues."
+   },
+   {
+    "q": "What is the loan amount on a $350,000 house with 20% down?",
+    "a": "With 20% down, the loan amount on a $350,000 house is $280,000, and the default annual property taxes are $4,200 with $1,650 a year for homeowners insurance. The calculator adds those monthly, along with any HOA dues."
+   },
+   {
+    "q": "What is included in the monthly payment on a $350,000 house?",
+    "a": "The monthly payment is principal and interest, plus property taxes and homeowners insurance collected into escrow each month, plus HOA dues if the home is in an association. The default annual property taxes are $4,200 and annual homeowners insurance is $1,650."
+   }
+  ]
+ },
+ "mortgage-payment-on-400k-house": {
+  "primary": "monthly mortgage payment on a $400,000 house",
+  "variants": [
+   "$400,000 mortgage calculator",
+   "mortgage payment on 400k house",
+   "400000 house monthly payment"
+  ],
+  "intro": "See the monthly mortgage payment on a $400,000 house with this free mortgage payment calculator. Enter your down payment, rate, and term to see principal and interest plus taxes, insurance, and HOA dues.",
+  "meta": "Monthly mortgage payment on a $400,000 house: principal, interest, taxes, insurance, and HOA. Try the $400,000 mortgage calculator.",
+  "faq": [
+   {
+    "q": "How much do I borrow on a $400,000 house with 20% down?",
+    "a": "With 20% down, the loan amount on a $400,000 house is $320,000. The monthly mortgage payment on a $400,000 house is worked out from that loan amount, your rate, and your term, then adds monthly taxes, insurance, and HOA dues."
+   },
+   {
+    "q": "What is the loan amount on a $400,000 house with 20% down?",
+    "a": "With 20% down, the loan amount on a $400,000 house is $320,000, and the default annual property taxes are $4,800 with $1,650 a year for homeowners insurance. The calculator adds those monthly, along with any HOA dues."
+   },
+   {
+    "q": "How does the down payment change the payment on a $400,000 house?",
+    "a": "A bigger down payment means a smaller loan, so both the monthly payment and the lifetime interest fall. With 20% down the loan is $320,000; try a smaller down payment to see the payment and any PMI added."
+   }
+  ]
+ },
+ "mortgage-payment-on-450k-house": {
+  "primary": "monthly mortgage payment on a $450,000 house",
+  "variants": [
+   "$450,000 mortgage calculator",
+   "mortgage payment on 450k house",
+   "450000 house monthly payment"
+  ],
+  "intro": "See the monthly mortgage payment on a $450,000 house with this free mortgage payment calculator. Enter your down payment, rate, and term to see principal and interest plus taxes, insurance, and HOA dues.",
+  "meta": "Monthly mortgage payment on a $450,000 house: principal, interest, taxes, insurance, and HOA. Try the $450,000 mortgage calculator.",
+  "faq": [
+   {
+    "q": "How much do I borrow on a $450,000 house with 20% down?",
+    "a": "With 20% down, the loan amount on a $450,000 house is $360,000. The monthly mortgage payment on a $450,000 house is worked out from that loan amount, your rate, and your term, then adds monthly taxes, insurance, and HOA dues."
+   },
+   {
+    "q": "What is the loan amount on a $450,000 house with 20% down?",
+    "a": "With 20% down, the loan amount on a $450,000 house is $360,000, and the default annual property taxes are $5,400 with $1,650 a year for homeowners insurance. The calculator adds those monthly, along with any HOA dues."
+   },
+   {
+    "q": "What are the default property taxes on a $450,000 house?",
+    "a": "The calculator defaults to $5,400 a year in property taxes and $1,650 a year in homeowners insurance for a $450,000 house. Change either figure to match your own tax bill and insurance quote."
+   }
+  ]
+ },
+ "mortgage-payment-on-500k-house": {
+  "primary": "monthly mortgage payment on a $500,000 house",
+  "variants": [
+   "$500,000 mortgage calculator",
+   "mortgage payment on 500k house",
+   "500000 house monthly payment"
+  ],
+  "intro": "See the monthly mortgage payment on a $500,000 house with this free mortgage payment calculator. Enter your down payment, rate, and term to see principal and interest plus taxes, insurance, and HOA dues.",
+  "meta": "Monthly mortgage payment on a $500,000 house: principal, interest, taxes, insurance, and HOA. Try the $500,000 mortgage calculator.",
+  "faq": [
+   {
+    "q": "How much do I borrow on a $500,000 house with 20% down?",
+    "a": "With 20% down, the loan amount on a $500,000 house is $400,000. The monthly mortgage payment on a $500,000 house is worked out from that loan amount, your rate, and your term, then adds monthly taxes, insurance, and HOA dues."
+   },
+   {
+    "q": "What is the loan amount on a $500,000 house with 20% down?",
+    "a": "With 20% down, the loan amount on a $500,000 house is $400,000, and the default annual property taxes are $6,000 with $1,650 a year for homeowners insurance. The calculator adds those monthly, along with any HOA dues."
+   },
+   {
+    "q": "What is the total lifetime interest on a $500,000 house?",
+    "a": "Total lifetime interest is what the loan really costs on top of the amount borrowed. The calculator shows it from your loan amount, rate, and term, so you can compare a 30-year term with a 15-year term."
+   }
+  ]
+ },
+ "mortgage-payment-on-600k-house": {
+  "primary": "monthly mortgage payment on a $600,000 house",
+  "variants": [
+   "$600,000 mortgage calculator",
+   "mortgage payment on 600k house",
+   "600000 house monthly payment"
+  ],
+  "intro": "See the monthly mortgage payment on a $600,000 house with this free mortgage payment calculator. Enter your down payment, rate, and term to see principal and interest plus taxes, insurance, and HOA dues.",
+  "meta": "Monthly mortgage payment on a $600,000 house: principal, interest, taxes, insurance, and HOA. Try the $600,000 mortgage calculator.",
+  "faq": [
+   {
+    "q": "How much do I borrow on a $600,000 house with 20% down?",
+    "a": "With 20% down, the loan amount on a $600,000 house is $480,000. The monthly mortgage payment on a $600,000 house is worked out from that loan amount, your rate, and your term, then adds monthly taxes, insurance, and HOA dues."
+   },
+   {
+    "q": "What is the loan amount on a $600,000 house with 20% down?",
+    "a": "With 20% down, the loan amount on a $600,000 house is $480,000, and the default annual property taxes are $7,200 with $1,650 a year for homeowners insurance. The calculator adds those monthly, along with any HOA dues."
+   },
+   {
+    "q": "Does a $600,000 house need PMI with 20% down?",
+    "a": "No. Putting 20% down avoids PMI entirely, because PMI is only added when the down payment is under 20%. With a smaller down payment, the lender adds PMI, estimated here at 0.65% of the loan amount per year, until you reach 20% equity."
+   }
+  ]
+ },
+ "mortgage-payment-on-700k-house": {
+  "primary": "monthly mortgage payment on a $700,000 house",
+  "variants": [
+   "$700,000 mortgage calculator",
+   "mortgage payment on 700k house",
+   "700000 house monthly payment"
+  ],
+  "intro": "See the monthly mortgage payment on a $700,000 house with this free mortgage payment calculator. Enter your down payment, rate, and term to see principal and interest plus taxes, insurance, and HOA dues.",
+  "meta": "Monthly mortgage payment on a $700,000 house: principal, interest, taxes, insurance, and HOA. Try the $700,000 mortgage calculator.",
+  "faq": [
+   {
+    "q": "How much do I borrow on a $700,000 house with 20% down?",
+    "a": "With 20% down, the loan amount on a $700,000 house is $560,000. The monthly mortgage payment on a $700,000 house is worked out from that loan amount, your rate, and your term, then adds monthly taxes, insurance, and HOA dues."
+   },
+   {
+    "q": "What is the loan amount on a $700,000 house with 20% down?",
+    "a": "With 20% down, the loan amount on a $700,000 house is $560,000, and the default annual property taxes are $8,400 with $1,650 a year for homeowners insurance. The calculator adds those monthly, along with any HOA dues."
+   },
+   {
+    "q": "What loan terms can I compare for a $700,000 house?",
+    "a": "You can compare 30, 20, 15, and 10-year fixed terms. A 15-year term nearly halves the lifetime interest compared with a 30-year term, but raises the monthly payment sharply."
+   }
+  ]
+ },
+ "mortgage-payment-on-800k-house": {
+  "primary": "monthly mortgage payment on a $800,000 house",
+  "variants": [
+   "$800,000 mortgage calculator",
+   "mortgage payment on 800k house",
+   "800000 house monthly payment"
+  ],
+  "intro": "See the monthly mortgage payment on a $800,000 house with this free mortgage payment calculator. Enter your down payment, rate, and term to see principal and interest plus taxes, insurance, and HOA dues.",
+  "meta": "Monthly mortgage payment on a $800,000 house: principal, interest, taxes, insurance, and HOA. Try the $800,000 mortgage calculator.",
+  "faq": [
+   {
+    "q": "How much do I borrow on a $800,000 house with 20% down?",
+    "a": "With 20% down, the loan amount on a $800,000 house is $640,000. The monthly mortgage payment on a $800,000 house is worked out from that loan amount, your rate, and your term, then adds monthly taxes, insurance, and HOA dues."
+   },
+   {
+    "q": "What is the loan amount on a $800,000 house with 20% down?",
+    "a": "With 20% down, the loan amount on a $800,000 house is $640,000, and the default annual property taxes are $9,600 with $1,650 a year for homeowners insurance. The calculator adds those monthly, along with any HOA dues."
+   },
+   {
+    "q": "What is included in the monthly payment on a $800,000 house?",
+    "a": "The monthly payment is principal and interest, plus property taxes and homeowners insurance collected into escrow each month, plus HOA dues if the home is in an association. The default annual property taxes are $9,600 and annual homeowners insurance is $1,650."
+   }
+  ]
+ },
+ "mortgage-payment-on-900k-house": {
+  "primary": "monthly mortgage payment on a $900,000 house",
+  "variants": [
+   "$900,000 mortgage calculator",
+   "mortgage payment on 900k house",
+   "900000 house monthly payment"
+  ],
+  "intro": "See the monthly mortgage payment on a $900,000 house with this free mortgage payment calculator. Enter your down payment, rate, and term to see principal and interest plus taxes, insurance, and HOA dues.",
+  "meta": "Monthly mortgage payment on a $900,000 house: principal, interest, taxes, insurance, and HOA. Try the $900,000 mortgage calculator.",
+  "faq": [
+   {
+    "q": "How much do I borrow on a $900,000 house with 20% down?",
+    "a": "With 20% down, the loan amount on a $900,000 house is $720,000. The monthly mortgage payment on a $900,000 house is worked out from that loan amount, your rate, and your term, then adds monthly taxes, insurance, and HOA dues."
+   },
+   {
+    "q": "What is the loan amount on a $900,000 house with 20% down?",
+    "a": "With 20% down, the loan amount on a $900,000 house is $720,000, and the default annual property taxes are $10,800 with $1,650 a year for homeowners insurance. The calculator adds those monthly, along with any HOA dues."
+   },
+   {
+    "q": "How does the down payment change the payment on a $900,000 house?",
+    "a": "A bigger down payment means a smaller loan, so both the monthly payment and the lifetime interest fall. With 20% down the loan is $720,000; try a smaller down payment to see the payment and any PMI added."
+   }
+  ]
+ },
+ "percentage-increase-calculator": {
+  "primary": "percentage increase calculator",
+  "variants": [
+   "calculate percentage increase",
+   "how to calculate percentage increase",
+   "calculating percentage increase",
+   "percentage decrease calculator"
+  ],
+  "meta": "Free percentage increase calculator: find the percentage increase between two values, apply a percentage to a number, or work out the original value. No sign-up.",
+  "intro": "Use this free percentage increase calculator to find the percentage increase between two values, apply a percentage to a number, or work out the original value before the rise.",
+  "faq": [
+   {
+    "q": "How do I calculate a percentage increase?",
+    "a": "Subtract the old value from the new value, divide by the old value, and multiply by 100. At 50 \u2192 75, the increase is 25, and 25 \u00f7 50 = 0.5, so the increase is 50%."
+   },
+   {
+    "q": "How do I increase a number by a percentage?",
+    "a": "Multiply by one plus the percentage as a decimal. To increase 80 by 25%, multiply 80 \u00d7 1.25 = 100. A 100% increase doubles the value, a 200% increase triples it."
+   },
+   {
+    "q": "How do I find the original value after a percentage increase?",
+    "a": "Divide the new value by one plus the percentage as a decimal. A price of $210 after a 40% increase was $210 \u00f7 1.40 = $150 before the rise."
+   },
+   {
+    "q": "What is the difference between a percentage increase and percentage points?",
+    "a": "A percentage-point change is the simple difference; a percentage increase is the difference divided by the starting value. A rate rising from 4% to 5% is a rise of 1 percentage point but a percentage increase of 25%."
+   },
+   {
+    "q": "What happens when I apply two percentage increases in a row?",
+    "a": "They multiply, they don't add. A 10% increase followed by a 20% increase is 1.1 \u00d7 1.2 = 1.32 \u2014 a total increase of 32%, not 30%."
+   },
+   {
+    "q": "How do I undo a percentage increase?",
+    "a": "Divide by the multiplier, or apply a smaller decrease. To undo a 20% increase you need a decrease of 20 \u00f7 120 \u00d7 100% \u2248 16.67% \u2014 $1,200 \u2212 16.67% = $1,000."
+   },
+   {
+    "q": "What if the original value is zero?",
+    "a": "The percentage increase is undefined \u2014 you can't divide by zero. Enter a non-zero original value, or work out the new value directly with the forward mode."
+   },
+   {
+    "q": "Can a percentage increase be negative?",
+    "a": "Yes \u2014 a negative result means a decrease. 100 \u2192 80 is a \u221220% increase, i.e. a 20% decrease. A negative percentage in the forward mode is also a decrease: 80 decreased by 20% is 80 \u00d7 0.8 = 64."
+   },
+   {
+    "q": "What is the multiplier for a percentage increase?",
+    "a": "The multiplier is 1 plus the percentage as a decimal: 1.25 for a 25% increase, 2 for a 100% increase, 0.8 for a 20% decrease. Multiply the original value by it to get the new value."
+   }
+  ]
+ }
+}

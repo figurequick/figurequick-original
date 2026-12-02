@@ -1,0 +1,67 @@
+Concrete Slab Calculator (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Concrete Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/concrete-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Other Calculators
+Concrete Calculator
+Use this free concrete calculator to work out the cubic yards of ready-mix concrete, 80-lb and 60-lb premix bags, and turnkey cost for any slab. Enter the length, width, depth, and waste and this concrete slab calculator shows your takeoff. Enter your numbers below and the calculator shows your concrete needed (w/ waste) instantly.
+Slab Length (ft) Slab Width (ft) Slab Thickness / Depth (in) Waste & Spillage Allowance (%) Ready-Mix Truck Cost Per Cubic Yard ($) 80-lb Premix Bag Price ($) Finishing Labor + Rebar Cost Per Sq Ft ($)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/concrete-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Age Calculator Date Calculator Time Calculator Hours Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Other Calculators The Complete Guide to Everyday Numbers: Age, Dates, Time, Grades, and Conversions Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Height Calculator Predict a child's adult height and convert heights between feet/inches and centimeters. Open Related Calculator → Conversion Calculator Convert length, weight, temperature, and volume between common units. Open Related Calculator → Distance Calculator Find the distance between two points and the midpoint between them. Open Related Calculator → Time Card Calculator Turn clock-in and clock-out times into hours worked. Open Related Calculator → Density Calculator Find density from mass and volume, with the formula rearranged both ways. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+A concrete slab is a rectangular box, so its volume is length × width × depth — but the depth is usually given in inches while the volume is sold in cubic yards. The formula is Cubic Yards = [Length (ft) × Width (ft) × (Depth (in) ÷ 12)] ÷ 27 × (1 + Waste %), because there are 27 cubic feet in one cubic yard and the depth must be converted from inches to feet first. A 10% waste allowance covers spillage, an uneven subgrade, and over-excavation.
+For a do-it-yourself pour, each 80-lb premix bag yields about 0.60 cubic feet of concrete and each 60-lb bag about 0.45 cubic feet, so the bag count is the total cubic feet (including waste) divided by the yield per bag, always rounded up — you cannot buy part of a bag. The ready-mix truck price is the cubic yards times the cost per yard, and the turnkey total adds forming, rebar, and finishing labor per square foot.
+Use a 4-inch slab for patios and walkways and a 5- to 6-inch slab for driveways or anything carrying heavy vehicles. Once a pour passes about 1.5 cubic yards, a ready-mix truck is almost always cheaper than bags — and far faster — because mixing dozens of 80-lb bags by hand costs a full day of labor.
+Example: A 24 ft by 24 ft slab, 4 in thick, with a 10% waste allowance needs 7.82 cubic yards of concrete — 353 80-lb bags — at a ready-mix material cost of $1,290.67 and a total installed cost of $3,882.67.
+Worked example: With the slab length (ft) of 24, the slab width (ft) of 24, the slab thickness / depth (in) of 4, the waste & spillage allowance of 10%, the ready-mix truck cost per cubic yard of $165, the 80-lb premix bag price of $6.5 and the finishing labor + rebar cost per sq ft of $4.5, the concrete needed (w/ waste) is 7.82 Cubic Yds.
+Frequently asked questions
+How much concrete do I need for a slab? The concrete calculator treats a slab as a rectangular box, so its volume is length times width times depth. The calculator converts the depth from inches to feet, divides by 27 to get cubic yards, and adds your waste allowance, which covers spillage, an uneven subgrade, and over-excavation.
+How many bags of concrete do I need? Each 80-lb premix bag yields about 0.60 cubic feet of concrete and each 60-lb bag about 0.45 cubic feet, so the bag count is the total cubic feet, including waste, divided by the yield per bag, always rounded up, because you cannot buy part of a bag.
+When is a ready-mix truck cheaper than bags? Once a pour passes about 1.5 cubic yards, a ready-mix truck is almost always cheaper than bags, and far faster, because mixing dozens of 80-lb bags by hand costs a full day of labor. The calculator shows both the truck cost and the bag cost so you can compare.
+How do I calculate the yards of concrete needed? Enter the slab length, slab width, slab thickness / depth, waste & spillage allowance, ready-mix truck cost per cubic yard, 80-lb premix bag price, and finishing labor + rebar cost per sq ft, then click Calculate. The calculator shows your concrete needed (w/ waste), pre-mix bags equivalent, and ready-mix truck material cost. Calculate exact cubic yards of ready-mix concrete, 80-lb vs 60-lb premix bags, waste factor, and turnkey slab finishing cost.
+How do I calculate my concrete square feet? Enter the slab length, slab width, slab thickness / depth, waste & spillage allowance, ready-mix truck cost per cubic yard, 80-lb premix bag price, and finishing labor + rebar cost per sq ft, then click Calculate. The calculator shows your concrete needed (w/ waste), pre-mix bags equivalent, and ready-mix truck material cost.
+How do I calculate my concrete volume estimator? Enter the slab length, slab width, slab thickness / depth, waste & spillage allowance, ready-mix truck cost per cubic yard, 80-lb premix bag price, and finishing labor + rebar cost per sq ft, then click Calculate. The calculator shows your concrete needed (w/ waste), pre-mix bags equivalent, and ready-mix truck material cost. A concrete slab is a rectangular box, so its volume is length × width × depth — but the depth is usually given in inches while the volume is sold in cubic yards.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Other Calculators Age Calculator Date Calculator Time Calculator Hours Calculator GPA Calculator Grade Calculator Height Calculator IP Subnet Calculator Password Generator Conversion Calculator Day Counter Calculator Day of the Week Calculator Density Calculator Distance Calculator GDP Calculator Molarity Calculator Molecular Weight Calculator Speed Calculator Time Card Calculator Time Duration Calculator Time Zone Calculator Currency Calculator BAH Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

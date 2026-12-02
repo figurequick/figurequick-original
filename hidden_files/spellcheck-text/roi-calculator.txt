@@ -1,0 +1,66 @@
+ROI Calculator — Return on Investment — FigureQuick
+Home All Calculators About Media Kit Disclosure
+ROI Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/roi-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Investing & Wealth Calculators
+ROI Calculator
+Use this free roi calculator, a return on investment calculator, to work out the return for any purchase or project. Enter the amount invested, the amount returned, and the years held to see the net profit, the ROI, and the annualized ROI. Enter your numbers below and the calculator shows your net profit instantly.
+Amount Invested ($) Amount Returned ($) Years Held (yrs)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/roi-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Dividend DRIP Calculator Investment CAGR Calculator Average Return Calculator Bond Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Investing & Wealth Calculators The Complete Guide to Investing: Returns, Risk, and Growing Your Money Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Average Return Calculator Turn a starting value, an ending value, and the years held into a total return, a simple average, and a CAGR. Open Related Calculator → Mutual Fund Calculator Project how a mutual fund grows from an initial investment and monthly contributions, after the expense ratio. Open Related Calculator → SIP Calculator Estimate what a monthly SIP grows to over time. Open Related Calculator → CD Calculator Work out what a certificate of deposit will be worth at maturity and how much interest it earns. Open Related Calculator → Margin Calculator Work out gross profit, gross margin, and markup from a selling price and a cost. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Return on investment is the profit on an investment divided by what it cost: ROI = (Amount Returned − Amount Invested) / Amount Invested × 100. Invest $10,000, get back $15,000, and the profit is $5,000 — a 50% return.
+That headline figure ignores time, which is why the calculator also shows an annualized ROI: Annualized ROI = (Amount Returned / Amount Invested)^(1 / Years) − 1. The same 50% gain is 14.47% a year over 3 years, but only 8.45% a year over 5 years, so annualizing is what makes returns over different holding periods comparable.
+A negative ROI means the amount returned was less than the amount invested — a loss, not a calculation error. ROI is a clean, simple yardstick for comparing investments, but it leaves out risk, fees, and the timing of cash flows inside the holding period, so treat it as one measure among several rather than the whole story.
+Example: Invest $10,000, get back $15,000 after 3 years, and the net profit is $5,000.00 — a 50.00% ROI, or 14.47% a year when annualized.
+Worked example: With the amount invested of $10,000, the amount returned of $15,000 and the years held (yrs) of 3, the net profit is $5,000.00.
+Frequently asked questions
+How do I use an ROI calculator? Enter the amount invested, the amount returned, and the years held, then click Calculate. ROI is the profit divided by the amount invested, times 100. Invest $10,000, get back $15,000, and the ROI is 50%.
+What is annualized ROI? Annualized ROI spreads the return evenly over each year held, so returns over different holding periods can be compared. The same 50% gain is 14.47% a year over 3 years, but only 8.45% a year over 5 years.
+What does a negative ROI mean? A negative ROI means the amount returned was less than the amount invested, so the investment lost money. It is a loss, not a calculation error.
+How do I calculate my ROI over time? Enter the amount invested, amount returned, and years held, then click Calculate. The calculator shows your net profit, return on investment (ROI), and annualized ROI. That headline figure ignores time, which is why the calculator also shows an annualized ROI: Annualized ROI = (Amount Returned / Amount Invested)^(1 / Years) − 1.
+How do I calculate my return on investment over time? Enter the amount invested, amount returned, and years held, then click Calculate. The calculator shows your net profit, return on investment (ROI), and annualized ROI. That headline figure ignores time, which is why the calculator also shows an annualized ROI: Annualized ROI = (Amount Returned / Amount Invested)^(1 / Years) − 1.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Investing & Wealth Calculators Dividend DRIP Calculator Investment CAGR Calculator Average Return Calculator Bond Calculator CD Calculator IRR Calculator Margin Calculator Mutual Fund Calculator Payback Period Calculator SIP Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

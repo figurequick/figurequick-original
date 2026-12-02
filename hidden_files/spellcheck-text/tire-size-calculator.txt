@@ -1,0 +1,68 @@
+Tire Size Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Tire Size Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/tire-size-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Auto Loan & Lease Calculators
+Tire Size Calculator
+Use this free tire size calculator to compare two tire sizes side by side before you buy new tires. Enter the width, aspect ratio, and rim diameter of each tire to see the diameter change and your actual speed at 60 mph. Enter your numbers below and the calculator shows your current tire diameter instantly.
+Current Tire Width (mm) Current Aspect Ratio (%) Current Rim Diameter (in) New Tire Width (mm) New Aspect Ratio (%) New Rim Diameter (in)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/tire-size-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Car Lease vs Buy Calculator Auto Refinance Calculator Auto Lease Payment Calculator Boat Loan Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Auto Loan & Lease Calculators The Complete Guide to Auto Loans, Leases, and Car Costs Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Mileage Calculator Work out a mileage reimbursement from miles driven and a per-mile rate. Open Related Calculator → Fuel Cost Calculator Work out how much fuel a trip needs and what it will cost. Open Related Calculator → Gas Mileage Calculator Work out your miles per gallon and what that fuel cost. Open Related Calculator → Auto Refinance Calculator See how much refinancing your car loan saves each month and in total interest. Open Related Calculator → Auto Lease Payment Calculator Work out your monthly lease payment and see the depreciation and finance fees behind it. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+A tire size like 225/60R16 reads as three numbers: the width in millimeters (225), the aspect ratio as a percentage of the width (60), and the rim diameter in inches (16). The overall diameter in inches is rim + 2 × width × aspect / 2540, where 2540 converts millimeters to inches through the sidewall height on both sides of the rim. A 225/60R16 measures about 26.63 inches across.
+Changing size changes the diameter, and the diameter drives everything else: the circumference (π × diameter), how far the car travels per wheel turn, and what the speedometer reads. Going from 225/60R16 to 235/55R17 grows the diameter by about 0.55 inches, or 2.05%, so when the speedometer reads 60 mph the car is actually traveling about 61.23 mph.
+Keep the diameter difference small — within about 3% of the original — so the speedometer, odometer, traction control, and gearing all stay close to how the car was designed. A larger tire also needs clearance in the wheel well at full steering lock and full suspension travel, so check for rubbing before committing to a size.
+Example: Switching from 225/60R16 tires (26.63 in diameter) to 235/55R17 tires (27.18 in) adds 0.55 in of diameter, a 2.05% difference, so when the speedometer reads 60 mph the car is actually traveling at 61.23 mph.
+Worked example: With the current tire width (mm) of 225, the current aspect ratio of 60%, the current rim diameter (in) of 16, the new tire width (mm) of 235, the new aspect ratio of 55% and the new rim diameter (in) of 17, the current tire diameter is 26.63 in.
+Frequently asked questions
+How do I compare two tire sizes? Enter the width, aspect ratio, and rim diameter of your current tire and the new tire, then click Calculate. The calculator shows both diameters, the difference, and your actual speed when the speedometer reads 60 mph.
+How does the tire size calculator work out tire diameter? Overall diameter in inches is the rim diameter plus 2 times the width times the aspect ratio divided by 2540, where 2540 converts millimeters to inches through the sidewall height on both sides of the rim.
+How much can tire size change before the speedometer is off? Keep the diameter difference small, within about 3% of the original, so the speedometer, odometer, traction control, and gearing all stay close to how the car was designed.
+How do I calculate my tire width? Enter the current tire width, current aspect ratio, current rim diameter, new tire width, new aspect ratio, and new rim diameter, then click Calculate. The calculator shows your current tire diameter, new tire diameter, and diameter difference. A tire size like 225/60R16 reads as three numbers: the width in millimeters (225), the aspect ratio as a percentage of the width (60), and the rim diameter in inches (16).
+How do I calculate my wheel tire size? Enter the current tire width, current aspect ratio, current rim diameter, new tire width, new aspect ratio, and new rim diameter, then click Calculate. The calculator shows your current tire diameter, new tire diameter, and diameter difference. Changing size changes the diameter, and the diameter drives everything else: the circumference (π × diameter), how far the car travels per wheel turn, and what the speedometer reads.
+How do I calculate my tire and rim? Enter the current tire width, current aspect ratio, current rim diameter, new tire width, new aspect ratio, and new rim diameter, then click Calculate. The calculator shows your current tire diameter, new tire diameter, and diameter difference. A tire size like 225/60R16 reads as three numbers: the width in millimeters (225), the aspect ratio as a percentage of the width (60), and the rim diameter in inches (16).
+How do I calculate my tire height? Enter the current tire width, current aspect ratio, current rim diameter, new tire width, new aspect ratio, and new rim diameter, then click Calculate. The calculator shows your current tire diameter, new tire diameter, and diameter difference. The overall diameter in inches is rim + 2 × width × aspect / 2540, where 2540 converts millimeters to inches through the sidewall height on both sides of the rim.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-21 · Built by Jacob Levy, Founder of FigureQuick.com
+More Auto Loan & Lease Calculators Car Lease vs Buy Calculator Auto Refinance Calculator Auto Lease Payment Calculator Boat Loan Calculator Cash-Back or Low-Interest Calculator Fuel Cost Calculator Gas Mileage Calculator Horsepower Calculator Mileage Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

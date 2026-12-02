@@ -1,0 +1,63 @@
+Stripe vs Square Fee Calculator (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Stripe vs Square Fee Comparison Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/stripe-vs-square-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Small Business Finance Calculators
+Stripe vs Square Fee Comparison Calculator
+Use this free Stripe vs Square fees calculator to compare Stripe and Square across online checkouts, invoices, and international cards. Enter your amount to see where the two processors actually differ on your orders. Enter your numbers below and the calculator shows your stripe fee instantly.
+Sale price ($) Shipping charged to buyer ($) Product cost (COGS) ($) Shipping cost you pay ($) Orders per month Stripe fee rate (%) Stripe fixed fee per order ($) International card? No Yes Currency conversion? No Yes
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/stripe-vs-square-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. SBA Loan Calculator Business Break-Even Calculator Business Valuation Calculator Stripe Fee Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Small Business Finance Calculators The Complete Guide to Small Business Finance: Loans, Fees, and Profit Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → SBA Loan Calculator Calculate monthly payments on an SBA or small business loan, including fees and extra payments. Open Related Calculator → Square Fee Calculator See what Square takes on online, in-person, and invoice payments — and what you keep. Open Related Calculator → Stripe Fee Calculator See exactly what Stripe takes from every sale — and what lands in your bank. Open Related Calculator → International Card & FX Fee Calculator See the true cost of getting paid from abroad — cross-border card surcharges and currency conversion markups on Stripe, PayPal, and other gateways. Open Related Calculator → Stripe vs PayPal Business Fee Calculator See exactly what Stripe and PayPal each take from the same sale — fee, payout, and profit side by side. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+The fee on any platform is Gross × Fee% + Fixed fee, where Gross is the sale price plus any shipping you charge the buyer. Net payout is Gross minus the fee, and net profit per order is the payout minus your product cost and the shipping you pay. The reverse invoice amount — what to charge so you net a chosen amount after fees — is (Target + Fixed fee) ÷ (1 − Fee%). International cards add the platform’s international surcharge to the percentage, and currency conversion adds its conversion surcharge.
+Stripe charges 2.9% + $0.30 per domestic card payment, with +1.5% for international cards and +1.0% for currency conversion. Square charges 3.3% + $0.30 for online payments (in-person is 2.6% + $0.15) and adds nothing for international cards or currency conversion. On a $100 domestic sale that is $3.20 versus $3.60 — a $0.40 gap per order in Stripe’s favor. The table below runs the same inputs through all twelve platforms so you can see the full ranking, not just these two.
+Use the fee-rate override to test a negotiated or enterprise rate: type your own percentage and fixed fee and the Stripe lines and the whole table update. Neither platform charges a monthly subscription, so monthly profit is simply the per-order profit times your order volume. Example: On a $100 sale with $25 of product cost, Stripe takes $3.20 and Square takes $3.60 — a $0.40 gap per order in Stripe’s favor — leaving $71.80 versus $71.40 profit per order, or $7,180.00 versus $7,140.00 a month at 100 orders.
+Worked example: With the sale price of $100, the shipping charged to buyer of $0, the product cost (COGS) of $25, the shipping cost you pay of $0, the orders per month of 100, the stripe fee rate of 2.9% and the stripe fixed fee per order of $0.3, the stripe fee is $3.20.
+Frequently asked questions
+Do Stripe and Square charge the same fee? The Stripe vs Square calculator shows that on a $100 domestic sale Stripe takes $3.20 and Square takes $3.60, a $0.40 gap per order in Stripe's favor.
+What does each charge? Stripe charges 2.9% plus $0.30 per domestic card payment. Square charges 3.3% plus $0.30 for online payments.
+How do they differ on international payments? Stripe adds 1.5% for international cards and 1.0% for currency conversion. Square adds nothing for international cards or currency conversion.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-21 · Built by Jacob Levy, Founder of FigureQuick.com
+More Small Business Finance Calculators SBA Loan Calculator Business Break-Even Calculator Business Valuation Calculator Stripe Fee Calculator Square Fee Calculator Stripe vs PayPal Business Fee Calculator International Card & FX Fee Calculator Business Loan Calculator Commission Calculator Depreciation Calculator NPS Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

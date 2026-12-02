@@ -1,0 +1,65 @@
+Right Triangle Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Right Triangle Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/right-triangle-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Math Calculators
+Right Triangle Calculator
+Use this free right triangle calculator to solve a right triangle from two known values. Enter two legs, or a leg and the hypotenuse, to find the missing side and both acute angles in degrees, all in one step. Enter your numbers below and the calculator shows your missing side instantly.
+Known values Two legs (a and b) Leg a and hypotenuse (c) Side a Side b Hypotenuse (c)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/right-triangle-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Scientific Calculator Fraction Calculator Percentage Calculator Random Number Generator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Math Calculators The Complete Guide to Everyday Math: Percentages, Algebra, Geometry, and Statistics Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Triangle Calculator Solve any triangle: all sides, angles, area, and perimeter. Open Related Calculator → Pythagorean Theorem Calculator Find the missing side of a right triangle. Open Related Calculator → Quadratic Formula Calculator Find the roots of a quadratic equation. Open Related Calculator → Slope Calculator Find the slope and equation of the line through two points. Open Related Calculator → Algebra Calculator Solve linear and quadratic equations — roots, discriminant, and steps. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+A right triangle has one 90-degree angle, and its other two angles always add up to 90 degrees. Give the calculator any two known values — two legs, or one leg and the hypotenuse — and it finds the missing side with the Pythagorean theorem, then works out both acute angles with inverse trigonometry.
+The angles come from the ratios of the sides. The angle opposite side a has a tangent of a / b when both legs are known, or a sine of a / c when the hypotenuse is known. Once one acute angle is known, the other is simply 90 degrees minus that angle, since all three angles in any triangle add up to 180.
+A practical use is finding the height of something you cannot climb. Measure the distance to its base and the angle up to its top, and the height follows from the tangent of that angle times the distance — the same triangle math surveyors use every day.
+Example: A right triangle with legs of 3 and 4 has a hypotenuse of 5.00, with angles of 36.87° and 53.13°.
+Worked example: With the known values of Two legs (a and b), the side a of 3, the side b of 4 and the hypotenuse (c) of 5, the missing side is 5.00.
+Frequently asked questions
+What do I need to solve a right triangle? You need any two known values: two legs, or one leg and the hypotenuse. The right triangle calculator finds the missing side with the Pythagorean theorem, then works out both acute angles with inverse trigonometry.
+How do you find the angles of a right triangle? The angles come from the ratios of the sides. The angle opposite side a has a tangent of a over b when both legs are known, or a sine of a over c when the hypotenuse is known. The other acute angle is 90 degrees minus that angle.
+How do I calculate the missing side of a right triangle? Enter the known values, side a, side b, and hypotenuse, then click Calculate. The calculator shows your missing side, angle a (°), and angle b (°). Solve a right triangle from two known values: find the missing side and both acute angles.
+How do I calculate the hypotenuse of right triangle? Enter the known values, side a, side b, and hypotenuse, then click Calculate. The calculator shows your missing side, angle a (°), and angle b (°). Give the calculator any two known values — two legs, or one leg and the hypotenuse — and it finds the missing side with the Pythagorean theorem, then works out both acute angles with inverse trigonometry.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Math Calculators Scientific Calculator Fraction Calculator Percentage Calculator Random Number Generator Triangle Calculator Standard Deviation Calculator Area Calculator Average Calculator Binary Calculator Circle Calculator Common Factor Calculator Confidence Interval Calculator Exponent Calculator Factor Calculator GCF Calculator Half-Life Calculator Hex Calculator LCM Calculator Log Calculator Long Division Calculator Matrix Calculator Mean, Median, Mode & Range Calculator Number Sequence Calculator P-Value Calculator Percent Error Calculator Percent Off Calculator Permutation & Combination Calculator Prime Factorization Calculator Probability Calculator Pythagorean Theorem Calculator Quadratic Formula Calculator Ratio Calculator Root Calculator Rounding Calculator Sample Size Calculator Scientific Notation Calculator Slope Calculator Statistics Calculator Surface Area Calculator Volume Calculator Z-Score Calculator Big Number Calculator Graphing Calculator Integral Calculator Derivative Calculator Algebra Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

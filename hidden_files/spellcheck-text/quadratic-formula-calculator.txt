@@ -1,0 +1,65 @@
+Quadratic Formula Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Quadratic Formula Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/quadratic-formula-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Math Calculators
+Quadratic Formula Calculator
+Use this free quadratic formula calculator to solve ax squared plus bx plus c equals zero. Enter a, b, and c to get the discriminant and both roots, with the quadratic formula doing the work for you in seconds. Enter your numbers below and the calculator shows your discriminant instantly.
+Coefficient a Coefficient b Coefficient c
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/quadratic-formula-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Scientific Calculator Fraction Calculator Percentage Calculator Random Number Generator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Math Calculators The Complete Guide to Everyday Math: Percentages, Algebra, Geometry, and Statistics Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Algebra Calculator Solve linear and quadratic equations — roots, discriminant, and steps. Open Related Calculator → Long Division Calculator Divide and see the quotient, remainder, and decimal answer. Open Related Calculator → Triangle Calculator Solve any triangle: all sides, angles, area, and perimeter. Open Related Calculator → Log Calculator Find the log of any number to any base you choose. Open Related Calculator → Pythagorean Theorem Calculator Find the missing side of a right triangle. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+A quadratic equation has the form ax² + bx + c = 0, and its roots are the values of x that make it true. The quadratic formula finds them directly: x = (-b ± √(b² - 4ac)) / 2a. The part under the square root, b² - 4ac, is called the discriminant, and it tells you what kind of roots to expect before you even finish the calculation.
+If the discriminant is positive, there are two different real roots. If it is zero, there is exactly one repeated root. If it is negative, there are no real roots, because you cannot take the square root of a negative number in ordinary arithmetic — the parabola never crosses the x-axis.
+A practical use is finding where a thrown ball hits the ground. Height over time follows a quadratic curve, so solving for the root gives the moment the height reaches zero — the time of impact.
+Example: For the equation x² − 3x + 2 = 0, the discriminant is 1.00 and the roots are 2.00 and 1.00.
+Worked example: With the coefficient a of 1, the coefficient b of -3 and the coefficient c of 2, the discriminant is 1.00.
+Frequently asked questions
+What is the quadratic formula? The quadratic formula calculator finds the roots of ax squared plus bx plus c equals zero: x equals negative b plus or minus the square root of b squared minus 4ac, all over 2a. The roots are the values of x that make the equation true.
+What does the discriminant tell me? The discriminant is b squared minus 4ac, the part under the square root. If it is positive there are two different real roots, if it is zero there is one repeated root, and if it is negative there are no real roots.
+How do I calculate my solve quadratic equation? Enter the coefficient a, coefficient b, and coefficient c, then click Calculate. The calculator shows your discriminant, root 1, and root 2. Solve a quadratic equation ax squared plus bx plus c equals zero with the quadratic formula, including the discriminant.
+How do I calculate my quadratic root? Enter the coefficient a, coefficient b, and coefficient c, then click Calculate. The calculator shows your discriminant, root 1, and root 2. Find the roots of a quadratic equation.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Math Calculators Scientific Calculator Fraction Calculator Percentage Calculator Random Number Generator Triangle Calculator Standard Deviation Calculator Area Calculator Average Calculator Binary Calculator Circle Calculator Common Factor Calculator Confidence Interval Calculator Exponent Calculator Factor Calculator GCF Calculator Half-Life Calculator Hex Calculator LCM Calculator Log Calculator Long Division Calculator Matrix Calculator Mean, Median, Mode & Range Calculator Number Sequence Calculator P-Value Calculator Percent Error Calculator Percent Off Calculator Permutation & Combination Calculator Prime Factorization Calculator Probability Calculator Pythagorean Theorem Calculator Ratio Calculator Right Triangle Calculator Root Calculator Rounding Calculator Sample Size Calculator Scientific Notation Calculator Slope Calculator Statistics Calculator Surface Area Calculator Volume Calculator Z-Score Calculator Big Number Calculator Graphing Calculator Integral Calculator Derivative Calculator Algebra Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

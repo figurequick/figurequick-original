@@ -1,0 +1,72 @@
+Currency Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Currency Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/currency-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Other Calculators
+Currency Calculator
+Use this free currency calculator to convert money between 20 major currencies with live exchange rates. Enter the amount, pick the from and to currencies, and the calculator fills in the current rate for you, or type your own rate to convert USD to EUR in seconds. Enter your numbers below and the calculator shows your converted amount (eur) instantly.
+Amount
+From currency USD — US Dollar EUR — Euro GBP — British Pound JPY — Japanese Yen CAD — Canadian Dollar AUD — Australian Dollar CHF — Swiss Franc CNY — Chinese Yuan INR — Indian Rupee MXN — Mexican Peso BRL — Brazilian Real KRW — South Korean Won SEK — Swedish Krona NOK — Norwegian Krone NZD — New Zealand Dollar SGD — Singapore Dollar HKD — Hong Kong Dollar ZAR — South African Rand AED — UAE Dirham THB — Thai Baht
+To currency USD — US Dollar EUR — Euro GBP — British Pound JPY — Japanese Yen CAD — Canadian Dollar AUD — Australian Dollar CHF — Swiss Franc CNY — Chinese Yuan INR — Indian Rupee MXN — Mexican Peso BRL — Brazilian Real KRW — South Korean Won SEK — Swedish Krona NOK — Norwegian Krone NZD — New Zealand Dollar SGD — Singapore Dollar HKD — Hong Kong Dollar ZAR — South African Rand AED — UAE Dirham THB — Thai Baht
+Exchange rate (1 From = ? To)
+Calculate
+Clear
+Exchange rates load automatically when the page opens. If they do not load, type the rate into the rate field yourself.
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/currency-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Age Calculator Date Calculator Time Calculator Hours Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Other Calculators The Complete Guide to Everyday Numbers: Age, Dates, Time, Grades, and Conversions Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Age Calculator Calculate your exact age in years, months, and days. Open Related Calculator → Conversion Calculator Convert length, weight, temperature, and volume between common units. Open Related Calculator → Distance Calculator Find the distance between two points and the midpoint between them. Open Related Calculator → Time Zone Calculator Convert a time from your time zone to any UTC offset. Open Related Calculator → Date Calculator Add days to a date or find the days between two dates. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Converting money is one multiplication: the amount times the exchange rate. The exchange rate tells you how many units of the second currency one unit of the first currency buys, so 100 US dollars at a rate of 0.92 becomes 92 euros. The calculator also shows the inverse rate, which is the same exchange quoted the other way round — how many dollars one euro buys.
+The rate field fills itself in. When the page opens it fetches current exchange rates from a free public rate service, and whenever you change either currency it works out the rate between the two from those fetched rates, which are all quoted against the US dollar. You can also type a rate in yourself: use your bank's rate, a card provider's rate, or any rate you want to test, and the calculator will use exactly the number in the field.
+Rates move during the day, so treat every conversion as an estimate. Banks and card providers usually add their own margin or fee on top of the market rate, so the amount that actually lands in the other currency can be a little less than the calculator shows. If the rate service cannot be reached, the rate field simply stays at 1 and waits for you to type a rate in — the calculator still works.
+Example: Using a manually entered rate of 0.92 euros per dollar, $100 converts to 92.00 euros (the inverse rate is 1.0870 dollars per euro).
+Frequently asked questions
+How do I convert currency with this calculator? Enter the amount, choose the from and to currencies, and click Calculate. The page fills in the current exchange rate automatically, and the currency calculator shows the converted amount, the rate used, and the inverse rate.
+What if the live exchange rate does not load? Type the exchange rate into the rate field yourself and click Calculate. The calculator uses whatever rate is in the field, so it still works without a connection to the rate service.
+Why is the converted amount an estimate? Exchange rates move during the day, and banks and card providers usually add their own margin or fee on top of the market rate. The result shows what the amount converts to at the rate in the field, before any provider charges.
+Is this a currency converter calculator? Yes — this currency converter calculator converts money between 20 major currencies with live exchange rates. Enter the amount and the two currencies to see the converted amount, the rate used, and the inverse rate.
+How do I convert CAD to USD? Enter the amount, from currency, to currency, and exchange rate, then click Calculate. The calculator shows your converted amount (EUR), exchange rate (1 USD = ? EUR), and inverse rate (1 EUR = ? USD). Convert any amount between 20 major currencies with live exchange rates, or type in your rate.
+How do I calculate my CAD exchange rate? Enter the amount, from currency, to currency, and exchange rate, then click Calculate. The calculator shows your converted amount (EUR), exchange rate (1 USD = ? EUR), and inverse rate (1 EUR = ? USD). Convert any amount between 20 major currencies with live exchange rates, or type in your rate.
+How do I calculate my currency exchange rates today? Enter the amount, from currency, to currency, and exchange rate, then click Calculate. The calculator shows your converted amount (EUR), exchange rate (1 USD = ? EUR), and inverse rate (1 EUR = ? USD). Convert any amount between 20 major currencies with live exchange rates, or type in your rate.
+How do I calculate my dollar currency rate today? Enter the amount, from currency, to currency, and exchange rate, then click Calculate. The calculator shows your converted amount (EUR), exchange rate (1 USD = ? EUR), and inverse rate (1 EUR = ? USD). Convert any amount between 20 major currencies with live exchange rates, or type in your rate.
+Methodology: uses live exchange rates or the rate you type in. Rates move constantly — check the rate shown before relying on a figure.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Other Calculators Age Calculator Date Calculator Time Calculator Hours Calculator GPA Calculator Grade Calculator Height Calculator Concrete Calculator IP Subnet Calculator Password Generator Conversion Calculator Day Counter Calculator Day of the Week Calculator Density Calculator Distance Calculator GDP Calculator Molarity Calculator Molecular Weight Calculator Speed Calculator Time Card Calculator Time Duration Calculator Time Zone Calculator BAH Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

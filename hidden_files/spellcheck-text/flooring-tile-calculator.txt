@@ -1,0 +1,66 @@
+Flooring Calculator (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Flooring & Tile Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/flooring-tile-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Construction & Home Improvement Calculators
+Flooring & Tile Calculator
+Use this free flooring calculator and tile calculator to work out the net room area, waste allowance, and exact full cartons to buy for flooring or tile. Enter the room size and box coverage to see the material cost and total installed cost with labor. Enter your numbers below and the calculator shows your boxes / cartons to order instantly.
+Room Length (ft) Room Width (ft) Cut & Pattern Waste Factor (%) Sq Ft Coverage Per Box/Carton (sq ft) Price Per Box of Flooring/Tile ($) Installation Labor + Prep Per Sq Ft ($)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/flooring-tile-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Roofing Calculator BTU Calculator Electricity Calculator Gravel Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Construction & Home Improvement Calculators The Complete Guide to Construction Costs: Concrete, Roofing, Flooring, and More Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Square Footage Calculator Find the area of a room or plot in square feet, yards, and acres. Open Related Calculator → Mulch Calculator Find how much mulch a garden bed needs, in bulk or by the bag. Open Related Calculator → Gravel Calculator Find how much gravel a driveway, path, or patio needs. Open Related Calculator → BTU Calculator Work out how many BTUs a room needs to heat or cool it. Open Related Calculator → Stair Calculator Plan a staircase: riser count, riser height, treads, and total run. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Ordering flooring starts with the net room area — length times width — then adds a waste allowance for cuts, pattern matching, and damaged pieces. The formula is Boxes Required = CEILING([Length × Width × (1 + Waste %)] ÷ Sq Ft Per Box). The result is always rounded up to whole cartons, because flooring is sold by the box and a partial box cannot be ordered.
+Material cost is simply the number of boxes times the price per box, and the covered area of those boxes is always a little more than the gross area you need — that leftover is your repair stock. Installation labor is charged on the net room area, not the gross area, since the installer is not laying the waste pieces. The total installed cost is material plus labor.
+Use a 10% waste factor for a straight lay and 15% for herringbone or diagonal tile, where every angled cut leaves a scrap. Check the actual coverage printed on the box rather than assuming it — coverage varies by plank and tile size — and keep at least one spare box from the same dye lot for future repairs, because a later batch can be a slightly different shade.
+Example: An 18 ft by 22 ft room with a 10% waste allowance, 23.6 sq ft per box, and boxes at $68 each needs 19 boxes covering 435.6 sq ft, at a material cost of $1,292.00 and a total installed cost of $2,579.00.
+Worked example: With the room length (ft) of 18, the room width (ft) of 22, the cut & pattern waste factor of 10%, the sq ft coverage per box/carton (sq ft) of 23.6, the price per box of flooring/tile of $68 and the installation labor + prep per sq ft of $3.25, the boxes / cartons to order is 19 Boxes.
+Frequently asked questions
+How many boxes of flooring do I need for a room? Boxes required equals the room length times width times one plus the waste percent, divided by the square feet per box, always rounded up to whole cartons because flooring is sold by the box. For the starting 18 by 22 foot room with 10 percent waste and 23.6 sq ft per box, that is 19 boxes covering 435.6 sq ft.
+How much waste should I allow for flooring or tile? Use a 10 percent waste factor for a straight lay and 15 percent for herringbone or diagonal tile, where every angled cut leaves a scrap. This flooring calculator starts at 10 percent, and you can raise it for patterned layouts.
+Is installation labor charged on the room size or the gross area? Installation labor is charged on the net room area, not the gross area, since the installer is not laying the waste pieces. The total installed cost is the box material cost plus labor on the net area, which is $2,579.00 for the starting room.
+How to calculate tile installation cost? Enter the room length, room width, cut & pattern waste factor, sq ft coverage per box/carton, price per box of flooring/tile, and installation labor + prep per sq ft, then click Calculate. The calculator shows your boxes / cartons to order, total area + 10% waste, and flooring material cost. Calculate net room sq ft, pattern/cut waste allowance, exact full cartons to purchase, and total material + installation labor cost.
+How to calculate tile flooring cost? Enter the room length, room width, cut & pattern waste factor, sq ft coverage per box/carton, price per box of flooring/tile, and installation labor + prep per sq ft, then click Calculate. The calculator shows your boxes / cartons to order, total area + 10% waste, and flooring material cost. Calculate net room sq ft, pattern/cut waste allowance, exact full cartons to purchase, and total material + installation labor cost.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Construction & Home Improvement Calculators Roofing Calculator BTU Calculator Electricity Calculator Gravel Calculator Mulch Calculator Square Footage Calculator Stair Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

@@ -1,0 +1,66 @@
+BTU Calculator — Heating & Cooling Load — FigureQuick
+Home All Calculators About Media Kit Disclosure
+BTU Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/btu-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Construction & Home Improvement Calculators
+BTU Calculator
+Use this free BTU calculator to estimate how many BTUs a room needs for heating or cooling. Enter the length, width, and ceiling height to work out the room BTU for your space in seconds, using the 20 BTU per square foot rule of thumb. Enter your numbers below and the calculator shows your room area (sq ft) instantly.
+Room length (ft) Room width (ft) Ceiling height (ft)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/btu-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Roofing Calculator Flooring & Tile Calculator Electricity Calculator Gravel Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Construction & Home Improvement Calculators The Complete Guide to Construction Costs: Concrete, Roofing, Flooring, and More Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Square Footage Calculator Find the area of a room or plot in square feet, yards, and acres. Open Related Calculator → Flooring & Tile Calculator Net room area, waste allowance, full cartons to buy, and installed cost for flooring or tile. Open Related Calculator → Mulch Calculator Find how much mulch a garden bed needs, in bulk or by the bag. Open Related Calculator → Gravel Calculator Find how much gravel a driveway, path, or patio needs. Open Related Calculator → Stair Calculator Plan a staircase: riser count, riser height, treads, and total run. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+A BTU, or British Thermal Unit, is a measure of heating or cooling power, and the quickest way to size a room is the rule of thumb of 20 BTUs per square foot of floor area. Multiply the room's length by its width to get the floor area, then multiply by 20. This calculator also adjusts for ceiling height: the rule assumes a standard 8-foot ceiling, so a taller room needs proportionally more capacity, which is why the result is scaled by the ceiling height divided by 8.
+The number you get is an estimate for a standard room with average insulation and a normal amount of windows. A room with large windows, poor insulation, a sunny south-facing wall, or a lot of people and appliances in it will need more capacity, while a well-insulated interior room may need less. The result is a starting point for choosing a heater or air conditioner, not a substitute for a professional load calculation.
+When shopping, compare the BTU rating on the unit with your estimate and round up to the nearest available size rather than down. A slightly oversized heater or air conditioner handles the hottest and coldest days more comfortably than one that is always running at its limit.
+Example: A room 12 feet long, 10 feet wide, with an 8-foot ceiling has 120 square feet of floor area and needs about 2,400 BTU of heating or cooling.
+Worked example: With the room length (ft) of 12, the room width (ft) of 10 and the ceiling height (ft) of 8, the room area (sq ft) is 120.00.
+Frequently asked questions
+How many BTU do I need for a room? Multiply the room's floor area by 20 BTU per square foot, then adjust for ceiling height by dividing the height by 8. Enter the length, width, and ceiling height and the BTU calculator applies that rule of thumb.
+Why does ceiling height change the BTU estimate? The 20 BTU per square foot rule assumes a standard 8-foot ceiling. A taller room holds more air to heat or cool, so the calculator scales the result up by the ceiling height divided by 8.
+Is the BTU result exact? No, it is an estimate for a standard room with average insulation and a normal amount of windows. Rooms with large windows, poor insulation, or a lot of sun may need more capacity.
+How do I calculate my air conditioner btu? Enter the room length, room width, and ceiling height, then click Calculate. The calculator shows your room area (sq ft), and estimated heating / cooling (btu). The result is a starting point for choosing a heater or air conditioner, not a substitute for a professional load calculation.
+How do I calculate my btu for heating? Enter the room length, room width, and ceiling height, then click Calculate. The calculator shows your room area (sq ft), and estimated heating / cooling (btu). Estimate the heating or cooling a room needs in BTUs from its length, width, and ceiling height, using the standard 20 BTU per square foot rule of thumb.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Construction & Home Improvement Calculators Roofing Calculator Flooring & Tile Calculator Electricity Calculator Gravel Calculator Mulch Calculator Square Footage Calculator Stair Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

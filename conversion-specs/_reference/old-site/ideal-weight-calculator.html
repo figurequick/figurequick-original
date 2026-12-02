@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ideal Weight Calculator — FigureQuick</title>
+<meta name="description" content="Find your ideal body weight with the Devine formula and see the healthy weight range for your height." />
+<link rel="canonical" href="https://figurequick.com/ideal-weight-calculator.html" />
+<link rel="stylesheet" href="./home.css" />
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<script type="text/javascript">(function(i,m,p,a,c,t){c.ire_o=p;c[p]=c[p]||function(){(c[p].a=c[p].a||[]).push(arguments)};t=a.createElement(m);var z=a.getElementsByTagName(m)[0];t.async=1;t.src=i;z.parentNode.insertBefore(t,z)})('https://utt.impactcdn.com/P-A8221146-2dc5-46b4-b42e-a333a88e89c01.js','script','impactStat',document,window);impactStat('transformLinks');impactStat('trackImpression');</script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a href="./index.html"><img src="./figurequick-header-light.png" alt="FigureQuick.com - Solving all Your Problems"></a>
+<nav><a href="./index.html">Home</a><a href="./all-calculators.html">All Calculators</a><a href="./about.html">About</a><a href="./affiliate-disclosure.html">Disclosure</a></nav>
+</div></header>
+<div class="wrap">
+<a class="back-link" href="./fitness-health-calculators.html">&larr; Fitness & Health Calculators</a>
+<h1>Ideal Weight Calculator</h1>
+<p class="calc-intro">Find your ideal weight and healthy weight range for your height.</p>
+<form id="calcForm" onsubmit="return false;">
+<table class="calc-form">
+<tr><td><label for="unitSel">Units</label></td><td><select id="unitSel" data-f="str"><option value="us">US Units</option><option value="metric">Metric Units</option></select></td></tr><tr><td><label for="gender">Gender</label></td><td><select id="gender" data-f="str"><option value="male" selected>Male</option><option value="female">Female</option></select></td></tr><tr data-grp="us"><td><label for="heightFt">Height (feet)</label></td><td><input type="number" id="heightFt" data-f="num" value="5" step="any"></td></tr><tr data-grp="us"><td><label for="heightIn">Height (inches)</label></td><td><input type="number" id="heightIn" data-f="num" value="10" step="any"></td></tr><tr data-grp="metric"><td><label for="heightCm">Height (centimeters)</label></td><td><input type="number" id="heightCm" data-f="num" value="178" step="any"></td></tr></table>
+<button type="button" class="calc-btn" id="calcBtn">Calculate</button>
+<button type="button" class="calc-btn secondary" id="clearBtn">Clear</button>
+</form>
+<div class="calc-results" id="results"></div>
+<div class="aff-slot" data-aff-card="health"></div>
+<div class="aff-slot" data-aff-zip="health"></div>
+<div class="explainer"><h2>How it works</h2>
+<p>The Devine formula gives a single ideal weight for a height: for men, 50 kg for the first 5 feet plus 2.3 kg for each additional inch; for women, 45.5 kg for the first 5 feet plus 2.3 kg per inch. It was originally developed for medicine dosing, so treat it as a guide, not a rule.</p>
+<p>A more useful target is the healthy weight range — the weights that put your BMI between 18.5 and 24.9. That range is wide on purpose: healthy weight depends on frame size, muscle, and age, not just height. If you are very muscular, you can be healthy above the range; if you have little muscle, you can be healthy near the bottom of it.</p>
+</div>
+<div class="aff-slot" data-aff-top3="health"></div>
+<div class="explainer"><h2>More Fitness & Health Calculators</h2><ul class="niche-list"><li><a href="./bmi-calculator.html">BMI Calculator</a></li><li><a href="./tdee-calorie-calculator.html">Calorie Calculator</a></li><li><a href="./body-fat-calculator.html">Body Fat Calculator</a></li><li><a href="./bmr-calculator.html">BMR Calculator</a></li><li><a href="./pace-calculator.html">Pace Calculator</a></li><li><a href="./pregnancy-calculator.html">Pregnancy Calculator</a></li><li><a href="./pregnancy-conception-calculator.html">Pregnancy Conception Calculator</a></li><li><a href="./due-date-calculator.html">Due Date Calculator</a></li></ul></div>
+<a class="back-link" href="./index.html">&larr; Back to all calculators</a>
+</div>
+<footer class="site-footer"><div class="wrap">
+<a href="./index.html">Home</a><a href="./about.html">About</a><a href="./affiliate-disclosure.html">FTC Affiliate Disclosure</a><a href="./privacy-policy.html">Privacy Policy</a><a href="./terms-of-service.html">Terms</a>
+<p class="cat-links"><a href="./financial-calculators.html">Financial Calculators</a><a href="./fitness-health-calculators.html">Fitness &amp; Health Calculators</a><a href="./math-calculators.html">Math Calculators</a><a href="./other-calculators.html">Other Calculators</a></p>
+<p>FigureQuick is an independent financial education publisher, not a bank, lender, adviser, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.</p>
+<p>&copy; 2026 FigureQuick. Free to use. No account needed. Just answers.</p>
+</div></footer>
+<script>
+
+function calc(inp){
+  var inches = inp.unitSel === 'metric' ? inp.heightCm / 2.54 : inp.heightFt * 12 + inp.heightIn;
+  var m = inches * 0.0254;
+  var devine = (inp.gender === 'male' ? 50 : 45.5) + 2.3 * (inches - 60);
+  var lo = 18.5 * m * m, hi = 24.9 * m * m;
+  return [['Ideal weight (Devine formula)', num(devine, 1) + ' kg (' + num0(devine * 2.20462) + ' lb)'],
+          ['Healthy weight range (BMI 18.5–24.9)', num(lo, 1) + ' – ' + num(hi, 1) + ' kg (' + num0(lo * 2.20462) + ' – ' + num0(hi * 2.20462) + ' lb)']];
+}
+
+
+function money(v){ return '$' + Number(v).toLocaleString('en-US',{minimumFractionDigits:2, maximumFractionDigits:2}); }
+function num(v, d){ if(d===undefined) d=2; return Number(v).toLocaleString('en-US',{minimumFractionDigits:d, maximumFractionDigits:d}); }
+function num0(v){ return Number(v).toLocaleString('en-US',{maximumFractionDigits:0}); }
+function pct(v, d){ if(d===undefined) d=2; return num(v, d) + '%'; }
+function parseDate(s){ var p = String(s).split('-'); return new Date(+p[0], +p[1]-1, +p[2]); }
+function fmtDate(d){ return d.toLocaleDateString('en-US',{year:'numeric', month:'long', day:'numeric'}); }
+function addDays(d, n){ var r = new Date(d); r.setDate(r.getDate()+n); return r; }
+function daysBetween(a, b){ return Math.round((b - a) / 86400000); }
+function renderOut(out){
+  var html = '';
+  out.forEach(function(pair){
+    var label = pair[0], v = pair[1];
+    if (v && typeof v === 'object' && v.table){
+      html += '<div class="res-line"><b>' + label + '</b></div><table><tr>' +
+        v.table.headers.map(function(h){ return '<th>'+h+'</th>'; }).join('') + '</tr>' +
+        v.table.rows.map(function(r){ return '<tr>' + r.map(function(c){ return '<td>'+c+'</td>'; }).join('') + '</tr>'; }).join('') + '</table>';
+    } else {
+      html += '<div class="res-line">' + label + ': <b>' + v + '</b></div>';
+    }
+  });
+  return html;
+}
+if (typeof document !== 'undefined') {
+  document.addEventListener('DOMContentLoaded', function(){
+    var btn = document.getElementById('calcBtn');
+    function run(){
+      var inp = {};
+      document.querySelectorAll('#calcForm [data-f]').forEach(function(el){
+        var t = el.getAttribute('data-f');
+        if (t === 'str') inp[el.id] = el.value;
+        else inp[el.id] = parseFloat(el.value);
+      });
+      try {
+        var out = calc(inp);
+        document.getElementById('results').innerHTML = renderOut(out);
+      } catch(e){
+        document.getElementById('results').innerHTML = '<div class="res-line">Please check your inputs.</div>';
+      }
+    }
+    var unitSel = document.getElementById('unitSel');
+    function applyUnits(){
+      if(!unitSel) return;
+      var u = unitSel.value;
+      document.querySelectorAll('#calcForm tr[data-grp]').forEach(function(tr){
+        tr.style.display = (tr.getAttribute('data-grp') === u) ? '' : 'none';
+      });
+    }
+    if (unitSel) { unitSel.addEventListener('change', function(){ applyUnits(); run(); }); applyUnits(); }
+    if (btn) btn.addEventListener('click', run);
+    var clr = document.getElementById('clearBtn');
+    if (clr) clr.addEventListener('click', function(){ document.getElementById('results').innerHTML = ''; });
+    run();
+  });
+}
+if (typeof module !== 'undefined' && typeof calc !== 'undefined') { module.exports = { calc: calc }; }
+
+</script>
+<script src="./config.js" defer></script>
+<script src="./affiliate-cards.js" defer></script>
+</body>
+</html>

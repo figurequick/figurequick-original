@@ -1,0 +1,66 @@
+Rental Property ROI Calculator (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Rental Property ROI Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/rental-property-roi-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Real Estate & Mortgages Calculators
+Rental Property ROI Calculator
+Use this free rental property roi calculator to work out a rental property's cash flow, cap rate, and cash-on-cash return. Enter the price, rent, vacancy allowance, and costs to see net operating income and ROI. Enter your numbers below and the calculator shows your monthly net cash flow instantly.
+Property Purchase Price ($) Down Payment (%) Mortgage Interest Rate (30-Yr) (%) Gross Monthly Rent (All Units) ($) Vacancy Allowance (%) Repairs, CapEx & Property Mgmt (%) Annual Property Tax + Insurance ($)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/rental-property-roi-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Mortgage Refinance Calculator House Flipping Calculator Down Payment Calculator FHA Loan Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Real Estate & Mortgages Calculators The Complete Guide to Mortgage Costs and Home Buying Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Rent Calculator See how much rent fits your income and what your current rent really costs you. Open Related Calculator → Down Payment Calculator See what your down payment buys you: loan size, LTV, and PMI, at any percentage. Open Related Calculator → Mortgage Payoff Calculator Find out how much faster your mortgage disappears with extra monthly payments. Open Related Calculator → Stamp Duty Calculator Work out SDLT on a home purchase, with reliefs and surcharges. Open Related Calculator → Home Equity Loan Calculator Work out your home equity loan payment, total interest, and combined loan-to-value. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+A rental property is judged on the cash it produces after every cost. Start with the gross rent, subtract a vacancy allowance (5% is about 18 empty days a year), then subtract operating costs — repairs, capital expenses, property management, taxes, and insurance. What is left is the net operating income (NOI). Divide NOI by the purchase price to get the cap rate, which measures the property's return before any mortgage.
+Cash-on-cash return is the stricter test for a leveraged purchase: annual cash flow after the mortgage payment, divided by the cash you actually put in (down payment plus roughly 3% in closing costs). Lenders also watch the debt service coverage ratio — NOI divided by the annual mortgage payment — and usually want it at 1.20 or higher.
+A property can have a healthy cap rate and still lose money month to month if the mortgage is too large, so check both numbers. Raising the down payment improves cash flow but lowers cash-on-cash return, because more of your own money is tied up in the deal.
+Example: A $320,000 property with 20% down, a 6.75% 30-year mortgage, $2,850 in monthly rent, a 5% vacancy allowance, 15% for repairs and management, and $4,600 a year in tax and insurance nets $236.26 a month in cash flow, a 3.85% cash-on-cash return, and a 7.11% cap rate.
+Worked example: With the property purchase price of $320,000, the down payment of 20%, the mortgage interest rate (30-yr) of 6.75%, the gross monthly rent (all units) of $2,850, the vacancy allowance of 5%, the repairs, capex & property mgmt of 15% and the annual property tax + insurance of $4,600, the monthly net cash flow is $236.26/mo.
+Frequently asked questions
+How does the rental property roi calculator work out a cap rate? Start with gross rent, subtract a vacancy allowance, then subtract operating costs such as repairs, capital expenses, property management, taxes, and insurance. What is left is the net operating income (NOI), and dividing NOI by the purchase price gives the cap rate.
+What is cash-on-cash return? Cash-on-cash return is the annual cash flow after the mortgage payment, divided by the cash you actually put in, which is the down payment plus roughly 3% in closing costs.
+What debt service coverage ratio do lenders want? Lenders watch the debt service coverage ratio, which is NOI divided by the annual mortgage payment, and usually want it at 1.20 or higher.
+How do I calculate my rental property return on investment? Enter the property purchase price, down payment, mortgage interest rate, gross monthly rent, vacancy allowance, repairs, capex & property mgmt, and annual property tax + insurance, then click Calculate. The calculator shows your monthly net cash flow, cash-on-cash return, and cap rate (unlevered). Analyze investment properties with exact Net Operating Income (NOI), Cap Rate, DSCR, Vacancy & Maintenance reserves, and Cash-on-Cash ROI.
+How do I calculate my rental income? Enter the property purchase price, down payment, mortgage interest rate, gross monthly rent, vacancy allowance, repairs, capex & property mgmt, and annual property tax + insurance, then click Calculate. The calculator shows your monthly net cash flow, cash-on-cash return, and cap rate (unlevered). Analyze investment properties with exact Net Operating Income (NOI), Cap Rate, DSCR, Vacancy & Maintenance reserves, and Cash-on-Cash ROI.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Real Estate & Mortgages Calculators Mortgage Refinance Calculator House Flipping Calculator Down Payment Calculator FHA Loan Calculator HELOC Calculator Home Equity Loan Calculator House Affordability Calculator Mortgage Payoff Calculator Rent Calculator Rent vs Buy Calculator VA Mortgage Calculator Stamp Duty Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

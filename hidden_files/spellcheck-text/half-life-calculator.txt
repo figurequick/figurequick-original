@@ -1,0 +1,62 @@
+Half-Life Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Half-Life Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/half-life-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Math Calculators
+Half-Life Calculator
+Use this free half-life calculator to work out how much of a substance remains after a given time. Enter the starting amount, the half-life, and the elapsed time to see the remaining amount. It also shows how many half-lives have passed, so you can see the decay step by step. Enter your numbers below and the calculator shows your remaining amount instantly.
+Initial Amount Half-Life (time units) Elapsed Time
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/half-life-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Scientific Calculator Fraction Calculator Percentage Calculator Random Number Generator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Math Calculators The Complete Guide to Everyday Math: Percentages, Algebra, Geometry, and Statistics Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Quadratic Formula Calculator Find the roots of a quadratic equation. Open Related Calculator → Algebra Calculator Solve linear and quadratic equations — roots, discriminant, and steps. Open Related Calculator → Integral Calculator Work out the definite integral of f(x) from a to b with Simpson's rule. Open Related Calculator → Long Division Calculator Divide and see the quotient, remainder, and decimal answer. Open Related Calculator → Permutation & Combination Calculator Count ordered arrangements and unordered selections from n items. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Half-life is the time it takes for half of a substance to decay or disappear. After one half-life, half remains; after two, a quarter; after three, an eighth. The remaining amount is initial amount × 0.5^(elapsed time / half-life), and the number of half-lives elapsed is simply elapsed time divided by the half-life.
+For example, starting with 100 units and a half-life of 10 time units, after 30 time units three half-lives have passed, so 100 × 0.5^3 = 12.5 units remain. The formula also works for partial half-lives: after 15 time units, 1.5 half-lives have passed and about 35.36 units remain.
+Half-life applies to radioactive materials, medicines clearing from the body, and anything else that falls by a fixed fraction per period. The key point is that the amount never quite reaches zero — it keeps halving — so after many half-lives the remainder is tiny but still positive.
+Worked example: With the initial amount of 100, the half-life (time units) of 10 and the elapsed time of 30, the remaining amount is 12.50.
+Frequently asked questions
+How do I calculate what remains after a half-life? Multiply the starting amount by 0.5 raised to the number of half-lives elapsed. Enter the initial amount, half-life, and elapsed time and the half-life calculator shows the remaining amount.
+What is a half-life? A half-life is the time it takes for half of a substance to decay or disappear. After one half-life half remains, after two a quarter remains, and after three an eighth remains.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Math Calculators Scientific Calculator Fraction Calculator Percentage Calculator Random Number Generator Triangle Calculator Standard Deviation Calculator Area Calculator Average Calculator Binary Calculator Circle Calculator Common Factor Calculator Confidence Interval Calculator Exponent Calculator Factor Calculator GCF Calculator Hex Calculator LCM Calculator Log Calculator Long Division Calculator Matrix Calculator Mean, Median, Mode & Range Calculator Number Sequence Calculator P-Value Calculator Percent Error Calculator Percent Off Calculator Permutation & Combination Calculator Prime Factorization Calculator Probability Calculator Pythagorean Theorem Calculator Quadratic Formula Calculator Ratio Calculator Right Triangle Calculator Root Calculator Rounding Calculator Sample Size Calculator Scientific Notation Calculator Slope Calculator Statistics Calculator Surface Area Calculator Volume Calculator Z-Score Calculator Big Number Calculator Graphing Calculator Integral Calculator Derivative Calculator Algebra Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

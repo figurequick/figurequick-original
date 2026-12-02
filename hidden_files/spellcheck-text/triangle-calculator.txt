@@ -1,0 +1,65 @@
+Triangle Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Triangle Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/triangle-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Math Calculators
+Triangle Calculator
+Use this free triangle calculator to solve any triangle: all sides, angles, area, and perimeter from the values you know. The solve triangle calculator works out the missing measurements in one step, with no formulas to look up. Enter your numbers below and the calculator shows your angle a instantly.
+Side a (0 if unknown) Side b (0 if unknown) Side c (0 if unknown) Angle A in degrees (0 if unknown) Angle B in degrees (0 if unknown) Angle C in degrees (0 if unknown)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/triangle-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Scientific Calculator Fraction Calculator Percentage Calculator Random Number Generator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Math Calculators The Complete Guide to Everyday Math: Percentages, Algebra, Geometry, and Statistics Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Right Triangle Calculator Find the missing side and angles of a right triangle. Open Related Calculator → Pythagorean Theorem Calculator Find the missing side of a right triangle. Open Related Calculator → Quadratic Formula Calculator Find the roots of a quadratic equation. Open Related Calculator → Slope Calculator Find the slope and equation of the line through two points. Open Related Calculator → Algebra Calculator Solve linear and quadratic equations — roots, discriminant, and steps. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Any triangle is fully determined by three pieces of information, as long as at least one of them is a side: three sides, two sides and the angle between them, or two angles and one side. The three angles always add to 180 degrees.
+With three sides, the angles come from the law of cosines, and the area from Heron's formula: area = √(s(s−a)(s−b)(s−c)), where s is half the perimeter. With two angles and a side, the third angle is 180 minus the other two, and the remaining sides come from the law of sines: each side divided by the sine of its opposite angle is the same number for all three sides.
+Example: a triangle with sides 3, 4, and 5 has angles of 36.87°, 53.13°, and 90° — a right triangle — with an area of 6.00 and a perimeter of 12.00.
+Worked example: With the side a (0 if unknown) of 3, the side b (0 if unknown) of 4, the side c (0 if unknown) of 5, the angle a in degrees (0 if unknown) of 0, the angle b in degrees (0 if unknown) of 0 and the angle c in degrees (0 if unknown) of 0, the angle a is 36.87°.
+Frequently asked questions
+What does the triangle calculator find? It finds all sides, angles, area, and perimeter of a triangle from the measurements you enter.
+What do I need to enter to solve a triangle? Enter the sides or angles you already know and the calculator works out the rest, including the area and perimeter.
+How do I calculate my triangle area? Enter the side a, side b, side c, angle a in degrees, angle b in degrees, and angle c in degrees, then click Calculate. The calculator shows your angle a, angle b, and angle c. Finds all sides, angles, area, and perimeter.
+How do I calculate my angle in triangle? Enter the side a, side b, side c, angle a in degrees, angle b in degrees, and angle c in degrees, then click Calculate. The calculator shows your angle a, angle b, and angle c. Solve a triangle from three sides, two sides and the included angle, or two angles and a side.
+How do I calculate the sides of triangle? Enter the side a, side b, side c, angle a in degrees, angle b in degrees, and angle c in degrees, then click Calculate. The calculator shows your angle a, angle b, and angle c. Solve a triangle from three sides, two sides and the included angle, or two angles and a side.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Math Calculators Scientific Calculator Fraction Calculator Percentage Calculator Random Number Generator Standard Deviation Calculator Area Calculator Average Calculator Binary Calculator Circle Calculator Common Factor Calculator Confidence Interval Calculator Exponent Calculator Factor Calculator GCF Calculator Half-Life Calculator Hex Calculator LCM Calculator Log Calculator Long Division Calculator Matrix Calculator Mean, Median, Mode & Range Calculator Number Sequence Calculator P-Value Calculator Percent Error Calculator Percent Off Calculator Permutation & Combination Calculator Prime Factorization Calculator Probability Calculator Pythagorean Theorem Calculator Quadratic Formula Calculator Ratio Calculator Right Triangle Calculator Root Calculator Rounding Calculator Sample Size Calculator Scientific Notation Calculator Slope Calculator Statistics Calculator Surface Area Calculator Volume Calculator Z-Score Calculator Big Number Calculator Graphing Calculator Integral Calculator Derivative Calculator Algebra Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

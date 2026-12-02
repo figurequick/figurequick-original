@@ -1,0 +1,61 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+  # NOTE: framing-safe CSP (2026-11-23) — every directive is permissive
+  # enough for what the site actually loads (all third parties are https:
+  # GTM, GA4, Clarity, Stripe badges, Beehiiv embeds, affiliate pixels).
+  # Deliberately NO frame-ancestors directive: the white-label embed widget
+  # lets other sites frame the calculators, and any frame-ancestors value
+  # other than * would break it — same reason X-Frame-Options stays absent.
+  Content-Security-Policy: default-src 'self' https: data:; script-src 'self' 'unsafe-inline' 'unsafe-eval' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' https: data:; font-src 'self' https: data:; connect-src 'self' https:; frame-src 'self' https:; object-src 'none'; base-uri 'self'; form-action 'self' https:; upgrade-insecure-requests
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  Cache-Control: public, max-age=0, must-revalidate
+  Netlify-CDN-Cache-Control: public, max-age=0, must-revalidate
+  # NOTE: FINAL RELEASE zero-stale-cache (2026-11-28) — page rule restored
+  # from no-store to "public, max-age=0, must-revalidate" per the release
+  # protocol. Netlify-CDN-Cache-Control carries the same value so the edge
+  # revalidates too: in Nov 2026 the edge served stale pages for ~1 year
+  # on Cache-Control alone, so the edge directive stays set alongside it.
+  # /*.html below adds "no-cache, must-revalidate" for HTML files.
+  # Tradeoff: pages load a bit slower, by explicit order
+  # (zero cache, Jacob 2026-11-20).
+  # NOTE: Strict-Transport-Security max-age is a security policy, not a
+  # content cache — it stays at 1 year.
+  # NOTE: No X-Frame-Options header is set on purpose — the site's embed widget
+  # lets other sites frame the calculators, and SAMEORIGIN/DENY would break it.
+  # RESTORED 2026-11-30 (Jacob's §7(a) go-ahead): JS/CSS now "public, max-age=86400"
+  # (24-hour asset cache); HTML stays max-age=0 so deploys remain instant.
+  # The page-rule restore was done by the FINAL RELEASE protocol 2026-11-28.
+
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+  Netlify-CDN-Cache-Control: public, max-age=0, must-revalidate
+
+/hq/*
+  X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-store
+
+/*.css
+  Cache-Control: public, max-age=86400
+  Netlify-CDN-Cache-Control: public, max-age=86400
+
+/*.js
+  Cache-Control: public, max-age=86400
+  Netlify-CDN-Cache-Control: public, max-age=86400
+
+/*.png
+  Cache-Control: public, max-age=0, must-revalidate
+
+/*.jpg
+  Cache-Control: public, max-age=0, must-revalidate
+
+/*.ico
+  Cache-Control: public, max-age=0, must-revalidate
+
+/*.pdf
+  Cache-Control: public, max-age=0, must-revalidate
+
+/manifest.webmanifest
+  Content-Type: application/manifest+json
+  Cache-Control: public, max-age=0, must-revalidate

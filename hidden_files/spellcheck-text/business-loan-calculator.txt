@@ -1,0 +1,65 @@
+Business Loan Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Business Loan Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/business-loan-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Small Business Finance Calculators
+Business Loan Calculator
+Use this free business loan calculator to work out your monthly payment, total interest, and total paid on a loan. Enter the amount, rate, and term to find your small business loan payment in seconds. Enter your numbers below and the calculator shows your monthly payment instantly.
+Loan Amount ($) Annual Interest Rate (%) Loan Term (Years)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/business-loan-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. SBA Loan Calculator Business Break-Even Calculator Business Valuation Calculator Stripe Fee Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Small Business Finance Calculators The Complete Guide to Small Business Finance: Loans, Fees, and Profit Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → SBA Loan Calculator Calculate monthly payments on an SBA or small business loan, including fees and extra payments. Open Related Calculator → Depreciation Calculator Compare straight-line and double-declining depreciation for an asset. Open Related Calculator → Business Valuation Calculator Estimate what your business could sell for using SDE, add-backs, and industry multiples. Open Related Calculator → Commission Calculator Find commission earned on sales, plus total pay with a base salary. Open Related Calculator → Stripe Fee Calculator See exactly what Stripe takes from every sale — and what lands in your bank. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+A business loan is repaid in equal monthly installments that cover both interest and principal. The monthly payment is M = P × r / (1 − (1 + r) −n ), where P is the loan amount, r is the monthly interest rate (the annual rate divided by 12), and n is the total number of monthly payments. Each payment first covers the interest charged that month, and the rest reduces the balance, so the interest portion shrinks and the principal portion grows over the life of the loan.
+Total Paid is the monthly payment multiplied by the number of months, and Total Interest is Total Paid minus the original loan amount. That interest figure is the true cost of borrowing beyond the money itself, and it grows quickly with a higher rate or a longer term: stretching a loan over more years lowers the monthly payment but raises the total interest paid.
+Before taking a loan, compare the monthly payment with the cash the business reliably brings in each month. A payment that leaves little room for slow months, repairs, or other costs can strain the business even when the loan itself is affordable on paper, so check the payment against a cautious month, not the best one.
+Example: A $50,000 business loan at 7.5% over 5 years costs $1,001.90 per month, $60,113.85 in total, of which $10,113.85 is interest.
+Worked example: With the loan amount of $50,000, the annual interest rate of 7.5% and the loan term (years) of 5, the monthly payment is $1,001.90.
+Frequently asked questions
+How do I calculate my monthly business loan payment? Enter the loan amount, the annual interest rate, and the term in years, then click Calculate. The business loan calculator shows your monthly payment, total paid, and total interest.
+What is the total interest on a business loan? Total interest is the total paid minus the original loan amount. The calculator shows it alongside the monthly payment, so you can see the true cost of borrowing beyond the money itself.
+Why does a longer loan term cost more overall? Stretching a loan over more years lowers the monthly payment, but the interest is charged for longer, so the total interest paid goes up even though each payment is smaller.
+How do I calculate my business borrowing? Enter the loan amount, annual interest rate, and loan term, then click Calculate. The calculator shows your monthly payment, total paid, and total interest. That interest figure is the true cost of borrowing beyond the money itself, and it grows quickly with a higher rate or a longer term: stretching a loan over more years lowers the monthly payment but raises the total interest paid.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Small Business Finance Calculators SBA Loan Calculator Business Break-Even Calculator Business Valuation Calculator Stripe Fee Calculator Square Fee Calculator Stripe vs PayPal Business Fee Calculator Stripe vs Square Fee Comparison Calculator International Card & FX Fee Calculator Commission Calculator Depreciation Calculator NPS Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

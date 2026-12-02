@@ -1,0 +1,57 @@
+True Cost of Selling Online 2026: What a $35, $100, and $450 Sale Really Costs — FigureQuick
+Home All Calculators About Media Kit Disclosure
+← E-Commerce & Seller Tools Calculators
+True Cost of Selling Online 2026
+The first annual FigureQuick report on what selling online really costs. We ran the same sale — $35, $100, and $450, the three price points in our fee comparison chart — through every platform in the Marketplace Fee Index and worked out the total fee and the net payout on each one. No subscriptions folded in, no category games: one sale, one fee, one number you keep.
+By Jacob Levy, Founder of FigureQuick.com · First edition, 2026 · Figures as of November 19, 2026 · Next refresh December 19, 2026
+The headline numbers
+On a $100 sale, the cheapest platforms — Shopify Payments (Basic plan) and Stripe, tied at $3.20 — leave you $96.80. The most expensive, Poshmark at $20.00, leaves you $80.00. That is a $16.80 gap on a single $100 order, before any monthly subscription. On a $450 sale the gap between cheapest and most expensive is $76.65; on a $35 sale it is $5.68. The platform you pick is worth more the bigger the sale gets, because the percentage gap scales with the price while the fixed fees barely move.
+Total fee and net payout at $35, $100, and $450
+Domestic US sale, single item, no shipping charged and no shipping cost. The fee is the per-order fee only — monthly subscriptions are not included (see the assumptions below). “You keep” is the sale price minus the fee, before product cost.
+Platform $35 sale: fee $35 sale: you keep $100 sale: fee $100 sale: you keep $450 sale: fee $450 sale: you keep
+Amazon (Individual plan) $6.24 $28.76 $15.99 $84.01 $68.49 $381.51
+Amazon (Professional plan, excl. $39.99/mo) $5.25 $29.75 $15.00 $85.00 $67.50 $382.50
+eBay $5.16 $29.84 $14.00 $86.00 $61.60 $388.40
+Etsy $3.78 $31.22 $9.95 $90.05 $43.20 $406.80
+Shopify (Basic plan, excl. $39/mo) $1.32 $33.68 $3.20 $96.80 $13.35 $436.65
+TikTok Shop $2.10 $32.90 $6.00 $94.00 $27.00 $423.00
+Stripe $1.32 $33.68 $3.20 $96.80 $13.35 $436.65
+PayPal $1.71 $33.29 $3.98 $96.02 $16.20 $433.80
+Square (Free plan, online) $1.46 $33.54 $3.60 $96.40 $15.15 $434.85
+Gumroad (Direct sale) $5.32 $29.68 $13.70 $86.30 $58.85 $391.15
+Lemon Squeezy $2.25 $32.75 $5.50 $94.50 $23.00 $427.00
+Mercari $3.50 $31.50 $10.00 $90.00 $45.00 $405.00
+Facebook Marketplace $3.50 $31.50 $10.00 $90.00 $45.00 $405.00
+Poshmark $7.00 $28.00 $20.00 $80.00 $90.00 $360.00
+Walmart (15% “Everything Else” rate) $5.25 $29.75 $15.00 $85.00 $67.50 $382.50
+What the numbers say
+The cheapest platform does not change with price. Shopify (Basic) and Stripe tie for cheapest at all three price points — $1.32 on $35, $3.20 on $100, $13.35 on $450 — because both charge the same 2.9% + $0.30. Poshmark is the most expensive at all three: $7.00 on $35, $20.00 on $100, $90.00 on $450, because its flat 20% commission has no fixed-fee cushion and no low-rate tier at these prices.
+Fixed fees punish small sales. Gumroad’s $0.80 fixed fee is 2.3% of a $35 sale but 0.2% of a $450 sale, which is why its effective rate falls from 15.2% at $35 to 13.1% at $450. The same shape shows up on Etsy ($0.45 fixed) and PayPal ($0.49 fixed): cheap items carry the fixed fee hardest.
+Marketplaces cost roughly three to six times a payment processor. On $100, eBay takes $14.00, Amazon (Individual) takes $15.99, and Etsy takes $9.95, against $3.20 for Stripe or Shopify Payments. Facebook Marketplace, new to this report, costs the same as Mercari on these sales — $3.50 on $35, $10.00 on $100, $45.00 on $450 — because both charge a flat 10%; its fee applies only to shipped orders sold with checkout, and local pickup sales pay nothing. That gap is the price of built-in traffic: a marketplace brings buyers who are already searching, while a store or a payment link brings none, and the cost of acquiring the customer belongs in the same calculation as the fee. A $100 Shopify sale that needed $15 of ads to happen keeps less than a $100 eBay sale that needed none.
+Subscriptions change the ranking at low volume. Shopify’s $39 Basic plan costs $0.39 per order at 100 orders a month but $3.90 at 10 orders, and Amazon’s $39.99 Professional plan behaves the same way. At 10 orders a month, Shopify’s all-in cost on a $100 sale is $3.20 + $3.90 = $7.10 per order — still cheaper than eBay’s $14.00, but the advantage has nearly halved. At one order a month the subscription alone costs more than the fee. Run your real order volume through the fee comparison chart before choosing.
+Worked example: a $100 Etsy sale. Etsy charges 6.5% transaction ($6.50) + 3% payments ($3.00) + $0.25 payments fixed + $0.20 listing = $9.95 total, and you keep $90.05. The same $100 on Mercari costs $10.00 (10% seller fee; the buyer pays a separate 3.6% protection fee) and you keep $90.00. On TikTok Shop it costs $6.00 and you keep $94.00. On Lemon Squeezy it costs $5.50 and you keep $94.50 — but Lemon Squeezy takes no new sign-ups and stops processing all transactions on March 31, 2027, so that rate is shown for reference only and is not a platform to move to.
+Assumptions, stated plainly
+Amazon: 15% referral fee, the rate for most categories (the full range is 8%–45% by category, with a $0.30 minimum). The table uses the Individual plan (15% + $0.99 per item, no monthly fee) and separately shows the Professional plan (15% only, excluding its $39.99 monthly fee). The two plans are mutually exclusive — a seller pays one or the other, never both. No media closing fee is included.
+eBay: 13.6% final value fee, the rate for most categories (13.25% applies only to trading cards, collectibles, and coins), plus $0.40 per order. The 2.35% tier on the portion of a sale over $7,500 does not apply at any price point in this report. Insertion fees are excluded: the first 250 listings a month are free.
+Use this calculator with clients → White-label.
+Walmart: no single flat rate exists — the referral fee runs 6%–20% by category. The table uses the 15% “Everything Else” rate, the most common flat rate, as the representative figure. A Personal Computers sale would cost 6% ($2.10 on $35, $6.00 on $100, $27.00 on $450) and Jewelry 20% on the first $250, so check the category rate before pricing.
+Etsy: 9.5% + $0.45 on a single-item order (6.5% transaction + 3% payments + $0.20 listing + $0.25 processing). The $0.20 is per listing, not per order, so multi-item orders cost less per item than this shorthand suggests. No Offsite Ads fee is included; that fee applies only when a sale is attributed to an Offsite Ad.
+Shopify, Square, and Stripe: Shopify uses the Basic plan’s Shopify Payments online rate (2.9% + $0.30), excluding the $39 monthly subscription. Square uses the Free plan’s online rate (3.3% + $0.30), excluding any Plus/Premium subscription. Stripe uses the domestic online card rate (2.9% + $0.30). No international or currency-conversion surcharge is included in any figure; all sales are domestic and in USD.
+Everything else: TikTok Shop 6% (most categories; 5% for fine jewelry and pre-owned, with a 3% tier over $10,000 in some categories). Gumroad 12.9% + $0.80 on a direct sale. Lemon Squeezy 5% + $0.50. Mercari 10% seller fee (the buyer’s 3.6% protection fee is not charged to the seller). Poshmark 20% on sales of $15 or more ($2.95 flat under $15; all three price points here are $15 or more). PayPal 3.49% + $0.49. No product cost, shipping, tax, advertising, or refund is included — the tables answer one question only: what the platform takes, and what you keep.
+Facebook Marketplace: 10% selling fee with a $0.80 minimum per order, on shipped orders sold with checkout only, calculated on the total transaction value (item sale price + shipping fees + applicable taxes). Local pickup sales pay no selling fee. With no shipping charged in this report’s scenario, the fee is 10% of the sale price, and the $0.80 minimum does not bind at any price point in this report. Verified on Meta’s official pages (Facebook Help Center and Meta Transparency Center terms, updated September 23, 2025) on November 19, 2026.
+Methodology
+Every rate in this report comes from the Marketplace Fee Index : each figure was checked against the platform’s own official fee, pricing, or help page on November 19, 2026, and the official source for each platform is linked there. Each total was computed as fee = sale price × rate% + fixed fee, rounded to the cent, and net payout = sale price − fee. All totals were recomputed in Python from the verified rates; no figure was copied from a third-party roundup. Figures are as of November 19, 2026 and are refreshed monthly — next refresh December 19, 2026. This is the first edition of an annual report; the 2027 edition will re-verify every rate and re-run the same three price points. Platforms change their fees, so confirm the current schedule on the platform’s own site before pricing. This report is educational: it reports published fees, not advice about which platform to sell on.
+Frequently asked questions
+Which platform takes the smallest fee on a $100 sale? Shopify Payments on the Basic plan and Stripe tie at $3.20 on a $100 domestic sale (2.9% + $0.30 each), before Shopify’s $39 monthly subscription. The most expensive is Poshmark at $20.00.
+Does the cheapest platform change with the sale price? No. Shopify and Stripe are cheapest at all three price points in this report ($35, $100, and $450), and Poshmark is the most expensive at all three. What changes is the gap: $5.68 on a $35 sale, $16.80 on a $100 sale, and $76.65 on a $450 sale.
+Are monthly subscriptions included in the fees in this report? No. The tables show the per-order fee only, so platforms can be compared on the same sale. Amazon Professional’s $39.99 a month, Shopify Basic’s $39 a month, and Square’s Plus/Premium plans are stated separately and are not folded into the per-order figures.
+Why is Lemon Squeezy in the report if it is closing? Its 5% + $0.50 rate was verified on November 19, 2026 and is shown for reference, but Lemon Squeezy takes no new sign-ups and stops processing all transactions on March 31, 2027. Do not start selling there.
+More E-Commerce & Seller Tools Calculators Marketplace Fee Index All-in-One Marketplace Fee Comparison eBay Fee Calculator Etsy Fee Calculator Shopify Fee Calculator Amazon FBA Fee Calculator TikTok Shop Fee Calculator The Complete Guide to E-Commerce Fees
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms White-Label Calculators
+Financial Calculators Fitness & Health Calculators Math Calculators Other Calculators
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

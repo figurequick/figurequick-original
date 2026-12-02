@@ -1,0 +1,65 @@
+Down Payment Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Down Payment Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/down-payment-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Real Estate & Mortgages Calculators
+Down Payment Calculator
+Use this free down payment calculator to work out your down payment, loan amount, and loan-to-value ratio for any home price. Enter the price and down payment percentage to see your loan amount and estimated monthly PMI in seconds. Enter your numbers below and the calculator shows your down payment amount instantly.
+Home Purchase Price ($) Down Payment (%)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/down-payment-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Rental Property ROI Calculator Mortgage Refinance Calculator House Flipping Calculator FHA Loan Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Real Estate & Mortgages Calculators The Complete Guide to Mortgage Costs and Home Buying Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → FHA Loan Calculator Work out your FHA loan payment, including the upfront MIP and monthly MIP. Open Related Calculator → Mortgage Payoff Calculator Find out how much faster your mortgage disappears with extra monthly payments. Open Related Calculator → Home Equity Loan Calculator Work out your home equity loan payment, total interest, and combined loan-to-value. Open Related Calculator → Stamp Duty Calculator Work out SDLT on a home purchase, with reliefs and surcharges. Open Related Calculator → HELOC Calculator See how much you can borrow with a HELOC and what each phase of the loan costs. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+The down payment is the part of the home price you pay out of pocket, and everything else is borrowed: Down Payment = Price × Down Payment %, and Loan Amount = Price − Down Payment. The loan-to-value ratio (LTV) is the loan divided by the price, so a 10% down payment means a 90% LTV. The bigger the down payment, the smaller the loan and the less interest you pay over the life of the mortgage.
+If your down payment is under 20%, most lenders add private mortgage insurance (PMI), estimated here at 0.65% of the loan amount per year, paid monthly. PMI is not building you any equity — it only protects the lender — so it is a real monthly cost of a small down payment. Once you reach 20% equity in the home, PMI normally drops off.
+The comparison table shows what each down payment level costs at your home price, so you can weigh the trade-off honestly. A 5% down payment gets you into a home with far less cash upfront, but it means a bigger loan, more lifetime interest, and a monthly PMI charge. A 20% down payment costs more cash on closing day and avoids PMI entirely, which is why it is the usual target for buyers who can reach it.
+Example: On a $400,000 home, a 10% down payment is $40,000.00, leaving a $360,000.00 loan at 90.00% LTV and an estimated monthly PMI of $195.00.
+Worked example: With the home purchase price of $400,000 and the down payment of 10%, the down payment amount is $40,000.00.
+Frequently asked questions
+How does a down payment calculator work out a down payment on a house? Multiply the home price by the down payment percentage. The calculator shows the down payment amount, the loan amount, and the loan-to-value ratio, so you can compare down payment options side by side.
+What happens if my down payment is less than 20%? Your loan amount is larger and most lenders add private mortgage insurance (PMI), estimated here at 0.65% of the loan amount per year. The calculator shows the estimated monthly PMI for each down payment level.
+What is loan-to-value ratio? Loan-to-value (LTV) is the loan amount divided by the home price, shown as a percentage. A 10% down payment means a 90% LTV. The calculator shows your LTV for the down payment you enter.
+How do I calculate my mortgage down payment? Enter the home purchase price and down payment, then click Calculate. The calculator shows your down payment amount, loan amount, and loan-to-value (LTV). The bigger the down payment, the smaller the loan and the less interest you pay over the life of the mortgage.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Real Estate & Mortgages Calculators Rental Property ROI Calculator Mortgage Refinance Calculator House Flipping Calculator FHA Loan Calculator HELOC Calculator Home Equity Loan Calculator House Affordability Calculator Mortgage Payoff Calculator Rent Calculator Rent vs Buy Calculator VA Mortgage Calculator Stamp Duty Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

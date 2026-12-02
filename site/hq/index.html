@@ -1,0 +1,1621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="FQ HQ">
+<title>FQ HQ — Founder's Dashboard</title>
+<style>
+  /* FIX 5 (2026-12-01): author `display` rules (#lockScreen flex, .error-banner flex)
+     override the UA `[hidden]{display:none}` rule, so the lock overlay could never
+     hide even when showApp() set hidden=true. This restores `hidden` for every
+     element on this page. */
+  [hidden] { display: none !important; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: #0f172a;
+    color: #e2e8f0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.5;
+    -webkit-text-size-adjust: 100%;
+  }
+  button, input, select, textarea {
+    min-height: 44px;
+    font-size: 16px;
+    font-family: inherit;
+    color: #e2e8f0;
+  }
+  button {
+    min-width: 44px;
+    padding: 10px 16px;
+    border-radius: 10px;
+    border: 1px solid #334155;
+    background: #1e293b;
+    cursor: pointer;
+  }
+  button:hover { background: #273449; }
+  button:disabled { opacity: .55; cursor: default; }
+  button.primary { background: #059669; border-color: #059669; color: #fff; }
+  button.primary:hover { background: #047857; }
+  button.danger { border-color: #7f1d1d; color: #fca5a5; }
+  button.small { padding: 10px 12px; }
+  input, textarea, select {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    padding: 10px 12px;
+    width: 100%;
+  }
+  textarea { min-height: 110px; resize: vertical; }
+  input:focus, textarea:focus, button:focus { outline: 2px solid #059669; outline-offset: 2px; }
+  h1 { font-size: 22px; margin: 0; }
+  h2 { font-size: 18px; margin: 0 0 12px 0; }
+  h3 { font-size: 16px; margin: 0 0 8px 0; }
+  .muted { color: #94a3b8; }
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 16px; }
+
+  /* Lock screen */
+  #lockScreen { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 16px; }
+  .lock-card { width: 100%; max-width: 420px; background: #1e293b; border: 1px solid #334155; border-radius: 16px; padding: 28px 24px; }
+  .lock-card h1 { margin-bottom: 6px; }
+  .lock-card p { margin: 0 0 16px 0; }
+  .lock-card label { display: block; margin-bottom: 8px; font-weight: 600; }
+  .lock-card button { width: 100%; margin-top: 14px; }
+  .lock-error { color: #fca5a5; min-height: 24px; margin: 12px 0 0 0; }
+  .lock-status { color: #6ee7b7; min-height: 24px; margin: 12px 0 0 0; }
+  .lock-card details { margin-top: 18px; }
+  .lock-card summary { cursor: pointer; color: #93c5fd; min-height: 44px; display: flex; align-items: center; }
+  .lock-card summary:focus { outline: 2px solid #059669; outline-offset: 2px; }
+
+  /* Command bar */
+  .commandbar {
+    position: sticky; top: 0; z-index: 20;
+    background: #0f172a;
+    border-bottom: 1px solid #334155;
+    padding: 12px 16px;
+  }
+  .commandbar .inner { max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .brand { display: flex; align-items: center; gap: 10px; margin-right: auto; }
+  .pill {
+    display: inline-flex; align-items: center; gap: 8px;
+    min-height: 44px; padding: 10px 14px;
+    border-radius: 999px; border: 1px solid #334155;
+    background: #1e293b; font-weight: 700; font-size: 14px;
+  }
+  .dot { width: 10px; height: 10px; border-radius: 50%; background: #64748b; flex: none; }
+  .dot.green { background: #10b981; }
+  .dot.amber { background: #f59e0b; }
+  .dot.grey { background: #64748b; }
+  .dot.live { background: #10b981; }
+  .dot.paused { background: #64748b; }
+  .range-group { display: flex; gap: 6px; flex-wrap: wrap; }
+  .range-group button[aria-pressed="true"] { background: #059669; border-color: #059669; color: #fff; }
+  .health { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; font-size: 14px; }
+  .health span { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; }
+  .meta-line { font-size: 13px; color: #94a3b8; width: 100%; }
+
+  /* Panels */
+  .panel { background: #1e293b; border: 1px solid #334155; border-radius: 16px; padding: 18px; margin-top: 16px; }
+  .panel-head { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; }
+  .brief-strip { font-size: 17px; }
+  .brief-strip .date { color: #94a3b8; font-size: 14px; }
+  .kpi-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 12px; }
+  .kpi { background: #0f172a; border: 1px solid #334155; border-radius: 12px; padding: 14px; }
+  .kpi .label { font-size: 13px; color: #94a3b8; }
+  .kpi .value { font-size: 24px; font-weight: 700; margin-top: 4px; overflow-wrap: anywhere; }
+  .table-wrap { overflow-x: auto; margin-top: 12px; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid #334155; vertical-align: top; }
+  th { color: #94a3b8; font-size: 13px; text-transform: uppercase; letter-spacing: .04em; }
+  .badge {
+    display: inline-block; min-height: 28px; line-height: 28px;
+    padding: 0 10px; border-radius: 999px; font-size: 13px; font-weight: 700;
+    background: #334155; color: #e2e8f0; white-space: nowrap;
+  }
+  .badge.green { background: #064e3b; color: #6ee7b7; }
+  .badge.amber { background: #78350f; color: #fcd34d; }
+  .badge.red { background: #7f1d1d; color: #fca5a5; }
+  .badge.blue { background: #1e3a5f; color: #93c5fd; }
+  .connect-badge {
+    display: inline-block; padding: 10px 14px; border-radius: 10px;
+    background: #78350f; color: #fcd34d; font-weight: 600; margin-top: 12px;
+  }
+  .tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 12px; }
+  .tabs button[aria-pressed="true"] { background: #059669; border-color: #059669; color: #fff; }
+  .inbox-list { list-style: none; margin: 12px 0 0 0; padding: 0; }
+  .inbox-list li { border-top: 1px solid #334155; }
+  .inbox-item {
+    width: 100%; display: block; text-align: left; background: none;
+    border: none; border-radius: 0; padding: 12px 4px; min-height: 44px;
+  }
+  .inbox-item:hover { background: #273449; }
+  .inbox-item .row1 { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+  .inbox-item .subject { font-weight: 700; overflow-wrap: anywhere; }
+  .inbox-item .sender { color: #94a3b8; font-size: 14px; overflow-wrap: anywhere; }
+  .inbox-item .snippet { color: #cbd5e1; font-size: 14px; margin-top: 2px; overflow-wrap: anywhere; }
+  .inbox-item .time { color: #94a3b8; font-size: 13px; margin-left: auto; white-space: nowrap; }
+  .list-plain { list-style: none; margin: 12px 0 0 0; padding: 0; }
+  .list-plain li { padding: 8px 0; border-top: 1px solid #334155; overflow-wrap: anywhere; }
+  .grid-2 { display: grid; grid-template-columns: 1fr; gap: 16px; }
+  .score-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 12px; }
+  .score-card { background: #0f172a; border: 1px solid #334155; border-radius: 12px; padding: 14px; text-align: center; }
+  .score-card .num { font-size: 28px; font-weight: 700; }
+  .score-card .lbl { font-size: 13px; color: #94a3b8; margin-top: 2px; }
+  .score-card button { margin-top: 10px; width: 100%; }
+  .due-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; border-top: 1px solid #334155; padding: 12px 0; }
+  .due-row .who { flex: 1 1 200px; min-width: 0; overflow-wrap: anywhere; }
+  .error-banner {
+    background: #7f1d1d; color: #fecaca; border-radius: 12px;
+    padding: 14px 16px; margin-top: 16px;
+    display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between;
+  }
+  .asof { font-size: 13px; color: #94a3b8; margin: 0 0 10px 0; }
+  .alert-item { border-top: 1px solid #334155; padding: 12px 0; overflow-wrap: anywhere; }
+  .alert-item .title { font-weight: 700; }
+  .alert-item .detail { color: #cbd5e1; font-size: 14px; margin-top: 2px; }
+  .alert-item a { display: inline-flex; align-items: center; min-height: 44px; color: #93c5fd; }
+  .kpi .delta { font-size: 13px; margin-top: 4px; color: #94a3b8; }
+  .kpi .delta.up { color: #6ee7b7; }
+  .kpi .delta.down { color: #fca5a5; }
+  .loading { color: #94a3b8; padding: 12px 0; }
+  .empty { color: #94a3b8; padding: 12px 0; }
+
+  /* Drawer */
+  #drawerOverlay {
+    position: fixed; inset: 0; background: rgba(2, 6, 23, .7); z-index: 40;
+  }
+  #drawer {
+    position: fixed; top: 0; right: 0; bottom: 0; z-index: 41;
+    width: 100%; max-width: 480px; background: #1e293b;
+    border-left: 1px solid #334155; overflow-y: auto; padding: 18px;
+  }
+  #drawer h2 { overflow-wrap: anywhere; }
+  .thread-event { border-top: 1px solid #334155; padding: 12px 0; }
+  .thread-event .meta { font-size: 13px; color: #94a3b8; margin-bottom: 4px; }
+  .thread-event .body { white-space: pre-wrap; overflow-wrap: anywhere; }
+  .drawer-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+  .drawer-actions button { flex: 1 1 auto; }
+  .reply-box { margin-top: 16px; }
+  .reply-box label { display: block; font-weight: 600; margin-bottom: 8px; }
+  .reply-status { min-height: 24px; margin-top: 8px; color: #6ee7b7; }
+
+  @media (min-width: 768px) {
+    .kpi-grid { grid-template-columns: repeat(5, 1fr); }
+    .score-grid { grid-template-columns: repeat(4, 1fr); }
+    .grid-2 { grid-template-columns: 1fr 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<div id="lockScreen">
+  <div class="lock-card">
+    <h1>FQ HQ</h1>
+    <p class="muted">Founder's Dashboard — private. Get a one-click login link by email, or sign in with your key.</p>
+    <button type="button" class="primary" id="magicLinkBtn">Email Me a Login Link</button>
+    <p class="lock-status" id="magicLinkStatus" role="status"></p>
+    <p class="lock-error" id="lockError" role="alert"></p>
+    <details id="keyFallback">
+      <summary>Or sign in with key</summary>
+      <form id="lockForm">
+        <label for="secretInput">Dashboard key</label>
+        <input type="password" id="secretInput" autocomplete="current-password" placeholder="Dashboard key">
+        <button type="submit" class="primary" id="signInBtn">Sign in</button>
+      </form>
+    </details>
+  </div>
+</div>
+
+<div id="app" hidden>
+  <header class="commandbar">
+    <div class="inner">
+      <div class="brand">
+        <h1>FQ HQ</h1>
+        <span class="pill"><span class="dot live" id="liveDot"></span><span id="liveLabel">LIVE</span></span>
+        <span class="muted" id="refreshState">30s auto-refresh</span>
+      </div>
+      <div class="range-group" role="group" aria-label="Date range">
+        <button type="button" data-range="24h" aria-pressed="true">24h</button>
+        <button type="button" data-range="7d" aria-pressed="false">7d</button>
+        <button type="button" data-range="30d" aria-pressed="false">30d</button>
+        <button type="button" data-range="all" aria-pressed="false">All</button>
+      </div>
+      <button type="button" id="alertToggleBtn" aria-pressed="false">Alerts: Off</button>
+      <button type="button" id="testAlertBtn">Send Test Alert</button>
+      <button type="button" id="refreshBtn" class="primary">Refresh Now</button>
+      <button type="button" id="bookmarkBtn">Email Magic Bookmark</button>
+      <button type="button" id="signOutBtn" class="danger">Sign out</button>
+      <div class="health" id="healthDots"></div>
+      <div class="meta-line" id="deployMeta"></div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div id="errorBanner" class="error-banner" hidden>
+      <span id="errorBannerText">Could not load dashboard data.</span>
+      <button type="button" id="retryBtn">Retry</button>
+    </div>
+
+    <section class="panel" id="alertsPanel" aria-label="Alerts">
+      <h2>Alerts</h2>
+      <div id="alertsContent"><p class="loading">Loading alerts…</p></div>
+    </section>
+
+    <section class="panel" id="briefPanel" aria-label="Morning brief">
+      <h2>Morning Brief</h2>
+      <div class="brief-strip" id="briefContent"><p class="loading">Loading brief…</p></div>
+    </section>
+
+    <section class="panel" id="kpiPanel" aria-label="At a glance">
+      <h2>At a glance</h2>
+      <div id="kpiContent"><p class="loading">Loading…</p></div>
+    </section>
+
+    <section class="panel" id="inboxPanel" aria-label="Unified inbox">
+      <div class="panel-head">
+        <h2>Unified Inbox</h2>
+        <button type="button" id="exportCsvBtn">Export CSV</button>
+      </div>
+      <div class="tabs" role="group" aria-label="Inbox filter" id="inboxTabs"></div>
+      <p class="muted asof" id="inboxAsOf"></p>
+      <ul class="inbox-list" id="inboxList"><li class="loading">Loading inbox…</li></ul>
+    </section>
+
+    <section class="panel" id="moneyPanel" aria-label="Money">
+      <h2>Money</h2>
+      <div id="moneyContent"><p class="loading">Loading money…</p></div>
+    </section>
+
+    <section class="panel" id="pulsePanel" aria-label="Website pulse">
+      <h2>Website Pulse</h2>
+      <div id="pulseContent"><p class="loading">Loading pulse…</p></div>
+    </section>
+
+    <section class="panel" id="outreachPanel" aria-label="Outreach">
+      <h2>Outreach</h2>
+      <div id="outreachLive"><p class="loading">Loading outreach…</p></div><div id="outreachAddWrap"></div>
+    </section>
+  </main>
+</div>
+
+<div id="drawerOverlay" hidden></div>
+<aside id="drawer" hidden aria-label="Thread drawer">
+  <button type="button" id="drawerCloseBtn">Close</button>
+  <div id="drawerContent"></div>
+</aside>
+
+<script>
+"use strict";
+
+var API = "/.netlify/functions/founder-dashboard-api";
+var currentRange = "24h";
+var data = null;
+var inboxFilter = "All";
+var selectedThreadId = null;
+var selectedItemId = null;
+var selectedItemEmail = null;
+var selectedItemSubject = null;
+var alertsOn = false;
+var refreshTimer = null;
+var prevSales = null;
+var prevErrors = null;
+
+function $(id) { return document.getElementById(id); }
+
+function el(tag, text, className) {
+  var node = document.createElement(tag);
+  if (text !== undefined && text !== null) node.textContent = String(text);
+  if (className) node.className = className;
+  return node;
+}
+
+function clear(node) { while (node.firstChild) node.removeChild(node.firstChild); }
+
+function isUnavailable(part) { return !!(part && part.unavailable === true); }
+
+function connectBadge(envVar) {
+  return el("span", "Connect " + envVar + " in Netlify to enable", "connect-badge");
+}
+
+function fmtMoneyCents(cents) {
+  if (cents === null || cents === undefined || isNaN(Number(cents))) return "—";
+  return "$" + (Number(cents) / 100).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+}
+
+function fmtInt(n) {
+  if (n === null || n === undefined || isNaN(Number(n))) return "—";
+  return Number(n).toLocaleString("en-US");
+}
+
+function fmtTime(ts) {
+  if (!ts) return "—";
+  var d = new Date(ts);
+  if (isNaN(d.getTime())) return String(ts);
+  return d.toLocaleString();
+}
+
+function fmtDate(ts) {
+  if (!ts) return "—";
+  var d = new Date(ts);
+  if (isNaN(d.getTime())) return String(ts);
+  return d.toLocaleDateString();
+}
+
+function escCsv(v) {
+  var s = (v === null || v === undefined) ? "" : String(v);
+  if (/^[=+\-@\t\r]/.test(s)) s = "'" + s;
+  return '"' + s.replace(/"/g, '""') + '"';
+}
+
+function showLock(message) {
+  $("app").hidden = true;
+  $("lockScreen").hidden = false;
+  closeDrawer();
+  if (message) $("lockError").textContent = message;
+}
+
+function showApp() {
+  $("lockScreen").hidden = true;
+  $("app").hidden = false;
+  $("lockError").textContent = "";
+}
+
+function showErrorBanner(msg) {
+  $("errorBannerText").textContent = msg;
+  $("errorBanner").hidden = false;
+}
+
+function hideErrorBanner() { $("errorBanner").hidden = true; }
+
+/* ---------- Per-widget state helpers (9:15 directive) ---------- */
+
+function fmtClock(ts) {
+  if (!ts) return null;
+  var d = new Date(ts);
+  if (isNaN(d.getTime())) return null;
+  return d.toLocaleTimeString("en-US", { hour12: false });
+}
+
+function asOfText(part) {
+  var ts = (part && part.asOf) || (data && data.asOf) || null;
+  var t = fmtClock(ts);
+  return "As of " + (t || "—");
+}
+
+function asOfLine(part) {
+  return el("p", asOfText(part), "muted asof");
+}
+
+function rangeDeltaLabel() {
+  if (currentRange === "24h") return "DoD";
+  if (currentRange === "7d") return "WoW";
+  if (currentRange === "all") return "90d";
+  return "MoM";
+}
+
+function pickDelta(part, key) {
+  if (!part) return { present: false };
+  /* Backend canonical Delta shape (founder-dashboard-api.js):
+     stripe.mrrDeltas.{wow,mom} = { delta, deltaPct, prior, priorDate }
+     analytics.ga4.deltas.{sessions,users,pageviews} = { delta, deltaPct, prior, priorDate }
+     delta/deltaPct/prior are null (with reason) when there is no prior period
+     data or the prior value is 0 — never NaN/Infinity, never invented. */
+  if (key === "mrr" && part.mrrDeltas) {
+    var slot = null, slotLabel = null;
+    if (currentRange === "7d") { slot = part.mrrDeltas.wow; slotLabel = "WoW"; }
+    else if (currentRange === "30d" || currentRange === "all") { slot = part.mrrDeltas.mom; slotLabel = "MoM"; }
+    /* 24h has no DoD MRR delta in the backend — omit the delta line. */
+    if (!slot) return { present: false };
+    if (slot.delta === null || slot.delta === undefined) return { present: true, value: null };
+    return { present: true, value: { deltaPct: slot.deltaPct, delta: slot.delta, label: slotLabel } };
+  }
+  if (part.ga4 && part.ga4.deltas && Object.prototype.hasOwnProperty.call(part.ga4.deltas, key)) {
+    return { present: true, value: part.ga4.deltas[key] };
+  }
+  if (part.deltas && Object.prototype.hasOwnProperty.call(part.deltas, key)) {
+    return { present: true, value: part.deltas[key] };
+  }
+  if (Object.prototype.hasOwnProperty.call(part, key + "Delta")) {
+    return { present: true, value: part[key + "Delta"] };
+  }
+  if (Object.prototype.hasOwnProperty.call(part, key + "delta")) {
+    return { present: true, value: part[key + "delta"] };
+  }
+  return { present: false };
+}
+
+function deltaText(delta) {
+  if (delta === null || delta === undefined) return "—";
+  var label = rangeDeltaLabel();
+  var v;
+  if (typeof delta === "number") v = delta;
+  else if (typeof delta === "object") {
+    v = (delta.deltaPct !== undefined) ? delta.deltaPct : ((delta.pct !== undefined) ? delta.pct : delta.value);
+    if (delta.label || delta.period) label = delta.label || delta.period;
+  } else return "—";
+  if (v === null || v === undefined || isNaN(Number(v))) return "—";
+  var n = Number(v);
+  return (n > 0 ? "+" : "") + n.toFixed(1) + "% " + label;
+}
+
+function deltaClass(delta) {
+  var v;
+  if (typeof delta === "number") v = delta;
+  else if (delta && typeof delta === "object") v = (delta.deltaPct !== undefined) ? delta.deltaPct : ((delta.pct !== undefined) ? delta.pct : delta.value);
+  if (v === null || v === undefined || isNaN(Number(v))) return "delta";
+  return Number(v) >= 0 ? "delta up" : "delta down";
+}
+
+function kpiCard(label, value, deltaInfo) {
+  var card = el("div", null, "kpi");
+  card.appendChild(el("div", label, "label"));
+  card.appendChild(el("div", value, "value"));
+  if (deltaInfo && deltaInfo.present) {
+    card.appendChild(el("div", deltaText(deltaInfo.value), deltaClass(deltaInfo.value)));
+  }
+  return card;
+}
+
+function panelError(box, label) {
+  clear(box);
+  box.appendChild(el("p", "Could not load " + label + ". Try Refresh Now.", "empty"));
+}
+
+function safeRender(fn, box, label) {
+  try { fn(); } catch (err) { panelError(box, label); }
+}
+
+window.addEventListener("unhandledrejection", function (e) {
+  e.preventDefault();
+  showErrorBanner("Something went wrong loading part of the dashboard. Try Refresh Now.");
+});
+
+/* ---------- API (cookie auth — HttpOnly fq_hq_session) ---------- */
+
+function apiGet(range) {
+  return fetch(API + "?range=" + encodeURIComponent(range), {
+    method: "GET",
+    credentials: "include"
+  });
+}
+
+function apiPost(payload) {
+  return fetch(API, {
+    method: "POST",
+    credentials: "include",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload)
+  });
+}
+
+function updateLiveIndicator() {
+  var t = fmtClock(new Date().toISOString());
+  $("refreshState").textContent = "Live • Updated " + (t || "—");
+}
+
+function loadDashboard(isInitialBoot) {
+  hideErrorBanner();
+  return apiGet(currentRange).then(function (res) {
+    if (res.status === 401 || res.status === 503) {
+      showLock(isInitialBoot ? "" : "Session expired or dashboard not configured — sign in again.");
+      return null;
+    }
+    if (!res.ok) throw new Error("Request failed: " + res.status);
+    return res.json();
+  }).then(function (json) {
+    if (!json) return false;
+    data = json;
+    maybeAlert(json);
+    renderAll(json);
+    showApp();
+    updateLiveIndicator();
+    startAutoRefresh();
+    return true;
+  }).catch(function (err) {
+    showErrorBanner("Could not load dashboard data. " + (err && err.message ? err.message : ""));
+    return false;
+  });
+}
+
+function postAction(payload, onOk) {
+  return apiPost(payload).then(function (res) {
+    if (res.status === 401 || res.status === 503) {
+      showLock("Session expired or dashboard not configured — sign in again.");
+      return;
+    }
+    return res.json().then(function (json) {
+      if (json && json.ok) { if (onOk) onOk(); loadDashboard(); }
+      else { showErrorBanner((json && json.error) ? String(json.error) : "Action failed."); }
+    });
+  }).catch(function (err) {
+    showErrorBanner("Action failed. " + (err && err.message ? err.message : ""));
+  });
+}
+
+/* ---------- Alerts (notification + chime) ---------- */
+
+function beep() {
+  try {
+    var Ctx = window.AudioContext || window.webkitAudioContext;
+    if (!Ctx) return;
+    var ctx = new Ctx();
+    var osc = ctx.createOscillator();
+    var gain = ctx.createGain();
+    osc.type = "sine";
+    osc.frequency.value = 880;
+    gain.gain.value = 0.15;
+    osc.connect(gain);
+    gain.connect(ctx.destination);
+    osc.start();
+    gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.3);
+    osc.stop(ctx.currentTime + 0.3);
+  } catch (e) { /* audio unavailable; notification still fires */ }
+}
+
+function fireAlert(title, body) {
+  if (!alertsOn) return;
+  beep();
+  try {
+    if ("Notification" in window && Notification.permission === "granted") {
+      new Notification(title, { body: body });
+    }
+  } catch (e) { /* notifications unavailable */ }
+}
+
+function maybeAlert(json) {
+  if (!json || !json.morningBrief) return;
+  var sales = Number(json.morningBrief.sales) || 0;
+  var errors = Number(json.morningBrief.errors) || 0;
+  if (prevSales !== null && sales > prevSales) {
+    fireAlert("FQ HQ: new sale", "New sales since last check: " + (sales - prevSales) + ".");
+  }
+  if (prevErrors !== null && errors > prevErrors) {
+    fireAlert("FQ HQ: new errors", "New errors since last check: " + (errors - prevErrors) + ".");
+  }
+  prevSales = sales;
+  prevErrors = errors;
+}
+
+/* ---------- Auto-refresh ---------- */
+
+function startAutoRefresh() {
+  stopAutoRefresh();
+  if (document.hidden) return;
+  refreshTimer = setInterval(function () { loadDashboard(); }, 30000);
+}
+
+function stopAutoRefresh() {
+  if (refreshTimer) { clearInterval(refreshTimer); refreshTimer = null; }
+}
+
+document.addEventListener("visibilitychange", function () {
+  if (document.hidden) {
+    stopAutoRefresh();
+    $("liveDot").className = "dot paused";
+    $("refreshState").textContent = "Auto-refresh paused (tab hidden)";
+  } else if (!$("app").hidden) {
+    // Only resume polling when the dashboard is unlocked; the lock screen
+    // must not poll the API every 30s while signed out.
+    $("liveDot").className = "dot live";
+    $("refreshState").textContent = "30s auto-refresh";
+    startAutoRefresh();
+    loadDashboard();
+  }
+});
+
+/* ---------- Command bar ---------- */
+
+document.querySelectorAll(".range-group button").forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    document.querySelectorAll(".range-group button").forEach(function (b) { b.setAttribute("aria-pressed", "false"); });
+    btn.setAttribute("aria-pressed", "true");
+    currentRange = btn.getAttribute("data-range");
+    loadDashboard();
+  });
+});
+
+$("refreshBtn").addEventListener("click", function () { loadDashboard(); });
+$("retryBtn").addEventListener("click", function () { loadDashboard(); });
+
+$("signOutBtn").addEventListener("click", function () {
+  stopAutoRefresh();
+  data = null;
+  prevSales = null;
+  prevErrors = null;
+  $("secretInput").value = "";
+  apiPost({ action: "logout" }).catch(function () { /* already signed out */ }).finally(function () {
+    showLock("");
+  });
+});
+
+$("bookmarkBtn").addEventListener("click", function () {
+  var btn = $("bookmarkBtn");
+  btn.disabled = true;
+  postAction({ action: "send_magic_bookmark" }, function () {
+    btn.textContent = "Bookmark Sent";
+    setTimeout(function () { btn.textContent = "Email Magic Bookmark"; btn.disabled = false; }, 3000);
+  });
+  setTimeout(function () { btn.disabled = false; }, 5000);
+});
+
+$("alertToggleBtn").addEventListener("click", function () {
+  if (!alertsOn) {
+    if ("Notification" in window && Notification.permission === "default") {
+      Notification.requestPermission().catch(function () { /* permission denied; chime still works */ });
+    }
+    alertsOn = true;
+    $("alertToggleBtn").textContent = "Alerts: On";
+    $("alertToggleBtn").setAttribute("aria-pressed", "true");
+    beep();
+  } else {
+    alertsOn = false;
+    $("alertToggleBtn").textContent = "Alerts: Off";
+    $("alertToggleBtn").setAttribute("aria-pressed", "false");
+  }
+});
+
+$("testAlertBtn").addEventListener("click", function () {
+  var btn = $("testAlertBtn");
+  btn.disabled = true;
+  postAction({ action: "send_test_alert" }, function () {
+    // The test button is an explicit user action: beep + notify even when
+    // the Browser Alerts toggle is off, so the test is visibly confirmed.
+    beep();
+    try {
+      if ("Notification" in window && Notification.permission === "granted") {
+        new Notification("FQ HQ: test alert", { body: "Test alert sent from the dashboard." });
+      }
+    } catch (e) { /* notifications unavailable */ }
+    btn.textContent = "Test Alert Sent";
+    setTimeout(function () { btn.textContent = "Send Test Alert"; btn.disabled = false; }, 3000);
+  });
+  setTimeout(function () { btn.disabled = false; }, 5000);
+});
+
+/* ---------- Lock screen: passwordless email link + key fallback ---------- */
+
+$("magicLinkBtn").addEventListener("click", function () {
+  var btn = $("magicLinkBtn");
+  btn.disabled = true;
+  $("lockError").textContent = "";
+  $("magicLinkStatus").textContent = "Sending login link…";
+  apiPost({ action: "request_magic_link" }).then(function (res) {
+    return res.json().then(function (json) {
+      if (res.status === 200 && json && json.ok) {
+        $("magicLinkStatus").textContent = "Login link sent to your founder inbox.";
+      } else if (res.status === 429) {
+        $("magicLinkStatus").textContent = "";
+        $("lockError").textContent = (json && json.error) || "Login link already sent — please wait a minute before requesting another.";
+      } else {
+        $("magicLinkStatus").textContent = "";
+        $("lockError").textContent = (json && json.error) || "Could not send the login link.";
+      }
+    });
+  }).catch(function () {
+    $("magicLinkStatus").textContent = "";
+    $("lockError").textContent = "Could not send the login link.";
+  }).finally(function () {
+    btn.disabled = false;
+  });
+});
+
+$("lockForm").addEventListener("submit", function (e) {
+  e.preventDefault();
+  var secret = $("secretInput").value;
+  $("lockError").textContent = "";
+  $("magicLinkStatus").textContent = "";
+  $("signInBtn").disabled = true;
+  apiPost({ action: "exchange_key", key: secret }).then(function (res) {
+    if (res.status === 200) {
+      $("secretInput").value = "";
+      currentRange = "24h";
+      document.querySelectorAll(".range-group button").forEach(function (b) {
+        b.setAttribute("aria-pressed", b.getAttribute("data-range") === "24h" ? "true" : "false");
+      });
+      loadDashboard();
+      return null;
+    }
+    $("lockError").textContent = "Invalid key or dashboard not configured";
+    return null;
+  }).catch(function () {
+    $("lockError").textContent = "Invalid key or dashboard not configured";
+  }).finally(function () {
+    $("signInBtn").disabled = false;
+  });
+});
+
+/* ---------- Render: health + brief ---------- */
+
+function renderHealth(json) {
+  var wrap = $("healthDots");
+  clear(wrap);
+  var health = json.systemHealth;
+  if (!health || !health.integrations) {
+    wrap.appendChild(el("span", "Health: unavailable", "muted"));
+    return;
+  }
+  var names = ["brevo", "stripe", "gmail", "ga4", "blobs", "alertWebhook", "inboundEmailSecret"];
+  names.forEach(function (name) {
+    var val = health.integrations[name];
+    var cls = "dot grey";
+    if (val === true || val === "ok" || val === "healthy" || val === "connected") cls = "dot green";
+    else if (val === "degraded" || val === "warn" || val === "warning") cls = "dot amber";
+    var item = el("span");
+    var d = el("span");
+    d.className = cls;
+    item.appendChild(d);
+    item.appendChild(el("span", name));
+    wrap.appendChild(item);
+  });
+  var meta = $("deployMeta");
+  clear(meta);
+  var bits = [];
+  /* Fail-closed: unknown hard-lock state is treated as ON (never "off").
+     Stored form is literal true (written at deploy) or { locked, at }. */
+  if (health.hardLock === true || (health.hardLock && health.hardLock.locked === true)) bits.push("Hard lock: ON");
+  else if (health.hardLock === false || (health.hardLock && health.hardLock.locked === false)) bits.push("Hard lock: off");
+  else bits.push("Hard lock: ON (state unknown — assuming locked)");
+  if (health.lastDeploy && !isUnavailable(health.lastDeploy)) {
+    if (health.lastDeploy.id) bits.push("Last deploy: " + health.lastDeploy.id);
+    if (health.lastDeploy.timestamp || health.lastDeploy.at) bits.push(fmtTime(health.lastDeploy.timestamp || health.lastDeploy.at));
+  } else {
+    // No writer exists for founder:deploy yet — "not recorded", not stale.
+    bits.push("Last deploy: not recorded");
+  }
+  if (health.stripeWebhookConfigured) bits.push("Stripe webhooks: active");
+  bits.push(health.stripeApiConfigured ? "Stripe API: live" : "Stripe API: not configured");
+  meta.textContent = bits.join("  •  ");
+}
+
+/* ---------- Render: alerts strip ---------- */
+
+function renderAlerts(json) {
+  var box = $("alertsContent");
+  clear(box);
+  box.appendChild(asOfLine(json));
+  var alerts = json.alerts;
+  if (!Array.isArray(alerts) || !alerts.length) {
+    box.appendChild(el("p", "No action needed.", "empty"));
+    return;
+  }
+  alerts.forEach(function (a) {
+    var item = el("div", null, "alert-item");
+    var sev = String(a.severity || "info").toLowerCase();
+    var badgeCls = (sev === "critical" || sev === "error") ? "badge red"
+      : (sev === "warning" || sev === "warn") ? "badge amber"
+      : sev === "info" ? "badge blue" : "badge";
+    item.appendChild(el("span", sev, badgeCls));
+    item.appendChild(document.createTextNode(" "));
+    item.appendChild(el("strong", a.title || "Alert", "title"));
+    if (a.detail || a.message) item.appendChild(el("div", a.detail || a.message, "detail"));
+    var link = a.link || a.url || null;
+    if (link) {
+      var href = null;
+      try {
+        var u = new URL(link, window.location.href);
+        if (u.origin === window.location.origin) href = u.pathname + u.search + u.hash;
+      } catch (e) { href = null; }
+      if (href) {
+        var anchor = document.createElement("a");
+        anchor.href = href;
+        anchor.textContent = "Open";
+        item.appendChild(anchor);
+      } else {
+        item.appendChild(el("div", link, "muted"));
+      }
+    }
+    box.appendChild(item);
+  });
+}
+
+/* ---------- Render: at-a-glance KPI strip (Money KPI row, above the fold) ---------- */
+
+function renderKpiStrip(json) {
+  var box = $("kpiContent");
+  clear(box);
+  box.appendChild(asOfLine(json));
+  var s = json.stripe;
+  var a = json.analytics;
+  if (!s && !a) {
+    box.appendChild(el("p", "KPI data unavailable.", "empty"));
+    return;
+  }
+  var grid = el("div", null, "kpi-grid");
+  if (s && isUnavailable(s)) {
+    // No Stripe API key: if webhooks are live, sales still flow in — name
+    // the exact key to add instead of a bare "connect" badge.
+    var wh = json.systemHealth && json.systemHealth.stripeWebhookConfigured;
+    if (wh) {
+      box.appendChild(el("span", "Webhooks active • Add STRIPE_SECRET_KEY (sk_live_ or rk_live_) in Netlify for live balance, payouts & MRR.", "connect-badge"));
+    } else {
+      box.appendChild(connectBadge(s.envVar || "STRIPE_SECRET_KEY"));
+    }
+  } else if (s) {
+    /* Canonical stripe shape: mrrCents/arrCents, activeTrials (count),
+       expiringTrialsIn7Days (array of {email, trialEnds}), balance
+       {available:[{amount}], pending:[{amount}]}. */
+    var activeTrials = (s.activeTrials !== undefined) ? s.activeTrials : null;
+    var expiring = Array.isArray(s.expiringTrialsIn7Days) ? s.expiringTrialsIn7Days.length : null;
+    var balanceCents = s.balance;
+    if (s.balance && typeof s.balance === "object" && Array.isArray(s.balance.available)) {
+      balanceCents = s.balance.available.reduce(function (sum, b) { return sum + (Number(b.amount) || 0); }, 0);
+    }
+    grid.appendChild(kpiCard("MRR", fmtMoneyCents((s.mrrCents !== undefined) ? s.mrrCents : s.mrr), pickDelta(s, "mrr")));
+    grid.appendChild(kpiCard("ARR", fmtMoneyCents((s.arrCents !== undefined) ? s.arrCents : s.arr), pickDelta(s, "mrr")));
+    grid.appendChild(kpiCard("Balance", fmtMoneyCents(balanceCents), null));
+    grid.appendChild(kpiCard("Active trials", fmtInt(activeTrials), null));
+    grid.appendChild(kpiCard("Trials expiring in 7 days", fmtInt(expiring), null));
+  }
+  var g = (a && a.ga4) || a;
+  if (g && isUnavailable(g)) {
+    box.appendChild(connectBadge(g.envVar || "GA4_PROPERTY_ID"));
+  } else if (g) {
+    grid.appendChild(kpiCard("Active users now", fmtInt((g.realtimeUsers !== undefined) ? g.realtimeUsers : g.activeUsersNow), null));
+    grid.appendChild(kpiCard("Sessions (" + currentRange + ")", fmtInt(g.sessions), pickDelta(g, "sessions")));
+    grid.appendChild(kpiCard("Users (" + currentRange + ")", fmtInt(g.users), pickDelta(g, "users")));
+    grid.appendChild(kpiCard("Pageviews (" + currentRange + ")", fmtInt(g.pageviews), pickDelta(g, "pageviews")));
+  }
+  if (grid.childNodes.length) box.appendChild(grid);
+}
+
+function renderBrief(json) {
+  var box = $("briefContent");
+  clear(box);
+  box.appendChild(asOfLine(json.morningBrief));
+  var b = json.morningBrief;
+  if (!b) {
+    box.appendChild(el("p", "Brief unavailable.", "empty"));
+    return;
+  }
+  var line = el("p", null, "brief-strip");
+  line.appendChild(el("span", b.text || "—"));
+  box.appendChild(line);
+  var counts = el("p", null, "brief-strip");
+  var parts = [];
+  if (b.sales !== undefined) parts.push("New sales: " + fmtInt(b.sales));
+  if (b.trials !== undefined) parts.push("Trials: " + fmtInt(b.trials));
+  if (b.unread !== undefined) parts.push("Unread inbox: " + fmtInt(b.unread));
+  if (b.errors !== undefined) parts.push("Errors: " + fmtInt(b.errors));
+  counts.appendChild(el("span", parts.join("  •  "), "muted"));
+  box.appendChild(counts);
+  var dateLine = el("p", null, "brief-strip");
+  var today = new Date();
+  dateLine.appendChild(el("span", today.toLocaleDateString("en-US", { weekday: "long", year: "numeric", month: "long", day: "numeric" }) + "  •  Range: " + currentRange, "date"));
+  box.appendChild(dateLine);
+}
+
+/* ---------- Render: inbox ---------- */
+
+function filteredInboxItems() {
+  if (!data || !data.inbox || !Array.isArray(data.inbox.items)) return [];
+  var items = data.inbox.items.slice(0, 200);
+  if (inboxFilter === "All") return items;
+  return items.filter(function (it) { return it.category === inboxFilter; });
+}
+
+function renderInboxTabs() {
+  var tabs = $("inboxTabs");
+  clear(tabs);
+  $("inboxAsOf").textContent = asOfText(data && data.inbox);
+  if (data && data.inbox && data.inbox.gmail && data.inbox.gmail.unavailable) {
+    var gNote = el("p", "Gmail not connected (" + (data.inbox.gmail.envVar || "GMAIL_REFRESH_TOKEN") + ") — inbox shows founder events only.", "muted");
+    tabs.appendChild(gNote);
+  }
+  ["All", "Sales", "Replies", "Leads", "Errors"].forEach(function (name) {
+    var btn = el("button", name);
+    btn.type = "button";
+    btn.setAttribute("aria-pressed", inboxFilter === name ? "true" : "false");
+    btn.addEventListener("click", function () {
+      inboxFilter = name;
+      renderInboxTabs();
+      renderInboxList();
+    });
+    tabs.appendChild(btn);
+  });
+}
+
+function categoryBadgeClass(cat) {
+  if (cat === "Sales") return "badge green";
+  if (cat === "Errors") return "badge red";
+  if (cat === "Leads") return "badge blue";
+  if (cat === "Replies") return "badge amber";
+  return "badge";
+}
+
+function renderInboxList() {
+  var list = $("inboxList");
+  clear(list);
+  var items = filteredInboxItems();
+  if (!items.length) {
+    list.appendChild(el("li", "No items in this view.", "empty"));
+    return;
+  }
+  items.forEach(function (it) {
+    var li = document.createElement("li");
+    var btn = el("button", null, "inbox-item");
+    btn.type = "button";
+    var row1 = el("span", null, "row1");
+    row1.appendChild(el("span", it.subject || "(no subject)", "subject"));
+    var badge = el("span", it.category || "—", categoryBadgeClass(it.category));
+    row1.appendChild(badge);
+    if (it.status) row1.appendChild(el("span", it.status, "badge"));
+    row1.appendChild(el("span", fmtTime(it.timestamp), "time"));
+    btn.appendChild(row1);
+    var sender = (it.name ? it.name + " " : "") + (it.email ? "<" + it.email + ">" : "");
+    btn.appendChild(el("span", sender, "sender"));
+    if (it.snippet) btn.appendChild(el("span", it.snippet, "snippet"));
+    btn.addEventListener("click", function () { openThread(it); });
+    li.appendChild(btn);
+    list.appendChild(li);
+  });
+}
+
+$("exportCsvBtn").addEventListener("click", function () {
+  var items = filteredInboxItems();
+  var header = ["id", "threadId", "category", "type", "direction", "email", "name", "subject", "timestamp", "status"];
+  var lines = [header.map(escCsv).join(",")];
+  items.forEach(function (it) {
+    lines.push(header.map(function (k) { return escCsv(it[k]); }).join(","));
+  });
+  var blob = new Blob([lines.join("\r\n")], { type: "text/csv" });
+  var a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "fqhq-inbox-" + currentRange + ".csv";
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+});
+
+/* ---------- Render: money ---------- */
+
+function renderMoney(json) {
+  var box = $("moneyContent");
+  clear(box);
+  var s = json.stripe;
+  if (!s) {
+    box.appendChild(el("p", "Money data unavailable.", "empty"));
+    return;
+  }
+  if (isUnavailable(s)) {
+    // Stripe API key missing: if webhooks are live, sales still flow in
+    // via the webhook — say so and name the exact key to add.
+    var wh = json.systemHealth && json.systemHealth.stripeWebhookConfigured;
+    if (wh) {
+      box.appendChild(el("span", "Webhooks active • Add STRIPE_SECRET_KEY (sk_live_ or rk_live_) in Netlify for live balance, payouts & MRR.", "connect-badge"));
+    } else {
+      box.appendChild(connectBadge(s.envVar || "STRIPE_SECRET_KEY"));
+    }
+    return;
+  }
+  box.appendChild(asOfLine(s));
+  /* Canonical stripe shape: balance {available, pending}, payouts[],
+     activeSubscriptions, planBreakdown { "Name (interval)": {count, mrrCents} },
+     expiringTrialsIn7Days [{email, trialEnds}], latestCharges [{created,
+     amount, email, status, refunded}], cancellations [{canceledAt, email,
+     plan, amountCents, cancelReason}], refunds, disputes, failedPayments. */
+  var degraded = s.stripeErrors ? Object.keys(s.stripeErrors) : [];
+  if (degraded.length) {
+    box.appendChild(el("p", "Some live Stripe reads failed (" + degraded.join(", ") + ") — those sections show \u2014.", "muted"));
+  }
+  var balAvail = 0, balPend = 0;
+  if (s.balance && Array.isArray(s.balance.available)) balAvail = s.balance.available.reduce(function (sum, b) { return sum + (Number(b.amount) || 0); }, 0);
+  if (s.balance && Array.isArray(s.balance.pending)) balPend = s.balance.pending.reduce(function (sum, b) { return sum + (Number(b.amount) || 0); }, 0);
+  var sumGrid = el("div", null, "kpi-grid");
+  sumGrid.appendChild(kpiCard("Balance (available)", fmtMoneyCents(balAvail), null));
+  sumGrid.appendChild(kpiCard("Balance (pending)", fmtMoneyCents(balPend), null));
+  sumGrid.appendChild(kpiCard("Active subscriptions", fmtInt(s.activeSubscriptions), null));
+  sumGrid.appendChild(kpiCard("MRR", fmtMoneyCents(s.mrrCents), pickDelta(s, "mrr")));
+  box.appendChild(sumGrid);
+  if (Array.isArray(s.payouts) && s.payouts.length) {
+    box.appendChild(el("h3", "Recent payouts"));
+    var pul = el("ul", null, "list-plain");
+    s.payouts.forEach(function (p) {
+      pul.appendChild(el("li", fmtMoneyCents(p.amount) + "  •  " + (p.status || "\u2014") + (p.arrivalDate ? "  •  arrives " + fmtDate(p.arrivalDate) : "")));
+    });
+    box.appendChild(pul);
+  }
+  var expiring = Array.isArray(s.expiringTrialsIn7Days) ? s.expiringTrialsIn7Days : [];
+  if (expiring.length) {
+    box.appendChild(el("h3", "Trials expiring in 7 days"));
+    var tul = el("ul", null, "list-plain");
+    expiring.forEach(function (t) {
+      tul.appendChild(el("li", (t.email || t.subscriptionId || "\u2014") + "  •  ends " + fmtDate(t.trialEnds)));
+    });
+    box.appendChild(tul);
+  }
+  var planKeys = s.planBreakdown ? Object.keys(s.planBreakdown) : [];
+  if (planKeys.length) {
+    box.appendChild(el("h3", "Plan breakdown"));
+    var tw = el("div", null, "table-wrap");
+    var table = document.createElement("table");
+    var thead = document.createElement("thead");
+    var hr = document.createElement("tr");
+    ["Plan", "Customers", "MRR"].forEach(function (h) { hr.appendChild(el("th", h)); });
+    thead.appendChild(hr);
+    table.appendChild(thead);
+    var tbody = document.createElement("tbody");
+    planKeys.forEach(function (k) {
+      var p = s.planBreakdown[k] || {};
+      var tr = document.createElement("tr");
+      tr.appendChild(el("td", k));
+      tr.appendChild(el("td", fmtInt(p.count)));
+      tr.appendChild(el("td", fmtMoneyCents(p.mrrCents)));
+      tbody.appendChild(tr);
+    });
+    table.appendChild(tbody);
+    tw.appendChild(table);
+    box.appendChild(tw);
+  }
+
+  var txns = Array.isArray(s.latestCharges) ? s.latestCharges.filter(function (t) { return t.status !== "failed"; }).slice(0, 50) : [];
+  var failed = Array.isArray(s.failedPayments) ? s.failedPayments : [];
+  var cancels = Array.isArray(s.cancellations) ? s.cancellations : [];
+  var refunds = Array.isArray(s.refunds) ? s.refunds : [];
+  var disputes = Array.isArray(s.disputes) ? s.disputes : [];
+  box.appendChild(el("h3", "Transactions & risk feed"));
+  if (!txns.length && !cancels.length && !failed.length && !refunds.length && !disputes.length) {
+    box.appendChild(el("p", "No transactions in this range.", "empty"));
+    return;
+  }
+  var tw2 = el("div", null, "table-wrap");
+  var t2 = document.createElement("table");
+  var th2 = document.createElement("thead");
+  var hr2 = document.createElement("tr");
+  ["Date", "Customer", "Plan", "Amount", "Status", "Note", ""].forEach(function (h) { hr2.appendChild(el("th", h)); });
+  th2.appendChild(hr2);
+  t2.appendChild(th2);
+  var tb2 = document.createElement("tbody");
+  function feedRow(date, email, plan, amountCents, status, note, allowEmail) {
+    var tr = document.createElement("tr");
+    tr.appendChild(el("td", fmtTime(date)));
+    tr.appendChild(el("td", email || "\u2014"));
+    tr.appendChild(el("td", plan || "\u2014"));
+    tr.appendChild(el("td", amountCents !== undefined && amountCents !== null ? fmtMoneyCents(amountCents) : "\u2014"));
+    var statusTd = document.createElement("td");
+    var st = String(status || "\u2014");
+    var sb = el("span", st, st === "succeeded" || st === "paid" ? "badge green" : (st === "failed" || st === "cancelled" || st === "canceled" || st === "refunded" || st === "disputed" ? "badge red" : "badge"));
+    statusTd.appendChild(sb);
+    tr.appendChild(statusTd);
+    tr.appendChild(el("td", note || "\u2014"));
+    var actTd = document.createElement("td");
+    if (allowEmail && email) {
+      var eb = el("button", "Email customer", "small");
+      eb.type = "button";
+      eb.addEventListener("click", function () { openComposeForCustomer(email, plan, status); });
+      actTd.appendChild(eb);
+    }
+    tr.appendChild(actTd);
+    tb2.appendChild(tr);
+  }
+  txns.forEach(function (t) {
+    feedRow(t.created, t.email, null, t.amount, t.status, t.refunded ? "Refunded" : null, false);
+  });
+  failed.forEach(function (t) {
+    feedRow(t.created, t.email, null, t.amount, "failed", t.declineReason || null, true);
+  });
+  cancels.forEach(function (c) {
+    feedRow(c.canceledAt, c.email, c.plan, c.amountCents, "cancelled", c.cancelReason || null, true);
+  });
+  refunds.forEach(function (r) {
+    feedRow(r.created, null, null, r.amount, "refunded", "Refund", false);
+  });
+  disputes.forEach(function (d) {
+    feedRow(d.created, null, null, d.amount, "disputed", d.reason || null, false);
+  });
+  t2.appendChild(tb2);
+  tw2.appendChild(t2);
+  box.appendChild(tw2);
+}
+
+/* ---------- Render: website pulse ---------- */
+
+function renderPulse(json) {
+  var box = $("pulseContent");
+  clear(box);
+  var a = json.analytics;
+  box.appendChild(asOfLine(a));
+  // Realtime Pulse (GA4 runRealtimeReport): renders in both states — live
+  // numbers when connected, a clean "Not connected" badge with — when GA4
+  // env vars are unset. Zero fake numbers.
+  var rt = (a && a.realtime) || null;
+  var rtBlock = el("div", null, "realtime-block");
+  rtBlock.appendChild(el("h3", "Realtime — last 30 minutes"));
+  if (!rt || !rt.connected) {
+    rtBlock.appendChild(el("span", "Not connected", "badge amber"));
+    rtBlock.appendChild(el("p", (rt && rt.reason) || "GA4 realtime is not connected.", "muted"));
+    var rtGrid = el("div", null, "kpi-grid");
+    rtGrid.appendChild(kpiCard("Active users now", "—", null));
+    rtGrid.appendChild(kpiCard("Realtime pageviews", "—", null));
+    rtBlock.appendChild(rtGrid);
+  } else {
+    var rtGrid2 = el("div", null, "kpi-grid");
+    rtGrid2.appendChild(kpiCard("Active users now", fmtInt(rt.activeUsersNow), null));
+    rtGrid2.appendChild(kpiCard("Realtime pageviews", fmtInt(rt.realtimePageviews), null));
+    rtBlock.appendChild(rtGrid2);
+    if (Array.isArray(rt.topActivePages) && rt.topActivePages.length) {
+      rtBlock.appendChild(el("h3", "Top active pages"));
+      var tul = el("ul", null, "list-plain");
+      rt.topActivePages.forEach(function (p) {
+        var li = document.createElement("li");
+        li.appendChild(el("span", (p.path || "—") + " — "));
+        li.appendChild(el("strong", fmtInt(p.activeUsers) + " active"));
+        tul.appendChild(li);
+      });
+      rtBlock.appendChild(tul);
+    }
+  }
+  box.appendChild(rtBlock);
+  var g = (a && a.ga4) || a;
+  if (!g) {
+    box.appendChild(el("p", "Analytics unavailable.", "empty"));
+  } else if (isUnavailable(g)) {
+    box.appendChild(connectBadge(g.envVar || "GA4_PROPERTY_ID"));
+  } else {
+    var grid = el("div", null, "kpi-grid");
+    grid.appendChild(kpiCard("Sessions (" + currentRange + ")", fmtInt(g.sessions), pickDelta(g, "sessions")));
+    grid.appendChild(kpiCard("Users (" + currentRange + ")", fmtInt(g.users), pickDelta(g, "users")));
+    grid.appendChild(kpiCard("Pageviews (" + currentRange + ")", fmtInt(g.pageviews), pickDelta(g, "pageviews")));
+    box.appendChild(grid);
+
+    var ke = g.keyEvents || {};
+    box.appendChild(el("h3", "Key events (" + currentRange + ")"));
+    var keList = el("ul", null, "list-plain");
+    [
+      ["Completed calculations", ke.calc_completed],
+      ["Pro CTA clicks", ke.pro_cta_clicked],
+      ["Agency CTA clicks", ke.agency_cta_clicked],
+      ["Snippet copies", ke.embed_snippet_copied]
+    ].forEach(function (row) {
+      var li = document.createElement("li");
+      li.appendChild(el("span", row[0] + ": "));
+      li.appendChild(el("strong", fmtInt(row[1])));
+      keList.appendChild(li);
+    });
+    box.appendChild(keList);
+
+    if (Array.isArray(a.topPages) && a.topPages.length) {
+      box.appendChild(el("h3", "Top landing pages"));
+      var ul = el("ul", null, "list-plain");
+      a.topPages.forEach(function (p) {
+        var li = document.createElement("li");
+        li.appendChild(el("span", (p.path || "—") + " — "));
+        li.appendChild(el("strong", fmtInt(p.sessions) + " sessions"));
+        ul.appendChild(li);
+      });
+      box.appendChild(ul);
+    }
+
+    var lbRows = Array.isArray(a.leaderboard) ? a.leaderboard : (a.leaderboard && Array.isArray(a.leaderboard.calculators) ? a.leaderboard.calculators : []);
+    if (lbRows.length) {
+      box.appendChild(el("h3", "Calculator leaderboard"));
+      var tw = el("div", null, "table-wrap");
+      var table = document.createElement("table");
+      var thead = document.createElement("thead");
+      var hr = document.createElement("tr");
+      ["Calculator", "Report emails", "Avg rating", "Ratings", "Snippet leads"].forEach(function (h) { hr.appendChild(el("th", h)); });
+      thead.appendChild(hr);
+      table.appendChild(thead);
+      var tbody = document.createElement("tbody");
+      lbRows.forEach(function (row) {
+        var tr = document.createElement("tr");
+        tr.appendChild(el("td", row.slug || "—"));
+        tr.appendChild(el("td", fmtInt(row.reportEmails)));
+        tr.appendChild(el("td", (row.avgRating === null || row.avgRating === undefined) ? "—" : Number(row.avgRating).toFixed(1)));
+        tr.appendChild(el("td", fmtInt(row.ratingCount)));
+        tr.appendChild(el("td", fmtInt(row.embedLeads)));
+        tbody.appendChild(tr);
+      });
+      table.appendChild(tbody);
+      tw.appendChild(table);
+      box.appendChild(tw);
+    }
+
+    var refRows = (Array.isArray(a.referrers) && a.referrers.length) ? a.referrers : (a.leaderboard && Array.isArray(a.leaderboard.warmReferrerDomains) ? a.leaderboard.warmReferrerDomains : []);
+    if (refRows.length) {
+      box.appendChild(el("h3", "Warm snippet referrer domains"));
+      var rul = el("ul", null, "list-plain");
+      refRows.forEach(function (r) {
+        var li = document.createElement("li");
+        li.appendChild(el("span", (r.domain || "—") + " — "));
+        li.appendChild(el("strong", fmtInt(r.count)));
+        rul.appendChild(li);
+      });
+      box.appendChild(rul);
+    }
+  }
+
+  var health = json.systemHealth;
+  if (health && Array.isArray(health.recentSystemErrors) && health.recentSystemErrors.length) {
+    box.appendChild(el("h3", "Error log"));
+    var eul = el("ul", null, "list-plain");
+    health.recentSystemErrors.forEach(function (err) {
+      var li = document.createElement("li");
+      var msg = (typeof err === "string") ? err : (err.subject || err.message || err.event || JSON.stringify(err));
+      li.appendChild(el("span", fmtTime(err.timestamp || err.at || err.date) + " — "));
+      li.appendChild(el("span", msg));
+      eul.appendChild(li);
+    });
+    box.appendChild(eul);
+  }
+}
+
+/* ---------- Render: outreach ---------- */
+
+function bumpDraft(p) {
+  var name = p.name || "there";
+  var site = p.website || "";
+  var calc = p.calculatorSlug || "";
+  var line = "Hi " + name + " — quick follow-up";
+  if (calc) line += " on the " + calc + " calculator";
+  if (site) line += " for " + site;
+  line += ". Happy to send a short preview link if useful — just say the word. — Jacob, FigureQuick";
+  return line;
+}
+
+function renderAddProspectOnce() {
+  var wrap = $("outreachAddWrap");
+  if (!wrap || wrap.firstChild) return;
+  wrap.appendChild(el("h3", "Add prospect"));
+  var addBox = el("div", null, "reply-box");
+  var emailIn = document.createElement("input");
+  emailIn.type = "email";
+  emailIn.placeholder = "Email (required)";
+  emailIn.setAttribute("aria-label", "Prospect email");
+  addBox.appendChild(emailIn);
+  var nameIn = document.createElement("input");
+  nameIn.type = "text";
+  nameIn.placeholder = "Name";
+  nameIn.setAttribute("aria-label", "Prospect name");
+  addBox.appendChild(nameIn);
+  var siteIn = document.createElement("input");
+  siteIn.type = "text";
+  siteIn.placeholder = "Website";
+  siteIn.setAttribute("aria-label", "Prospect website");
+  addBox.appendChild(siteIn);
+  var calcIn = document.createElement("input");
+  calcIn.type = "text";
+  calcIn.placeholder = "Calculator slug (e.g. mortgage-payment-calculator)";
+  calcIn.setAttribute("aria-label", "Calculator slug");
+  addBox.appendChild(calcIn);
+  var addStatus = el("p", "", "reply-status");
+  var addBtn = el("button", "Add prospect", "primary");
+  addBtn.type = "button";
+  addBtn.addEventListener("click", function () {
+    var em = emailIn.value.trim();
+    if (!em) { addStatus.textContent = "An email is required."; return; }
+    addBtn.disabled = true;
+    postAction({ action: "upsert_prospect", prospect: { email: em, name: nameIn.value.trim(), website: siteIn.value.trim(), calculatorSlug: calcIn.value.trim() } }, function () {
+      addStatus.textContent = "Prospect saved.";
+      emailIn.value = "";
+      nameIn.value = "";
+      siteIn.value = "";
+      calcIn.value = "";
+      addBtn.disabled = false;
+    });
+    setTimeout(function () { addBtn.disabled = false; }, 5000);
+  });
+  addBox.appendChild(addBtn);
+  addBox.appendChild(addStatus);
+  wrap.appendChild(addBox);
+}
+
+function renderOutreach(json) {
+  var box = $("outreachLive");
+  renderAddProspectOnce();
+  clear(box);
+  var o = json.outreach;
+  box.appendChild(asOfLine(o));
+  if (!o) {
+    box.appendChild(el("p", "Outreach data unavailable.", "empty"));
+    return;
+  }
+  // Canonical outreach shape: the API precomputes dueToday[] / overdue[]
+  // (overdue = >3 days past due) and every prospect carries dueDate +
+  // overdue, so no client-side date math is needed.
+  var prospects = Array.isArray(o.prospects) ? o.prospects : [];
+  var due = [];
+  if (Array.isArray(o.overdue)) due = due.concat(o.overdue);
+  if (Array.isArray(o.dueToday)) due = due.concat(o.dueToday);
+  if (!due.length) {
+    due = prospects.filter(function (p) { return p.overdue || (p.dueDate && new Date(p.dueDate).getTime() <= Date.now()); });
+  }
+  due.sort(function (a, b) {
+    var ao = a.overdue ? 0 : 1, bo = b.overdue ? 0 : 1;
+    if (ao !== bo) return ao - bo;
+    return new Date(a.dueDate || 0) - new Date(b.dueDate || 0);
+  });
+  box.appendChild(el("h3", "Due follow-ups"));
+  if (!due.length) {
+    box.appendChild(el("p", "Nothing due right now.", "empty"));
+  } else {
+    due.forEach(function (p) {
+      var row = el("div", null, "due-row");
+      var who = el("div", null, "who");
+      who.appendChild(el("strong", (p.name || "—") + " "));
+      who.appendChild(el("span", (p.email ? "<" + p.email + "> " : "") + (p.website || "") + (p.calculatorSlug ? " — " + p.calculatorSlug : ""), "muted"));
+      var badge = el("span", p.overdue ? "Overdue" : "Due Today", p.overdue ? "badge red" : "badge amber");
+      who.appendChild(document.createTextNode(" "));
+      who.appendChild(badge);
+      who.appendChild(el("div", "Due: " + (p.dueDate ? fmtDate(p.dueDate) : "now"), "muted"));
+      row.appendChild(who);
+      var copyBtn = el("button", "Copy bump", "small");
+      copyBtn.type = "button";
+      copyBtn.addEventListener("click", function () {
+        var draft = bumpDraft(p);
+        var done = function () { copyBtn.textContent = "Copied"; setTimeout(function () { copyBtn.textContent = "Copy bump"; }, 2000); };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(draft).then(done, function () { fallbackCopy(draft); done(); });
+        } else { fallbackCopy(draft); done(); }
+      });
+      row.appendChild(copyBtn);
+      box.appendChild(row);
+    });
+  }
+
+  var sc = o.scorecard || {};
+  box.appendChild(el("h3", "Scorecard" + ((sc.weekStarting || sc.weekStart) ? " — week of " + fmtDate(sc.weekStarting || sc.weekStart) : "")));
+  var fields = [
+    ["emailsSent", "Emails Sent", sc.emailsSent],
+    ["replies", "Replies", sc.replies],
+    ["previewsClicked", "Previews Clicked", sc.previewsClicked],
+    ["paidConversions", "Paid Conversions", sc.paidConversions]
+  ];
+  var sgrid = el("div", null, "score-grid");
+  fields.forEach(function (f) {
+    var card = el("div", null, "score-card");
+    card.appendChild(el("div", fmtInt(f[2]), "num"));
+    card.appendChild(el("div", f[1], "lbl"));
+    var plus = el("button", "+1 " + f[1]);
+    plus.type = "button";
+    plus.addEventListener("click", function () {
+      plus.disabled = true;
+      var d = {};
+      d[f[0]] = 1;
+      postAction({ action: "update_scorecard", delta: d }, function () { plus.disabled = false; });
+      setTimeout(function () { plus.disabled = false; }, 5000);
+    });
+    card.appendChild(plus);
+    sgrid.appendChild(card);
+  });
+  box.appendChild(sgrid);
+
+
+}
+
+function fallbackCopy(text) {
+  var ta = document.createElement("textarea");
+  ta.value = text;
+  ta.style.position = "fixed";
+  ta.style.opacity = "0";
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand("copy"); } catch (e) { /* clipboard unavailable */ }
+  ta.remove();
+}
+
+/* ---------- Thread drawer ---------- */
+
+function openDrawer() {
+  $("drawerOverlay").hidden = false;
+  $("drawer").hidden = false;
+}
+
+function closeDrawer() {
+  $("drawerOverlay").hidden = true;
+  $("drawer").hidden = true;
+  selectedThreadId = null;
+  selectedItemId = null;
+  selectedItemEmail = null;
+  selectedItemSubject = null;
+}
+
+$("drawerCloseBtn").addEventListener("click", closeDrawer);
+$("drawerOverlay").addEventListener("click", closeDrawer);
+
+function openThread(item) {
+  selectedThreadId = item.threadId || null;
+  selectedItemId = item.id || null;
+  selectedItemEmail = item.email || null;
+  selectedItemSubject = item.subject || null;
+  var content = $("drawerContent");
+  clear(content);
+  content.appendChild(el("h2", item.subject || "(no subject)"));
+  var meta = el("p", null, "muted");
+  meta.appendChild(el("span", (item.name ? item.name + " " : "") + (item.email ? "<" + item.email + ">" : "") + "  •  " + fmtTime(item.timestamp)));
+  content.appendChild(meta);
+  var badge = el("span", item.category || "—", categoryBadgeClass(item.category));
+  content.appendChild(badge);
+  if (item.status) {
+    content.appendChild(document.createTextNode(" "));
+    content.appendChild(el("span", item.status, "badge"));
+  }
+  // Canonical thread history: inbox.threadHistory[threadId], event bodies
+  // in `message`. Gmail threads carry messages[] on the item itself.
+  var events = [];
+  if (data && data.inbox && data.inbox.threadHistory && item.threadId && data.inbox.threadHistory[item.threadId]) {
+    events = data.inbox.threadHistory[item.threadId];
+  }
+  if (!events.length && Array.isArray(item.messages) && item.messages.length) {
+    events = item.messages.map(function (m) {
+      return { timestamp: m.date, direction: "inbound", type: "email", message: m.bodyText, email: m.email, name: m.name };
+    });
+  }
+  if (!events.length) {
+    var ev = el("div", null, "thread-event");
+    ev.appendChild(el("div", fmtTime(item.timestamp), "meta"));
+    ev.appendChild(el("div", item.bodyText || item.snippet || "(no body available)", "body"));
+    content.appendChild(ev);
+  } else {
+    events.forEach(function (e) {
+      var ev = el("div", null, "thread-event");
+      var m = el("div", null, "meta");
+      m.appendChild(el("span", fmtTime(e.timestamp || e.at) + "  •  " + (e.direction || e.type || "message")));
+      ev.appendChild(m);
+      ev.appendChild(el("div", e.message || e.body || e.text || e.snippet || "", "body"));
+      content.appendChild(ev);
+    });
+  }
+  buildReplyBox(content, "", item);
+  openDrawer();
+}
+
+function openComposeForCustomer(email, plan, status) {
+  selectedThreadId = null;
+  selectedItemId = null;
+  selectedItemEmail = email || null;
+  selectedItemSubject = "Following up on your " + (plan || "subscription");
+  var threadId = null;
+  if (data && data.inbox && Array.isArray(data.inbox.items) && email) {
+    var match = data.inbox.items.find(function (it) { return it.email === email; });
+    if (match) threadId = match.threadId || null;
+  }
+  selectedThreadId = threadId;
+  var content = $("drawerContent");
+  clear(content);
+  content.appendChild(el("h2", "Email customer"));
+  var meta = el("p", null, "muted");
+  meta.appendChild(el("span", (email || "—") + (plan ? "  •  " + plan : "") + (status ? "  •  " + status : "")));
+  content.appendChild(meta);
+  var draft = "Hi — following up on your " + (plan || "subscription") + " (" + (status || "") + "). ";
+  draft += "Let me know if there is anything I can help with, or if you would like to pick up where you left off. — Jacob, FigureQuick";
+  buildReplyBox(content, draft, null);
+  openDrawer();
+}
+
+function buildReplyBox(content, prefill, item) {
+  var box = el("div", null, "reply-box");
+  box.appendChild(el("label", "Reply"));
+  var ta = document.createElement("textarea");
+  ta.id = "replyTextarea";
+  ta.value = prefill || "";
+  ta.placeholder = "Write your reply…";
+  box.appendChild(ta);
+  var status = el("p", "", "reply-status");
+  status.id = "replyStatus";
+  var actions = el("div", null, "drawer-actions");
+  var sendBtn = el("button", "Send", "primary");
+  sendBtn.type = "button";
+  sendBtn.addEventListener("click", function () {
+    var body = ta.value.trim();
+    if (!body) { status.textContent = "Write a reply first."; return; }
+    if (!selectedItemEmail) { status.textContent = "No recipient email for this thread."; return; }
+    var subject = selectedItemSubject
+      ? (selectedItemSubject.indexOf("Re:") === 0 ? selectedItemSubject : "Re: " + selectedItemSubject)
+      : "Following up from FigureQuick";
+    sendBtn.disabled = true;
+    postAction({ action: "reply_email", threadId: selectedThreadId, to: selectedItemEmail, subject: subject, body: body }, function () {
+      status.textContent = "Reply sent.";
+      ta.value = "";
+      sendBtn.disabled = false;
+    });
+    setTimeout(function () { sendBtn.disabled = false; }, 5000);
+  });
+  actions.appendChild(sendBtn);
+  // Gmail threads ('gmail:<threadId>') have no Blobs event to resolve —
+  // the button is only shown for founder-event items.
+  if (item && item.id && item.id.indexOf("gmail:") !== 0) {
+    var resBtn = el("button", "Mark Resolved");
+    resBtn.type = "button";
+    resBtn.addEventListener("click", function () {
+      resBtn.disabled = true;
+      postAction({ action: "update_status", id: item.id, status: "resolved" }, function () {
+        status.textContent = "Marked resolved.";
+        closeDrawer();
+      });
+      setTimeout(function () { resBtn.disabled = false; }, 5000);
+    });
+    actions.appendChild(resBtn);
+  }
+  box.appendChild(actions);
+  box.appendChild(status);
+  content.appendChild(box);
+  ta.focus();
+}
+
+/* ---------- Render all + init ---------- */
+
+function renderAll(json) {
+  safeRender(function () { renderHealth(json); }, $("healthDots"), "health");
+  safeRender(function () { renderAlerts(json); }, $("alertsContent"), "alerts");
+  safeRender(function () { renderBrief(json); }, $("briefContent"), "brief");
+  safeRender(function () { renderKpiStrip(json); }, $("kpiContent"), "KPIs");
+  safeRender(function () { renderInboxTabs(); renderInboxList(); }, $("inboxList"), "inbox");
+  safeRender(function () { renderMoney(json); }, $("moneyContent"), "money");
+  safeRender(function () { renderPulse(json); }, $("pulseContent"), "pulse");
+  safeRender(function () { renderOutreach(json); }, $("outreachLive"), "outreach");
+}
+
+// Clear any legacy token auth (pre-passwordless). The HttpOnly session
+// cookie is the only auth now.
+try {
+  sessionStorage.removeItem("fqhq_token");
+  localStorage.removeItem("fqhq_token");
+  localStorage.removeItem("fq_hq_auth");
+  sessionStorage.removeItem("fq_hq_auth");
+} catch (e) { /* storage unavailable */ }
+
+// 1-click login: #magic=<token> auto-exchanges via POST. The hash is
+// stripped from the address bar only AFTER the exchange completes, so a
+// mid-flight interruption (reload, navigation) keeps the token in the URL
+// and the 120-second nonce grace window can still redeem it.
+// The token is never sent on GET, so email scanners prefetching the link
+// cannot burn the single-use nonce.
+(function handleMagicHash() {
+  var hash = window.location.hash || "";
+  var m = hash.match(/^#magic=([^&]+)$/);
+  if (!m) return false;
+  var token = "";
+  try { token = decodeURIComponent(m[1]); } catch (e) { token = m[1]; }
+  if (!token) {
+    try { history.replaceState(null, "", window.location.pathname + window.location.search); } catch (e) { /* replaceState unavailable */ }
+    showLock("This login link has expired or was already used. Click Email Me a Login Link for a fresh one."); return true;
+  }
+  apiPost({ action: "exchange_magic", token: token }).then(function (res) {
+    try { history.replaceState(null, "", window.location.pathname + window.location.search); } catch (e) { /* replaceState unavailable */ }
+    if (res.status === 200) {
+      currentRange = "24h";
+      loadDashboard().then(function (ok) {
+        if (!ok) showLock("Signed in, but the dashboard could not load — your link was used. Wait a moment and reload, or click Email Me a Login Link for a fresh one.");
+      });
+    } else {
+      res.json().then(function (json) {
+        showLock((json && json.error) || "This login link has expired or was already used. Click Email Me a Login Link for a fresh one.");
+      }).catch(function () {
+        showLock("This login link has expired or was already used. Click Email Me a Login Link for a fresh one.");
+      });
+    }
+  }).catch(function () {
+    try { history.replaceState(null, "", window.location.pathname + window.location.search); } catch (e) { /* replaceState unavailable */ }
+    showLock("Could not sign in — please try again.");
+  });
+  return true;
+})() ||
+// Magic bookmark: #key=<secret> auto-unlocks, then the hash is stripped
+// from the address bar so the key never lingers in the URL.
+(function handleKeyHash() {
+  var hash = window.location.hash || "";
+  var m = hash.match(/^#key=([^&]+)$/);
+  if (!m) return false;
+  var key = "";
+  try { key = decodeURIComponent(m[1]); } catch (e) { key = m[1]; }
+  try { history.replaceState(null, "", window.location.pathname + window.location.search); } catch (e) { /* replaceState unavailable */ }
+  if (!key) { showLock("Invalid key."); return true; }
+  apiPost({ action: "exchange_key", key: key }).then(function (res) {
+    if (res.status === 200) {
+      currentRange = "24h";
+      loadDashboard();
+    } else {
+      showLock("Invalid key or dashboard not configured");
+    }
+  }).catch(function () {
+    showLock("Invalid key or dashboard not configured");
+  });
+  return true;
+})() || loadDashboard(true);
+</script>
+</body>
+</html>

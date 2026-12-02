@@ -1,0 +1,64 @@
+Reverse Invoice Fee Calculator (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Reverse Client Invoice Fee Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/reverse-invoice-fee-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Freelance & Gig Work Calculators
+Reverse Client Invoice Fee Calculator
+Use this free reverse invoice fee calculator to work out the exact gross invoice amount to charge so you receive a set net payout after Stripe or PayPal fees. Enter the amount you want to keep and see what to bill. Enter your numbers below and the calculator shows your reverse invoice amount instantly.
+Sale / Invoice Price ($) Shipping Charged ($) Product Cost (COGS) ($) Shipping Cost to You ($) Estimated Monthly Orders Fee % Override (%) Fixed Fee Override ($) International card? No Yes Currency conversion required? No Yes
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/reverse-invoice-fee-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Freelance Hourly Rate Calculator 1099 vs W-2 Calculator Gig Driver Profit Calculator PayPal Fee Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Freelance & Gig Work Calculators The Complete Guide to Freelance Income: Fees, Invoicing, and Getting Paid Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → PayPal Fee Calculator Work out PayPal’s cut on every Goods & Services payment or invoice before you send it. Open Related Calculator → Freelance Hourly Rate Calculator Find the hourly and day rate you need to hit your take-home income after taxes and overhead. Open Related Calculator → 1099 vs W-2 Calculator Compare a W-2 salary package against a 1099 hourly rate, after taxes, benefits, and time off. Open Related Calculator → PayPal vs Square Invoice Fee Calculator Compare PayPal invoicing fees against Square on the same invoice, including international and currency-conversion costs. Open Related Calculator → Gig Driver Profit Calculator Find your true net hourly wage after gas, wear, and the IRS mileage deduction. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+When a client pays you through Stripe or PayPal, the processor takes its cut before the money reaches you — so invoicing exactly what you want to keep leaves you short. The fee on any payment is Fee = Gross × Fee% + Fixed Fee, where Gross is the full amount the client pays. To receive a chosen net amount in full, you have to gross the invoice up: Reverse Invoice = (Desired Net + Fixed Fee) ÷ (1 − Fee%). The division matters — simply adding the fee to your price understates it, because the processor also takes its percentage of the extra amount you added.
+On Stripe's standard 2.9% + $0.30 rate, receiving $100 net means billing $103.30: the fee on $103.30 is $3.30, leaving exactly $100.00. On a $500 invoice the gross-up is $515.24, and the fee is $15.24. The same math works for any platform — PayPal's 3.49% + $0.49 turns a $500 net into a $518.59 invoice — and for international cards, where Stripe adds 1.5% and currency conversion adds another 1%, pushing the gross-up higher still.
+Two things to keep straight: first, the reverse amount covers the processing fee only — your product cost and shipping still come out of the net, so Net Profit = Net Payout − Product Cost − Shipping Cost, and the margin is that profit divided by the gross. Second, tell the client the total up front. A line on the invoice such as "processing fee included" avoids a surprise, and in some places and industries passing the fee through has legal limits — check your local rules before adding it as a separate surcharge rather than building it into the price. Example: To receive exactly $100 after fees at 2.9% plus $0.30 per order, charge $103.30 — the fee on that amount is $3.30, leaving you with $100.00.
+Worked example: With the sale / invoice price of $100, the shipping charged of $0, the product cost (COGS) of $25, the shipping cost to you of $0, the estimated monthly orders of 100, the fee % override of 2.9% and the fixed fee override of $0.3, the reverse invoice amount is $103.30.
+Frequently asked questions
+How much do I bill to receive $100 net on Stripe? On Stripe's standard 2.9% plus $0.30 rate, receiving $100 net means billing $103.30: the fee on $103.30 is $3.30, leaving exactly $100.00.
+How much do I bill to receive $500 net? On Stripe the gross-up is $515.24, and the fee is $15.24. On PayPal's 3.49% plus $0.49 rate, a $500 net turns into a $518.59 invoice.
+Why not just add the fee to my price? The reverse invoice fee calculator works out the correct gross-up as (Desired Net + Fixed Fee) divided by (1 - Fee%). Simply adding the fee understates it, because the processor also takes its percentage of the extra amount you added.
+How do I calculate my PayPal price? Enter the sale / invoice price, shipping charged, product cost, shipping cost to you, estimated monthly orders, fee % override, fixed fee override, international card?, and currency conversion required?, then click Calculate. The calculator shows your reverse invoice amount, platform fee, and effective fee rate. Need to receive an exact net payout after Stripe or PayPal fees?
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-21 · Built by Jacob Levy, Founder of FigureQuick.com
+More Freelance & Gig Work Calculators Freelance Hourly Rate Calculator 1099 vs W-2 Calculator Gig Driver Profit Calculator PayPal Fee Calculator PayPal vs Square Invoice Fee Calculator Timesheet Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

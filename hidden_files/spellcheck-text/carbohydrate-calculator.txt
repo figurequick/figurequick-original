@@ -1,0 +1,66 @@
+Carbohydrate Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Carbohydrate Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/carbohydrate-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Fitness & Health Calculators
+Carbohydrate Calculator
+Use this free carbohydrate calculator to turn your daily calories into grams of carbs per day. Enter your daily calories and the share of calories from carbs in this daily carb intake calculator to see your daily carbohydrate grams and the calories they provide. Enter your numbers below and the calculator shows your daily carbohydrates instantly.
+Daily calories Carbs (% of calories)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/carbohydrate-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. BMI Calculator Calorie Calculator Body Fat Calculator BMR Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Fitness & Health Calculators The Complete Guide to Fitness and Health: BMI, Calories, and Training Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Bodybuilding & Fitness Macro Split Calculator (Per Day & Per Meal) Exact grams of protein, carbs, and healthy fats per day and per meal for cutting, recomposition, or lean bulking. Open Related Calculator → Protein Calculator Work out your daily protein target in grams from weight and activity. Open Related Calculator → Calorie Calculator Your maintenance calories, resting BMR, daily macro targets, and 12-week weight projection from the Mifflin-St Jeor equation. Open Related Calculator → Body Fat Calculator Estimate body fat percentage with the U.S. Navy tape-measure method. Open Related Calculator → BMR Calculator Calculate the calories your body burns at rest each day. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Carbohydrate grams come from your calorie target and the share of calories you want from carbs: Daily carbs in grams = daily calories × carb percentage ÷ 4. The 4 is because each gram of carbohydrate provides 4 calories, so dividing the carb calories by 4 gives the grams.
+At 2,000 calories a day with 50% from carbs, that is 1,000 carb calories, or 250 grams of carbs. Raising the carb share to 60% on the same calories gives 300 grams, while dropping it to 40% gives 200 grams — the grams move in direct proportion to the percentage you choose.
+A practical way to use the number is to split it across meals: 250 grams a day is about 80 grams at each of three meals. The result is an estimate for planning meals, not a medical recommendation — your ideal carb share depends on your activity, health, and goals.
+Example: On a 2,500-calorie day with 45% of calories from carbs, that is 2,500 × 0.45 ÷ 4 = 281.3 g of carbs, or 1,125 carb calories.
+Worked example: With the daily calories of 2,000 and the carbs (% of calories) of 50, the daily carbohydrates is 250.0 g.
+Frequently asked questions
+How do I calculate my daily carbs in grams? Enter your daily calories and the percentage of calories you want from carbs. The carbohydrate calculator divides the carb calories by 4, because each gram of carbohydrate provides 4 calories.
+How many carbs are in 2,000 calories at 50%? At 2,000 calories with 50% from carbs, that is 1,000 carb calories, or 250 grams of carbs per day. The calculator shows both the grams and the calories from carbs.
+Is the carb target a medical recommendation? No. The result is an estimate for planning meals, not a medical recommendation. Your ideal carb share depends on your activity, health, and goals.
+How do I calculate my calorie and carb? Enter the daily calories and carbs, then click Calculate. The calculator shows your daily carbohydrates, and calories from carbohydrates. Turn a daily calorie target and carb share into grams of carbs per day.
+How do I calculate my carb meal? Enter the daily calories and carbs, then click Calculate. The calculator shows your daily carbohydrates, and calories from carbohydrates. A practical way to use the number is to split it across meals: 250 grams a day is about 80 grams at each of three meals.
+Methodology: uses the standard published formula shown in “How it works” above. The result is an estimate for information only — it is not medical advice.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Fitness & Health Calculators BMI Calculator Calorie Calculator Body Fat Calculator BMR Calculator Ideal Weight Calculator Bodybuilding & Fitness Macro Split Calculator (Per Day & Per Meal) One-Rep Max (1RM) Bench, Squat & Deadlift Percentage Calculator Pace Calculator Pregnancy Calculator Pregnancy Conception Calculator Due Date Calculator BAC Calculator Body Surface Area Calculator Calories Burned Calculator Fat Intake Calculator Lean Body Mass Calculator Ovulation Calculator Period Calculator Pregnancy Weight Gain Calculator Protein Calculator Sleep Calculator Target Heart Rate Calculator Creatinine Clearance Calculator ASCVD Risk Calculator eGFR Calculator GFR Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

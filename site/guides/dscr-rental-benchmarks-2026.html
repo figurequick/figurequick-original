@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Consent Mode default v2 (2026-11-26): region-aware. EEA + UK + Switzerland default to denied until the visitor opts in via the CookieYes banner; all other regions (including the US) default analytics_storage to granted so Clarity/GA4 fire without a banner click. Must run BEFORE the CookieYes script and before GTM loads. CookieYes (Support GCM ON) pushes consent updates when the visitor saves a choice. -->
+<script>
+/* __fqNonEeaConsent (2026-11-26): fail-closed default, false (EEA/denied). fq-track.js derives the region-based default from google_tag_data.ics.entries.analytics_storage.default and sets this to true only when analytics_storage defaults to granted (non-EEA/US). */
+window.__fqNonEeaConsent = false;
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  'ad_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied',
+  'analytics_storage': 'denied',
+  'functionality_storage': 'denied',
+  'personalization_storage': 'denied',
+  'security_storage': 'granted',
+  'region': ['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IS', 'IE', 'IT', 'LV', 'LI', 'LT', 'LU', 'MT', 'NL', 'NO', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'GB', 'CH'],
+  'wait_for_update': 500
+});
+gtag('consent', 'default', {
+  'ad_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied',
+  'analytics_storage': 'granted',
+  'functionality_storage': 'denied',
+  'personalization_storage': 'denied',
+  'security_storage': 'granted',
+  'wait_for_update': 500
+});
+</script>
+<!-- CookieYes + GTM + fq-track.js load via the deferred __fq3p loader below (first interaction, idle-after-load, or 2.5s fallback — whichever is first). Do NOT re-add a blocking CookieYes tag here; the consent-mode default above must stay first. -->
+<script>
+gtag('js', new Date());
+/* Deferred third-party loader (2026-11-26, CLS/PSI fix): GTM, AdSense, Impact, fq-track.js and CookieYes load on WHICHEVER happens first — (1) first user interaction (pointerdown, keydown, scroll, touchstart), (2) requestIdleCallback (timeout 2000) or window load + 300ms, or (3) a hard setTimeout(..., 2500) fallback, so analytics + consent still fire on a zero-interaction bounce visit. __fq3pDone guards against double-fire. Early events are not lost: before fq-track.js loads, the wiring pushes them straight to window.dataLayer (see __fqCalcPush / fqPush fallbacks), which GTM reads when it loads. */
+var __fq3pDone=false;
+function __fq3p(){if(__fq3pDone)return;__fq3pDone=true;var d=document;function l(u,c,i){var e=d.createElement('script');e.async=true;if(c){e.crossOrigin='anonymous';}if(i){e.id=i;}e.src=u;d.head.appendChild(e);}l('https://www.googletagmanager.com/gtm.js?id=GTM-57RTCVQ8');(function(i,m,p,a,c,t){c.ire_o=p;c[p]=c[p]||function(){(c[p].a=c[p].a||[]).push(arguments)};t=a.createElement(m);var z=a.getElementsByTagName(m)[0];t.async=1;t.src=i;z.parentNode.insertBefore(t,z)})('https://utt.impactcdn.com/P-A8221146-2dc5-46b4-b42e-a333a88e89c01.js','script','impactStat',document,window);impactStat('transformLinks');impactStat('trackImpression');l('/fq-track.js');l('https://cdn-cookieyes.com/client_data/1d42639e3e13cef549bd6cfd43e3048a/script.js',0,'cookieyes');}
+if(window.addEventListener){['pointerdown','keydown','scroll','touchstart'].forEach(function(ev){window.addEventListener(ev,function(){__fq3p();},{once:true,passive:true});});}
+if('requestIdleCallback' in window){requestIdleCallback(__fq3p,{timeout:2000});}else if(window.addEventListener){window.addEventListener('load',function(){setTimeout(__fq3p,300);});}else{__fq3p();}
+setTimeout(__fq3p,2500);
+</script>
+<!-- FigureQuick funnel tracking (Part 1, 2026-11-26): shared tracker lives at the site root — do NOT create a second copy under js/. -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026 DSCR Rental Benchmarks — Rent &amp; Rate Study | FigureQuick</title>
+<meta name="description" content="A $300,000 rental at 7.5% with 25% down needs $3,228 a month in rent to clear a 1.25x DSCR. Full tables for $200,000–$750,000 properties at 6.5%–8.5%.">
+<link rel="canonical" href="https://figurequick.com/guides/dscr-rental-benchmarks-2026.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="2026 DSCR Rental Benchmarks — Rent &amp; Rate Study">
+<meta property="og:description" content="A $300,000 rental at 7.5% with 25% down needs $3,228 a month in rent to clear a 1.25x DSCR. Full tables for $200,000–$750,000 properties at 6.5%–8.5%.">
+<meta property="og:url" content="https://figurequick.com/guides/dscr-rental-benchmarks-2026.html">
+<meta property="og:image" content="https://figurequick.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="FigureQuick.com logo — free online calculators">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/styles.min.css?v=20261128">
+<style>
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif; }
+  /* 44px touch-target floor (gate fix 2026-11-26): the Tailwind CDN does
+     not load in the offline verifier, so unstyled controls must still meet
+     Jacob's 44px rule. When Tailwind loads live its classes win (higher
+     specificity), so this is only a floor -- it also lifts designed-small
+     controls (hamburger, star buttons) to 44px, which is correct per the rule. */
+  /* CookieYes revisit-consent widget hardening (2026-11-26, global fix).
+     CookieYes injects this widget as the FIRST child of <body> (before the
+     header) and styles it ONLY via its own injected <style id="cky-style">.
+     If that stylesheet fails to apply, the widget renders as an in-flow block
+     at the top of the page and its <img> falls back to the unstyled alt text
+     "Revisit consent button" above the sticky header (reproduced in a render
+     test 2026-11-26). These first-party rules pin the widget to a subtle
+     bottom-left floating button whatever happens to the third-party CSS or
+     its revisit.svg, and keep it hidden until the visitor has given consent
+     (when CookieYes removes .cky-revisit-hide). The icon is painted from
+     first-party CSS (inline SVG data URI), so a blocked revisit.svg can
+     never leak alt text onto the page. */
+  .cky-btn-revisit-wrapper{position:fixed !important;bottom:12px !important;left:12px !important;top:auto !important;right:auto !important;width:44px !important;height:44px !important;border-radius:50% !important;background:#0056a7 !important;display:flex !important;align-items:center !important;justify-content:center !important;z-index:999999 !important;cursor:pointer !important;box-shadow:0 2px 10px rgba(0,0,0,.25) !important;overflow:hidden !important}
+  .cky-btn-revisit-wrapper.cky-revisit-hide{display:none !important}
+  .cky-btn-revisit-wrapper .cky-btn-revisit{display:flex !important;align-items:center !important;justify-content:center !important;width:100% !important;height:100% !important;min-width:0 !important;min-height:0 !important;margin:0 !important;padding:0 !important;background:transparent !important;border:0 !important;cursor:pointer !important}
+  .cky-btn-revisit-wrapper .cky-btn-revisit img{display:none !important}
+  .cky-btn-revisit-wrapper .cky-btn-revisit::before{content:"";display:block;width:26px;height:26px;background:url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2036%2036%22%3E%3Ccircle%20cx=%2217%22%20cy=%2219%22%20r=%2215%22%20fill=%22#fff%22/%3E%3Ccircle%20cx=%2230%22%20cy=%226%22%20r=%227%22%20fill=%22#0056a7%22/%3E%3Ccircle%20cx=%2212%22%20cy=%2214%22%20r=%222.4%22%20fill=%22#0056a7%22/%3E%3Ccircle%20cx=%2222%22%20cy=%2212%22%20r=%221.9%22%20fill=%22#0056a7%22/%3E%3Ccircle%20cx=%2223%22%20cy=%2223%22%20r=%222.4%22%20fill=%22#0056a7%22/%3E%3Ccircle%20cx=%2212%22%20cy=%2223%22%20r=%221.9%22%20fill=%22#0056a7%22/%3E%3C/svg%3E") center/contain no-repeat}
+  /* If CookieYes's own stylesheet ever fails, keep its hidden parts hidden
+     and its notice bar pinned to the viewport bottom (its own design), so no
+     unstyled banner text can sit above the header either. These mirror
+     CookieYes's own .cky-hide and .cky-box-bottom-left rules and change
+     nothing while its stylesheet loads. */
+  .cky-hide{display:none !important}
+  .cky-consent-container{position:fixed !important;bottom:0 !important;left:0 !important}
+  .cky-modal{position:fixed !important;top:50% !important;left:50% !important;transform:translate(-50%,100%) !important;visibility:hidden !important;z-index:999999999 !important;max-width:calc(100% - 16px) !important}
+  .cky-modal.cky-modal-open{transform:translate(-50%,-50%) !important;visibility:visible !important}
+  button, input:not([type="range"]), select, textarea, [role="button"] { min-height: 44px; min-width: 44px; }
+  button, a.btn { text-align: center; justify-content: center; }
+  /* Study-table scroll (gate fix 2, 2026-11-26): the table wrapper carries
+     the Tailwind class overflow-x-auto, which is dead when the CDN is
+     unloaded, so the 364px table overflows the 360px viewport. Plain-CSS
+     fallback: the table scrolls inside its wrapper; table values
+     unchanged. Live (Tailwind loaded) this rule is identical to the
+     utility, so no live change. */
+  .overflow-x-auto { overflow-x: auto; }
+  .tabular-nums, .tnum { font-variant-numeric: tabular-nums; }
+  @keyframes fade-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+  .fade-in { animation: fade-in .35s ease-out; }
+  .modal-hidden { display: none; }
+  #mobileMenu.hidden { display: none; }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "The 2026 U.S. DSCR & Rental Cash Flow Benchmark Study: Minimum Rent to Clear 1.00x, 1.20x & 1.25x",
+  "description": "A $300,000 rental at 7.5% with 25% down needs $3,228 a month in rent to clear a 1.25x DSCR. Full tables for $200,000–$750,000 properties at 6.5%–8.5%.",
+  "author": {
+    "@type": "Organization",
+    "name": "FigureQuick",
+    "url": "https://figurequick.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "FigureQuick",
+    "url": "https://figurequick.com"
+  },
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "mainEntityOfPage": "https://figurequick.com/guides/dscr-rental-benchmarks-2026.html"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2026 U.S. DSCR & Rental Cash Flow Benchmark Dataset",
+  "description": "Minimum monthly rent and rent-to-price ratios required to clear 1.00x, 1.20x, and 1.25x DSCR thresholds for U.S. rental properties priced $200,000 to $750,000 at investor rates of 6.5% to 8.5% with 20% and 25% down payments.",
+  "creator": {
+    "@type": "Organization",
+    "name": "FigureQuick",
+    "url": "https://figurequick.com"
+  },
+  "datePublished": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "variableMeasured": [
+    "Property price",
+    "Investor rate",
+    "Down payment",
+    "Monthly debt service",
+    "Minimum monthly rent at 1.00x DSCR",
+    "Minimum monthly rent at 1.20x DSCR",
+    "Minimum monthly rent at 1.25x DSCR",
+    "Rent-to-price ratio"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much rent does a $300,000 rental need to clear a 1.25x DSCR?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "At 7.5% with 25% down over 30 years, $3,228 a month. The debt service is $1,573.23 a month, so the property must produce $3,228 of rent to cover it 1.25 times over after a 5% vacancy allowance and $1,100 of monthly operating expenses."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a good DSCR for a rental property?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most lenders look for 1.20 to 1.25 or higher. A 1.25 DSCR means the property earns 25% more than its debt payments. Between 1.00 and 1.20 the property covers its loan but may face stricter terms; below 1.00 it does not cover the loan at all."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does the down payment change the rent I need?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A larger down payment means a smaller loan and smaller debt service, so the property needs less rent. On a $400,000 property at 8.5%, 25% down needs $4,194 a month at 1.25x versus $4,396 with 20% down — $202 less every month."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://figurequick.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://figurequick.com/guides.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "The 2026 U.S. DSCR & Rental Cash Flow Benchmark Study",
+      "item": "https://figurequick.com/guides/dscr-rental-benchmarks-2026.html"
+    }
+  ]
+}
+</script>
+
+
+
+</head>
+<body class="bg-white text-slate-900 antialiased">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-57RTCVQ8"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<!-- ============ HEADER ============ -->
+<header id="siteHeader" class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+    <a href="/index.html" class="flex items-center gap-2 shrink-0" aria-label="FigureQuick home">
+      <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg text-white font-extrabold text-lg leading-none" style="background:#059669">F</span>
+      <span class="font-extrabold text-xl tracking-tight text-slate-900">FigureQuick</span>
+    </a>
+    <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600" aria-label="Primary">
+      <a href="/investing-calculators.html" class="hover:text-slate-900">Investing &amp; FIRE</a>
+      <a href="/real-estate-calculators.html" class="hover:text-slate-900">Mortgage &amp; Debt</a>
+      <a href="/small-business-calculators.html" class="hover:text-slate-900">Business &amp; Real Estate</a>
+      <a href="/fitness-health-calculators.html" class="hover:text-slate-900">Health &amp; Macros</a>
+      <a href="/pricing.html" class="hover:text-slate-900">Pricing</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="/pricing.html" class="fq-header-pro hidden sm:inline-flex items-center justify-center rounded-full px-5 py-3 text-sm font-semibold text-white" style="background:#059669">Start 30-Day Pro Trial</a>
+      <button id="mobileMenuBtn" type="button" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg border border-slate-200 text-slate-700" aria-label="Open menu" aria-expanded="false">
+        <svg width="20" height="20" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 bg-white px-4 py-3" aria-hidden="true">
+    <nav class="flex flex-col gap-1 text-sm font-medium text-slate-700" aria-label="Mobile">
+      <a href="/investing-calculators.html" class="py-2">Investing &amp; FIRE</a>
+      <a href="/real-estate-calculators.html" class="py-2">Mortgage &amp; Debt</a>
+      <a href="/small-business-calculators.html" class="py-2">Business &amp; Real Estate</a>
+      <a href="/fitness-health-calculators.html" class="py-2">Health &amp; Macros</a>
+      <a href="/pricing.html" class="py-2">Pricing</a>
+      <a href="/pricing.html" class="py-2 font-semibold text-slate-900">Start 30-Day Pro Trial</a>
+    </nav>
+  </div>
+<script>(function(){var b=document.getElementById('mobileMenuBtn');if(!b){return;}b.addEventListener('click',function(){var m=document.getElementById('mobileMenu');if(!m){return;}var open=m.classList.toggle('hidden')===false;m.setAttribute('aria-hidden',String(!open));b.setAttribute('aria-expanded',String(open));});})();</script>
+</header>
+
+<!-- ============ ARTICLE ============ -->
+<main class="px-4 sm:px-6 lg:px-8 pb-16">
+  <article class="max-w-3xl mx-auto">
+    <p class="pt-10 text-sm font-semibold text-blue-700"><a href="../guides.html" class="hover:text-blue-800">← All Guides</a> <span class="text-slate-300 mx-1">/</span> <span class="text-slate-500">Real Estate</span> <span class="text-slate-300 mx-1">/</span> <span class="text-slate-500">2026 Data Study</span></p>
+    <h1 class="mt-4 text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-slate-900 leading-tight">The 2026 U.S. DSCR &amp; Rental Cash Flow Benchmark Study: Minimum Rent to Clear 1.00x, 1.20x &amp; 1.25x</h1>
+    <p class="mt-4 text-sm text-slate-500 tabular-nums">By FigureQuick &nbsp;·&nbsp; November 29, 2026 &nbsp;·&nbsp; 8 min read &nbsp;·&nbsp; Last reviewed: November 2026</p>
+    <section class="fq-quick-answer" style="background:#ecfdf5;border:1px solid #059669;border-radius:12px;padding:16px 18px;margin:0 0 32px;">
+      <p style="margin:0;color:#0F172A;font-size:1rem;line-height:1.6;">At a 7.5% investor rate with 25% down, $1,100/month operating expenses, and 5% vacancy, a $300,000 rental property has $1,573.23/month in debt service and requires at least $3,228/month in gross rent to clear a 1.25x DSCR lender threshold.</p>
+    </section>
+    <section class="mt-8">
+      <p class="text-lg text-slate-700 leading-relaxed">A rental either covers its loan or it does not — and the debt service coverage ratio is the number that decides it. This study computes the exact minimum monthly rent a property must earn to clear the 1.00x, 1.20x, and 1.25x DSCR thresholds, for properties from $200,000 to $750,000 at investor rates from 6.5% to 8.5%.</p>
+      <p class="mt-4 text-lg text-slate-700 leading-relaxed">Here is the anchor scenario: <strong class="text-slate-900">a $300,000 rental at 7.5% with 25% down carries $1,573.23 a month of debt service. It needs $2,814 a month in rent to break even at 1.00x, $3,146 to reach 1.20x, and $3,228 to clear the 1.25x level most lenders prefer — a rent-to-price ratio of 1.08%.</strong> The cheapest property in this study, $200,000, needs $2,538 a month at 1.25x; the most expensive, $750,000, needs $6,333.</p>
+      <p class="mt-4 text-base text-slate-600 leading-relaxed">Every minimum rent below is the smallest whole-dollar rent that clears its threshold — each one was fed back into the DSCR calculator to confirm it, and one dollar less fails. The assumptions are fixed across the study: a 30-year loan, 5% vacancy, and $1,100 a month of operating expenses. Change any of those and the minimum moves — the calculator linked below lets you test your own numbers.</p>
+    </section>
+    <section class="mt-10" id="study-table">
+      <h2 class="text-2xl font-bold text-slate-900">The Comparison Table: Minimum Rent by Property Price</h2>
+      <p class="mt-2 text-base text-slate-600 leading-relaxed">At 7.5% with 25% down over 30 years. Debt service is principal and interest only; operating expenses are $1,100 a month and vacancy is 5%.</p>
+      <div class="mt-4 overflow-x-auto rounded-2xl border border-slate-200">
+        <table class="w-full text-sm tabular-nums">
+          <thead><tr class="bg-slate-50 text-left text-slate-600"><th scope="col" class="px-4 py-3 font-semibold">Property price</th><th scope="col" class="px-4 py-3 font-semibold text-right">Monthly debt service</th><th scope="col" class="px-4 py-3 font-semibold text-right">Min rent @ 1.00x</th><th scope="col" class="px-4 py-3 font-semibold text-right">Min rent @ 1.20x</th><th scope="col" class="px-4 py-3 font-semibold text-right">Min rent @ 1.25x</th><th scope="col" class="px-4 py-3 font-semibold text-right">Rent-to-price @ 1.25x</th></tr></thead>
+          <tbody class="divide-y divide-slate-100">
+            <tr><td class="px-4 py-3 font-semibold">$200,000</td><td class="px-4 py-3 text-right">$1,048.82</td><td class="px-4 py-3 text-right">$2,262</td><td class="px-4 py-3 text-right">$2,483</td><td class="px-4 py-3 text-right font-bold text-slate-900">$2,538</td><td class="px-4 py-3 text-right">1.27%</td></tr>
+            <tr><td class="px-4 py-3 font-semibold">$250,000</td><td class="px-4 py-3 text-right">$1,311.03</td><td class="px-4 py-3 text-right">$2,538</td><td class="px-4 py-3 text-right">$2,814</td><td class="px-4 py-3 text-right font-bold text-slate-900">$2,883</td><td class="px-4 py-3 text-right">1.15%</td></tr>
+            <tr><td class="px-4 py-3 font-semibold">$300,000</td><td class="px-4 py-3 text-right">$1,573.23</td><td class="px-4 py-3 text-right">$2,814</td><td class="px-4 py-3 text-right">$3,146</td><td class="px-4 py-3 text-right font-bold text-slate-900">$3,228</td><td class="px-4 py-3 text-right">1.08%</td></tr>
+            <tr><td class="px-4 py-3 font-semibold">$350,000</td><td class="px-4 py-3 text-right">$1,835.44</td><td class="px-4 py-3 text-right">$3,090</td><td class="px-4 py-3 text-right">$3,477</td><td class="px-4 py-3 text-right font-bold text-slate-900">$3,573</td><td class="px-4 py-3 text-right">1.02%</td></tr>
+            <tr><td class="px-4 py-3 font-semibold">$400,000</td><td class="px-4 py-3 text-right">$2,097.64</td><td class="px-4 py-3 text-right">$3,366</td><td class="px-4 py-3 text-right">$3,808</td><td class="px-4 py-3 text-right font-bold text-slate-900">$3,918</td><td class="px-4 py-3 text-right">0.98%</td></tr>
+            <tr><td class="px-4 py-3 font-semibold">$450,000</td><td class="px-4 py-3 text-right">$2,359.85</td><td class="px-4 py-3 text-right">$3,642</td><td class="px-4 py-3 text-right">$4,139</td><td class="px-4 py-3 text-right font-bold text-slate-900">$4,263</td><td class="px-4 py-3 text-right">0.95%</td></tr>
+            <tr><td class="px-4 py-3 font-semibold">$500,000</td><td class="px-4 py-3 text-right">$2,622.05</td><td class="px-4 py-3 text-right">$3,918</td><td class="px-4 py-3 text-right">$4,470</td><td class="px-4 py-3 text-right font-bold text-slate-900">$4,608</td><td class="px-4 py-3 text-right">0.92%</td></tr>
+            <tr><td class="px-4 py-3 font-semibold">$550,000</td><td class="px-4 py-3 text-right">$2,884.26</td><td class="px-4 py-3 text-right">$4,194</td><td class="px-4 py-3 text-right">$4,802</td><td class="px-4 py-3 text-right font-bold text-slate-900">$4,953</td><td class="px-4 py-3 text-right">0.90%</td></tr>
+            <tr><td class="px-4 py-3 font-semibold">$600,000</td><td class="px-4 py-3 text-right">$3,146.47</td><td class="px-4 py-3 text-right">$4,470</td><td class="px-4 py-3 text-right">$5,133</td><td class="px-4 py-3 text-right font-bold text-slate-900">$5,298</td><td class="px-4 py-3 text-right">0.88%</td></tr>
+            <tr><td class="px-4 py-3 font-semibold">$650,000</td><td class="px-4 py-3 text-right">$3,408.67</td><td class="px-4 py-3 text-right">$4,746</td><td class="px-4 py-3 text-right">$5,464</td><td class="px-4 py-3 text-right font-bold text-slate-900">$5,643</td><td class="px-4 py-3 text-right">0.87%</td></tr>
+            <tr><td class="px-4 py-3 font-semibold">$700,000</td><td class="px-4 py-3 text-right">$3,670.88</td><td class="px-4 py-3 text-right">$5,022</td><td class="px-4 py-3 text-right">$5,795</td><td class="px-4 py-3 text-right font-bold text-slate-900">$5,988</td><td class="px-4 py-3 text-right">0.86%</td></tr>
+            <tr><td class="px-4 py-3 font-semibold">$750,000</td><td class="px-4 py-3 text-right">$3,933.08</td><td class="px-4 py-3 text-right">$5,298</td><td class="px-4 py-3 text-right">$6,126</td><td class="px-4 py-3 text-right font-bold text-slate-900">$6,333</td><td class="px-4 py-3 text-right">0.84%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="mt-3 text-sm text-slate-500 leading-relaxed">All figures are whole dollars, computed with the formula in the methodology note below — not estimated. Rent-to-price is the 1.25x minimum rent divided by the property price.</p>
+    </section>
+    <section class="mt-10" id="rate-sensitivity">
+      <h2 class="text-2xl font-bold text-slate-900">Rate &amp; Down Payment Sensitivity: a $400,000 Property at 1.25x</h2>
+      <p class="mt-2 text-base text-slate-600 leading-relaxed">The same property, five investor rates, two down payments. The minimum rent to clear 1.25x is the smallest whole-dollar rent that passes — verified in the DSCR calculator.</p>
+      <div class="mt-4 overflow-x-auto rounded-2xl border border-slate-200">
+        <table class="w-full text-sm tabular-nums">
+          <thead><tr class="bg-slate-50 text-left text-slate-600"><th scope="col" class="px-4 py-3 font-semibold">Investor rate</th><th scope="col" class="px-4 py-3 font-semibold text-right">Debt service @ 20% down</th><th scope="col" class="px-4 py-3 font-semibold text-right">Min rent @ 20% down</th><th scope="col" class="px-4 py-3 font-semibold text-right">Debt service @ 25% down</th><th scope="col" class="px-4 py-3 font-semibold text-right">Min rent @ 25% down</th></tr></thead>
+          <tbody class="divide-y divide-slate-100">
+            <tr><td class="px-4 py-3 font-semibold">6.5%</td><td class="px-4 py-3 text-right">$2,022.62</td><td class="px-4 py-3 text-right font-bold text-slate-900">$3,820</td><td class="px-4 py-3 text-right">$1,896.20</td><td class="px-4 py-3 text-right font-bold text-slate-900">$3,653</td></tr>
+            <tr><td class="px-4 py-3 font-semibold">7.0%</td><td class="px-4 py-3 text-right">$2,128.97</td><td class="px-4 py-3 text-right font-bold text-slate-900">$3,960</td><td class="px-4 py-3 text-right">$1,995.91</td><td class="px-4 py-3 text-right font-bold text-slate-900">$3,785</td></tr>
+            <tr><td class="px-4 py-3 font-semibold">7.5%</td><td class="px-4 py-3 text-right">$2,237.49</td><td class="px-4 py-3 text-right font-bold text-slate-900">$4,102</td><td class="px-4 py-3 text-right">$2,097.64</td><td class="px-4 py-3 text-right font-bold text-slate-900">$3,918</td></tr>
+            <tr><td class="px-4 py-3 font-semibold">8.0%</td><td class="px-4 py-3 text-right">$2,348.05</td><td class="px-4 py-3 text-right font-bold text-slate-900">$4,248</td><td class="px-4 py-3 text-right">$2,201.29</td><td class="px-4 py-3 text-right font-bold text-slate-900">$4,055</td></tr>
+            <tr><td class="px-4 py-3 font-semibold">8.5%</td><td class="px-4 py-3 text-right">$2,460.52</td><td class="px-4 py-3 text-right font-bold text-slate-900">$4,396</td><td class="px-4 py-3 text-right">$2,306.74</td><td class="px-4 py-3 text-right font-bold text-slate-900">$4,194</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="mt-3 text-sm text-slate-500 leading-relaxed">A lower rate and a larger down payment both cut the debt service, so both cut the rent the property must earn.</p>
+    </section>
+    <section class="mt-10">
+      <h2 class="text-2xl font-bold text-slate-900">Key Takeaways</h2>
+      <p class="mt-2 text-base text-slate-600 leading-relaxed">Each takeaway below is tied to a computed number from the tables. Journalists and bloggers are welcome to cite them — see the citation box below.</p>
+      <ol class="mt-4 space-y-4 list-decimal list-inside text-base text-slate-700 leading-relaxed">
+        <li><strong class="text-slate-900">The benchmark property needs $3,228 a month at 1.25x.</strong> A $300,000 rental at 7.5% with 25% down must earn $3,228 a month in rent to clear 1.25x — $414 more than the $2,814 that merely breaks even at 1.00x.</li>
+        <li><strong class="text-slate-900">The cheapest property in the study still needs over $2,500.</strong> A $200,000 rental at 7.5% with 25% down needs $2,538 a month to clear 1.25x, a rent-to-price ratio of 1.27%.</li>
+        <li><strong class="text-slate-900">The most expensive property needs $6,333 a month.</strong> A $750,000 rental at 7.5% with 25% down must earn $6,333 a month at 1.25x — $3,795 more than the $200,000 property.</li>
+        <li><strong class="text-slate-900">Two points of rate cost $576 a month in required rent.</strong> On a $400,000 property with 20% down, the 1.25x minimum rent rises from $3,820 at 6.5% to $4,396 at 8.5%.</li>
+        <li><strong class="text-slate-900">Five more points of down payment saves $202 a month.</strong> At 8.5% on a $400,000 property, 25% down needs $4,194 a month at 1.25x versus $4,396 with 20% down.</li>
+        <li><strong class="text-slate-900">The rent-to-price ratio falls as prices rise.</strong> The $1,100 of monthly operating expenses is the same at every price, so the 1.25x rent-to-price ratio falls from 1.27% on a $200,000 property to 0.84% on a $750,000 property.</li>
+      </ol>
+    </section>
+<section class="mt-10 rounded-2xl border border-slate-200 bg-slate-50 p-6" id="cite-this-data" data-wl-hide>
+      <h2 class="text-xl font-bold text-slate-900">Cite This Study</h2>
+      <p class="mt-2 text-sm text-slate-600 leading-relaxed">Copy the citation below to quote this study in your article or post. It links back to FigureQuick.</p>
+      <p id="citationText" class="mt-4 rounded-xl border border-slate-200 bg-white p-4 text-sm text-slate-700 leading-relaxed">According to the FigureQuick 2026 U.S. DSCR &amp; Rental Cash Flow Benchmark Study, a $300,000 rental at 7.5% with 25% down needs $3,228 a month in rent to clear a 1.25x debt service coverage ratio (FigureQuick, &quot;The 2026 U.S. DSCR &amp; Rental Cash Flow Benchmark Study,&quot; https://figurequick.com/guides/dscr-rental-benchmarks-2026.html).</p>
+      <button id="copyCitationBtn" type="button" class="mt-4 inline-flex items-center justify-center rounded-xl bg-slate-900 hover:bg-slate-700 text-white font-bold text-sm px-6 py-3 shadow-md transition-colors">Copy Citation</button>
+      <span id="copyCitationMsg" class="ml-3 text-sm font-semibold text-emerald-700" role="status"></span>
+    </section>    <section class="mt-10 rounded-2xl border border-slate-200 bg-slate-50 p-6" id="embed-this-table" data-wl-hide>
+      <h2 class="text-xl font-bold text-slate-900">Embed This Benchmark Table</h2>
+      <p class="mt-2 text-sm text-slate-600 leading-relaxed">Copy the HTML below to put the 1.25x benchmark table on your own site. It links back to this study.</p>
+      <pre id="embedCode" class="mt-4 rounded-xl border border-slate-200 bg-white p-4 text-xs text-slate-700 leading-relaxed overflow-x-auto whitespace-pre-wrap break-words">&lt;table border=&quot;1&quot; cellpadding=&quot;8&quot; cellspacing=&quot;0&quot; style=&quot;border-collapse:collapse;font-family:system-ui,sans-serif;font-size:14px&quot;&gt;&lt;caption style=&quot;text-align:left;font-weight:700&quot;&gt;Minimum rent to clear 1.25x DSCR — 7.5%, 25% down, 30 years&lt;/caption&gt;&lt;tr&gt;&lt;th&gt;Property price&lt;/th&gt;&lt;th&gt;Minimum monthly rent&lt;/th&gt;&lt;th&gt;Rent-to-price&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;$300,000&lt;/td&gt;&lt;td&gt;$3,228/mo&lt;/td&gt;&lt;td&gt;1.08%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;$500,000&lt;/td&gt;&lt;td&gt;$4,608/mo&lt;/td&gt;&lt;td&gt;0.92%&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;$750,000&lt;/td&gt;&lt;td&gt;$6,333/mo&lt;/td&gt;&lt;td&gt;0.84%&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p style=&quot;font-size:12px;color:#64748b&quot;&gt;Source: &lt;a href=&quot;https://figurequick.com/guides/dscr-rental-benchmarks-2026.html&quot;&gt;FigureQuick 2026 U.S. DSCR &amp;amp; Rental Cash Flow Benchmark Study&lt;/a&gt;&lt;/p&gt;</pre>
+      <button id="copyEmbedBtn" type="button" class="mt-4 inline-flex items-center justify-center rounded-xl bg-slate-900 hover:bg-slate-700 text-white font-bold text-sm px-6 py-3 shadow-md transition-colors">Copy Embed Code</button>
+      <span id="copyEmbedMsg" class="ml-3 text-sm font-semibold text-emerald-700" role="status"></span>
+    </section>
+    <section class="mt-10 rounded-2xl border border-blue-200 bg-blue-50 p-6 text-center">
+      <h2 class="text-xl font-bold text-slate-900">Run Your Own Numbers</h2>
+      <p class="mt-2 text-sm text-slate-600 leading-relaxed">Your property price, your rent, your rate — see your DSCR and whether the property clears the level lenders want.</p>
+      <a href="../dscr-calculator.html" class="mt-4 inline-flex items-center justify-center rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm px-6 py-3 shadow-md transition-colors">Try the DSCR Calculator</a>
+    </section>
+    <section class="mt-10">
+      <h2 class="text-2xl font-bold text-slate-900">Methodology</h2>
+      <p class="mt-3 text-base text-slate-700 leading-relaxed">All figures in this study were computed, not estimated, with the FigureQuick DSCR and mortgage calculators. The debt service coverage ratio is annual net operating income divided by annual debt service:</p>
+      <p class="mt-3 rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-base text-slate-800 tabular-nums">DSCR = NOI / Annual Debt Service, where NOI = (Monthly Rent × (1 − Vacancy Rate) − Operating Expenses) × 12</p>
+      <p class="mt-3 text-base text-slate-700 leading-relaxed">Debt service is the principal-and-interest payment on the loan (price minus down payment) over 30 years at the investor rate. The minimum rent for a threshold is the smallest whole-dollar rent whose DSCR clears that threshold — each one was fed back into the DSCR calculator to confirm it clears, and one dollar less does not.</p>
+      <ul class="mt-3 space-y-2 list-disc list-inside text-base text-slate-700 leading-relaxed">
+        <li><strong class="text-slate-900">Loan term:</strong> 30 years for every row.</li>
+        <li><strong class="text-slate-900">Vacancy:</strong> 5% of gross rent, the calculator’s default.</li>
+        <li><strong class="text-slate-900">Operating expenses:</strong> $1,100 a month — taxes, insurance, maintenance, and management — the calculator’s default, held fixed at every price.</li>
+        <li><strong class="text-slate-900">Debt service:</strong> principal and interest only. Property taxes and insurance inside the operating expenses are the only place they appear; no PMI, HOA, or closing costs are included.</li>
+        <li><strong class="text-slate-900">Rounding:</strong> minimum rents are whole dollars, rounded up to the smallest dollar that clears the threshold; rent-to-price ratios are shown to two decimals.</li>
+      </ul>
+      <p class="mt-3 text-base text-slate-700 leading-relaxed">This study is educational, not financial advice. Lenders set their own DSCR thresholds and underwriting rules, and rents, expenses, and rates vary by market — verify the numbers for a specific property before making an offer.</p>
+    </section>
+    <section class="mt-10">
+      <h2 class="text-2xl font-bold text-slate-900">Frequently Asked Questions</h2>
+      <div class="mt-4 space-y-5">
+        <div><h3 class="text-base font-bold text-slate-900">How much rent does a $300,000 rental need to clear a 1.25x DSCR?</h3>
+        <p class="mt-1 text-base text-slate-600 leading-relaxed">At 7.5% with 25% down over 30 years, $3,228 a month. The debt service is $1,573.23 a month, so the property must produce $3,228 of rent to cover it 1.25 times over after a 5% vacancy allowance and $1,100 of monthly operating expenses.</p></div>
+        <div><h3 class="text-base font-bold text-slate-900">What is a good DSCR for a rental property?</h3>
+        <p class="mt-1 text-base text-slate-600 leading-relaxed">Most lenders look for 1.20 to 1.25 or higher. A 1.25 DSCR means the property earns 25% more than its debt payments. Between 1.00 and 1.20 the property covers its loan but may face stricter terms; below 1.00 it does not cover the loan at all.</p></div>
+        <div><h3 class="text-base font-bold text-slate-900">How does the down payment change the rent I need?</h3>
+        <p class="mt-1 text-base text-slate-600 leading-relaxed">A larger down payment means a smaller loan and smaller debt service, so the property needs less rent. On a $400,000 property at 8.5%, 25% down needs $4,194 a month at 1.25x versus $4,396 with 20% down — $202 less every month.</p></div>
+      </div>
+    </section>
+  </article>
+<section class="fq-pro-band" data-wl-hide>
+<p>Unlock FigureQuick Pro — ad-free workspace, unlimited saved scenarios, and instant PDF/CSV exports. 30 days free, then $39/yr (Save 35%) or $4.99/mo.</p>
+<a href="https://buy.stripe.com/8x2cN45Lud0mdzuahefYY0b" target="_blank" rel="noopener">Start 30-Day Pro Trial</a>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer id="siteFooter" class="border-t border-slate-200 py-8 px-4 sm:px-6 lg:px-8">
+  <div class="max-w-7xl mx-auto flex flex-col items-center gap-4">
+    <nav class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm font-medium text-slate-600" aria-label="Footer">
+      <a href="/guides.html" class="hover:text-slate-900">Guides</a>
+      <a href="/pricing.html" class="hover:text-slate-900">Pricing</a>
+      <a href="/white-label.html" class="hover:text-slate-900">For Business</a>
+      <a href="/advertise.html" class="hover:text-slate-900">Advertise</a>
+      <a href="/contact.html" class="hover:text-slate-900">Contact</a>      <a href="/about.html" class="hover:text-slate-900">About</a>      <a href="/affiliate-disclosure.html" class="hover:text-slate-900">Affiliate Disclosure</a>
+      <a href="/privacy-policy.html" class="hover:text-slate-900">Privacy</a>
+      <a href="/terms-of-service.html" class="hover:text-slate-900">Terms</a>
+      <a href="/cookie-policy.html" class="hover:text-slate-900">Cookie Policy</a>
+      <a href="#cookie-settings" class="cky-banner-element" onclick="if(window.revisitCkyConsent){window.revisitCkyConsent();}return false;">Cookie Settings</a>
+    </nav>
+    <p class="max-w-3xl text-center text-xs leading-relaxed text-slate-400">FigureQuick calculators are educational tools. Results are estimates for planning purposes only and are not financial, tax, or legal advice. Consult a qualified professional before making financial decisions. <a href="/methodology.html" class="underline hover:text-slate-600">Methodology →</a></p>
+    <p class="text-xs text-slate-400">© 2026 FigureQuick. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="../js/modals.min.js" defer></script>
+<script>
+(function () {
+  'use strict';
+  /* ---- White-label zero-leak: hide cite/embed/Pro surfaces ---- */
+  if (document.documentElement.getAttribute('data-embed') === 'white-label') {
+    Array.prototype.forEach.call(document.querySelectorAll('[data-wl-hide]'), function (el) { el.style.display = 'none'; });
+  }
+  /* ---- Copy buttons ---- */
+  function wireCopy(btnId, textId, msgId) {
+    var btn = document.getElementById(btnId); if (!btn) return;
+    btn.addEventListener('click', function () {
+      var text = document.getElementById(textId).textContent;
+      var msg = document.getElementById(msgId);
+      function done() { if (msg) { msg.textContent = 'Copied!'; } }
+      if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text); done(); }); }
+      else { fallbackCopy(text); done(); }
+    });
+  }
+  function fallbackCopy(text) {
+    var ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); } catch (e) { /* clipboard unavailable */ }
+    document.body.removeChild(ta);
+  }
+  wireCopy('copyCitationBtn', 'citationText', 'copyCitationMsg');
+  wireCopy('copyEmbedBtn', 'embedCode', 'copyEmbedMsg');
+})();
+</script>
+</body>
+</html>

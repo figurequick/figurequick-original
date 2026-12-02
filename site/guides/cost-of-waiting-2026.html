@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Consent Mode default v2 (2026-11-26): region-aware. EEA + UK + Switzerland default to denied until the visitor opts in via the CookieYes banner; all other regions (including the US) default analytics_storage to granted so Clarity/GA4 fire without a banner click. Must run BEFORE the CookieYes script and before GTM loads. CookieYes (Support GCM ON) pushes consent updates when the visitor saves a choice. -->
+<script>
+/* __fqNonEeaConsent (2026-11-26): fail-closed default, false (EEA/denied). fq-track.js derives the region-based default from google_tag_data.ics.entries.analytics_storage.default and sets this to true only when analytics_storage defaults to granted (non-EEA/US). */
+window.__fqNonEeaConsent = false;
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent', 'default', {
+  'ad_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied',
+  'analytics_storage': 'denied',
+  'functionality_storage': 'denied',
+  'personalization_storage': 'denied',
+  'security_storage': 'granted',
+  'region': ['AT', 'BE', 'BG', 'HR', 'CY', 'CZ', 'DK', 'EE', 'FI', 'FR', 'DE', 'GR', 'HU', 'IS', 'IE', 'IT', 'LV', 'LI', 'LT', 'LU', 'MT', 'NL', 'NO', 'PL', 'PT', 'RO', 'SK', 'SI', 'ES', 'SE', 'GB', 'CH'],
+  'wait_for_update': 500
+});
+gtag('consent', 'default', {
+  'ad_storage': 'denied',
+  'ad_user_data': 'denied',
+  'ad_personalization': 'denied',
+  'analytics_storage': 'granted',
+  'functionality_storage': 'denied',
+  'personalization_storage': 'denied',
+  'security_storage': 'granted',
+  'wait_for_update': 500
+});
+</script>
+<!-- CookieYes + GTM + fq-track.js load via the deferred __fq3p loader below (first interaction, idle-after-load, or 2.5s fallback — whichever is first). Do NOT re-add a blocking CookieYes tag here; the consent-mode default above must stay first. -->
+<script>
+gtag('js', new Date());
+/* Deferred third-party loader (2026-11-26, CLS/PSI fix): GTM, AdSense, Impact, fq-track.js and CookieYes load on WHICHEVER happens first — (1) first user interaction (pointerdown, keydown, scroll, touchstart), (2) requestIdleCallback (timeout 2000) or window load + 300ms, or (3) a hard setTimeout(..., 2500) fallback, so analytics + consent still fire on a zero-interaction bounce visit. __fq3pDone guards against double-fire. Early events are not lost: before fq-track.js loads, the wiring pushes them straight to window.dataLayer (see __fqCalcPush / fqPush fallbacks), which GTM reads when it loads. */
+var __fq3pDone=false;
+function __fq3p(){if(__fq3pDone)return;__fq3pDone=true;var d=document;function l(u,c,i){var e=d.createElement('script');e.async=true;if(c){e.crossOrigin='anonymous';}if(i){e.id=i;}e.src=u;d.head.appendChild(e);}l('https://www.googletagmanager.com/gtm.js?id=GTM-57RTCVQ8');(function(i,m,p,a,c,t){c.ire_o=p;c[p]=c[p]||function(){(c[p].a=c[p].a||[]).push(arguments)};t=a.createElement(m);var z=a.getElementsByTagName(m)[0];t.async=1;t.src=i;z.parentNode.insertBefore(t,z)})('https://utt.impactcdn.com/P-A8221146-2dc5-46b4-b42e-a333a88e89c01.js','script','impactStat',document,window);impactStat('transformLinks');impactStat('trackImpression');l('/fq-track.js');l('https://cdn-cookieyes.com/client_data/1d42639e3e13cef549bd6cfd43e3048a/script.js',0,'cookieyes');}
+if(window.addEventListener){['pointerdown','keydown','scroll','touchstart'].forEach(function(ev){window.addEventListener(ev,function(){__fq3p();},{once:true,passive:true});});}
+if('requestIdleCallback' in window){requestIdleCallback(__fq3p,{timeout:2000});}else if(window.addEventListener){window.addEventListener('load',function(){setTimeout(__fq3p,300);});}else{__fq3p();}
+setTimeout(__fq3p,2500);
+</script>
+<!-- FigureQuick funnel tracking (Part 1, 2026-11-26): shared tracker lives at the site root — do NOT create a second copy under js/. -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cost of Waiting to Invest — 2026 Data Study | FigureQuick</title>
+<meta name="description" content="2026 data study showing the exact dollar cost of delaying a $500/month investment by 5 years across ages 25–40 and 8%–12% return rates.">
+<link rel="canonical" href="https://figurequick.com/guides/cost-of-waiting-2026.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Cost of Waiting to Invest — 2026 Data Study">
+<meta property="og:description" content="2026 data study showing the exact dollar cost of delaying a $500/month investment by 5 years across ages 25–40 and 8%–12% return rates.">
+<meta property="og:url" content="https://figurequick.com/guides/cost-of-waiting-2026.html">
+<meta property="og:image" content="https://figurequick.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="FigureQuick.com logo — free online calculators">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/styles.min.css?v=20261128">
+<style>
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif; }
+  /* 44px touch-target floor (gate fix 2026-11-26): the Tailwind CDN does
+     not load in the offline verifier, so unstyled controls must still meet
+     Jacob's 44px rule. When Tailwind loads live its classes win (higher
+     specificity), so this is only a floor -- it also lifts designed-small
+     controls (hamburger, star buttons) to 44px, which is correct per the rule. */
+  /* CookieYes revisit-consent widget hardening (2026-11-26, global fix).
+     CookieYes injects this widget as the FIRST child of <body> (before the
+     header) and styles it ONLY via its own injected <style id="cky-style">.
+     If that stylesheet fails to apply, the widget renders as an in-flow block
+     at the top of the page and its <img> falls back to the unstyled alt text
+     "Revisit consent button" above the sticky header (reproduced in a render
+     test 2026-11-26). These first-party rules pin the widget to a subtle
+     bottom-left floating button whatever happens to the third-party CSS or
+     its revisit.svg, and keep it hidden until the visitor has given consent
+     (when CookieYes removes .cky-revisit-hide). The icon is painted from
+     first-party CSS (inline SVG data URI), so a blocked revisit.svg can
+     never leak alt text onto the page. */
+  .cky-btn-revisit-wrapper{position:fixed !important;bottom:12px !important;left:12px !important;top:auto !important;right:auto !important;width:44px !important;height:44px !important;border-radius:50% !important;background:#0056a7 !important;display:flex !important;align-items:center !important;justify-content:center !important;z-index:999999 !important;cursor:pointer !important;box-shadow:0 2px 10px rgba(0,0,0,.25) !important;overflow:hidden !important}
+  .cky-btn-revisit-wrapper.cky-revisit-hide{display:none !important}
+  .cky-btn-revisit-wrapper .cky-btn-revisit{display:flex !important;align-items:center !important;justify-content:center !important;width:100% !important;height:100% !important;min-width:0 !important;min-height:0 !important;margin:0 !important;padding:0 !important;background:transparent !important;border:0 !important;cursor:pointer !important}
+  .cky-btn-revisit-wrapper .cky-btn-revisit img{display:none !important}
+  .cky-btn-revisit-wrapper .cky-btn-revisit::before{content:"";display:block;width:26px;height:26px;background:url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2036%2036%22%3E%3Ccircle%20cx=%2217%22%20cy=%2219%22%20r=%2215%22%20fill=%22#fff%22/%3E%3Ccircle%20cx=%2230%22%20cy=%226%22%20r=%227%22%20fill=%22#0056a7%22/%3E%3Ccircle%20cx=%2212%22%20cy=%2214%22%20r=%222.4%22%20fill=%22#0056a7%22/%3E%3Ccircle%20cx=%2222%22%20cy=%2212%22%20r=%221.9%22%20fill=%22#0056a7%22/%3E%3Ccircle%20cx=%2223%22%20cy=%2223%22%20r=%222.4%22%20fill=%22#0056a7%22/%3E%3Ccircle%20cx=%2212%22%20cy=%2223%22%20r=%221.9%22%20fill=%22#0056a7%22/%3E%3C/svg%3E") center/contain no-repeat}
+  /* If CookieYes's own stylesheet ever fails, keep its hidden parts hidden
+     and its notice bar pinned to the viewport bottom (its own design), so no
+     unstyled banner text can sit above the header either. These mirror
+     CookieYes's own .cky-hide and .cky-box-bottom-left rules and change
+     nothing while its stylesheet loads. */
+  .cky-hide{display:none !important}
+  .cky-consent-container{position:fixed !important;bottom:0 !important;left:0 !important}
+  .cky-modal{position:fixed !important;top:50% !important;left:50% !important;transform:translate(-50%,100%) !important;visibility:hidden !important;z-index:999999999 !important;max-width:calc(100% - 16px) !important}
+  .cky-modal.cky-modal-open{transform:translate(-50%,-50%) !important;visibility:visible !important}
+  button, input:not([type="range"]), select, textarea, [role="button"] { min-height: 44px; min-width: 44px; }
+  button, a.btn { text-align: center; justify-content: center; }
+  /* Study-table scroll (gate fix 2, 2026-11-26): the table wrapper carries
+     the Tailwind class overflow-x-auto, which is dead when the CDN is
+     unloaded, so the 364px table overflows the 360px viewport. Plain-CSS
+     fallback: the table scrolls inside its wrapper; table values
+     unchanged. Live (Tailwind loaded) this rule is identical to the
+     utility, so no live change. */
+  .overflow-x-auto { overflow-x: auto; }
+  .tabular-nums, .tnum { font-variant-numeric: tabular-nums; }
+  @keyframes fade-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
+  .fade-in { animation: fade-in .35s ease-out; }
+  .modal-hidden { display: none; }
+  #mobileMenu.hidden { display: none; }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "The 2026 Cost of Waiting Study: How Delaying a $500/Month Investment by 5 Years Costs Over $340,000",
+  "description": "FigureQuick computed what a 5-year delay costs a $500-a-month investor: at age 30, even at an 8% return, waiting costs $404,440 by age 65. Full table for ages 25, 30, 35, and 40 at 8%, 10%, and 12%.",
+  "author": { "@type": "Organization", "name": "FigureQuick", "url": "https://figurequick.com" },
+  "publisher": { "@type": "Organization", "name": "FigureQuick", "url": "https://figurequick.com" },
+  "datePublished": "2026-11-26",
+  "dateModified": "2026-11-26",
+  "mainEntityOfPage": "https://figurequick.com/guides/cost-of-waiting-2026.html"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much does waiting 5 years to invest cost?",
+      "acceptedAnswer": { "@type": "Answer", "text": "It depends on your age and return. A 30-year-old investing $500 a month until 65 at an 8% annual return ends with $1,154,588; waiting 5 years leaves $750,148 — a cost of waiting of $404,440. Across the 12 scenarios in this study, the cost of waiting ranges from $182,209 to $2,693,575." }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does a 5-year delay cost so much more than 5 years of contributions?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Five years of $500 monthly contributions is only $30,000. The rest of the cost is lost compounding: the earliest contributions have the most years to grow, and the 5 years you skip are the years with the longest compounding runway. That is why the cost of waiting is many times larger than the contributions skipped." }
+    },
+    {
+      "@type": "Question",
+      "name": "What return rate should I assume for my own plan?",
+      "acceptedAnswer": { "@type": "Answer", "text": "This study shows 8%, 10%, and 12% so you can see the range. An 8% annual return is the most conservative of the three and is the basis for the headline figure. Use the FigureQuick SIP Calculator to run the same calculation with your own monthly amount, start age, and return." }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "2026 Cost of Waiting Dataset",
+  "description": "Balance at age 65 and cost of waiting for a $500-a-month investor starting at ages 25, 30, 35, and 40, at 8%, 10%, and 12% annual returns, with a 5-year delay.",
+  "creator": {
+    "@type": "Organization",
+    "name": "FigureQuick",
+    "url": "https://figurequick.com"
+  },
+  "datePublished": "2026-11-26",
+  "dateModified": "2026-11-29",
+  "variableMeasured": [
+    "Start age",
+    "Annual return",
+    "Balance at 65 if you start now",
+    "Balance at 65 if you wait 5 years",
+    "Cost of waiting"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://figurequick.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://figurequick.com/guides.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "The 2026 Cost of Waiting Study",
+      "item": "https://figurequick.com/guides/cost-of-waiting-2026.html"
+    }
+  ]
+}
+</script>
+</head>
+<body class="bg-white text-slate-900 antialiased">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-57RTCVQ8"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<!-- ============ HEADER ============ -->
+<header id="siteHeader" class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+    <a href="/index.html" class="flex items-center gap-2 shrink-0" aria-label="FigureQuick home">
+      <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg text-white font-extrabold text-lg leading-none" style="background:#059669">F</span>
+      <span class="font-extrabold text-xl tracking-tight text-slate-900">FigureQuick</span>
+    </a>
+    <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-600" aria-label="Primary">
+      <a href="/investing-calculators.html" class="hover:text-slate-900">Investing &amp; FIRE</a>
+      <a href="/real-estate-calculators.html" class="hover:text-slate-900">Mortgage &amp; Debt</a>
+      <a href="/small-business-calculators.html" class="hover:text-slate-900">Business &amp; Real Estate</a>
+      <a href="/fitness-health-calculators.html" class="hover:text-slate-900">Health &amp; Macros</a>
+      <a href="/pricing.html" class="hover:text-slate-900">Pricing</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="/pricing.html" class="fq-header-pro hidden sm:inline-flex items-center justify-center rounded-full px-5 py-3 text-sm font-semibold text-white" style="background:#059669">Start 30-Day Pro Trial</a>
+      <button id="mobileMenuBtn" type="button" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg border border-slate-200 text-slate-700" aria-label="Open menu" aria-expanded="false">
+        <svg width="20" height="20" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+  <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 bg-white px-4 py-3" aria-hidden="true">
+    <nav class="flex flex-col gap-1 text-sm font-medium text-slate-700" aria-label="Mobile">
+      <a href="/investing-calculators.html" class="py-2">Investing &amp; FIRE</a>
+      <a href="/real-estate-calculators.html" class="py-2">Mortgage &amp; Debt</a>
+      <a href="/small-business-calculators.html" class="py-2">Business &amp; Real Estate</a>
+      <a href="/fitness-health-calculators.html" class="py-2">Health &amp; Macros</a>
+      <a href="/pricing.html" class="py-2">Pricing</a>
+      <a href="/pricing.html" class="py-2 font-semibold text-slate-900">Start 30-Day Pro Trial</a>
+    </nav>
+  </div>
+<script>(function(){var b=document.getElementById('mobileMenuBtn');if(!b){return;}b.addEventListener('click',function(){var m=document.getElementById('mobileMenu');if(!m){return;}var open=m.classList.toggle('hidden')===false;m.setAttribute('aria-hidden',String(!open));b.setAttribute('aria-expanded',String(open));});})();</script>
+</header>
+
+<!-- ============ ARTICLE ============ -->
+<main class="px-4 sm:px-6 lg:px-8 pb-16">
+  <article class="max-w-3xl mx-auto">
+    <p class="pt-10 text-sm font-semibold text-blue-700"><a href="../guides.html" class="hover:text-blue-800">← All Guides</a> <span class="text-slate-300 mx-1">/</span> <span class="text-slate-500">Investing</span> <span class="text-slate-300 mx-1">/</span> <span class="text-slate-500">2026 Data Study</span></p>
+    <h1 class="mt-4 text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-slate-900 leading-tight">The 2026 Cost of Waiting Study: How Delaying a $500/Month Investment by 5 Years Costs Over $340,000</h1>
+    <p class="mt-4 text-sm text-slate-500 tabular-nums">By FigureQuick &nbsp;·&nbsp; November 26, 2026 &nbsp;·&nbsp; 6 min read &nbsp;·&nbsp; Last reviewed: November 2026</p>
+
+    <section class="fq-quick-answer" style="background:#ecfdf5;border:1px solid #059669;border-radius:12px;padding:16px 18px;margin:0 0 32px;"><p style="margin:0;color:#0F172A;font-size:1rem;line-height:1.6;">Delaying a $500/month investment by 5 years costs over $340,000 by age 65 in 9 of 12 age-and-return scenarios tested (ages 25–40 at 8%–12% annual returns, annuity-due). At age 30 and 8%, starting today builds $1,154,588 versus $750,148 if you wait 5 years—a $404,440 cost.</p></section>
+
+    <!-- Intro + anchor scenario -->
+    <section class="mt-8">
+      <p class="text-lg text-slate-700 leading-relaxed">Waiting feels free. It is not. This study computes exactly what a 5-year delay costs an investor who puts aside $500 a month until age 65 — and in 9 of the 12 scenarios in this study, the answer is more than $340,000.</p>
+      <p class="mt-4 text-lg text-slate-700 leading-relaxed">Here is the anchor scenario, the smallest result in this study that still clears $340,000: <strong class="text-slate-900">a 30-year-old investing $500 a month at an 8% annual return ends age 65 with $1,154,588. Wait 5 years — start at 35 instead — and the balance is $750,148. The cost of waiting is $404,440.</strong> That is the conservative case. Every scenario with a higher return or a younger start costs more: 9 of the 12 scenarios in the table below exceed $340,000, and the largest reaches $2,693,575.</p>
+      <p class="mt-4 text-base text-slate-600 leading-relaxed">Five years of skipped contributions is only $30,000. The other $374,440 in the anchor scenario is lost compounding — the growth those early contributions would have earned over the longest stretch of your investing life. The money you invest first works the hardest, because it has the most years to grow. Delaying does not just postpone your start; it deletes your most productive years.</p>
+    </section>
+
+    <!-- Interactive table -->
+    <section class="mt-10" id="study-table">
+      <h2 class="text-2xl font-bold text-slate-900">The Comparison Table: $500 a Month Until Age 65</h2>
+      <p class="mt-2 text-base text-slate-600 leading-relaxed">Each row compares starting now with starting 5 years later, at the same monthly amount and the same return. Use the buttons to filter by return rate.</p>
+      <div class="mt-4 flex flex-wrap gap-2" role="group" aria-label="Filter table by annual return">
+        <button type="button" class="rate-filter rounded-full border border-slate-900 bg-slate-900 text-white px-4 py-2 text-sm font-semibold" data-rate="all" aria-pressed="true">All returns</button>
+        <button type="button" class="rate-filter rounded-full border border-slate-300 bg-white text-slate-700 px-4 py-2 text-sm font-semibold hover:border-slate-900" data-rate="8" aria-pressed="false">8% return</button>
+        <button type="button" class="rate-filter rounded-full border border-slate-300 bg-white text-slate-700 px-4 py-2 text-sm font-semibold hover:border-slate-900" data-rate="10" aria-pressed="false">10% return</button>
+        <button type="button" class="rate-filter rounded-full border border-slate-300 bg-white text-slate-700 px-4 py-2 text-sm font-semibold hover:border-slate-900" data-rate="12" aria-pressed="false">12% return</button>
+      </div>
+      <div class="mt-4 overflow-x-auto rounded-2xl border border-slate-200">
+        <table class="w-full text-sm tabular-nums">
+          <thead>
+            <tr class="bg-slate-50 text-left text-slate-600">
+              <th scope="col" class="px-4 py-3 font-semibold">Start age</th>
+              <th scope="col" class="px-4 py-3 font-semibold">Annual return</th>
+              <th scope="col" class="px-4 py-3 font-semibold text-right">Balance at 65 if you start now</th>
+              <th scope="col" class="px-4 py-3 font-semibold text-right">Balance at 65 if you wait 5 years</th>
+              <th scope="col" class="px-4 py-3 font-semibold text-right">Cost of waiting</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-100">
+            <tr data-rate="8"><td class="px-4 py-3 font-semibold">25</td><td class="px-4 py-3">8%</td><td class="px-4 py-3 text-right">$1,757,141</td><td class="px-4 py-3 text-right">$1,154,588</td><td class="px-4 py-3 text-right font-bold text-slate-900">$602,553</td></tr>
+            <tr data-rate="10"><td class="px-4 py-3 font-semibold">25</td><td class="px-4 py-3">10%</td><td class="px-4 py-3 text-right">$3,188,390</td><td class="px-4 py-3 text-right">$1,914,138</td><td class="px-4 py-3 text-right font-bold text-slate-900">$1,274,252</td></tr>
+            <tr data-rate="12"><td class="px-4 py-3 font-semibold">25</td><td class="px-4 py-3">12%</td><td class="px-4 py-3 text-right">$5,941,210</td><td class="px-4 py-3 text-right">$3,247,635</td><td class="px-4 py-3 text-right font-bold text-slate-900">$2,693,575</td></tr>
+            <tr data-rate="8"><td class="px-4 py-3 font-semibold">30</td><td class="px-4 py-3">8%</td><td class="px-4 py-3 text-right">$1,154,588</td><td class="px-4 py-3 text-right">$750,148</td><td class="px-4 py-3 text-right font-bold text-slate-900">$404,440</td></tr>
+            <tr data-rate="10"><td class="px-4 py-3 font-semibold">30</td><td class="px-4 py-3">10%</td><td class="px-4 py-3 text-right">$1,914,138</td><td class="px-4 py-3 text-right">$1,139,663</td><td class="px-4 py-3 text-right font-bold text-slate-900">$774,475</td></tr>
+            <tr data-rate="12"><td class="px-4 py-3 font-semibold">30</td><td class="px-4 py-3">12%</td><td class="px-4 py-3 text-right">$3,247,635</td><td class="px-4 py-3 text-right">$1,764,957</td><td class="px-4 py-3 text-right font-bold text-slate-900">$1,482,678</td></tr>
+            <tr data-rate="8"><td class="px-4 py-3 font-semibold">35</td><td class="px-4 py-3">8%</td><td class="px-4 py-3 text-right">$750,148</td><td class="px-4 py-3 text-right">$478,683</td><td class="px-4 py-3 text-right font-bold text-slate-900">$271,465</td></tr>
+            <tr data-rate="10"><td class="px-4 py-3 font-semibold">35</td><td class="px-4 py-3">10%</td><td class="px-4 py-3 text-right">$1,139,663</td><td class="px-4 py-3 text-right">$668,945</td><td class="px-4 py-3 text-right font-bold text-slate-900">$470,718</td></tr>
+            <tr data-rate="12"><td class="px-4 py-3 font-semibold">35</td><td class="px-4 py-3">12%</td><td class="px-4 py-3 text-right">$1,764,957</td><td class="px-4 py-3 text-right">$948,818</td><td class="px-4 py-3 text-right font-bold text-slate-900">$816,139</td></tr>
+            <tr data-rate="8"><td class="px-4 py-3 font-semibold">40</td><td class="px-4 py-3">8%</td><td class="px-4 py-3 text-right">$478,683</td><td class="px-4 py-3 text-right">$296,474</td><td class="px-4 py-3 text-right font-bold text-slate-900">$182,209</td></tr>
+            <tr data-rate="10"><td class="px-4 py-3 font-semibold">40</td><td class="px-4 py-3">10%</td><td class="px-4 py-3 text-right">$668,945</td><td class="px-4 py-3 text-right">$382,848</td><td class="px-4 py-3 text-right font-bold text-slate-900">$286,097</td></tr>
+            <tr data-rate="12"><td class="px-4 py-3 font-semibold">40</td><td class="px-4 py-3">12%</td><td class="px-4 py-3 text-right">$948,818</td><td class="px-4 py-3 text-right">$499,574</td><td class="px-4 py-3 text-right font-bold text-slate-900">$449,244</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="mt-3 text-sm text-slate-500 leading-relaxed">All figures are whole dollars, computed with the formula in the methodology note below — not estimated. "Balance at 65 if you wait 5 years" means starting at age 30, 35, 40, or 45 instead, and still investing $500 a month until 65.</p>
+    </section>
+
+    <!-- Key takeaways -->
+    <section class="mt-10">
+      <h2 class="text-2xl font-bold text-slate-900">Key Takeaways</h2>
+      <p class="mt-2 text-base text-slate-600 leading-relaxed">Each takeaway below is tied to a computed number from the table. Journalists and bloggers are welcome to cite them — see the citation box below.</p>
+      <ol class="mt-4 space-y-4 list-decimal list-inside text-base text-slate-700 leading-relaxed">
+        <li><strong class="text-slate-900">Even the conservative case costs over $340,000.</strong> A 30-year-old at an 8% return loses $404,440 by waiting 5 years — and that is the smallest of the nine scenarios above $340,000.</li>
+        <li><strong class="text-slate-900">Starting at 25 instead of 30 is worth more than half a million dollars.</strong> At 8%, a 25-year-old ends with $1,757,141 versus $1,154,588 for a 30-year-old — a $602,553 difference from five extra years of compounding.</li>
+        <li><strong class="text-slate-900">The biggest cost of waiting in the study is $2,693,575.</strong> A 25-year-old at a 12% return ends with $5,941,210; waiting until 30 leaves $3,247,635.</li>
+        <li><strong class="text-slate-900">The cost of waiting is far larger than the contributions you skip.</strong> Five years of $500 monthly contributions is $30,000 — yet even the smallest cost of waiting in the study, $182,209 for a 40-year-old at 8%, is more than six times that amount.</li>
+        <li><strong class="text-slate-900">Waiting still hurts at 40.</strong> A 40-year-old at 12% loses $449,244 by waiting until 45, and at 10% the cost is $286,097. It is never too late for starting now to beat starting later.</li>
+        <li><strong class="text-slate-900">Higher returns make waiting more expensive, not less.</strong> For a 30-year-old, the cost of waiting rises from $404,440 at 8% to $774,475 at 10% and $1,482,678 at 12% — because the same delay forfeits more growth when growth is faster.</li>
+      </ol>
+    </section>
+
+    <!-- Cite This Data -->
+    <section class="mt-10 rounded-2xl border border-slate-200 bg-slate-50 p-6" id="cite-this-data" data-wl-hide>
+      <h2 class="text-xl font-bold text-slate-900">Cite This Data</h2>
+      <p class="mt-2 text-sm text-slate-600 leading-relaxed">Copy the citation below to quote this study in your article or post. It links back to FigureQuick.</p>
+      <p id="citationText" class="mt-4 rounded-xl border border-slate-200 bg-white p-4 text-sm text-slate-700 leading-relaxed">According to the FigureQuick 2026 Cost of Waiting Study, a 30-year-old investing $500 a month at an 8% annual return loses $404,440 by waiting 5 years to start (FigureQuick, "The 2026 Cost of Waiting Study: How Delaying a $500/Month Investment by 5 Years Costs Over $340,000," https://figurequick.com/guides/cost-of-waiting-2026.html).</p>
+      <button id="copyCitationBtn" type="button" class="mt-4 inline-flex items-center justify-center rounded-xl bg-slate-900 hover:bg-slate-700 text-white font-bold text-sm px-6 py-3 shadow-md transition-colors">Copy Citation</button>
+      <span id="copyCitationMsg" class="ml-3 text-sm font-semibold text-emerald-700" role="status"></span>
+    </section>
+    <section class="mt-10 rounded-2xl border border-slate-200 bg-slate-50 p-6" id="embed-this-table" data-wl-hide>
+      <h2 class="text-xl font-bold text-slate-900">Embed This Comparison Table</h2>
+      <p class="mt-2 text-sm text-slate-600 leading-relaxed">Copy the HTML below to put the cost-of-waiting table on your own site. It links back to this study.</p>
+      <pre id="embedCode" class="mt-4 rounded-xl border border-slate-200 bg-white p-4 text-xs text-slate-700 leading-relaxed overflow-x-auto whitespace-pre-wrap break-words">&lt;table border=&quot;1&quot; cellpadding=&quot;8&quot; cellspacing=&quot;0&quot; style=&quot;border-collapse:collapse;font-family:system-ui,sans-serif;font-size:14px&quot;&gt;&lt;caption style=&quot;text-align:left;font-weight:700&quot;&gt;2026 Cost of Waiting — $500 a month until age 65&lt;/caption&gt;&lt;tr&gt;&lt;th&gt;Start age&lt;/th&gt;&lt;th&gt;Annual return&lt;/th&gt;&lt;th&gt;Balance at 65 if you start now&lt;/th&gt;&lt;th&gt;Balance at 65 if you wait 5 years&lt;/th&gt;&lt;th&gt;Cost of waiting&lt;/th&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;25&lt;/td&gt;&lt;td&gt;8%&lt;/td&gt;&lt;td&gt;$1,757,141&lt;/td&gt;&lt;td&gt;$1,154,588&lt;/td&gt;&lt;td&gt;$602,553&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;25&lt;/td&gt;&lt;td&gt;10%&lt;/td&gt;&lt;td&gt;$3,188,390&lt;/td&gt;&lt;td&gt;$1,914,138&lt;/td&gt;&lt;td&gt;$1,274,252&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;25&lt;/td&gt;&lt;td&gt;12%&lt;/td&gt;&lt;td&gt;$5,941,210&lt;/td&gt;&lt;td&gt;$3,247,635&lt;/td&gt;&lt;td&gt;$2,693,575&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;30&lt;/td&gt;&lt;td&gt;8%&lt;/td&gt;&lt;td&gt;$1,154,588&lt;/td&gt;&lt;td&gt;$750,148&lt;/td&gt;&lt;td&gt;$404,440&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;30&lt;/td&gt;&lt;td&gt;10%&lt;/td&gt;&lt;td&gt;$1,914,138&lt;/td&gt;&lt;td&gt;$1,139,663&lt;/td&gt;&lt;td&gt;$774,475&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;30&lt;/td&gt;&lt;td&gt;12%&lt;/td&gt;&lt;td&gt;$3,247,635&lt;/td&gt;&lt;td&gt;$1,764,957&lt;/td&gt;&lt;td&gt;$1,482,678&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;35&lt;/td&gt;&lt;td&gt;8%&lt;/td&gt;&lt;td&gt;$750,148&lt;/td&gt;&lt;td&gt;$478,683&lt;/td&gt;&lt;td&gt;$271,465&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;35&lt;/td&gt;&lt;td&gt;10%&lt;/td&gt;&lt;td&gt;$1,139,663&lt;/td&gt;&lt;td&gt;$668,945&lt;/td&gt;&lt;td&gt;$470,718&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;35&lt;/td&gt;&lt;td&gt;12%&lt;/td&gt;&lt;td&gt;$1,764,957&lt;/td&gt;&lt;td&gt;$948,818&lt;/td&gt;&lt;td&gt;$816,139&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;40&lt;/td&gt;&lt;td&gt;8%&lt;/td&gt;&lt;td&gt;$478,683&lt;/td&gt;&lt;td&gt;$296,474&lt;/td&gt;&lt;td&gt;$182,209&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;40&lt;/td&gt;&lt;td&gt;10%&lt;/td&gt;&lt;td&gt;$668,945&lt;/td&gt;&lt;td&gt;$382,848&lt;/td&gt;&lt;td&gt;$286,097&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;40&lt;/td&gt;&lt;td&gt;12%&lt;/td&gt;&lt;td&gt;$948,818&lt;/td&gt;&lt;td&gt;$499,574&lt;/td&gt;&lt;td&gt;$449,244&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;p style=&quot;font-size:12px;color:#64748b&quot;&gt;Source: &lt;a href=&quot;https://figurequick.com/guides/cost-of-waiting-2026.html&quot;&gt;FigureQuick 2026 Cost of Waiting Study&lt;/a&gt;&lt;/p&gt;</pre>
+      <button id="copyEmbedBtn" type="button" class="mt-4 inline-flex items-center justify-center rounded-xl bg-slate-900 hover:bg-slate-700 text-white font-bold text-sm px-6 py-3 shadow-md transition-colors">Copy Embed Code</button>
+      <span id="copyEmbedMsg" class="ml-3 text-sm font-semibold text-emerald-700" role="status"></span>
+    </section>
+
+    <!-- CTA -->
+    <section class="mt-10 rounded-2xl border border-blue-200 bg-blue-50 p-6 text-center">
+      <h2 class="text-xl font-bold text-slate-900">Run Your Own Numbers</h2>
+      <p class="mt-2 text-sm text-slate-600 leading-relaxed">Your monthly amount, your start age, your return — see what waiting costs you, and what starting now is worth.</p>
+      <a href="../sip-calculator.html" class="mt-4 inline-flex items-center justify-center rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm px-6 py-3 shadow-md transition-colors">Try the SIP Calculator</a>
+    </section>
+
+    <!-- Methodology -->
+    <section class="mt-10">
+      <h2 class="text-2xl font-bold text-slate-900">Methodology</h2>
+      <p class="mt-3 text-base text-slate-700 leading-relaxed">All figures in this study were computed, not estimated. Each balance is the future value of a monthly investment with beginning-of-month (annuity-due) compounding:</p>
+      <p class="mt-3 rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 text-base text-slate-800 tabular-nums">FV = PMT × [((1 + r)<sup>n</sup> − 1) / r] × (1 + r)</p>
+      <p class="mt-3 text-base text-slate-700 leading-relaxed">where PMT is the $500 monthly contribution, r is the annual return divided by 12, and n is the number of months from the start age until age 65. The "delayed" balance uses the same formula with five fewer years of contributions (n reduced by 60 months). The cost of waiting is the starting-now balance minus the delayed balance.</p>
+      <ul class="mt-3 space-y-2 list-disc list-inside text-base text-slate-700 leading-relaxed">
+        <li><strong class="text-slate-900">Monthly amount:</strong> $500, invested at the beginning of each month.</li>
+        <li><strong class="text-slate-900">Horizon:</strong> invest until age 65, from start ages 25, 30, 35, and 40; the delayed case starts 5 years later and still stops at 65.</li>
+        <li><strong class="text-slate-900">Returns:</strong> 8%, 10%, and 12% per year, compounded monthly.</li>
+        <li><strong class="text-slate-900">Excluded:</strong> no taxes, no fees, and no inflation adjustment — figures are nominal dollars at age 65.</li>
+        <li><strong class="text-slate-900">Rounding:</strong> all figures are rounded to whole dollars.</li>
+      </ul>
+      <p class="mt-3 text-base text-slate-700 leading-relaxed">This study is educational, not investment advice. Returns are assumed constant for illustration; real investment returns vary year to year and are never guaranteed.</p>
+    </section>
+
+    <!-- FAQ -->
+    <section class="mt-10">
+      <h2 class="text-2xl font-bold text-slate-900">Frequently Asked Questions</h2>
+      <div class="mt-4 space-y-5">
+        <div>
+          <h3 class="text-base font-bold text-slate-900">How much does waiting 5 years to invest cost?</h3>
+          <p class="mt-1 text-base text-slate-600 leading-relaxed">It depends on your age and return. A 30-year-old investing $500 a month until 65 at an 8% annual return ends with $1,154,588; waiting 5 years leaves $750,148 — a cost of waiting of $404,440. Across the 12 scenarios in this study, the cost of waiting ranges from $182,209 to $2,693,575.</p>
+        </div>
+        <div>
+          <h3 class="text-base font-bold text-slate-900">Why does a 5-year delay cost so much more than 5 years of contributions?</h3>
+          <p class="mt-1 text-base text-slate-600 leading-relaxed">Five years of $500 monthly contributions is only $30,000. The rest of the cost is lost compounding: the earliest contributions have the most years to grow, and the 5 years you skip are the years with the longest compounding runway. That is why the cost of waiting is many times larger than the contributions skipped.</p>
+        </div>
+        <div>
+          <h3 class="text-base font-bold text-slate-900">What return rate should I assume for my own plan?</h3>
+          <p class="mt-1 text-base text-slate-600 leading-relaxed">This study shows 8%, 10%, and 12% so you can see the range. An 8% annual return is the most conservative of the three and is the basis for the headline figure. Use the FigureQuick SIP Calculator to run the same calculation with your own monthly amount, start age, and return.</p>
+        </div>
+      </div>
+    </section>
+  </article>
+<section class="fq-pro-band" data-wl-hide>
+<p>Unlock FigureQuick Pro — ad-free workspace, unlimited saved scenarios, and instant PDF/CSV exports. 30 days free, then $39/yr (Save 35%) or $4.99/mo.</p>
+<a href="https://buy.stripe.com/8x2cN45Lud0mdzuahefYY0b" target="_blank" rel="noopener">Start 30-Day Pro Trial</a>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer id="siteFooter" class="border-t border-slate-200 py-8 px-4 sm:px-6 lg:px-8">
+  <div class="max-w-7xl mx-auto flex flex-col items-center gap-4">
+    <nav class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm font-medium text-slate-600" aria-label="Footer">
+      <a href="/guides.html" class="hover:text-slate-900">Guides</a>
+      <a href="/pricing.html" class="hover:text-slate-900">Pricing</a>
+      <a href="/white-label.html" class="hover:text-slate-900">For Business</a>
+      <a href="/advertise.html" class="hover:text-slate-900">Advertise</a>
+      <a href="/contact.html" class="hover:text-slate-900">Contact</a>      <a href="/about.html" class="hover:text-slate-900">About</a>      <a href="/affiliate-disclosure.html" class="hover:text-slate-900">Affiliate Disclosure</a>
+      <a href="/privacy-policy.html" class="hover:text-slate-900">Privacy</a>
+      <a href="/terms-of-service.html" class="hover:text-slate-900">Terms</a>
+      <a href="/cookie-policy.html" class="hover:text-slate-900">Cookie Policy</a>
+      <a href="#cookie-settings" class="cky-banner-element" onclick="if(window.revisitCkyConsent){window.revisitCkyConsent();}return false;">Cookie Settings</a>
+    </nav>
+    <p class="max-w-3xl text-center text-xs leading-relaxed text-slate-400">FigureQuick calculators are educational tools. Results are estimates for planning purposes only and are not financial, tax, or legal advice. Consult a qualified professional before making financial decisions. <a href="/methodology.html" class="underline hover:text-slate-600">Methodology →</a></p>
+    <p class="text-xs text-slate-400">© 2026 FigureQuick. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="../js/modals.min.js" defer></script>
+<script>
+(function () {
+  'use strict';
+  /* ---- White-label zero-leak: hide cite/embed/Pro surfaces ---- */
+  if (document.documentElement.getAttribute('data-embed') === 'white-label') {
+    Array.prototype.forEach.call(document.querySelectorAll('[data-wl-hide]'), function (el) { el.style.display = 'none'; });
+  }
+  /* ---- Return-rate filter ---- */
+  var filters = Array.prototype.slice.call(document.querySelectorAll('.rate-filter'));
+  var rows = Array.prototype.slice.call(document.querySelectorAll('tbody tr[data-rate]'));
+  function applyRate(rate) {
+    rows.forEach(function (row) {
+      var show = rate === 'all' || row.getAttribute('data-rate') === rate;
+      row.classList.toggle('hidden', !show);
+    });
+    filters.forEach(function (btn) {
+      var active = btn.getAttribute('data-rate') === rate;
+      btn.setAttribute('aria-pressed', String(active));
+      btn.classList.toggle('bg-slate-900', active);
+      btn.classList.toggle('text-white', active);
+      btn.classList.toggle('border-slate-900', active);
+      btn.classList.toggle('bg-white', !active);
+      btn.classList.toggle('text-slate-700', !active);
+      btn.classList.toggle('border-slate-300', !active);
+    });
+  }
+  filters.forEach(function (btn) {
+    btn.addEventListener('click', function () { applyRate(btn.getAttribute('data-rate')); });
+  });
+
+  /* ---- Copy citation ---- */
+  var copyBtn = document.getElementById('copyCitationBtn');
+  var copyMsg = document.getElementById('copyCitationMsg');
+  var embedBtn = document.getElementById('copyEmbedBtn');
+  var embedMsg = document.getElementById('copyEmbedMsg');
+  if (embedBtn) embedBtn.addEventListener('click', function () {
+    var text = document.getElementById('embedCode').textContent;
+    function done() { if (embedMsg) { embedMsg.textContent = 'Copied!'; } }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text); done(); });
+    } else {
+      fallbackCopy(text); done();
+    }
+  });
+  copyBtn.addEventListener('click', function () {
+    var text = document.getElementById('citationText').textContent;
+    function done() { if (copyMsg) { copyMsg.textContent = 'Copied!'; } }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text); done(); });
+    } else {
+      fallbackCopy(text); done();
+    }
+  });
+  function fallbackCopy(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch (e) { /* clipboard unavailable */ }
+    document.body.removeChild(ta);
+  }
+})();
+</script>
+</body>
+</html>

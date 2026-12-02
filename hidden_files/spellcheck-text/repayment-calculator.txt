@@ -1,0 +1,65 @@
+Loan Repayment Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Loan Repayment Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/repayment-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Financial Calculators
+Loan Repayment Calculator
+Use this free loan repayment calculator to see how long a loan takes to repay at a fixed monthly payment. Enter the loan amount, rate, and monthly payment in this loan payoff time calculator to see the months to repay, total interest, and total paid. Enter your numbers below and the calculator shows your months to repay instantly.
+Loan Amount ($) Annual Interest Rate (%) Monthly Payment ($)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/repayment-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Mortgage Calculator Loan Calculator Auto Loan Calculator Interest Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Financial Calculators The Complete Guide to Personal Finance: Loans, Interest, Debt, and Savings Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Loan Calculator Calculate monthly payments, total paid, and total interest on any loan. Open Related Calculator → Mortgage Calculator Calculate your monthly mortgage payment with taxes, PMI, and amortization. Open Related Calculator → Interest Rate Calculator Find the interest rate on a loan from the amount, payment, and term. Open Related Calculator → Amortization Calculator See the monthly payment and a year-by-year amortization schedule for any loan. Open Related Calculator → Payment Calculator Calculate the monthly payment on any loan from amount, rate, and term. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Repaying a loan works month by month: interest is added at the monthly rate (annual rate divided by 12), then your payment comes off the balance. The calculator repeats that until the balance reaches zero, counting the months and adding up the interest. The final payment is usually smaller than the rest, covering only what is left plus one month of interest.
+Total Paid is the loan amount plus all the interest charged along the way. The payment has to be bigger than the first month of interest, or the balance never falls — on a $10,000 loan at 8%, the first month of interest is about $67, so any payment above that starts paying the loan down.
+Raising the payment is the fastest way to cut the cost. Paying $300 instead of $250 a month on the example loan clears it about 9 months sooner and saves roughly $400 of interest, because a smaller balance is charged less interest every month after.
+Example: A $10,000 loan at 8% repaid at $250 a month takes 47 months to clear, with $1,669.72 of total interest and $11,669.72 paid overall.
+Worked example: With the loan amount of $10,000, the annual interest rate of 8% and the monthly payment of $250, the months to repay is 47.
+Frequently asked questions
+How does a loan repayment calculator work out how long it takes to repay my loan? Enter the loan amount, the annual interest rate, and your monthly payment. The calculator works month by month, adding interest and subtracting your payment, until the balance reaches zero.
+What happens if my payment is too small? The payment must be bigger than the first month of interest or the balance never falls. On a $10,000 loan at 8%, the first month of interest is about $67, so any payment above that starts paying the loan down.
+Does a bigger monthly payment save interest? Yes. A bigger payment shrinks the balance faster, so less interest is charged in every following month. It cuts both the repayment time and the total interest.
+How do I calculate my loan repayment interest? Enter the loan amount, annual interest rate, and monthly payment, then click Calculate. The calculator shows your months to repay, total interest, and total paid. See how long a loan takes to repay at a fixed monthly payment, and how much interest the loan costs in total.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Financial Calculators Mortgage Calculator Loan Calculator Auto Loan Calculator Interest Calculator Payment Calculator Retirement Calculator Amortization Calculator Investment Calculator Inflation Calculator Finance Calculator Income Tax Calculator Compound Interest Calculator Salary Calculator Interest Rate Calculator Sales Tax Calculator Annuity Calculator Annuity Payout Calculator APR Calculator Budget Calculator College Cost Calculator Credit Card Calculator Credit Card Payoff Calculator Debt Consolidation Calculator Debt-to-Income Ratio Calculator Discount Calculator Future Value Calculator Personal Loan Calculator Present Value Calculator Savings Calculator Simple Interest Calculator Student Loan Calculator Take-Home Pay Calculator EMI Calculator IBAN Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

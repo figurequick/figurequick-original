@@ -1,0 +1,66 @@
+Slope Calculator — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Slope Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/slope-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Math Calculators
+Slope Calculator
+Use this free slope calculator to find the slope between two points and the equation of the line through them. Enter two points to get the slope, the y-intercept, and the line in slope-intercept form. Enter your numbers below and the calculator shows your slope instantly.
+x1 y1 x2 y2
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/slope-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Scientific Calculator Fraction Calculator Percentage Calculator Random Number Generator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Math Calculators The Complete Guide to Everyday Math: Percentages, Algebra, Geometry, and Statistics Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Quadratic Formula Calculator Find the roots of a quadratic equation. Open Related Calculator → Probability Calculator Find the chance of an event happening, as a decimal and a percent. Open Related Calculator → Triangle Calculator Solve any triangle: all sides, angles, area, and perimeter. Open Related Calculator → Log Calculator Find the log of any number to any base you choose. Open Related Calculator → Algebra Calculator Solve linear and quadratic equations — roots, discriminant, and steps. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+The slope of a line measures how steep it is: how much y changes for each step in x. Between two points (x1, y1) and (x2, y2), the slope is m = (y2 - y1) / (x2 - x1), rise over run. A positive slope climbs left to right, a negative slope falls, zero is flat, and a vertical line has no defined slope at all because the run is zero.
+Once the slope is known, the full line follows from the slope-intercept form y = mx + b, where b is where the line crosses the y-axis. The intercept comes from either point: b = y1 - m x1. Together, m and b describe every point on the line.
+A practical use is reading a rate from a graph. If a chart shows savings over months, the slope between two points is the dollars saved per month — the same rise-over-run idea, applied to real data instead of a textbook diagram.
+Example: The line through (1, 2) and (4, 8) has a slope of 2.00 and a y-intercept of 0.00, giving the equation y = 2.00x + 0.00.
+Worked example: With the x1 of 1, the y1 of 2, the x2 of 4 and the y2 of 8, the slope is 2.00.
+Frequently asked questions
+How do you find the slope between two points? The slope is rise over run: m equals y2 minus y1, over x2 minus x1. A positive slope climbs left to right, a negative slope falls, and zero is flat.
+What is the slope of a vertical line? A vertical line has no defined slope, because the run is zero and you cannot divide by zero. The slope calculator tells you the slope is undefined when both points have the same x value.
+How do I calculate my equation for slope? Enter the x1, y1, x2, and y2, then click Calculate. The calculator shows your slope, y-intercept, and equation. Find the slope between two points and the equation of the line through them.
+How do I calculate my equation for line? Enter the x1, y1, x2, and y2, then click Calculate. The calculator shows your slope, y-intercept, and equation. Find the slope between two points and the equation of the line through them.
+How do I calculate my slope in a graph? Enter the x1, y1, x2, and y2, then click Calculate. The calculator shows your slope, y-intercept, and equation. A practical use is reading a rate from a graph.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Math Calculators Scientific Calculator Fraction Calculator Percentage Calculator Random Number Generator Triangle Calculator Standard Deviation Calculator Area Calculator Average Calculator Binary Calculator Circle Calculator Common Factor Calculator Confidence Interval Calculator Exponent Calculator Factor Calculator GCF Calculator Half-Life Calculator Hex Calculator LCM Calculator Log Calculator Long Division Calculator Matrix Calculator Mean, Median, Mode & Range Calculator Number Sequence Calculator P-Value Calculator Percent Error Calculator Percent Off Calculator Permutation & Combination Calculator Prime Factorization Calculator Probability Calculator Pythagorean Theorem Calculator Quadratic Formula Calculator Ratio Calculator Right Triangle Calculator Root Calculator Rounding Calculator Sample Size Calculator Scientific Notation Calculator Statistics Calculator Surface Area Calculator Volume Calculator Z-Score Calculator Big Number Calculator Graphing Calculator Integral Calculator Derivative Calculator Algebra Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

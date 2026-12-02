@@ -1,0 +1,254 @@
+{
+ "auto-calculators.html": {
+  "faq": [
+   {
+    "a": "Use the lease vs buy calculator. It compares the total three-year net cost of leasing with buying the same car, so you can see which option costs less overall.",
+    "q": "Should I lease or buy my next car?"
+   },
+   {
+    "a": "Use the auto refinance calculator. It works out the interest you could save by refinancing, and the auto loan calculator shows the payment on a new loan.",
+    "q": "Which calculator shows whether refinancing my car loan is worth it?"
+   },
+   {
+    "a": "Use the fuel cost calculator for the total cost of the trip, and the gas mileage calculator to work out your miles per gallon. The mileage calculator covers the distance itself.",
+    "q": "How do I work out the fuel cost of a trip?"
+   }
+  ],
+  "intro": "<p>Buying or running a car comes with a string of money questions, and guessing at them is how a good deal turns into a costly one. Our auto calculators cover the cost of leasing versus buying, refinancing a car loan, working out a lease payment, and the running costs of driving \u2014 fuel, gas mileage, and mileage for a trip. They are built for car buyers comparing their options, drivers refinancing a loan, and anyone planning the cost of a journey. Every calculator is free, runs entirely in your browser, and needs no account or sign-up, so you can compare deals side by side before you visit a dealer.</p><p>Start with the choice you are making. The lease vs buy calculator compares the total three-year cost of each option, the auto refinance calculator shows the interest you could save by refinancing, and the lease payment calculator works out a monthly lease payment. The cash-back or low-interest calculator compares two dealer offers, while the fuel cost and gas mileage calculators work out what a trip will cost at the pump. If you are deciding how to get your next car, the <a href=\"./auto-lease-vs-buy-calculator.html\">lease vs buy calculator</a> is the place to start.</p>",
+  "type": "static"
+ },
+ "construction-calculators.html": {
+  "faq": [
+   {
+    "a": "Use the flooring and tile calculator. It works out the square footage of the room and adds the extra material needed for waste, so you can order enough boxes.",
+    "q": "How do I work out how much flooring or tile I need?"
+   },
+   {
+    "a": "Use the roofing calculator. It works out the number of squares, the pitch multiplier, and the shingle bundles needed for the roof.",
+    "q": "Which calculator helps me plan a roof?"
+   },
+   {
+    "a": "Yes. The stair calculator works out the rise and run of each step, and the square footage calculator measures the space the staircase will occupy.",
+    "q": "Can these calculators help with a staircase?"
+   }
+  ],
+  "intro": "<p>A home project goes smoother when you know how much material to buy before you start. Our construction and home improvement calculators cover the measurements and materials behind common jobs \u2014 square footage, roofing, flooring and tile, stairs, gravel, mulch, heating and cooling, and electricity use. They are built for homeowners planning a renovation, do-it-yourselfers pricing a weekend project, and contractors working out a quote. Every calculator is free, runs entirely in your browser, and needs no account or sign-up, so you can measure twice and order once.</p><p>Start with the job you are planning. The square footage calculator measures a room or a plot, the flooring and tile calculator adds the extra material you need for waste, and the roofing calculator works out squares, pitch, and shingle bundles. The stair calculator plans the rise and run of a staircase, the gravel and mulch calculators estimate how much to order for a yard, and the BTU and electricity calculators cover heating, cooling, and power use. For almost any project, the <a href=\"./square-footage-calculator.html\">square footage calculator</a> is the place to start.</p>",
+  "type": "static"
+ },
+ "ecommerce-calculators.html": {
+  "faq": [
+   {
+    "a": "Use the fee calculator for your platform, such as the Shopify, Etsy, Amazon FBA, or eBay fee calculator. It works out the fees on a sale and shows the profit you keep.",
+    "q": "Which calculator shows what I keep after marketplace fees?"
+   },
+   {
+    "a": "Yes. The comparison calculators, such as Shopify vs Etsy or Amazon vs eBay, show the fees and profit margin on each platform so you can see which one keeps more of the price.",
+    "q": "Can I compare two platforms on the same product?"
+   },
+   {
+    "a": "Use the e-commerce ROAS calculator. It works out your break-even return on ad spend, cost per acquisition, and lifetime value, so you can see whether an ad campaign can pay for itself.",
+    "q": "Which calculator helps me price an ad campaign?"
+   }
+  ],
+  "intro": "<p>Selling online only works if you know what you keep after fees, shipping, and advertising. Our e-commerce calculators cover the fees and profit margins on the marketplaces sellers use most \u2014 Shopify, Etsy, Amazon FBA, eBay, TikTok Shop, Gumroad, and Lemon Squeezy \u2014 plus side-by-side comparisons between platforms, a break-even advertising calculator, and a profit margin calculator. They are built for shop owners, marketplace sellers, and digital product creators who need to price a listing with confidence. Every calculator is free, runs entirely in your browser, and needs no account or sign-up, so you can test prices before you publish a listing.</p><p>Start with the platform you sell on. The Shopify, Etsy, Amazon, and eBay fee calculators work out what a sale leaves you after fees, and the comparison calculators show which platform keeps more of the price on the same product. The ROAS calculator works out the break-even return on ad spend, and the digital product profit calculator covers downloads and courses. If you sell on Shopify, the <a href=\"./shopify-fee-calculator.html\">Shopify fee calculator</a> is the place to start.</p>",
+  "type": "static"
+ },
+ "financial-calculators.html": {
+  "faq": [
+   {
+    "a": "Use the loan calculator for a general loan, or the mortgage calculator for a home loan. Enter the amount, the rate, and the term, and it shows the monthly payment.",
+    "q": "Which calculator should I use to work out a monthly loan payment?"
+   },
+   {
+    "a": "Yes. The credit card payoff calculator compares payoff plans, the debt consolidation calculator shows a combined payment, and the debt-to-income ratio calculator shows how your debts compare with your income.",
+    "q": "Can these calculators help me plan paying off debt?"
+   },
+   {
+    "a": "No. Every calculator on FigureQuick is free and runs in your browser with no sign-up.",
+    "q": "Do I need to create an account to use these calculators?"
+   }
+  ],
+  "intro": "<p>Money decisions are easier when you can see the numbers first. Our financial calculators cover the everyday questions people bring to a bank, a lender, or a budgeting spreadsheet \u2014 what a monthly payment looks like, how long a debt will take to clear, what savings could grow to, and what a paycheck is really worth after tax. They are built for homebuyers comparing mortgages, borrowers weighing a personal or auto loan, savers planning for retirement, and anyone trying to make a monthly budget actually balance. Every calculator is free, runs entirely in your browser, and needs no account or sign-up, so you can try different numbers as many times as you like before you commit to anything.</p><p>Start with the question in front of you. A buyer can work out a monthly mortgage payment and see how the loan balance falls over time with the amortization calculator. Someone paying down cards can compare payoff plans with the credit card payoff and debt consolidation calculators. A saver can test how regular contributions add up with the compound interest and future value calculators, while the salary and take-home pay calculators show what a new job offer means in practice. If you are buying a home, the <a href=\"./mortgage-payment-calculator.html\">mortgage calculator</a> is the place to start.</p>",
+  "type": "generated"
+ },
+ "fitness-health-calculators.html": {
+  "faq": [
+   {
+    "a": "The BMI calculator uses your height and weight to work out your body mass index. The body fat calculator estimates your body fat percentage, and the lean body mass calculator shows how much of your weight is not fat.",
+    "q": "What is the difference between the BMI calculator and the body fat calculator?"
+   },
+   {
+    "a": "Use the calorie calculator to estimate your daily calorie needs, and the BMR calculator to see how many calories your body uses at rest. The macro calculator then splits your daily calories into protein, carbohydrate, and fat.",
+    "q": "Which calculator tells me how many calories I need each day?"
+   },
+   {
+    "a": "Yes. The one-rep max calculator works out your training percentages for the bench, squat, and deadlift, and the target heart rate calculator shows the heart rate range to aim for during exercise.",
+    "q": "Can these calculators help me plan a workout?"
+   }
+  ],
+  "intro": "<p>Health and fitness goals are easier to reach when you can measure where you are starting from. Our fitness and health calculators cover body measurements, daily nutrition, training, sleep, and pregnancy \u2014 from your body mass index and body fat percentage to your daily calorie needs, your ideal weight, and your one-rep max on the bench, squat, and deadlift. They are built for people starting a fitness routine, tracking what they eat, following a training plan, or keeping an eye on their health at home. Every calculator is free, runs entirely in your browser, and needs no account, so you can check your numbers privately and as often as you like.</p><p>Start with the basics, then go deeper. The calorie calculator estimates how many calories you need in a day, and the macro calculator splits those calories into protein, carbohydrate, and fat targets for each day and each meal. Lifters can use the one-rep max calculator to work out training percentages, while the pace calculator helps runners plan a target time. Expecting parents can track a due date, conception date, and pregnancy weight gain, and the sleep calculator helps you pick a bedtime that fits your wake-up time. For a quick first check, the <a href=\"./bmi-calculator.html\">BMI calculator</a> is the place to start.</p>",
+  "type": "generated"
+ },
+ "freelance-calculators.html": {
+  "faq": [
+   {
+    "a": "Use the freelance hourly rate calculator. It works out your minimum billable hourly and day rate from your target income, expenses, and the hours you can bill.",
+    "q": "How do I work out what hourly rate to charge as a freelancer?"
+   },
+   {
+    "a": "Use the 1099 vs W-2 calculator. It compares independent contractor income with a salary, so you can see which one leaves you better off.",
+    "q": "Which calculator compares a 1099 contract with a W-2 salary?"
+   },
+   {
+    "a": "Use the gig driver profit calculator. It works out your true net hourly profit after mileage, so you can see what a shift actually pays.",
+    "q": "How do I know what I really earn as a gig driver?"
+   }
+  ],
+  "intro": "<p>Freelance and gig work only pays well when you know your true hourly rate after expenses, fees, and taxes. Our freelance calculators cover the numbers independent workers need most \u2014 the minimum hourly and day rate to charge, whether a 1099 contract beats a W-2 salary, what a gig driver really earns per hour after mileage, and what payment fees take from an invoice. They are built for freelancers setting their rates, contractors comparing a job offer with contract work, and rideshare and delivery drivers checking whether a shift is worth it. Every calculator is free, runs entirely in your browser, and needs no account or sign-up, so you can test different rates and expenses in private.</p><p>Start with the rate question in front of you. The freelance hourly rate calculator works out the minimum billable rate from your target income and expenses, and the 1099 vs W-2 calculator compares contract income with a salary. Gig drivers can use the profit calculator to see their true net hourly profit after mileage, and the reverse invoice fee calculator shows how much to charge so the fee does not eat into your pay. If you are setting your prices, the <a href=\"./freelance-hourly-rate-calculator.html\">freelance hourly rate calculator</a> is the place to start.</p>",
+  "type": "static"
+ },
+ "insurance-calculators.html": {
+  "faq": [
+   {
+    "a": "Use the term life insurance calculator. It uses the DIME method to estimate the cover a family needs based on the figures you enter.",
+    "q": "How much life insurance cover do I need?"
+   },
+   {
+    "a": "Use the homeowners insurance calculator. It estimates the rebuild cost of your home and applies the 80% rule to the cover amount.",
+    "q": "Which calculator works out the cost to rebuild my home?"
+   },
+   {
+    "a": "Use the insurance deductible calculator. It works out the break-even point of a higher deductible, so you can see how much you would need to save on premiums for it to pay off.",
+    "q": "Should I choose a higher deductible?"
+   }
+  ],
+  "intro": "<p>Insurance is hard to shop for because the right amount of cover depends on your home, your family, and your finances \u2014 not on a guess. Our insurance calculators cover the three questions people ask most: how much term life insurance cover a family needs, what it would cost to rebuild a home, and whether a higher deductible is worth the lower premium. They are built for homeowners, parents, and anyone reviewing a policy before renewal. Every calculator is free, runs entirely in your browser, and needs no account or sign-up, so you can test different cover amounts and deductibles in private before you talk to an insurer.</p><p>Start with the policy you are reviewing. The life insurance calculator uses the DIME method to estimate the term life cover a family needs, the homeowners insurance calculator works out the rebuild cost of a home and the 80% rule, and the deductible calculator compares the break-even point of a higher deductible against a lower one. Together they give you a number to bring to the conversation instead of a guess. If you are protecting a family, the <a href=\"./life-insurance-calculator.html\">life insurance calculator</a> is the place to start.</p>",
+  "type": "static"
+ },
+ "investing-calculators.html": {
+  "faq": [
+   {
+    "a": "The ROI calculator measures the total return on an investment. The CAGR calculator shows the annual growth rate, which makes it easier to compare investments held for different lengths of time.",
+    "q": "What is the difference between the ROI calculator and the CAGR calculator?"
+   },
+   {
+    "a": "Use the dividend DRIP calculator. It shows how reinvested dividends grow over time and estimates the passive income they could produce.",
+    "q": "Which calculator shows income from dividends?"
+   },
+   {
+    "a": "Yes. The CD calculator shows what a certificate of deposit could earn, and the mutual fund, bond, and average return calculators let you compare it with other options.",
+    "q": "Can these calculators compare a CD with other investments?"
+   }
+  ],
+  "intro": "<p>Investing decisions are easier when you can compare options side by side instead of guessing. Our investing calculators cover returns, income, and risk \u2014 from the return on a single investment to the growth of reinvested dividends, the yield on a bond, or the payback period on a project. They are built for new investors learning the basics, savers comparing a CD with a mutual fund, and experienced investors checking the internal rate of return on a deal. Every calculator is free, runs entirely in your browser, and needs no account or sign-up, so you can test different amounts, rates, and time periods before you put money in.</p><p>Start with the comparison you need to make. The ROI calculator measures the return on an investment, the CAGR calculator shows the annual growth rate, and the average return calculator smooths out year-by-year results. Dividend investors can use the DRIP calculator to see how reinvested dividends build passive income, while the CD calculator shows what a fixed deposit could earn and the bond calculator prices a bond. If you want the quickest check on any investment, the <a href=\"./roi-calculator.html\">ROI calculator</a> is the place to start.</p>",
+  "type": "static"
+ },
+ "math-calculators.html": {
+  "faq": [
+   {
+    "a": "Use the percent off calculator to work out a sale price after a discount, and the percentage calculator for any other percentage problem, such as a tip or a price increase.",
+    "q": "Which calculator should I use for a discount or a tip?"
+   },
+   {
+    "a": "Yes. They cover fractions, long division, the quadratic formula, the Pythagorean theorem, triangle and circle geometry, and statistics such as mean, median, mode, and standard deviation.",
+    "q": "Can these calculators help with schoolwork?"
+   },
+   {
+    "a": "Yes. The big number calculator handles very large numbers, and the scientific calculator, scientific notation calculator, and binary and hex calculators cover the rest.",
+    "q": "Is there a calculator for working with large numbers?"
+   }
+  ],
+  "intro": "<p>From a quick percentage to a full statistics problem, our math calculators handle the arithmetic, algebra, geometry, and statistics that come up in school, at work, and in everyday life. They cover fractions, percentages, exponents, roots, and logarithms, shapes and volumes, sequences and series, probability, and tools like the scientific calculator, the matrix calculator, and the quadratic formula calculator. They are built for students checking homework, teachers preparing examples, and anyone who needs a reliable answer without working through the steps by hand. Every calculator is free, runs entirely in your browser, and needs no account or sign-up.</p><p>Use them wherever a number needs checking. A shopper can work out a discount with the percent off calculator, a student can check a mean, median, and mode for a data set, and a builder can find the area or volume of a room. The standard deviation and confidence interval calculators help with research and coursework, the permutation and combination calculator covers counting problems, and the random number generator picks numbers for games, draws, and sampling. For the most common everyday sum, the <a href=\"./percentage-calculator.html\">percentage calculator</a> is the place to start.</p>",
+  "type": "generated"
+ },
+ "other-calculators.html": {
+  "faq": [
+   {
+    "a": "Use the age calculator and enter your date of birth. It works out your age in years, months, and days.",
+    "q": "How do I work out my exact age?"
+   },
+   {
+    "a": "Use the date calculator or the day counter calculator. Both measure the time between two dates, and the date calculator can also add or subtract days from a date.",
+    "q": "Which calculator counts the days between two dates?"
+   },
+   {
+    "a": "Yes. The conversion calculator handles unit conversions, and the currency calculator converts between currencies. The distance and speed calculators cover travel questions.",
+    "q": "Can I convert units and currency here?"
+   }
+  ],
+  "intro": "<p>Some of the most useful calculators do not fit neatly into one box, so this collection gathers the everyday tools that people reach for again and again. It covers dates and time, school grades, height and distance, unit conversions, currency, and a little science \u2014 everything from working out your exact age to counting the days until an event, converting units, or checking the speed of a journey. These calculators are built for students, planners, travellers, and anyone with a quick question that deserves a quick, reliable answer. Every calculator is free, runs entirely in your browser, and needs no account or sign-up.</p><p>Start with the question in front of you. The age calculator works out your exact age from your date of birth, the date calculator and day counter measure the time between two dates, and the time zone calculator helps you plan a call across the world. Students can check a GPA or a grade, travellers can convert currency or work out a distance, and the time card and hours calculators add up working hours for a week. For a quick first check, the <a href=\"./age-calculator.html\">age calculator</a> is the place to start.</p>",
+  "type": "generated"
+ },
+ "real-estate-calculators.html": {
+  "faq": [
+   {
+    "a": "Use the house affordability calculator to estimate what fits your income and debts, and the down payment calculator to see what you would need to put down. The rent vs buy calculator compares renting with buying the same home.",
+    "q": "How do I know how much house I can afford?"
+   },
+   {
+    "a": "Use the mortgage refinance calculator. It works out the break-even point and the interest you could save, so you can see how long it takes for the refinance to pay for itself.",
+    "q": "Which calculator shows whether refinancing is worth it?"
+   },
+   {
+    "a": "Yes. The rental property ROI calculator estimates cash flow, cap rate, and cash-on-cash return, and the rent calculator helps you work out a fair rent for a property.",
+    "q": "Can these calculators help me judge a rental property?"
+   }
+  ],
+  "intro": "<p>Buying, selling, renting, or investing in property all come down to the same thing: knowing whether the numbers work before you sign anything. Our real estate calculators cover the whole journey \u2014 how much house you can afford, what a down payment looks like, whether to rent or buy, what a refinance could save, and whether a rental property is worth the investment. They are built for first-time buyers, homeowners thinking about refinancing, landlords weighing a rental, and flippers planning a renovation. Every calculator is free, runs entirely in your browser, and needs no account or sign-up, so you can test different prices, rates, and terms before you talk to a lender.</p><p>Start with the decision in front of you. A buyer can check affordability and compare renting with buying, while a homeowner can work out a mortgage payoff date or the break-even point on a refinance. Investors can estimate rental cash flow, cap rate, and cash-on-cash return, and flippers can test a deal with the house flipping calculator. The FHA, VA, and home equity loan calculators cover the loan types buyers ask about most. If you are shopping for a home, the <a href=\"./house-affordability-calculator.html\">house affordability calculator</a> is the place to start.</p>",
+  "type": "static"
+ },
+ "retirement-calculators.html": {
+  "faq": [
+   {
+    "a": "Use the 401(k) calculator. It shows how your balance could grow from your contributions and any employer match, and the IRA and Roth IRA calculators do the same for those accounts.",
+    "q": "Which calculator shows how my 401(k) could grow?"
+   },
+   {
+    "a": "The FIRE calculator works out your retirement number and covers Coast FIRE and the 4% rule, so you can see what it would take to retire early or to stop contributing and let your savings grow.",
+    "q": "What is the FIRE calculator for?"
+   },
+   {
+    "a": "Use the RMD calculator. It works out the required minimum distribution from a retirement account, and the pension calculator estimates income from a pension.",
+    "q": "Which calculator covers required minimum distributions?"
+   }
+  ],
+  "intro": "<p>Retirement planning is mostly a question of time and numbers: how much you save, how long it grows, and what you will need when you stop working. Our retirement calculators cover 401(k) plans and employer matching, IRAs and Roth IRAs, pensions, Social Security, required minimum distributions, and the FIRE approach to early retirement. They are built for workers starting to save, savers checking whether they are on track, and people nearing retirement who want to see what their income could look like. Every calculator is free, runs entirely in your browser, and needs no account or sign-up, so you can try different contribution amounts and retirement ages in private.</p><p>Start with the account you already have. The 401(k) calculator shows how your balance could grow with your contributions and any employer match, while the IRA and Roth IRA calculators compare the two account types. The FIRE calculator works out your retirement number, and the pension and Social Security calculators estimate the income those benefits could provide. If debt is standing in the way of saving, the debt payoff calculator compares snowball and avalanche plans. For most savers, the <a href=\"./401k-calculator.html\">401(k) calculator</a> is the place to start.</p>",
+  "type": "static"
+ },
+ "small-business-calculators.html": {
+  "faq": [
+   {
+    "a": "Use the business loan calculator for a general business loan, or the SBA loan calculator for an SBA 7(a) loan. Both work out the payment from the amount, rate, and term.",
+    "q": "Which calculator shows the payment on a business loan?"
+   },
+   {
+    "a": "Use the business break-even calculator. It shows the sales needed to cover your costs, and it can also work out the sales needed to reach a target profit.",
+    "q": "How do I work out my break-even point?"
+   },
+   {
+    "a": "Yes. The Stripe, Square, and international payment fee calculators show what each processor charges, and the comparison calculators put Stripe vs PayPal and Stripe vs Square side by side.",
+    "q": "Can these calculators compare payment processors?"
+   }
+  ],
+  "intro": "<p>Running a small business means answering money questions every week: what a loan costs, when the business breaks even, what it is worth, and what payment processing takes from each sale. Our small business calculators cover loans, break-even and valuation, and the fees charged by Stripe, Square, and PayPal, including comparisons between processors and the cost of international payments. They are built for owners, founders, and managers who need a quick, honest number before a decision. Every calculator is free, runs entirely in your browser, and needs no account or sign-up, so you can test different loan terms, prices, and fee options in private.</p><p>Start with the decision in front of you. The SBA and business loan calculators work out the payment on a loan, the break-even calculator shows the sales needed to cover costs and reach a target profit, and the valuation calculator estimates what the business could be worth. The Stripe, Square, and comparison calculators show what each processor takes from a sale, and the commission and depreciation calculators cover pay and equipment. If you are borrowing to grow, the <a href=\"./business-loan-calculator.html\">business loan calculator</a> is the place to start.</p>",
+  "type": "static"
+ },
+ "tax-calculators.html": {
+  "faq": [
+   {
+    "a": "Use the LLC vs S-Corp tax calculator. It compares the self-employment tax savings of each structure based on the income figures you enter.",
+    "q": "Which calculator compares an LLC with an S-Corp?"
+   },
+   {
+    "a": "Use the self-employment tax calculator. It estimates your self-employment tax and your quarterly estimated tax payments from the income you enter.",
+    "q": "How do I estimate my quarterly tax payments?"
+   },
+   {
+    "a": "The capital gains tax calculator compares the two. Enter the purchase and sale figures, and it shows the tax on each, so you can see how the holding period changes the result.",
+    "q": "What is the difference between short-term and long-term capital gains?"
+   }
+  ],
+  "intro": "<p>Tax questions are easier to answer when you can see the estimate before the deadline arrives. Our tax calculators cover the situations business owners, freelancers, and investors ask about most \u2014 choosing between an LLC and an S-Corp, estimating self-employment and quarterly taxes, comparing short-term and long-term capital gains, and working out estate tax and VAT. They are built for freelancers and independent contractors, small business owners weighing a business structure, and investors planning a sale. Every calculator is free, runs entirely in your browser, and needs no account or sign-up, so you can test different income and sale figures before you file or decide.</p><p>Start with the tax question in front of you. The LLC vs S-Corp calculator compares the self-employment tax on each structure, the self-employment tax calculator estimates what you owe and your quarterly payments, and the capital gains calculator compares the tax on short-term and long-term gains. The estate tax calculator covers what an estate could owe, and the VAT calculator works out value-added tax on a price. If you earn income as a contractor, the <a href=\"./self-employment-tax-calculator.html\">self-employment tax calculator</a> is the place to start.</p>",
+  "type": "static"
+ }
+}

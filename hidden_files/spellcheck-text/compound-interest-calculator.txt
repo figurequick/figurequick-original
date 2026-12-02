@@ -1,0 +1,63 @@
+Compound Interest Calculator (2026) — FigureQuick
+Home All Calculators About Media Kit Disclosure
+Compound Interest Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/compound-interest-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Financial Calculators
+Compound Interest Calculator
+Use this free compound interest calculator to see what your money grows to with regular monthly contributions, compounding, and inflation taken into account. Enter your starting principal, monthly contribution, return, and years to see the future portfolio value. Enter your numbers below and the calculator shows your future portfolio value instantly.
+Initial Investment Principal ($) Monthly Contribution ($) Expected Annual Return (%) Investment Horizon (Years) Compounding Frequency Monthly (12x/yr) Daily (365x/yr) Annually (1x/yr) Expected Annual Inflation (%)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/compound-interest-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. Retirement Calculator Investment Calculator Savings Calculator Future Value Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Financial Calculators The Complete Guide to Personal Finance: Loans, Interest, Debt, and Savings Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → Interest Rate Calculator Find the interest rate on a loan from the amount, payment, and term. Open Related Calculator → Loan Calculator Calculate monthly payments, total paid, and total interest on any loan. Open Related Calculator → Mortgage Calculator Calculate your monthly mortgage payment with taxes, PMI, and amortization. Open Related Calculator → Interest Calculator Calculate simple interest or compound interest on savings or loans. Open Related Calculator → Investment Calculator Estimate investment growth from an initial deposit, monthly contributions, and return. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+Compound interest means your returns earn returns of their own. The future value is FV = P(1 + r/n)^(nt) + PMT × [((1 + r/12)^(12t) − 1) / (r/12)], where P is the starting principal, r the annual return, n the compounding frequency, PMT the monthly contribution, and t the years. Monthly contributions are compounded monthly at the monthly rate, while the starting principal compounds at the frequency you pick.
+The nominal balance is only half the story. The inflation-adjusted value is Real Value = FV / (1 + Inflation)^t — at 2.5% inflation, $818,116 in 20 years buys what about $499,272 buys today. That is why the return you enter should be judged against inflation: a 9% return with 2.5% inflation is roughly a 6.5% real return.
+Time does more work than the contribution size. On $25,000 plus $1,000 a month at 9%, the first 10 years build about $255,000, but the second 10 years add roughly $563,000 — most of the growth lands late, when the balance is large. Starting five years earlier is usually worth more than doubling the monthly contribution later. The return rate you enter is an average, and small changes to it move the final balance a lot, so try the calculation at one point lower and one point higher to see the range of outcomes. Monthly contributions also smooth out market swings, because you automatically buy more when prices are low and less when they are high. The inflation-adjusted figure is the one to plan around, since it shows what the money will actually buy. Worked example: start with $10,000, add $200 a month, and earn 8% compounded monthly for 10 years. The future value is $58,785.61 on $34,000.00 of total contributions, so $24,785.61 is compound interest. At 3% inflation, that balance is worth $43,742.01 in today's dollars. Learn more in our guide: How to Calculate Compound Interest .
+Frequently asked questions
+What is compound interest? Compound interest means your returns earn returns of their own. The future value combines the starting principal grown at the chosen compounding frequency with every monthly contribution compounded monthly at the monthly rate.
+How does inflation change the result? The nominal balance is only half the story. The inflation-adjusted value is the future value divided by (1 + Inflation) to the power of the years, so at 2.5% inflation, $818,116 in 20 years buys what about $499,272 buys today.
+Why does most of the growth land late? The compound interest calculator shows that time does more work than the contribution size: on $25,000 plus $1,000 a month at 9%, the first 10 years build about $255,000, but the second 10 years add roughly $563,000, because most of the growth lands late, when the balance is large.
+How do I calculate my compound average growth rate? Enter the initial investment principal, monthly contribution, expected annual return, investment horizon, compounding frequency, and expected annual inflation, then click Calculate. The calculator shows your future portfolio value, total compound interest earned, and total principal contributed. Monthly contributions are compounded monthly at the monthly rate, while the starting principal compounds at the frequency you pick.
+Methodology: uses the numbers you enter and the standard formula shown in “How it works” above. No external rates or tables are used.
+Last reviewed 2026-11-20 · Built by Jacob Levy, Founder of FigureQuick.com
+More Financial Calculators Mortgage Calculator Loan Calculator Auto Loan Calculator Interest Calculator Payment Calculator Retirement Calculator Amortization Calculator Investment Calculator Inflation Calculator Finance Calculator Income Tax Calculator Salary Calculator Interest Rate Calculator Sales Tax Calculator Annuity Calculator Annuity Payout Calculator APR Calculator Budget Calculator College Cost Calculator Credit Card Calculator Credit Card Payoff Calculator Debt Consolidation Calculator Debt-to-Income Ratio Calculator Discount Calculator Future Value Calculator Personal Loan Calculator Present Value Calculator Loan Repayment Calculator Savings Calculator Simple Interest Calculator Student Loan Calculator Take-Home Pay Calculator EMI Calculator IBAN Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.

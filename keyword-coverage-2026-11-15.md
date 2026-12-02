@@ -1,0 +1,97 @@
+# FigureQuick keyword coverage — current calculators (2026-11-15)
+
+Source: home.js search index (93 entries). Use this to gap-check Google Keyword Planner results.
+
+- mortgage-payment-calculator.html | Mortgage Calculator
+- loan-calculator.html | Loan Calculator
+- auto-loan-calculator.html | Auto Loan Calculator
+- interest-calculator.html | Interest Calculator
+- payment-calculator.html | Payment Calculator
+- retirement-calculator.html | Retirement Calculator
+- amortization-calculator.html | Amortization Calculator
+- investment-calculator.html | Investment Calculator
+- inflation-calculator.html | Inflation Calculator
+- finance-calculator.html | Finance Calculator
+- income-tax-calculator.html | Income Tax Calculator
+- compound-interest-calculator.html | Compound Interest Calculator
+- salary-calculator.html | Salary Calculator
+- interest-rate-calculator.html | Interest Rate Calculator
+- sales-tax-calculator.html | Sales Tax Calculator
+- bmi-calculator.html | BMI Calculator
+- tdee-calorie-calculator.html | Calorie Calculator
+- body-fat-calculator.html | Body Fat Calculator
+- bmr-calculator.html | BMR Calculator
+- ideal-weight-calculator.html | Ideal Weight Calculator
+- pace-calculator.html | Pace Calculator
+- pregnancy-calculator.html | Pregnancy Calculator
+- pregnancy-conception-calculator.html | Pregnancy Conception Calculator
+- due-date-calculator.html | Due Date Calculator
+- scientific-calculator.html | Scientific Calculator
+- fraction-calculator.html | Fraction Calculator
+- percentage-calculator.html | Percentage Calculator
+- random-number-generator.html | Random Number Generator
+- triangle-calculator.html | Triangle Calculator
+- standard-deviation-calculator.html | Standard Deviation Calculator
+- age-calculator.html | Age Calculator
+- date-calculator.html | Date Calculator
+- time-calculator.html | Time Calculator
+- hours-calculator.html | Hours Calculator
+- gpa-calculator.html | GPA Calculator
+- grade-calculator.html | Grade Calculator
+- height-calculator.html | Height Calculator
+- concrete-calculator.html | Concrete Calculator
+- subnet-calculator.html | IP Subnet Calculator
+- password-generator.html | Password Generator
+- conversion-calculator.html | Conversion Calculator
+- rental-property-roi-calculator.html | Rental Property Cash Flow, Cap Rate & Cash-on-Cash ROI Calculator
+- mortgage-refinance-calculator.html | Mortgage Refinance Break-Even & Interest Savings Calculator
+- house-flipping-calculator.html | House Flipping ARV, 70% Rule & Rehab Profit Calculator
+- sba-business-loan-calculator.html | SBA 7(a) & Small Business Loan Payment Calculator
+- business-breakeven-calculator.html | Business Break-Even Point & Target Profit Calculator
+- business-valuation-calculator.html | Small Business Valuation Calculator (SDE & EBITDA Multiples)
+- stripe-fee-calculator.html | Stripe Card & Invoice Fee Calculator
+- square-fee-calculator.html | Square POS & Online Processing Fee Calculator
+- stripe-vs-paypal-calculator.html | Stripe vs PayPal Business Fee Calculator
+- stripe-vs-square-calculator.html | Stripe vs Square Fee Comparison Calculator
+- international-payment-fee-calculator.html | International Card & FX Fee Calculator
+- life-insurance-calculator.html | Term Life Insurance Coverage Calculator (DIME Method)
+- homeowners-insurance-calculator.html | Homeowners Insurance Rebuild Cost & 80% Rule Calculator
+- insurance-deductible-calculator.html | Auto & Home Insurance Deductible Break-Even Calculator
+- ecommerce-roas-calculator.html | E-Commerce Break-Even ROAS, CPA & LTV Ad Profit Calculator
+- shopify-fee-calculator.html | Shopify Fee & Profit Margin Calculator
+- etsy-fee-calculator.html | Etsy Fee & Profit Margin Calculator
+- amazon-fba-fee-calculator.html | Amazon Referral & Fulfillment Fee Calculator
+- ebay-fee-calculator.html | eBay Final Value Fee & Profit Calculator
+- tiktok-shop-fee-calculator.html | TikTok Shop Seller Fee Calculator
+- gumroad-fee-calculator.html | Gumroad Fee & Take-Home Calculator
+- lemonsqueezy-fee-calculator.html | Lemon Squeezy Fee & Margin Calculator
+- shopify-vs-etsy-calculator.html | Shopify vs Etsy Fee & Profit Comparison
+- shopify-vs-amazon-calculator.html | Shopify vs Amazon Profit Margin Calculator
+- shopify-vs-tiktok-shop-calculator.html | Shopify vs TikTok Shop Margin Comparison
+- etsy-vs-ebay-calculator.html | Etsy vs eBay Fee & Profit Calculator
+- amazon-vs-ebay-calculator.html | Amazon vs eBay Seller Fee Calculator
+- gumroad-vs-lemonsqueezy-calculator.html | Gumroad vs Lemon Squeezy Fee Calculator
+- gumroad-vs-shopify-calculator.html | Gumroad vs Shopify Profit Calculator
+- ecommerce-profit-margin-calculator.html | E-Commerce Net Profit Margin Calculator
+- marketplace-fee-comparison-chart.html | All-in-One Marketplace Fee Comparison
+- digital-product-profit-calculator.html | Digital Product Fee & Revenue Calculator
+- freelance-hourly-rate-calculator.html | Freelance Minimum Billable Hourly & Day Rate Calculator
+- 1099-vs-w2-calculator.html | 1099 Independent Contractor vs W-2 Salary Calculator
+- gig-driver-profit-calculator.html | Uber, Lyft & DoorDash True Net Hourly Profit & Mileage Calculator
+- reverse-invoice-fee-calculator.html | Reverse Client Invoice Fee Calculator
+- paypal-fee-calculator.html | PayPal Goods & Services / Invoice Fee Calculator
+- paypal-vs-square-calculator.html | PayPal vs Square Invoice Fee Calculator
+- roofing-calculator.html | Roofing Squares, Pitch Multiplier & Shingle Bundle Calculator
+- flooring-tile-calculator.html | Flooring, LVP & Tile Square Footage + Box Waste Calculator
+- llc-vs-scorp-tax-calculator.html | LLC vs S-Corp Self-Employment Tax Savings Calculator (2026)
+- self-employment-tax-calculator.html | 1099 Self-Employment & Quarterly Estimated Tax Calculator (2026)
+- capital-gains-tax-calculator.html | Short-Term vs Long-Term Capital Gains Tax Calculator (2026)
+- fire-retirement-calculator.html | FIRE Retirement Number, Coast FIRE & 4% Rule Calculator
+- 401k-calculator.html | 401(k) Retirement Growth & Employer Match Calculator
+- debt-payoff-calculator.html | Debt Snowball & Avalanche Payoff + Interest Savings Calculator
+- dividend-drip-calculator.html | Dividend Reinvestment (DRIP) & Passive Income Calculator
+- cagr-investment-calculator.html | Investment CAGR, Rule of 72 & DCA Average-Down Calculator
+- macro-calculator.html | Bodybuilding & Fitness Macro Split Calculator (Per Day & Per Meal)
+- one-rep-max-calculator.html | One-Rep Max (1RM) Bench, Squat & Deadlift Percentage Calculator
+- auto-lease-vs-buy-calculator.html | Car Lease vs Buy Total 3-Year Net Cost Calculator
+- auto-refinance-calculator.html | Auto Loan Refinance & Interest Savings Calculator

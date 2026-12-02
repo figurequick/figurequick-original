@@ -1,0 +1,65 @@
+PAYE Calculator UK - Take-Home Pay 2026-27 — FigureQuick
+Home All Calculators About Media Kit Disclosure
+PAYE Calculator
+Starter — $9/mo
+Professional — $29/mo
+Agency — $79/mo
+Embed with FigureQuick branding Free
+<iframe src="https://figurequick.com/paye-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe>
+×
+Copy embed code
+← Tax & S-Corp Strategy Calculators
+PAYE Calculator
+Use this free PAYE calculator UK to work out your take-home pay for the 2026-27 tax year: income tax, National Insurance, and pension, from your gross pay, tax code, and pay period. The results show yearly, monthly, and weekly take-home pay. Enter your numbers below and the calculator shows your annual gross pay instantly.
+Gross pay (£) Pay period Annual Monthly Weekly Tax code Pension contribution (% of gross pay)
+Calculate
+Clear
+Embed This Calculator on Your Site, Blog, or Platform Free Need this Calculator on your Site with your Branding? Get this calculator white-label →
+<iframe src="https://figurequick.com/paye-calculator.html?embed=1" width="100%" height="640" frameborder="0"></iframe> Copy embed code
+Email My Results
+What’s next? Keep going — these calculators pair with this one. LLC vs S-Corp Tax Calculator 1099 Self-Employment Tax Calculator Capital Gains Tax Calculator Estate Tax Calculator Own a website? Put THIS calculator on YOUR site - no FigureQuick branding. Brokers & advisors keep visitors instead of sending them to Zillow. Add to My Site - $9/mo → See how it looks
+Related Calculators in Tax & S-Corp Strategy Calculators The Complete Guide to Taxes: Income Tax, Capital Gains, and Self-Employment Tax Definitions, formulas, worked examples, and every calculator in this cluster. Read the Complete Guide → 1099 Self-Employment Tax Calculator Work out your Schedule C profit, 15.3% self-employment tax, QBI deduction, and exact quarterly 1040-ES payments. Open Related Calculator → VAT Calculator Work out the VAT on a price, or pull it out of a VAT-inclusive price. Open Related Calculator → GST Calculator Add GST to a price or pull it out of a GST-inclusive price. Open Related Calculator → Capital Gains Tax Calculator Compare short-term vs long-term capital gains tax on a sale — and see what holding over a year saves you. Open Related Calculator → Estate Tax Calculator Estimate the tax on an estate from its value, exemption, and rate. Open Related Calculator →
+Share this calculator
+Send this exact calculation to anyone.
+Share on Reddit
+Post on X
+Share on Facebook
+Share on LinkedIn
+Share by Email
+Share on Messenger
+Unlock Pro — $4.99/mo
+Export unlimited client-ready CSV reports on all 231 calculators. $4.99/mo, cancel anytime.
+PRO Unlock Pro — $4.99/mo
+Already have Pro? Click above, then enter your key.
+Pro Subscription
+✕
+Unlock Pro ($4.99/mo)
+Export unlimited client-ready CSV reports across all 231 calculators.
+Subscribe to Pro ($4.99/mo) →
+7-day money-back guarantee
+Already subscribed? Enter your Pro License Key:
+Unlock
+How it works
+PAYE (Pay As You Earn) is how UK employers take income tax and National Insurance from your pay before it reaches your bank account. This calculator works out your take-home pay for the 2026-27 tax year (6 April 2026 to 5 April 2027), using the rates published on GOV.UK: a personal allowance of £12,570, income tax at 20% up to £50,270, 40% up to £125,140, and 45% above that, and employee National Insurance at 8% between £12,570 and £50,270 and 2% above that.
+Your tax code sets your personal allowance: the standard code 1257L means £12,570 (1257 × £10). Enter your own code and the calculator uses the number in it — BR means the basic rate on everything, with no allowance. If your income is over £100,000, your personal allowance shrinks by £1 for every £2 above that, and disappears entirely at £125,140.
+Pension contributions taken from your pay reduce the income that is taxed, so they cut your tax bill as well as your take-home pay; National Insurance is worked out on your gross pay before the pension. The figures here are annualized, which is exact for tax but an estimate for National Insurance, because NI is really worked out separately on each pay period — a one-off bonus month can push more of that month's pay into the 2% band.
+These are the rates for England, Wales, and Northern Ireland — Scotland has different income tax bands. The results are estimates, not tax advice: student loan repayments, salary sacrifice, and other deductions are not included. Worked example: £35,000 a year on tax code 1257L with no pension gives income tax of £4,486.00 and National Insurance of £1,794.40 , leaving take-home pay of £28,719.60 a year — £2,393.30 a month.
+Frequently asked questions
+What is PAYE? PAYE (Pay As You Earn) is how UK employers take income tax and National Insurance from your pay before it reaches your bank account. This PAYE calculator works it out for the 2026-27 tax year, using the rates published on GOV.UK.
+How does my tax code affect the result? Your tax code sets your personal allowance: the standard code 1257L means 12,570 pounds (1257 times 10 pounds). BR means the basic rate on everything, with no allowance. If your income is over 100,000 pounds, your allowance shrinks by 1 pound for every 2 pounds above that.
+Does the calculator include Scotland? No. These are the rates for England, Wales, and Northern Ireland — Scotland has different income tax bands. Student loan repayments, salary sacrifice, and other deductions are not included either.
+How do I calculate my PAYE tax? Enter the gross pay, pay period, tax code, and pension contribution, then click Calculate. The calculator shows your annual gross pay, income tax (per year), and national insurance (per year). Free PAYE calculator UK: work out your take-home pay for 2026-27 — income tax, National Insurance, and pension — from gross pay, tax code, and pay period.
+How do I calculate my PAYE take home? Enter the gross pay, pay period, tax code, and pension contribution, then click Calculate. The calculator shows your annual gross pay, income tax (per year), and national insurance (per year). Free PAYE calculator UK: work out your take-home pay for 2026-27 — income tax, National Insurance, and pension — from gross pay, tax code, and pay period.
+Methodology: uses the UK income tax and National Insurance rules for 2026-27 published on GOV.UK (HMRC) . Check the current thresholds at GOV.UK before relying on a figure.
+Last reviewed 2026-11-21 · Built by Jacob Levy, Founder of FigureQuick.com
+More Tax & S-Corp Strategy Calculators LLC vs S-Corp Tax Calculator 1099 Self-Employment Tax Calculator Capital Gains Tax Calculator Estate Tax Calculator VAT Calculator GST Calculator
+← Back to all calculators
+Home About Contact Media Kit FTC Affiliate Disclosure Privacy Policy Terms
+Own a website? Put a calculator on it with no FigureQuick branding — white-label from $9/mo →
+FigureQuick by the numbers: all 231 calculators · 14 categories · Secure billing via Stripe · Instant embeds · Calculations run in your browser · No sign-up
+For Business: White-Label ($9/mo) / Advertise ($99/mo) / Contact
+Follow FigureQuick: LinkedIn Facebook X Reddit Stripe
+Get the free Home Buying Numbers Checklist — join the weekly email.
+FigureQuick contributes 1% of revenue to permanent carbon removal — our Stripe Climate commitment .
+FigureQuick is an independent financial education publisher, not a bank, lender, advisor, CPA firm, or law firm. Some partner links may earn a referral commission (FTC 16 CFR Part 255). All calculations run 100% locally in your browser.
+© 2026 FigureQuick. Free to use. No account needed. Just answers.
